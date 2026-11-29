@@ -332,7 +332,7 @@ and are `None` when the panel is absent.
 | el | 101 | 101 | none |
 | it | 106 | 98 | observe 8, think-like 8 |
 | ru | 301 | 225 | observe 73, think-like 64, checklist below 52, quiz below 18, ccq 18 |
-| fr | 1,101 | 915 | memory-trick 134, quiz below 134, CCQ missing 49 |
+| fr | 1,101 | 950 | memory-trick 99, quiz below 99, CCQ missing 49 |
 | en | 269 | 247 | no lesson page fails; 22 non-lesson pages remain (see below) |
 | de | 32 | 21 | checklist 11, observe 11, mistakes 10, think-like 10 |
 | br | 22 | 0 | observe 22, rule 20, quiz below 19 |
@@ -950,3 +950,25 @@ page renders correctly. The memory trick, by contrast, is matched on the decoded
 The per-level counts used in earlier notes were inflated. The grammar topic totals are A1 194, A2 202,
 B1 246, B2 209, C1 129, C2 121 — which sums to the 1,101 French pages the audit scores. A2 was described
 as "224" and A1 as "274"; both were wrong, and A2 closed at 202 of 202 rather than 224.
+
+### Batch thirty-six — A1 measured, then pages 1 to 35
+
+A1 was the unknown, so this batch began with a measurement pass rather than with writing. Of the 186
+failing A1 pages, the shapes split cleanly in two:
+
+| shape | pages |
+|---|---:|
+| trick missing, quiz 1 item, CCQ present | **134** |
+| no CCQ panel at all (plus assorted missing sections) | **52** |
+
+The 134 are the same shape A2 had, so the existing writer applies unchanged. The 52 are structural: they
+need a CCQ panel built from scratch, and between them also lack `examples` (24), `connects` (10),
+`observe` (5), `rule` (6) and `mistakes` (4). Those get their own approach later.
+
+This batch takes the first 35 of the 134. A1 tricks stay in A1 language: short, concrete, one decision
+each — "Après être, pas d'article ; après c'est, l'article revient", "Devant une voyelle, ma devient mon".
+
+- **35 pages, 35 meets.** French meets 915 → 950; failing French pages 186 → 151.
+- Totals: memory-trick coverage **2,015 (67.1%)**; profile meets **1,813 of 2,137** (full 1,604/1,782,
+  compact 209/355).
+- A1: 43 of 194 done, 151 remaining (99 uniform, then the 52 structural).
