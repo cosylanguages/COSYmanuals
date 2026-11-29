@@ -333,7 +333,7 @@ and are `None` when the panel is absent.
 | it | 106 | 98 | observe 8, think-like 8 |
 | ru | 301 | 225 | observe 73, think-like 64, checklist below 52, quiz below 18, ccq 18 |
 | fr | 1,101 | 8 | memory-trick 1,041, quiz below 328, CCQ missing 49 |
-| en | 269 | 160 | think-like 95, observe 83, quiz below 69, rule 32, memory-trick 30 |
+| en | 269 | 167 | think-like 95, observe 83, quiz below 69, rule 32, memory-trick 30 |
 | de | 32 | 21 | checklist 11, observe 11, mistakes 10, think-like 10 |
 | br | 22 | 0 | observe 22, rule 20, quiz below 19 |
 | es | 37 | 31 | checklist/mistakes/observe/theme/think-like 6 each |
@@ -457,7 +457,7 @@ and are `None` when the panel is absent.
 - Totals after this batch: memory-trick coverage **868 (28.8%)**; profile meets **638 of 2,137**
   (full 433/1,782, compact 205/355).
 
-## 22. English memory-trick pass (batch ten, 206 of 215 pages, A1 native boxes)
+## 22. English memory-trick pass (batch eleven, 213 of 215 pages, A1 examples)
 
 - The Russian pilot finished first, so English is next: 215 of its 269 topic pages are
   `grammar-full` and lack the hint.
@@ -528,6 +528,12 @@ and are `None` when the panel is absent.
 - Eleven A1 pages remain in the backlog: the `part-1` to `part-11` chapter-overview pages. They are
   chapter landing pages, so a memory trick there summarises a chapter rather than one rule; that is
   an editorial decision, not a mechanical one, and they are held back.
-- Totals after batch ten: memory-trick coverage **1053 (35.0%)**; profile meets **784 of 2,137**
-  (full 575/1,782, compact 209/355). Batch ten moved meets without moving memory-trick coverage at
-  all, which is why the two numbers must be read separately.
+- Batch eleven adds the examples section to the seven A1 pages where it was the only gap (before and
+  after + -ing, good/well, play/do/go, pronouns, too versus enough, infinitive versus -ing, who as
+  subject and object): **7 pages, 7 meets**.
+- Totals after batch eleven: memory-trick coverage **1053 (35.0%)**; profile meets **791 of 2,137**
+  (full 582/1,782, compact 209/355). Batches ten and eleven moved meets without moving memory-trick
+  coverage at all, which is why the two numbers must be read separately.
+- **No single-section batch remains.** Every other English gap sits on a page that is missing two or
+  more sections, so the next gain has to come from completing whole pages rather than from repeating
+  one section across many.
