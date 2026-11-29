@@ -333,7 +333,7 @@ and are `None` when the panel is absent.
 | it | 106 | 98 | observe 8, think-like 8 |
 | ru | 301 | 225 | observe 73, think-like 64, checklist below 52, quiz below 18, ccq 18 |
 | fr | 1,101 | 8 | memory-trick 1,041, quiz below 328, CCQ missing 49 |
-| en | 269 | 69 | memory-trick 129, think-like 116, observe 83, quiz below 69 |
+| en | 269 | 92 | think-like 116, memory-trick 102, observe 83, quiz below 69 |
 | de | 32 | 21 | checklist 11, observe 11, mistakes 10, think-like 10 |
 | br | 22 | 0 | observe 22, rule 20, quiz below 19 |
 | es | 37 | 31 | checklist/mistakes/observe/theme/think-like 6 each |
@@ -344,7 +344,7 @@ and are `None` when the panel is absent.
 | ka | 26 | 20 | checklist below 4, checklist/mistakes/observe missing 2 |
 | tt | 26 | 22 | checklist below 2, checklist/mistakes/observe missing 2 |
 
-- Highest leverage, in order: **memory trick** on French (1,041) and English (129) — Russian is
+- Highest leverage, in order: **memory trick** on French (1,041) and English (102) — Russian is
   complete; then **quiz count** on French (328 below) and English (69); then **observe/rule** on
   Breton (22/20) and Turkish (2 each).
 - This is a read-only report. No page under `manuals/` was edited.
@@ -457,7 +457,7 @@ and are `None` when the panel is absent.
 - Totals after this batch: memory-trick coverage **868 (28.8%)**; profile meets **638 of 2,137**
   (full 433/1,782, compact 205/355).
 
-## 22. English memory-trick pass (batch five, 86 of 215 pages, B1 opened)
+## 22. English memory-trick pass (batch six, 113 of 215 pages, B1 complete)
 
 - The Russian pilot finished first, so English is next: 215 of its 269 topic pages are
   `grammar-full` and lack the hint.
@@ -470,9 +470,9 @@ and are `None` when the panel is absent.
   there was/were, the verb be, word order, intensifiers, and like/love/hate.
 - Each hint is a one-line compression of the page's existing rule box. No rule was changed and no
   new grammar claim was added.
-- Meets rose by **4**, **7**, **12**, **12** and **20** across batches one to five. B1 converts
-  perfectly: all twenty pages that gained the hint became full meets, because they already carried
-  every other required section.
+- Meets rose by **4**, **7**, **12**, **12**, **20** and **23** across batches one to six. B1
+  converts almost perfectly (43 of 47 pages), because its pages already carry every other required
+  section. `think-like` (116) has now overtaken memory-trick (102) as English’s largest gap.
 - Batch three moves to A2 and covers twenty pages: as...as, comparatives and superlatives, could,
   defining relative clauses, do versus make, both/either/neither, purpose with to and for, the first
   conditional, future time clauses, must versus have to, how-questions, however/although/because/so,
@@ -490,8 +490,15 @@ and are `None` when the panel is absent.
   -ed/-ing adjectives, embedded questions, for/since/from, the future continuous, the future forms
   review, the future perfect, the obligation ladder, it is said that, linking words, and mixed
   conditionals.
+- Batch six closes B1 with twenty-seven pages: past deduction modals, present deduction modals,
+  modified comparatives, narrative tenses, needn’t versus didn’t need to, the passive across
+  continuous, perfect, simple, future and modal forms, past perfect and past perfect continuous, past
+  simple versus present perfect, phrasal verb patterns, present perfect simple versus continuous,
+  question tags, reflexives, reported questions, statements and reporting verbs, the second and third
+  conditionals, so/such, verb + preposition, verbs of the senses, past wh-questions, wish/if only, and
+  would rather.
 - Eleven A1 pages remain in the backlog: the `part-1` to `part-11` chapter-overview pages. They are
   chapter landing pages, so a memory trick there summarises a chapter rather than one rule; that is
   an editorial decision, not a mechanical one, and they are held back.
-- Totals after batch five: memory-trick coverage **954 (31.7%)**; profile meets **693 of 2,137**
-  (full 488/1,782, compact 205/355).
+- Totals after batch six: memory-trick coverage **981 (32.6%)**; profile meets **716 of 2,137**
+  (full 511/1,782, compact 205/355).
