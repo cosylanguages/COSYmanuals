@@ -21,10 +21,11 @@
     'vocabulary': 'Vocabulary widgets',
     'communication': 'Communication widgets'
   };
+  var DENSITY_ORDER = ['grammar-full', 'grammar-compact', 'vocabulary', 'communication'];
   function densityKeys(module) {
     return Object.keys(M.CONTRACT.densities).filter(function (k) {
       return M.CONTRACT.densities[k].modules.indexOf(module) !== -1;
-    });
+    }).sort(function (a, b) { return DENSITY_ORDER.indexOf(a) - DENSITY_ORDER.indexOf(b); });
   }
   function fillDensity(module) {
     fill(form.density, densityKeys(module), DENSITY_LABELS);
