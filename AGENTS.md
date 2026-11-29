@@ -65,7 +65,7 @@ Seven such links were repaired during the A1 completion; check new pages for the
 **French C2 is complete — 137 of 137 topic pages** (batches twenty-one and twenty-two). French closed levels: B1 (263), C2 (137).
 **French C1 is complete — 144 of 144 topic pages** (batches twenty-three and twenty-four). French closed levels: **B1 (263), C1 (144), C2 (137) — 544 of 1,101 pages.**
 **French B2 is complete — 225 of 225 topic pages** (batches twenty-five to twenty-eight). French closed levels: **B1 (263), B2 (225), C1 (144), C2 (137) — 769 of 1,101 pages.**
-- Remaining French: A2 grammar 97 (batches twenty-nine to thirty-one did 105 of 202), A1 186 (irregular).
+- Remaining French: A2 grammar 62 (batches twenty-nine to thirty-two did 140 of 202), A1 186 (irregular).
 - **A2 needs tricks AND quiz items**: every A2 page had 1 exercise item against a minimum of 3, so each
   page takes 1 trick + 2 items. 10 of them also lack `observe`/`connects`/quiz panels entirely.
 - French label convention: grammar pages use "Astuce mémotechnique" (51 uses in grammar/a1), communication pages use "Astuce mnémonique" (10 per level). Follow the module's existing label.

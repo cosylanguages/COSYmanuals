@@ -332,7 +332,7 @@ and are `None` when the panel is absent.
 | el | 101 | 101 | none |
 | it | 106 | 98 | observe 8, think-like 8 |
 | ru | 301 | 225 | observe 73, think-like 64, checklist below 52, quiz below 18, ccq 18 |
-| fr | 1,101 | 818 | memory-trick 231, quiz below 221, CCQ missing 49 |
+| fr | 1,101 | 853 | memory-trick 196, quiz below 186, CCQ missing 49 |
 | en | 269 | 247 | no lesson page fails; 22 non-lesson pages remain (see below) |
 | de | 32 | 21 | checklist 11, observe 11, mistakes 10, think-like 10 |
 | br | 22 | 0 | observe 22, rule 20, quiz below 19 |
@@ -868,3 +868,19 @@ already a list:
 - Totals: memory-trick coverage **1,883 (62.6%)**; profile meets **1,681 of 2,137** (full 1,472/1,782,
   compact 209/355).
 - A2: 127 of 224 done, 97 remaining (87 uniform pages, then 10 that also lack panels).
+
+### Batch thirty-two — A2 grammar, pages 106 to 140
+
+Thirty-five pages: the service-counter exchanges (separate bill, late checkout, delay enquiry, prescription),
+the formation pages (imparfait, adverbs in -ment, gérondif, passive), and the first taste of hypothesis.
+
+The formation pages are the ones where a trick earns its place, because the rule is mechanical but the
+exceptions are not:
+
+- `formation-des-adverbes-…` — "Féminin de l'adjectif + -ment ; -ent devient -emment, -ant devient -amment."
+- `formation-de-limparfait` — "Radical de nous + -ais… ; -ions et -iez gardent deux i à l'écrit."
+
+- **35 pages, 35 meets.** French meets 984 → 1,019; failing French pages 283 → 248.
+- Totals: memory-trick coverage **1,918 (63.7%)**; profile meets **1,716 of 2,137** (full 1,507/1,782,
+  compact 209/355).
+- A2: 162 of 224 done, 62 remaining (52 uniform pages, then 10 that also lack panels).
