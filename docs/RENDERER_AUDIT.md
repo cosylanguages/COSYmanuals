@@ -333,7 +333,7 @@ and are `None` when the panel is absent.
 | it | 106 | 98 | observe 8, think-like 8 |
 | ru | 301 | 225 | observe 73, think-like 64, checklist below 52, quiz below 18, ccq 18 |
 | fr | 1,101 | 8 | memory-trick 1,041, quiz below 328, CCQ missing 49 |
-| en | 269 | 177 | think-like 85, observe 73, quiz below 59, rule 32, memory-trick 30 |
+| en | 269 | 192 | think-like 70, observe 58, quiz below 44, rule 32, memory-trick 30 |
 | de | 32 | 21 | checklist 11, observe 11, mistakes 10, think-like 10 |
 | br | 22 | 0 | observe 22, rule 20, quiz below 19 |
 | es | 37 | 31 | checklist/mistakes/observe/theme/think-like 6 each |
@@ -457,7 +457,7 @@ and are `None` when the panel is absent.
 - Totals after this batch: memory-trick coverage **868 (28.8%)**; profile meets **638 of 2,137**
   (full 433/1,782, compact 205/355).
 
-## 22. English memory-trick pass (batch twelve, C1 whole-page completion)
+## 22. English memory-trick pass (batch thirteen, C1 complete)
 
 - The Russian pilot finished first, so English is next: 215 of its 269 topic pages are
   `grammar-full` and lack the hint.
@@ -531,8 +531,10 @@ and are `None` when the panel is absent.
 - Batch eleven adds the examples section to the seven A1 pages where it was the only gap (before and
   after + -ing, good/well, play/do/go, pronouns, too versus enough, infinitive versus -ing, who as
   subject and object): **7 pages, 7 meets**.
-- Totals after batch eleven: memory-trick coverage **1053 (35.0%)**; profile meets **791 of 2,137**
-  (full 582/1,782, compact 209/355). Batches ten and eleven moved meets without moving memory-trick
+- Batch thirteen completes the remaining fifteen C1 pages the same way: **15 pages, 15 meets**. C1
+  now converts **26 of 26** and needs no further work.
+- Totals after batch thirteen: memory-trick coverage **1053 (35.0%)**; profile meets **816 of 2,137**
+  (full 607/1,782, compact 209/355). Batches ten to thirteen moved meets without moving memory-trick
   coverage at all, which is why the two numbers must be read separately.
 - **No single-section batch remains.** Every other English gap sits on a page that is missing two or
   more sections, so the next gain has to come from completing whole pages rather than from repeating
