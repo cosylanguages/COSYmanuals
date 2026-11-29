@@ -332,7 +332,7 @@ and are `None` when the panel is absent.
 | el | 101 | 101 | none |
 | it | 106 | 98 | observe 8, think-like 8 |
 | ru | 301 | 225 | observe 73, think-like 64, checklist below 52, quiz below 18, ccq 18 |
-| fr | 1,101 | 128 | memory-trick 921, quiz below 328, CCQ missing 49 |
+| fr | 1,101 | 188 | memory-trick 861, quiz below 328, CCQ missing 49 |
 | en | 269 | 247 | no lesson page fails; 22 non-lesson pages remain (see below) |
 | de | 32 | 21 | checklist 11, observe 11, mistakes 10, think-like 10 |
 | br | 22 | 0 | observe 22, rule 20, quiz below 19 |
@@ -612,3 +612,20 @@ of a workshop), so each trick had to compress a register rule rather than a morp
   compact 209/355).
 - Remaining French: 126 B1 grammar pages, then B1 communication (10) and vocabulary (7), then B2 209,
   C1 129, C2 121, A2 202, A1 186.
+
+### Batch nineteen — B1 grammar, pages 121 to 180
+
+The third sixty. This slice is dominated by relative pronouns, the passif and the tense-choice
+pages (passé composé against imparfait), so most tricks had to isolate one decision each:
+
+- `pronoms-relatifs-complexes-qui-que-ou-dont` — "dont est obligatoire après un verbe construit avec
+  de. C'est justement celui que les apprenants évitent."
+- `passe-compose-avec-depuis-pendant-pour-le-parcours-pro` — "Depuis → présent ; pendant → durée
+  bornée ; pour → durée à venir." The preposition chooses the tense, not the other way round.
+- `parce-que-vs-grace-a-a-cause-de` — "Le signe du nom choisit sa préposition : grâce à positif,
+  à cause de négatif, en raison de neutre."
+
+- **60 pages, 60 meets.** French meets 294 → 354; failing French pages 973 → 913.
+- Totals: memory-trick coverage **1,253 (41.8%)**; profile meets **1,051 of 2,137** (full 842/1,782,
+  compact 209/355).
+- B1 grammar: 180 of 246 done, 66 remaining — one more batch, then B1 grammar closes.
