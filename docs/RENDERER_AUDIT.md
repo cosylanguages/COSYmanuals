@@ -332,7 +332,7 @@ and are `None` when the panel is absent.
 | el | 101 | 101 | none |
 | it | 106 | 98 | observe 8, think-like 8 |
 | ru | 301 | 225 | observe 73, think-like 64, checklist below 52, quiz below 18, ccq 18 |
-| fr | 1,101 | 564 | memory-trick 485, quiz below 328, CCQ missing 49 |
+| fr | 1,101 | 613 | memory-trick 435, quiz below 328, CCQ missing 49 |
 | en | 269 | 247 | no lesson page fails; 22 non-lesson pages remain (see below) |
 | de | 32 | 21 | checklist 11, observe 11, mistakes 10, think-like 10 |
 | br | 22 | 0 | observe 22, rule 20, quiz below 19 |
@@ -752,3 +752,22 @@ are near-synonyms that differ in what they do to the argument.
 - Totals: memory-trick coverage **1,629 (54.3%)**; profile meets **1,427 of 2,137** (full 1,218/1,782,
   compact 209/355).
 - B2 grammar: 60 of 209 done, 149 remaining.
+
+### Batch twenty-six — B2 grammar, pages 61 to 110
+
+Fifty pages: the pragmatic formulas — politeness, alignment, de-escalation, hedging, time-buying — plus
+the gerund and participle block and the legal-obligation modals.
+
+The formulas needed tricks about *order*, because order is the whole content:
+
+- `formules-de-desamorcage-…` — "Reconnaître l'émotion, puis répondre. Inverser l'ordre est lu comme
+  un refus d'entendre, quelle que soit la qualité de la réponse."
+- `formules-de-la-litote-francaise` — "La litote dit moins et fait entendre plus : c'est l'auditeur qui
+  conclut, donc qui s'en persuade."
+- `modaux-dobligation-legale-etre-tenu-de-sous-peine-de` — "Une obligation légale complète a trois
+  éléments : l'obligation, le destinataire, la sanction."
+
+- **50 pages, 50 meets.** French meets 730 → 780; failing French pages 537 → 488.
+- Totals: memory-trick coverage **1,679 (56.0%)**; profile meets **1,476 of 2,137** (full 1,267/1,782,
+  compact 209/355).
+- B2 grammar: 110 of 209 done, 99 remaining.
