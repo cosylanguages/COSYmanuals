@@ -272,3 +272,21 @@ and are `None` when the panel is absent.
 - Studio readiness labels remain English UI chrome; only the rendered page is localized.
 - `tests/test_labels.js` (10 tests) covers defaults, fallback, per-topic overrides, pack
   completeness, French/English rendering, escaping and missing values; it runs in both workflows.
+
+## 15. Phase 3b step 3d: profile-aware scoring (implemented)
+
+- The audit no longer applies one global minimum to every page. Each page is assigned the
+  closest contract density by Jaccard similarity over section ids (`grammar-full` vs
+  `grammar-compact`); a tie goes to the smaller profile. Vocabulary and communication pages are
+  counted but not scored, because the contract places them outside the 11-section standard.
+- Scoring uses the profile's required sections and its own minima: full 3 CCQ / 3 quiz /
+  2 mistakes / 2 checklist; compact 1 quiz / 1 mistake / 2 checklist, no CCQ.
+- The baseline now records `scoring`, `profile_minima`, `profiles` and `profile_scoring`.
+  `--check-baseline` compares profile compliance and flags a drop as a regression.
+- Current result: **2,137 grammar pages scored**. Compact: 383 (228 meet). Full: 1,754 (1 meets).
+  Vocabulary/communication: 874 counted, unscored.
+- Full-profile failure is dominated by the known CCQ gap: **1,741 pages fail the 3-CCQ floor**
+  because 1,711 full pages ship the documented 2 CCQs (`GRAMMAR_STANDARD.md` allows 2–4).
+  Other full gaps: missing `memory-trick` 471, `observe` 233, `think-like` 210. Lowering the
+  studio floor to 2 or enriching pages is a policy decision, not a scoring bug.
+- No page was edited; the numbers changed because the measurement changed.

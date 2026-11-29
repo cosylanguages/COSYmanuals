@@ -70,6 +70,46 @@ def median(values):
     return statistics.median(values) if values else 0
 
 
+def closest_profile(contract, module, hits):
+    """Pick the density whose required sections are closest to what the page shows."""
+    densities = contract["densities"]
+    candidates = [k for k, v in densities.items() if module in v.get("modules", [])]
+    if not candidates:
+        return None
+    scored = [k for k in candidates if densities[k].get("sections")]
+    if not scored:
+        return candidates[0]
+    observed = set(hits)
+
+    def closeness(k):
+        required = set(densities[k]["sections"])
+        union = observed | required
+        return len(observed & required) / len(union) if union else 0.0
+
+    return sorted(scored, key=lambda k: (-closeness(k), len(densities[k]["sections"]), k))[0]
+
+
+def profile_failures(contract, density, hits, ccq, quiz, mflip, checks):
+    spec = contract["densities"][density]
+    required = spec.get("sections") or []
+    minima = dict(contract["studio_minimums"])
+    minima.update(spec.get("minimums") or {})
+    present = set(hits)
+    missing = [sid for sid in required if sid not in present]
+    failures = []
+    if missing:
+        failures.append("sections")
+    if "ccq" in required and (ccq is None or ccq < minima["ccq"]):
+        failures.append("ccq")
+    if "quiz" in required and (quiz is None or quiz < minima["quiz"]):
+        failures.append("quiz")
+    if "mistakes" in required and mflip < minima["mistakes"]:
+        failures.append("mistakes")
+    if "checklist" in required and checks < minima["checklist"]:
+        failures.append("checklist")
+    return missing, failures
+
+
 def compute(contract):
     sections = []
     for s in sorted(contract["sections"], key=lambda s: s["order"]):
@@ -79,9 +119,15 @@ def compute(contract):
     extras_spec = contract["extras"]
     ccq_re = panel_regex(contract["panels"]["ccq"])
     quiz_re = panel_regex(contract["panels"]["quiz"])
+    densities = contract["densities"]
     smin = contract["studio_minimums"]
-    min_ccq, min_quiz = smin["ccq"], smin["quiz"]
-    min_mis, min_chk = smin["mistakes"], smin["checklist"]
+    profile_minima = {k: dict(smin, **(v.get("minimums") or {})) for k, v in densities.items()}
+    profiles = {k: {"n": 0, "scored": 0, "meets": 0, "fails": 0,
+                    "failure_breakdown": Counter(), "missing_sections": Counter()}
+                for k in densities}
+    scored = meets = 0
+    fail_breakdown = Counter()
+    missing_breakdown = Counter()
     boiler_marker = contract["boilerplate_marker"]
 
     rows = load_topics()
@@ -91,8 +137,6 @@ def compute(contract):
     extras = Counter()
     ccq_hist = Counter()
     quiz_hist = Counter()
-    meets_min = 0
-    breakdown = Counter()
     boiler = 0
 
     by_module = defaultdict(lambda: {"n": 0, "scores": [], "full": 0, "ge9": 0})
@@ -121,16 +165,26 @@ def compute(contract):
         mflip = text.count('class="mflip"')
         checks = text.count('class="check-item"')
 
-        if (ccq is not None and ccq >= min_ccq
-                and quiz is not None and quiz >= min_quiz
-                and mflip >= min_mis and checks >= min_chk):
-            meets_min += 1
-        for k, ok in (("ccq", ccq is not None and ccq >= min_ccq),
-                      ("quiz", quiz is not None and quiz >= min_quiz),
-                      ("mistakes", mflip >= min_mis),
-                      ("checklist", checks >= min_chk)):
-            if not ok:
-                breakdown[k] += 1
+        density = closest_profile(contract, module, hits)
+        prof = profiles[density]
+        prof["n"] += 1
+        required = contract["densities"][density].get("sections") or []
+        if required:
+            prof["scored"] += 1
+            scored += 1
+            missing, failures = profile_failures(
+                contract, density, hits, ccq, quiz, mflip, checks)
+            if failures:
+                prof["fails"] += 1
+                for name in failures:
+                    prof["failure_breakdown"][name] += 1
+                    fail_breakdown[name] += 1
+                for sid in missing:
+                    prof["missing_sections"][sid] += 1
+                    missing_breakdown[sid] += 1
+            else:
+                prof["meets"] += 1
+                meets += 1
 
         b = by_module[module]
         b["n"] += 1
@@ -161,11 +215,16 @@ def compute(contract):
         "extras": {k: extras[k] for k in extras_spec},
         "ccq_hist": hist(ccq_hist),
         "quiz_hist": hist(quiz_hist),
-        "studio_minimums": {
-            "meets": meets_min,
-            "fails": n - meets_min,
-            "breakdown": dict(breakdown),
-        },
+        "scoring": ("profile-aware: each page is scored against the closest contract density; "
+                    "vocabulary/communication are counted but not scored"),
+        "profile_minima": {k: profile_minima[k] for k in sorted(profile_minima)},
+        "profiles": {k: {"n": v["n"], "scored": v["scored"], "meets": v["meets"],
+                         "fails": v["fails"],
+                         "failure_breakdown": dict(sorted(v["failure_breakdown"].items())),
+                         "missing_sections": dict(sorted(v["missing_sections"].items()))}
+                     for k, v in sorted(profiles.items())},
+        "profile_scoring": {"scored": scored, "meets": meets, "fails": scored - meets,
+                            "breakdown": dict(sorted(fail_breakdown.items()))},
         "by_module": {k: {"n": v["n"], "median": median(v["scores"]),
                           "full11": v["full"], "ge9": v["ge9"]}
                       for k, v in sorted(by_module.items())},
@@ -200,15 +259,21 @@ def print_report(m, contract):
         return {int(k) if k.lstrip("-").isdigit() else None: v for k, v in h.items()}
     print("\nCCQ items:", disp(m["ccq_hist"]))
     print("quiz items:", disp(m["quiz_hist"]))
-    sm = contract["studio_minimums"]
-    print(f"\nmanual-core.js MIN (ccqs>={sm['ccq']}, quiz>={sm['quiz']}, "
-          f"mistakes>={sm['mistakes']}, checklist>={sm['checklist']}):")
-    print(f"  meets all: {m['studio_minimums']['meets']}  "
-          f"{100.0 * m['studio_minimums']['meets'] / n:5.1f}%")
-    print(f"  fails at least one: {m['studio_minimums']['fails']}  "
-          f"{100.0 * m['studio_minimums']['fails'] / n:5.1f}%")
-    for k, v in m["studio_minimums"]["breakdown"].items():
-        print(f"    {k} below minimum: {v}")
+    ps = m["profile_scoring"]
+    print("\nprofile scoring (closest contract density; vocabulary/communication not scored):")
+    pct = 100.0 * ps["meets"] / ps["scored"] if ps["scored"] else 0.0
+    print(f"  scored: {ps['scored']}  meets: {ps['meets']}  {pct:5.1f}%  fails: {ps['fails']}")
+    print(f"  {'profile':16} {'n':>5} {'scored':>7} {'meets':>7} {'fails':>7}")
+    for k, v in m["profiles"].items():
+        print(f"  {k:16} {v['n']:5d} {v['scored']:7d} {v['meets']:7d} {v['fails']:7d}")
+    if ps["breakdown"]:
+        print("  fails by check:", ", ".join(f"{k}={v}" for k, v in ps["breakdown"].items()))
+    missing = Counter()
+    for v in m["profiles"].values():
+        missing.update(v["missing_sections"])
+    if missing:
+        print("  missing required sections:",
+              ", ".join(f"{k}={v}" for k, v in sorted(missing.items())))
     print("\nby module:")
     print(f"  {'module':14} {'n':>5} {'median':>7} {'11/11':>7} {'>=9':>7}")
     for k, v in m["by_module"].items():
@@ -240,12 +305,16 @@ def compare(base, cur):
         c = cur["score_hist"].get(k, 0)
         if c != b:
             out.append(f"  score {k}/11: {b} -> {c}")
-    bmin = base["studio_minimums"]["meets"]
-    cmin = cur["studio_minimums"]["meets"]
-    if cmin != bmin:
-        out.append(f"  studio minimum meets: {bmin} -> {cmin}")
-    if cmin < bmin:
-        regressions.append("studio-minimum compliance dropped")
+    bps = base.get("profile_scoring", {})
+    cps = cur["profile_scoring"]
+    if cps["meets"] != bps.get("meets"):
+        out.append(f"  profile-scored meets: {bps.get('meets')} -> {cps['meets']}")
+    if cps["meets"] < bps.get("meets", 0):
+        regressions.append("profile compliance dropped")
+    for name, bv in base.get("profiles", {}).items():
+        cv = cur["profiles"].get(name)
+        if cv and cv["meets"] < bv["meets"]:
+            regressions.append(f"profile compliance dropped: {name}")
     for mod, bv in base["by_module"].items():
         cv = cur["by_module"].get(mod)
         if cv and abs(cv["median"] - bv["median"]) > 0.01:

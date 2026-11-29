@@ -51,14 +51,112 @@
     "5": 2,
     "None": 247
   },
-  "studio_minimums": {
-    "meets": 6,
-    "fails": 3005,
+  "scoring": "profile-aware: each page is scored against the closest contract density; vocabulary/communication are counted but not scored",
+  "profile_minima": {
+    "communication": {
+      "ccq": 3,
+      "quiz": 3,
+      "mistakes": 2,
+      "checklist": 2,
+      "optionsPerQuestion": 2
+    },
+    "grammar-compact": {
+      "ccq": 3,
+      "quiz": 1,
+      "mistakes": 1,
+      "checklist": 2,
+      "optionsPerQuestion": 2
+    },
+    "grammar-full": {
+      "ccq": 3,
+      "quiz": 3,
+      "mistakes": 2,
+      "checklist": 2,
+      "optionsPerQuestion": 2
+    },
+    "vocabulary": {
+      "ccq": 3,
+      "quiz": 3,
+      "mistakes": 2,
+      "checklist": 2,
+      "optionsPerQuestion": 2
+    }
+  },
+  "profiles": {
+    "communication": {
+      "n": 270,
+      "scored": 0,
+      "meets": 0,
+      "fails": 0,
+      "failure_breakdown": {},
+      "missing_sections": {}
+    },
+    "grammar-compact": {
+      "n": 383,
+      "scored": 383,
+      "meets": 228,
+      "fails": 155,
+      "failure_breakdown": {
+        "checklist": 112,
+        "mistakes": 60,
+        "quiz": 54,
+        "sections": 141
+      },
+      "missing_sections": {
+        "checklist": 57,
+        "mistakes": 60,
+        "observe": 133,
+        "quiz": 32,
+        "rule": 44,
+        "theme": 30,
+        "think-like": 91
+      }
+    },
+    "grammar-full": {
+      "n": 1754,
+      "scored": 1754,
+      "meets": 1,
+      "fails": 1753,
+      "failure_breakdown": {
+        "ccq": 1741,
+        "checklist": 23,
+        "mistakes": 47,
+        "quiz": 435,
+        "sections": 593
+      },
+      "missing_sections": {
+        "ccq": 33,
+        "checklist": 12,
+        "connects": 37,
+        "examples": 29,
+        "memory-trick": 471,
+        "mistakes": 18,
+        "observe": 100,
+        "quiz": 22,
+        "rule": 22,
+        "theme": 2,
+        "think-like": 119
+      }
+    },
+    "vocabulary": {
+      "n": 604,
+      "scored": 0,
+      "meets": 0,
+      "fails": 0,
+      "failure_breakdown": {},
+      "missing_sections": {}
+    }
+  },
+  "profile_scoring": {
+    "scored": 2137,
+    "meets": 229,
+    "fails": 1908,
     "breakdown": {
-      "ccq": 2995,
-      "quiz": 1595,
-      "mistakes": 1227,
-      "checklist": 211
+      "ccq": 1741,
+      "checklist": 135,
+      "mistakes": 107,
+      "quiz": 489,
+      "sections": 734
     }
   },
   "by_module": {
