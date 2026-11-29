@@ -54,7 +54,7 @@ Seven such links were repaired during the A1 completion; check new pages for the
 - Memory trick is section 8: model `memoryTrick`, rendered as `box memory`, label `memoryTitle`; detector uses heading ancestry (💡 outside CCQ/quiz panels). Required in `grammar-full` only.
 - Greek memory-trick pilot: complete; 101/101 pages carry `box memory`, 0 gaps.
 - Italian memory-trick pilot: complete — all 98 scored pages carry a memory block (A1, A2 and 33 B1); remaining 8 fails are observe/think-like only, and 8 compact B1 pages are unscored.
-- English memory-trick pass: 40 of 215 `grammar-full` pages done (A1 complete apart from overview pages, A2 opened). The 11 A1 `part-1`…`part-11` chapter-overview pages are held back: they need a chapter-level summary, not a rule-level hint. English had two
+- English memory-trick pass: 66 of 215 `grammar-full` pages done — A2 complete, A1 complete apart from its 11 chapter-overview pages. B1 is next (47 gaps). The 11 A1 `part-1`…`part-11` chapter-overview pages are held back: they need a chapter-level summary, not a rule-level hint. English had two
   competing shapes for this block (`box mint` ×5, plain `box` ×5, both `💡 Memory trick`); the pass
   standardises on `box mint` after the mistakes block, before the connect box.
 - Russian memory-trick pilot: 240/301 pages done — complete. Every Russian page that requires a memory trick has one; uses the existing Russian `box mint` + `💡 Как запомнить` shape, and the 15 A1 pages that already carried an "👁️ Обрати внимание" mint note now have a second mint block after it. 61 Russian pages still lack the hint but their compact profile does not require it.
