@@ -203,3 +203,19 @@ from the `ccq-panel` / `quiz-panel` attributes and are `None` when the panel is 
   from one added `contract:` line.
 - Updating the baseline is deliberate: change the pages, run `--write-baseline`, and commit the
   baseline diff together with the content change that justifies it.
+
+## 11. Phase 3b step 2 (implemented)
+
+- **`shared/studio/topic-contract.js`** is generated from `config/topic_sections.json` by
+  `scripts/build_topic_contract_js.py` (deterministic; reruns are byte-identical). It is UMD, so
+  the browser gets `CosyTopicContract` and Node gets `require()`.
+- **`manual-core.js` reads the contract**: `MIN` is derived from `studio_minimums` instead of
+  hardcoded, the module throws a clear error if the contract script is missing, and the contract
+  is re-exported as `CONTRACT`. `studio.html` loads `topic-contract.js` before `manual-core.js`.
+- **CI drift guard**: `quality.yml` regenerates the contract and fails if
+  `shared/studio/topic-contract.js` changes — the same pattern as the library check.
+- **Test**: `tests/test_topic_contract.js` asserts the generated module deep-equals the JSON, the
+  11 sections are in order, and `manual-core.MIN` derives from `studio_minimums`.
+- **Not done yet** (step 3): localized copy, compact-density profile, `data-quiz` validation, and
+  the `platform-link` TODO. Minimums are now configuration, but their *values* are unchanged, so
+  the audit baseline is untouched.

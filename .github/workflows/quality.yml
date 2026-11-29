@@ -33,6 +33,10 @@ jobs:
           test -z "$(git status --porcelain -- library)"
       - name: Check library links
         run: node scripts/check-internal-links.mjs --strict library
+      - name: Verify generated topic contract is current
+        run: |
+          python3 scripts/build_topic_contract_js.py
+          test -z "$(git status --porcelain -- shared/studio/topic-contract.js)"
       - name: Renderer audit (report only)
         run: python3 scripts/audit_renderer.py --check-baseline
       - name: Validate public catalog

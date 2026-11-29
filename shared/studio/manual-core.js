@@ -16,12 +16,16 @@
  */
 (function (root, factory) {
   if (typeof module === 'object' && typeof module.exports === 'object') {
-    module.exports = factory(require('./studio-core.js'));
+    module.exports = factory(require('./studio-core.js'), require('./topic-contract.js'));
   } else {
-    root.CosyManualCore = factory(root.CosyStudioCore);
+    root.CosyManualCore = factory(root.CosyStudioCore, root.CosyTopicContract);
   }
-})(typeof self !== 'undefined' ? self : this, function (Core) {
+})(typeof self !== 'undefined' ? self : this, function (Core, Contract) {
   'use strict';
+
+  if (!Contract) {
+    throw new Error('CosyTopicContract is required; load shared/studio/topic-contract.js first');
+  }
 
   const LANGUAGES = {
     ba: 'Bashkir', br: 'Breton', cv: 'Chuvash', de: 'German', el: 'Greek', en: 'English',
@@ -35,7 +39,13 @@
   /** Raw teacher-note dumps the repo's check_no_raw_teacher_notes.py rejects. */
   const FORBIDDEN_PATTERNS = ['pronunciation: [{', 'code: "', '&quot;point&quot;'];
 
-  const MIN = { ccqs: 3, quiz: 3, mistakes: 2, checklist: 2, optionsPerQuestion: 2 };
+  const MIN = {
+    ccqs: Contract.studio_minimums.ccq,
+    quiz: Contract.studio_minimums.quiz,
+    mistakes: Contract.studio_minimums.mistakes,
+    checklist: Contract.studio_minimums.checklist,
+    optionsPerQuestion: Contract.studio_minimums.optionsPerQuestion
+  };
 
   // ---- Text helpers ------------------------------------------------------
 
@@ -380,7 +390,8 @@
   return {
     parseQuestions: parseQuestions, formatQuestions: formatQuestions, parseTable: parseTable, formatTable: formatTable,
     parseMistakes: parseMistakes, formatMistakes: formatMistakes,
-    LANGUAGES: LANGUAGES, MODULES: MODULES, LEVELS: LEVELS, MIN: MIN, FORBIDDEN_PATTERNS: FORBIDDEN_PATTERNS,
+    LANGUAGES: LANGUAGES, MODULES: MODULES, LEVELS: LEVELS, MIN: MIN, CONTRACT: Contract,
+    FORBIDDEN_PATTERNS: FORBIDDEN_PATTERNS,
     escapeHtml: escapeHtml, inline: inline,
     createBlankTopic: createBlankTopic, blankQuestion: blankQuestion,
     topicPath: topicPath, canonicalId: canonicalId, platformUrl: platformUrl,
