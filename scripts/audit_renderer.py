@@ -23,6 +23,7 @@ import re
 import statistics
 import sys
 from collections import Counter, defaultdict
+from html.parser import HTMLParser
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CATALOG = os.path.join(ROOT, "catalog", "pages.json")
@@ -70,6 +71,70 @@ def median(values):
     return statistics.median(values) if values else 0
 
 
+VOID_TAGS = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link",
+             "meta", "param", "source", "track", "wbr"}
+
+
+class HeadingScan(HTMLParser):
+    """Collects h2/h3 text together with the classes of their ancestors."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.stack = []
+        self.headings = []
+        self._buf = None
+        self._ancestors = set()
+
+    def handle_starttag(self, tag, attrs):
+        classes = set()
+        for key, value in attrs:
+            if key == "class" and value:
+                classes.update(value.split())
+        if tag in ("h2", "h3"):
+            self._buf = []
+            self._ancestors = set()
+            for _, ancestor in self.stack:
+                self._ancestors |= ancestor
+        if tag not in VOID_TAGS:
+            self.stack.append((tag, classes))
+
+    def handle_endtag(self, tag):
+        if tag in ("h2", "h3") and self._buf is not None:
+            self.headings.append(("".join(self._buf).strip(), self._ancestors))
+            self._buf = None
+            self._ancestors = set()
+        for idx in range(len(self.stack) - 1, -1, -1):
+            if self.stack[idx][0] == tag:
+                del self.stack[idx:]
+                break
+
+    def handle_data(self, data):
+        if self._buf is not None:
+            self._buf.append(data)
+
+
+def page_section_hits(contract, text):
+    scan = HeadingScan()
+    try:
+        scan.feed(text)
+        scan.close()
+    except Exception:
+        pass
+    hits = []
+    for spec in sorted(contract["sections"], key=lambda s: s["order"]):
+        if any(term in text for term in spec.get("any_of", [])):
+            hits.append(spec["id"])
+            continue
+        emoji = spec.get("heading_emoji")
+        if not emoji:
+            continue
+        excluded = set(spec.get("exclude_ancestors") or [])
+        if any(emoji in heading and not (ancestors & excluded)
+               for heading, ancestors in scan.headings):
+            hits.append(spec["id"])
+    return hits
+
+
 def closest_profile(contract, module, hits):
     """Pick the density whose required sections are closest to what the page shows."""
     densities = contract["densities"]
@@ -111,10 +176,8 @@ def profile_failures(contract, density, hits, ccq, quiz, mflip, checks):
 
 
 def compute(contract):
-    sections = []
-    for s in sorted(contract["sections"], key=lambda s: s["order"]):
-        terms = s["any_of"]
-        sections.append((s["id"], lambda t, terms=terms: any(x in t for x in terms)))
+    section_specs = sorted(contract["sections"], key=lambda s: s["order"])
+    section_count = len(section_specs)
 
     extras_spec = contract["extras"]
     ccq_re = panel_regex(contract["panels"]["ccq"])
@@ -148,7 +211,7 @@ def compute(contract):
         if boiler_marker in text:
             boiler += 1
 
-        hits = [name for name, fn in sections if fn(text)]
+        hits = page_section_hits(contract, text)
         for name in hits:
             cov[name] += 1
         score = len(hits)
@@ -189,20 +252,20 @@ def compute(contract):
         b = by_module[module]
         b["n"] += 1
         b["scores"].append(score)
-        b["full"] += (score == len(sections))
+        b["full"] += (score == section_count)
         b["ge9"] += (score >= 9)
 
         if module == "grammar":
             b = by_lang[lang]
             b["n"] += 1
             b["scores"].append(score)
-            b["full"] += (score == len(sections))
+            b["full"] += (score == section_count)
             b["ge9"] += (score >= 9)
             b["thin"] += (score <= 5)
             bl = by_lang_level[(lang, level)]
             bl["n"] += 1
             bl["scores"].append(score)
-            bl["full"] += (score == len(sections))
+            bl["full"] += (score == section_count)
 
     def hist(d):
         return {str(k): v for k, v in sorted(d.items(), key=lambda x: (x[0] is None, x[0]))}
@@ -210,7 +273,7 @@ def compute(contract):
     return {
         "topics": n,
         "boilerplate": boiler,
-        "coverage": {sid: cov[sid] for sid, _ in sections},
+        "coverage": {spec["id"]: cov[spec["id"]] for spec in section_specs},
         "score_hist": {str(k): score_hist[k] for k in sorted(score_hist)},
         "extras": {k: extras[k] for k in extras_spec},
         "ccq_hist": hist(ccq_hist),

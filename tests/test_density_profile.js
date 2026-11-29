@@ -57,7 +57,7 @@ test('a compact topic with one quiz and one mistake is ready', function () {
 
 test('the same data under the full profile is not ready', function () {
   const ids = errorIds(compact({ density: 'grammar-full' }));
-  ['formula', 'ccq', 'mistakes', 'quiz'].forEach(function (id) {
+  ['formula', 'ccq', 'mistakes', 'memory-trick', 'quiz'].forEach(function (id) {
     assert.ok(ids.indexOf(id) !== -1, 'expected error ' + id + ', got ' + ids.join(', '));
   });
 });

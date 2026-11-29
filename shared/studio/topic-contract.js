@@ -111,6 +111,7 @@
           "footerLine": "{language} · {module}, {level} кимәле · интерактив баҫма",
           "formulaTitle": "📌 Төп формула һәм миҫалдар",
           "languageName": "башҡорт теле",
+          "memoryTitle": "💡 Хәтерҙә ҡалдырыу ысулы",
           "mistakeHint": "дөрөҫ форманы күреү өсөн баҫығыҙ",
           "mistakesTitle": "⚠️ Йыш ебәрелгән хаталар",
           "modules": {
@@ -142,6 +143,7 @@
           "footerLine": "{language} · {module}, Live {level} · embannadur etreoberiat",
           "formulaTitle": "📌 Formulenn bennañ ha skouerioù",
           "languageName": "brezhoneg",
+          "memoryTitle": "💡 Evit derc'hel soñj",
           "mistakeHint": "Toucheit evit gwelet ar reizhadur →",
           "mistakesTitle": "⚠️ Fazioù boutin",
           "modules": {
@@ -173,6 +175,7 @@
           "footerLine": "{language} · {module}, {level} шайĕ · интерактив кăларăм",
           "formulaTitle": "📌 Тĕп формула тата тĕслĕхсем",
           "languageName": "чăваш чĕлхи",
+          "memoryTitle": "💡 Аста хурас мешĕ",
           "mistakeHint": "тĕрĕс калăпăша курма пусăр",
           "mistakesTitle": "⚠️ Еш пулакан йăнăшсем",
           "modules": {
@@ -204,6 +207,7 @@
           "footerLine": "{language} · {module}, Niveau {level} · interaktive Webausgabe",
           "formulaTitle": "⚡ Formel und Schlüsselbeispiele",
           "languageName": "Deutsch",
+          "memoryTitle": "💡 Eselsbrücke",
           "mistakeHint": "tippen Sie, um die richtige Form zu sehen",
           "mistakesTitle": "⚠️ Häufige Fehler",
           "modules": {
@@ -235,6 +239,7 @@
           "footerLine": "{language} · {module}, επίπεδο {level} · διαδραστική έκδοση",
           "formulaTitle": "⚡ Τύπος και βασικά παραδείγματα",
           "languageName": "ελληνικά",
+          "memoryTitle": "💡 Μνημονικός κανόνας",
           "mistakeHint": "πατήστε για να δείτε τον σωστό τύπο",
           "mistakesTitle": "⚠️ Συχνά λάθη",
           "modules": {
@@ -266,6 +271,7 @@
           "footerLine": "{language} {module} Manual, Level {level} · interactive web edition",
           "formulaTitle": "⚡ Formula & Key Examples",
           "languageName": "English",
+          "memoryTitle": "💡 Memory trick",
           "mistakeHint": "tap to see the correct form",
           "mistakesTitle": "⚠️ Common mistakes",
           "modules": {
@@ -297,6 +303,7 @@
           "footerLine": "Manual de {module} en {language}, nivel {level} · edición interactiva",
           "formulaTitle": "⚡ Fórmula y ejemplos clave",
           "languageName": "español",
+          "memoryTitle": "💡 Regla mnemotécnica",
           "mistakeHint": "toca para ver la forma correcta",
           "mistakesTitle": "⚠️ Errores frecuentes",
           "modules": {
@@ -328,6 +335,7 @@
           "footerLine": "Manuel de {module} {language}, niveau {level} · édition interactive",
           "formulaTitle": "⚡ Formule et exemples clés",
           "languageName": "français",
+          "memoryTitle": "💡 Astuce mémoire",
           "mistakeHint": "touchez pour voir la forme correcte",
           "mistakesTitle": "⚠️ Erreurs fréquentes",
           "modules": {
@@ -359,6 +367,7 @@
           "footerLine": "{language} · {module}, {level} մակարդակ · ինտերակտիվ հրատարակություն",
           "formulaTitle": "📌 Հիմնական բանաձև և օրինակներ",
           "languageName": "հայերեն",
+          "memoryTitle": "💡 Հիշելու եղանակ",
           "mistakeHint": "սեղմեք՝ ճիշտ ձևը տեսնելու համար",
           "mistakesTitle": "⚠️ Հաճախ հանդիպող սխալներ",
           "modules": {
@@ -390,6 +399,7 @@
           "footerLine": "Manuale di {module} in {language}, livello {level} · edizione interattiva",
           "formulaTitle": "⚡ Formula ed esempi chiave",
           "languageName": "italiano",
+          "memoryTitle": "💡 Trucco per ricordare",
           "mistakeHint": "tocca per vedere la forma corretta",
           "mistakesTitle": "⚠️ Errori frequenti",
           "modules": {
@@ -421,6 +431,7 @@
           "footerLine": "{language} · {module}, დონე {level} · ინტერაქტიული გამოცემა",
           "formulaTitle": "📌 მთავარი ფორმულა და მაგალითები",
           "languageName": "ქართული",
+          "memoryTitle": "💡 დამახსოვრების წესი",
           "mistakeHint": "დააჭირეთ სწორი ფორმის სანახავად",
           "mistakesTitle": "⚠️ ხშირი შეცდომები",
           "modules": {
@@ -452,6 +463,7 @@
           "footerLine": "Manual de {module} em {language}, nível {level} · edição interativa",
           "formulaTitle": "⚡ Fórmula e exemplos-chave",
           "languageName": "português",
+          "memoryTitle": "💡 Dica mnemônica",
           "mistakeHint": "toca para ver a forma correta",
           "mistakesTitle": "⚠️ Erros frequentes",
           "modules": {
@@ -483,6 +495,7 @@
           "footerLine": "{language} · {module}, уровень {level} · интерактивное издание",
           "formulaTitle": "⚡ Формула и ключевые примеры",
           "languageName": "русский",
+          "memoryTitle": "💡 Как запомнить",
           "mistakeHint": "нажмите, чтобы увидеть правильную форму",
           "mistakesTitle": "⚠️ Частые ошибки",
           "modules": {
@@ -514,6 +527,7 @@
           "footerLine": "{language} · {module}, {level} дәрәҗәсе · интерактив басма",
           "formulaTitle": "📌 Төп формула һәм мисаллар",
           "languageName": "татар теле",
+          "memoryTitle": "💡 Истә калдыру ысулы",
           "mistakeHint": "дөрес формасын күрү өчен басыгыз",
           "mistakesTitle": "⚠️ Еш җибәрелә торган хаталар",
           "modules": {
@@ -612,8 +626,13 @@
       },
       {
         "any_of": [
-          "💡"
+          "class=\"box memory\""
         ],
+        "exclude_ancestors": [
+          "ccq-panel",
+          "quiz-panel"
+        ],
+        "heading_emoji": "💡",
         "id": "memory-trick",
         "name": "Memory trick",
         "order": 8

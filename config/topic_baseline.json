@@ -9,24 +9,24 @@
     "rule": 2274,
     "think-like": 2140,
     "mistakes": 2258,
-    "memory-trick": 1759,
+    "memory-trick": 429,
     "connects": 1821,
     "checklist": 2866,
     "quiz": 2887
   },
   "score_hist": {
     "0": 19,
-    "1": 55,
-    "2": 37,
-    "3": 298,
-    "4": 121,
-    "5": 130,
-    "6": 328,
-    "7": 66,
-    "8": 244,
-    "9": 93,
-    "10": 459,
-    "11": 1161
+    "1": 34,
+    "2": 68,
+    "3": 279,
+    "4": 132,
+    "5": 294,
+    "6": 156,
+    "7": 63,
+    "8": 299,
+    "9": 47,
+    "10": 1610,
+    "11": 10
   },
   "extras": {
     "page-head": 2979,
@@ -92,50 +92,49 @@
       "missing_sections": {}
     },
     "grammar-compact": {
-      "n": 383,
-      "scored": 383,
-      "meets": 228,
-      "fails": 155,
+      "n": 355,
+      "scored": 355,
+      "meets": 205,
+      "fails": 150,
       "failure_breakdown": {
-        "checklist": 112,
-        "mistakes": 60,
-        "quiz": 54,
-        "sections": 141
+        "checklist": 114,
+        "mistakes": 62,
+        "quiz": 56,
+        "sections": 136
       },
       "missing_sections": {
-        "checklist": 57,
-        "mistakes": 60,
-        "observe": 133,
-        "quiz": 32,
-        "rule": 44,
-        "theme": 30,
-        "think-like": 91
+        "checklist": 59,
+        "mistakes": 62,
+        "observe": 130,
+        "quiz": 34,
+        "rule": 40,
+        "theme": 32,
+        "think-like": 92
       }
     },
     "grammar-full": {
-      "n": 1754,
-      "scored": 1754,
-      "meets": 832,
-      "fails": 922,
+      "n": 1782,
+      "scored": 1782,
+      "meets": 9,
+      "fails": 1773,
       "failure_breakdown": {
-        "ccq": 36,
-        "checklist": 23,
-        "mistakes": 47,
+        "ccq": 70,
+        "checklist": 21,
+        "mistakes": 53,
         "quiz": 435,
-        "sections": 593
+        "sections": 1772
       },
       "missing_sections": {
-        "ccq": 33,
-        "checklist": 12,
-        "connects": 37,
-        "examples": 29,
-        "memory-trick": 471,
-        "mistakes": 18,
-        "observe": 100,
-        "quiz": 22,
-        "rule": 22,
-        "theme": 2,
-        "think-like": 119
+        "ccq": 67,
+        "checklist": 10,
+        "connects": 39,
+        "examples": 47,
+        "memory-trick": 1695,
+        "mistakes": 16,
+        "observe": 103,
+        "quiz": 20,
+        "rule": 26,
+        "think-like": 118
       }
     },
     "vocabulary": {
@@ -149,34 +148,34 @@
   },
   "profile_scoring": {
     "scored": 2137,
-    "meets": 1060,
-    "fails": 1077,
+    "meets": 214,
+    "fails": 1923,
     "breakdown": {
-      "ccq": 36,
+      "ccq": 70,
       "checklist": 135,
-      "mistakes": 107,
-      "quiz": 489,
-      "sections": 734
+      "mistakes": 115,
+      "quiz": 491,
+      "sections": 1908
     }
   },
   "by_module": {
     "communication": {
       "n": 270,
-      "median": 6.0,
+      "median": 5.0,
       "full11": 0,
-      "ge9": 1
+      "ge9": 0
     },
     "grammar": {
       "n": 2137,
-      "median": 11,
-      "full11": 1161,
-      "ge9": 1706
+      "median": 10,
+      "full11": 10,
+      "ge9": 1667
     },
     "vocabulary": {
       "n": 604,
       "median": 3.0,
       "full11": 0,
-      "ge9": 6
+      "ge9": 0
     }
   },
   "by_lang": {
@@ -218,8 +217,8 @@
     "en": {
       "n": 269,
       "median": 10,
-      "full11": 130,
-      "ge9": 238,
+      "full11": 10,
+      "ge9": 168,
       "thin": 22
     },
     "es": {
@@ -231,9 +230,9 @@
     },
     "fr": {
       "n": 1101,
-      "median": 11,
-      "full11": 1031,
-      "ge9": 1042,
+      "median": 10,
+      "full11": 0,
+      "ge9": 1073,
       "thin": 1
     },
     "hy": {
@@ -269,7 +268,7 @@
       "median": 10,
       "full11": 0,
       "ge9": 227,
-      "thin": 19
+      "thin": 18
     },
     "tt": {
       "n": 26,
@@ -332,32 +331,32 @@
     },
     "en/a1": {
       "n": 81,
-      "median": 10,
-      "full11": 16
+      "median": 9,
+      "full11": 10
     },
     "en/a2": {
       "n": 47,
-      "median": 11,
-      "full11": 24
+      "median": 10,
+      "full11": 0
     },
     "en/b1": {
       "n": 48,
-      "median": 11.0,
-      "full11": 43
+      "median": 10.0,
+      "full11": 0
     },
     "en/b2": {
       "n": 47,
-      "median": 11,
-      "full11": 47
+      "median": 10,
+      "full11": 0
     },
     "en/c1": {
       "n": 26,
-      "median": 9.0,
+      "median": 8.0,
       "full11": 0
     },
     "en/c2": {
       "n": 20,
-      "median": 9.0,
+      "median": 8.0,
       "full11": 0
     },
     "es/a1": {
@@ -372,33 +371,33 @@
     },
     "fr/a1": {
       "n": 194,
-      "median": 11.0,
-      "full11": 134
+      "median": 10.0,
+      "full11": 0
     },
     "fr/a2": {
       "n": 202,
-      "median": 11.0,
-      "full11": 192
+      "median": 10.0,
+      "full11": 0
     },
     "fr/b1": {
       "n": 246,
-      "median": 11.0,
-      "full11": 246
+      "median": 10.0,
+      "full11": 0
     },
     "fr/b2": {
       "n": 209,
-      "median": 11,
-      "full11": 209
+      "median": 10,
+      "full11": 0
     },
     "fr/c1": {
       "n": 129,
-      "median": 11,
-      "full11": 129
+      "median": 10,
+      "full11": 0
     },
     "fr/c2": {
       "n": 121,
-      "median": 11,
-      "full11": 121
+      "median": 10,
+      "full11": 0
     },
     "hy/a1": {
       "n": 25,

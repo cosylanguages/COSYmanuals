@@ -85,6 +85,7 @@
       why: '', native: '', pronunciation: '',
       examples: ['', ''],
       mistakes: [{ wrong: '', right: '' }, { wrong: '', right: '' }],
+      memoryTrick: '',
       connects: '',
       checklist: ['', ''],
       quiz: [0, 1, 2].map(blankQuestion),
@@ -225,6 +226,9 @@
     sectionCheck('mistakes', 'mistakes', mistakes.length > 0, mistakes.length >= m.mistakes, '7 Common mistakes',
       mistakes.length + ' pairs', 'Needs at least ' + m.mistakes + ' wrong/right pairs.');
 
+    sectionCheck('memory-trick', 'memory-trick', !!text(t.memoryTrick), !!text(t.memoryTrick),
+      '8 Memory trick', '', 'Add a story or image that makes the form stick.');
+
     if (req('connects') || text(t.connects)) {
       add('connects', text(t.connects) ? 'ok' : 'warn', '9 Connects to what you already know',
         text(t.connects) ? '' : 'Link this topic to what the learner already knows.' + note('connects'));
@@ -354,6 +358,8 @@
             '  <div class="right-line"><span class="c">&#9989;</span><span>' + inline(m.right) + '</span></div>\n </div>';
         }).join('\n') + '\n</div>');
     }
+
+    if (text(t.memoryTrick)) out.push('<div class="box memory">\n <h3>' + escapeHtml(L.memoryTitle) + '</h3>\n <p>' + inline(t.memoryTrick) + '</p>\n</div>');
 
     if (text(t.connects)) out.push('<div class="box connect">\n <h3>' + escapeHtml(L.connectsTitle) + '</h3>\n <p>' + inline(t.connects) + '</p>\n</div>');
 

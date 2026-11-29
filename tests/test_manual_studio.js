@@ -21,6 +21,7 @@ function good() {
     ccqs: [q(1), q(2), q(3)],
     rule: { paragraphs: ['Use *am* with I.'], table: { headers: ['Pronoun', 'Form'], rows: [['I', 'am'], ['you', 'are']] } },
     why: 'It is everywhere.', native: 'Think of it as an equals sign.', pronunciation: "I'm = /aɪm/",
+    memoryTrick: 'am is a plus sign between I and me.',
     examples: ['She is a doctor.'],
     mistakes: [{ wrong: 'I is Anna', right: 'I am Anna' }, { wrong: 'He are', right: 'He is' }],
     connects: 'Builds on greetings.', checklist: ['I can say my name', 'I can ask who someone is'],

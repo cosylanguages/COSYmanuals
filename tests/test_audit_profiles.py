@@ -54,6 +54,14 @@ class ProfileTests(unittest.TestCase):
         self.assertEqual(missing, [])
         self.assertEqual(failures, [])
 
+    def test_memory_heading_inside_a_ccq_panel_is_not_a_memory_trick(self):
+        text = '<div class="ccq-panel"><h3>💡 Check your understanding</h3></div>'
+        self.assertNotIn("memory-trick", audit.page_section_hits(CONTRACT, text))
+
+    def test_memory_heading_in_a_box_is_detected(self):
+        text = '<div class="box"><h3>💡 Memory trick</h3><p>Think of it.</p></div>'
+        self.assertIn("memory-trick", audit.page_section_hits(CONTRACT, text))
+
     def test_full_requires_all_sections(self):
         hits = [s for s in FULL if s != "memory-trick"]
         missing, failures = audit.profile_failures(CONTRACT, "grammar-full", hits, 3, 3, 2, 2)

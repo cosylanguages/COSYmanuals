@@ -45,6 +45,7 @@
       why: f.why.value.trim(), native: f.native.value.trim(), pronunciation: f.pronunciation.value.trim(),
       examples: lines(f.examples.value),
       mistakes: M.parseMistakes(f.mistakes.value),
+      memoryTrick: f.memoryTrick.value.trim(),
       connects: f.connects.value.trim(), checklist: lines(f.checklist.value),
       quiz: M.parseQuestions(f.quiz.value),
       prev: f.prevSlug.value.trim() ? { slug: f.prevSlug.value.trim() } : null,
@@ -68,6 +69,7 @@
     f.why.value = t.why || ''; f.native.value = t.native || ''; f.pronunciation.value = t.pronunciation || '';
     f.examples.value = (t.examples || []).join('\n');
     f.mistakes.value = M.formatMistakes(t.mistakes);
+    f.memoryTrick.value = t.memoryTrick || '';
     f.connects.value = t.connects || ''; f.checklist.value = (t.checklist || []).join('\n');
     f.quiz.value = M.formatQuestions(t.quiz);
     f.prevSlug.value = (t.prev && t.prev.slug) || ''; f.nextSlug.value = (t.next && t.next.slug) || '';

@@ -49,7 +49,9 @@
       "id": "memory-trick",
       "order": 8,
       "name": "Memory trick",
-      "any_of": ["💡"]
+      "any_of": ["class=\"box memory\""],
+      "heading_emoji": "💡",
+      "exclude_ancestors": ["ccq-panel", "quiz-panel"]
     },
     {
       "id": "connects",
@@ -139,7 +141,8 @@
         "celebration": "🎉 Progress Celebration: You have completed this topic!",
         "resetQuiz": "Reset quiz",
         "previous": "← Previous",
-        "next": "Next →"
+        "next": "Next →",
+        "memoryTitle": "💡 Memory trick"
       },
       "fr": {
         "languageName": "français",
@@ -170,7 +173,8 @@
         "celebration": "🎉 Bravo : vous avez terminé ce thème !",
         "resetQuiz": "Recommencer le quiz",
         "previous": "← Précédent",
-        "next": "Suivant →"
+        "next": "Suivant →",
+        "memoryTitle": "💡 Astuce mémoire"
       },
       "de": {
         "languageName": "Deutsch",
@@ -201,7 +205,8 @@
         "celebration": "🎉 Geschafft: Sie haben dieses Thema abgeschlossen!",
         "resetQuiz": "Quiz zurücksetzen",
         "previous": "← Zurück",
-        "next": "Weiter →"
+        "next": "Weiter →",
+        "memoryTitle": "💡 Eselsbrücke"
       },
       "es": {
         "languageName": "español",
@@ -232,7 +237,8 @@
         "celebration": "🎉 ¡Enhorabuena! Has completado este tema.",
         "resetQuiz": "Reiniciar cuestionario",
         "previous": "← Anterior",
-        "next": "Siguiente →"
+        "next": "Siguiente →",
+        "memoryTitle": "💡 Regla mnemotécnica"
       },
       "it": {
         "languageName": "italiano",
@@ -263,7 +269,8 @@
         "celebration": "🎉 Complimenti: hai completato questo argomento!",
         "resetQuiz": "Ricomincia il quiz",
         "previous": "← Precedente",
-        "next": "Successivo →"
+        "next": "Successivo →",
+        "memoryTitle": "💡 Trucco per ricordare"
       },
       "pt": {
         "languageName": "português",
@@ -294,7 +301,8 @@
         "celebration": "🎉 Parabéns: concluíste este tema!",
         "resetQuiz": "Reiniciar questionário",
         "previous": "← Anterior",
-        "next": "Seguinte →"
+        "next": "Seguinte →",
+        "memoryTitle": "💡 Dica mnemônica"
       },
       "ru": {
         "languageName": "русский",
@@ -325,7 +333,8 @@
         "celebration": "🎉 Поздравляем: вы прошли эту тему!",
         "resetQuiz": "Пройти тест заново",
         "previous": "← Назад",
-        "next": "Вперёд →"
+        "next": "Вперёд →",
+        "memoryTitle": "💡 Как запомнить"
       },
       "el": {
         "languageName": "ελληνικά",
@@ -356,7 +365,8 @@
         "celebration": "🎉 Συγχαρητήρια: ολοκληρώσατε αυτό το θέμα!",
         "resetQuiz": "Επανεκκίνηση κουίζ",
         "previous": "← Προηγούμενο",
-        "next": "Επόμενο →"
+        "next": "Επόμενο →",
+        "memoryTitle": "💡 Μνημονικός κανόνας"
       },
       "ba": {
         "languageName": "башҡорт теле",
@@ -387,7 +397,8 @@
         "celebration": "🎉 Ҡотлайбыҙ: был теманы үттегеҙ!",
         "resetQuiz": "Яңынан башлау",
         "previous": "← Артҡа",
-        "next": "Алға →"
+        "next": "Алға →",
+        "memoryTitle": "💡 Хәтерҙә ҡалдырыу ысулы"
       },
       "br": {
         "languageName": "brezhoneg",
@@ -418,7 +429,8 @@
         "celebration": "🎉 Bravo: echuet hoc'h eus an tem-mañ !",
         "resetQuiz": "Adlañsañ",
         "previous": "← A-raok",
-        "next": "WAR-DU AN TEM DA-HEUL →"
+        "next": "WAR-DU AN TEM DA-HEUL →",
+        "memoryTitle": "💡 Evit derc'hel soñj"
       },
       "cv": {
         "languageName": "чăваш чĕлхи",
@@ -449,7 +461,8 @@
         "celebration": "🎉 Салатлатпăр: ку темăна вĕçлерĕр!",
         "resetQuiz": "Татах каялла",
         "previous": "← Каялла",
-        "next": "Малла →"
+        "next": "Малла →",
+        "memoryTitle": "💡 Аста хурас мешĕ"
       },
       "hy": {
         "languageName": "հայերեն",
@@ -480,7 +493,8 @@
         "celebration": "🎉 Շնորհավորում ենք՝ դուք ավարտեցիք այս թեման։",
         "resetQuiz": "Վերասկսել",
         "previous": "← Նախորդ",
-        "next": "Հաջորդ →"
+        "next": "Հաջորդ →",
+        "memoryTitle": "💡 Հիշելու եղանակ"
       },
       "ka": {
         "languageName": "ქართული",
@@ -511,7 +525,8 @@
         "celebration": "🎉 გილოცავთ: თქვენ დაასრულეთ ეს თემა!",
         "resetQuiz": "გადატვირთვა",
         "previous": "← წინა",
-        "next": "შემდეგი →"
+        "next": "შემდეგი →",
+        "memoryTitle": "💡 დამახსოვრების წესი"
       },
       "tt": {
         "languageName": "татар теле",
@@ -542,7 +557,8 @@
         "celebration": "🎉 Котлыйбыз: бу теманы үттегеҙ!",
         "resetQuiz": "Яңадан башлау",
         "previous": "← Артка",
-        "next": "Алга →"
+        "next": "Алга →",
+        "memoryTitle": "💡 Истә калдыру ысулы"
       }
     }
   },

@@ -68,19 +68,19 @@ Spec = `CONTENT_ARCHITECTURE.md` §3 / `manuals/en/grammar/a1/GRAMMAR_STANDARD.m
 | 1 | Thematic anchor | ✅ `eyebrow` | ✅ `eyebrow` | ✅ `eyebrow` |
 | 2 | Situational examples | ✅ `gv-open` + `examples` | ⬜ (examples inside table) | ⬜ (uses a "Formula & Key Examples" box) |
 | 3 | Guided observation 👀 | ✅ `box mint` | ✅ `box mint` | ✅ `box mint` |
-| 4 | CCQ | ✅ `ccq-panel` (usually 2) | ⬜ none | ✅ `ccq-panel`, **min 3** |
+| 4 | CCQ | ✅ `ccq-panel` (usually 2) | ⬜ none | ✅ `ccq-panel`, **min 2** |
 | 5 | Rule / formula | ✅ `table-wrap` + `rule-box` | ✅ `table-wrap` only | ✅ table + `rule-box` |
 | 6 | Think like a native | ✅ `box why` + `box native` | ✅ `box native` | ✅ `box why` + `box native` |
 | 7 | Common mistakes | ✅ `mistakes`, 2×`mflip` | ✅ `mistakes`, 1×`mflip` | ✅ `mistakes`, **min 2** |
-| 8 | Memory trick 💡 | ⬜ no component | ◐ 💡 inside `box native` | ⬜ no component |
+| 8 | Memory trick 💡 | ⬜ no component | ◐ 💡 inside `box native` | ✅ `box memory` (§17) |
 | 9 | Connects to… | ✅ `box connect` | ⬜ none | ✅ `box connect` |
 | 10 | Checklist | ✅ 3×`check-item` | ✅ 2×`check-item` | ✅ **min 2** |
 | 11 | Diagnostic quiz | ✅ `quiz-panel` (1–4 Qs) | ✅ 1 Q | ✅ `quiz-panel`, **min 3** |
 
 Extras only in the full Python template: `outcome-banner`, `pron-callout`, second examples block.
 Extras only in the studio renderer: a `platform-link` box (still a `TODO`) and a top
-"⚡ Formula & Key Examples" box. **Neither renderer implements spec item 8** (dedicated memory
-trick); `💡` is used only as a CCQ heading in code.
+"⚡ Formula & Key Examples" box. **The studio renderer implements spec item 8 since §17**
+(`box memory`); the Python renderers still have no dedicated component.
 
 ## 5. Measured conformance (3,011 topic pages)
 
@@ -95,7 +95,7 @@ Component coverage (detectors accept localized ids and alternate classes):
 | rule | 2,274 | 75.5% |
 | think-like | 2,140 | 71.1% |
 | mistakes | 2,258 | 75.0% |
-| memory trick | 1,759 | 58.4% |
+| memory trick | 429 | 14.2% |
 | connects | 1,821 | 60.5% |
 | checklist | 2,866 | 95.2% |
 | quiz | 2,887 | 95.9% |
@@ -144,8 +144,8 @@ Why: the shipped standard is **2 CCQs**, while the studio demands 3.
   intentional (grammar vs vocabulary/communication standards).
 - **F2.** `manual-core.js` cannot become canonical without either rewriting thousands of pages or
   relaxing its minimums. It is an authoring preview, not the page renderer.
-- **F3.** Spec item 8 (memory trick) is unimplemented in both renderers; compact pages overload
-  `box native` with 💡.
+- **F3.** Spec item 8 (memory trick) is now implemented in the studio (§17); compact pages still
+  overload `box native` with 💡. The Python renderers remain unimplemented.
 - **F4.** The shared layer that already works is the component/class vocabulary and tokens. That is
   the right contract boundary.
 - **F5.** The 60 `data-quiz` values once flagged as invalid are `&quot;`-escaped — the intended
@@ -185,8 +185,9 @@ regeneration. Nothing in this order touches `manuals/**`.
 ## 9. Caveats
 
 The audit is heuristic. Detectors accept localized section ids (`contexte`/`regle`/`pratique`,
-`contesto`/`regola`/`pratica`, …) and alternate classes, and `💡` can appear in body copy, so
-section 8 coverage overstates a dedicated memory-trick component. `data-quiz` counts are parsed
+`contesto`/`regola`/`pratica`, …) and alternate classes. Before §17 the memory-trick detector was
+the bare string `💡`, so section 8 coverage was mostly CCQ headings; it now requires a 💡 heading
+outside `ccq-panel`/`quiz-panel`, or `class="box memory"`. `data-quiz` counts are parsed
 from the `ccq-panel` / `quiz-panel` attributes after HTML-entity decoding (the shipped encoding),
 and are `None` when the panel is absent.
 
@@ -296,7 +297,24 @@ and are `None` when the panel is absent.
   requirement. Nothing else changed.
 - Effect: profile-scored meets **229 → 1,060 of 2,137 (49.6%)**. Full **1 → 832 of 1,754
   (47.4%)**; compact unchanged at 228 of 383.
-- Remaining failures: sections 734 (`memory-trick` 471, `observe` 233, `think-like` 210,
+- Remaining failures (before the memory-trick detector fix in §17): sections 734 (`memory-trick` 471, `observe` 233, `think-like` 210,
   `mistakes` 78, `checklist` 69, …), quiz 489, checklist 135, mistakes 107, CCQ 36.
 - `tests/test_audit_profiles.py` now asserts full passes at 2 CCQs and fails at 1; the baseline
   was regenerated. No page was edited.
+
+## 17. Phase 3b step 3f: memory trick implemented end-to-end
+
+- The old detector was the single string `💡`, so CCQ headings counted as memory tricks. The
+  contract now accepts `class="box memory"` **or** an `h2`/`h3` containing 💡 whose ancestors do
+  not include `ccq-panel`/`quiz-panel`. The audit parses headings with an `HTMLParser`
+  (`HeadingScan`), so the exclusion is structural, not language-specific.
+- The studio renderer emits `<div class="box memory"><h3>{memoryTitle}</h3>…` between mistakes
+  and connects. The model has `memoryTrick`; readiness checks it for `grammar-full` only; the
+  studio form has a field; all 14 label packs have `memoryTitle`.
+- Honest coverage: **429 pages (14.2%)** have a memory trick. The previous 1,759 (58.4%) was
+  almost entirely CCQ headings. **1,695 full pages genuinely lack section 8.**
+- Profile scoring therefore falls to **214 of 2,137 (10.0%)**: compact 205/355, full 9/1,782.
+  This is a backlog signal, not a regression: those pages never had the section, the earlier
+  detector just said they did.
+- Tests: a 💡 heading inside a CCQ panel is not a memory trick; a 💡 heading in a box is; the full
+  profile requires the field. Baseline regenerated. No page under `manuals/` was edited.

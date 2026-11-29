@@ -19,7 +19,7 @@ function full(iso, overrides) {
     eyebrow: 'A1 · Grammar', formula: { formula: 'X', examples: ['a', 'b'] }, outcome: 'Out',
     notice: 'Notice?', ccqs: [q(1), q(2), q(3)],
     rule: { paragraphs: ['Rule.'], table: { headers: ['A', 'B'], rows: [['1', '2']] } },
-    why: 'Why', native: 'Native', pronunciation: 'Pron', examples: ['More'],
+    why: 'Why', native: 'Native', pronunciation: 'Pron', examples: ['More'], memoryTrick: 'Story',
     mistakes: [{ wrong: 'w', right: 'r' }, { wrong: 'x', right: 'y' }],
     connects: 'Connects', checklist: ['one', 'two'], quiz: [q(1), q(2), q(3)],
     prev: { slug: 'p', title: 'P' }, next: { slug: 'n', title: 'N' }
@@ -57,7 +57,7 @@ test('every pack defines all English keys', function () {
 test('French pages render French copy and footer', function () {
   const html = M.renderTopicPage(full('fr'));
   ['Vérifiez votre compréhension', 'Erreurs fréquentes', 'Exercice de contrôle',
-    'Pouvez-vous déjà', 'Manuel de grammaire français, niveau A1', 'Retour à l'].forEach(function (s) {
+    'Pouvez-vous déjà', 'Astuce mémoire', 'Manuel de grammaire français, niveau A1', 'Retour à l'].forEach(function (s) {
     assert.ok(html.indexOf(s) !== -1, 'missing ' + s);
   });
   ['Check your understanding', 'Quick check', 'Common mistakes', 'English Grammar Manual'].forEach(function (s) {
@@ -67,7 +67,7 @@ test('French pages render French copy and footer', function () {
 
 test('English pages keep the existing copy', function () {
   const html = M.renderTopicPage(full('en'));
-  ['Check your understanding', 'Quick check', 'Common mistakes',
+  ['Check your understanding', 'Quick check', 'Common mistakes', 'Memory trick',
     'COSYlanguages · English Grammar Manual, Level A1'].forEach(function (s) {
     assert.ok(html.indexOf(s) !== -1, 'missing ' + s);
   });
