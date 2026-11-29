@@ -65,8 +65,8 @@ Seven such links were repaired during the A1 completion; check new pages for the
 **French C2 is complete — 137 of 137 topic pages** (batches twenty-one and twenty-two). French closed levels: B1 (263), C2 (137).
 **French C1 is complete — 144 of 144 topic pages** (batches twenty-three and twenty-four). French closed levels: **B1 (263), C1 (144), C2 (137) — 544 of 1,101 pages.**
 **French B2 is complete — 225 of 225 topic pages** (batches twenty-five to twenty-eight). French closed levels: **B1 (263), B2 (225), C1 (144), C2 (137) — 769 of 1,101 pages.**
-- Remaining French: **A1 only, 116 failing of 194** (A2 closed at 202/202 in batch thirty-five).
-- A1 splits in two: **64 uniform** (trick + quiz top-up, same writer as A2) and **52 structural**
+- Remaining French: **A1 only, 81 failing of 194** (A2 closed at 202/202 in batch thirty-five).
+- A1 splits in two: **29 uniform** (trick + quiz top-up, same writer as A2) and **52 structural**
   (no CCQ panel; also missing examples 24, connects 10, observe 5, rule 6, mistakes 4).
 - French grammar topic totals (authoritative, from `--gaps`): A1 194, A2 202, B1 246, B2 209, C1 129,
   C2 121 = 1,101. Earlier notes claiming "A2 224" and "A1 274" were wrong.

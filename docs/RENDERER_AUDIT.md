@@ -332,7 +332,7 @@ and are `None` when the panel is absent.
 | el | 101 | 101 | none |
 | it | 106 | 98 | observe 8, think-like 8 |
 | ru | 301 | 225 | observe 73, think-like 64, checklist below 52, quiz below 18, ccq 18 |
-| fr | 1,101 | 985 | memory-trick 64, quiz below 64, CCQ missing 49 |
+| fr | 1,101 | 1,020 | CCQ missing 49, memory-trick 29, quiz below 29 |
 | en | 269 | 247 | no lesson page fails; 22 non-lesson pages remain (see below) |
 | de | 32 | 21 | checklist 11, observe 11, mistakes 10, think-like 10 |
 | br | 22 | 0 | observe 22, rule 20, quiz below 19 |
@@ -986,3 +986,22 @@ A1 tricks stay short and decision-shaped: "Sport : jouer à ; instrument : jouer
 - Totals: memory-trick coverage **2,050 (68.2%)**; profile meets **1,848 of 2,137** (full 1,639/1,782,
   compact 209/355).
 - A1: 78 of 194 done, 116 remaining (64 uniform, then the 52 structural).
+
+### Batch thirty-eight — A1 pages 71 to 105
+
+The plural of nouns, numbers to a hundred, `faire` with activities, the first passé composé (avoir, then
+être, then the irregular participles by family), the relative pronouns, and the way-finding formulas.
+
+The irregular participles are the clearest case for a family-based trick, because they are pure memory:
+
+- `passe-compose-verbes-irreguliers-courants` — "-u (bu, vu, lu, su), -is (pris, mis), -it (dit, écrit,
+  fait)."
+
+And the agreement rule gets one contrast instead of two rules: with avoir the participle ignores the
+subject, with être it follows it in gender and number.
+
+- **35 pages, 35 meets.** French meets 985 → 1,020; failing French pages 116 → 81.
+- Totals: memory-trick coverage **2,085 (69.4%)**; profile meets **1,883 of 2,137** (full 1,674/1,782,
+  compact 209/355).
+- A1: 113 of 194 done, 81 remaining (29 uniform, then the 52 structural). The structural group is now
+  the bulk of what is left.
