@@ -330,7 +330,7 @@ and are `None` when the panel is absent.
 | lang | pages | meets | largest gaps |
 |---|---:|---:|---|
 | el | 101 | 101 | none |
-| it | 106 | 90 | memory-trick 8, observe 8, think-like 8 |
+| it | 106 | 98 | observe 8, think-like 8 |
 | ru | 301 | 0 | memory-trick 240, observe 73, think-like 64, checklist below 52 |
 | fr | 1,101 | 8 | memory-trick 1,041, quiz below 328, CCQ missing 49 |
 | en | 269 | 14 | memory-trick 215, think-like 116, observe 83, quiz below 69 |
@@ -344,8 +344,7 @@ and are `None` when the panel is absent.
 | ka | 26 | 20 | checklist below 4, checklist/mistakes/observe missing 2 |
 | tt | 26 | 22 | checklist below 2, checklist/mistakes/observe missing 2 |
 
-- Highest leverage, in order: **memory trick** on Greek (101 pages, their only gap), Italian (8),
-  Russian (240), French (1,041) and English (215); then **quiz count** on French (328 below) and
+- Highest leverage, in order: **memory trick** on Russian (240), French (1,041) and English (215); then **quiz count** on French (328 below) and
   English (69); then **observe/rule** on Breton (22/20) and Turkish (2 each).
 - This is a read-only report. No page under `manuals/` was edited.
 
@@ -361,18 +360,19 @@ and are `None` when the panel is absent.
   (full 110/1,782, compact 205/355).
 - No Greek page remains. No other language was edited.
 
-## 20. Italian memory-trick pilot (90 of 106 pages, A1 and A2 complete)
+## 20. Italian memory-trick pilot (98 of 106 pages, complete)
 
-- Ninety pages now carry `box memory` with the Italian label `💡 Trucco mnemonico`. A1 and A2 are
-  complete (65 pages). Twenty-five B1 pages cover the B1 grammar system (modals and subjunctives,
-  conditionals, passive and si, reported speech, connectives, pronouns, word order) and B1 writing
-  and topic pages: argumentative essay, summary, review, cover letter, book report, sustainable
-  tourism, environment and climate, media and information.
+- Ninety-eight scored pages now carry `box memory` with the Italian label `💡 Trucco mnemonico`:
+  all of A1 and A2 (65 pages) plus 33 B1 pages covering the B1 grammar system and the B1 writing and
+  topic pages (argumentative essay, summary, review, cover letter, book report, sustainable tourism,
+  environment and climate, media and information, citizenship, work search and interview).
 - Each block sits between mistakes and connects and compresses the page's existing rule.
-- Italian moves from **0 to 90 meets**; **8 pages** still miss the memory trick.
-- A further **8 pages** also miss `observe` and `think-like`, so memory insertions alone cannot
-  close Italian; those eight need separate approval.
-- Because those eight pages overlap the failing set, the memory gaps (8) are fewer than the total
-  failures (16).
-- Totals after this batch: memory-trick coverage **620 (20.6%)**; profile meets **405 of 2,137**
-  (full 200/1,782, compact 205/355).
+- Italian moves from **0 to 98 meets**; **no scored page misses the memory trick** any more.
+- Eight scored pages still miss `observe` and `think-like`. They are not memory gaps and need a
+  separate content decision.
+- Eight further compact B1 pages have no connect block and sit outside the scored set, so they carry
+  no memory block either: `congiuntivo-presente`, `congiuntivo-imperfetto`, `periodo-ipotetico-3`,
+  `discorso-indiretto`, `connettivi-testuali`, `forma-passiva-avanzata`, `gerundio-e-participio`,
+  `pronomi-relativi-cui-chi`.
+- Totals after this batch: memory-trick coverage **628 (20.8%)**; profile meets **413 of 2,137**
+  (full 208/1,782, compact 205/355).
