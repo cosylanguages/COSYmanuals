@@ -332,7 +332,7 @@ and are `None` when the panel is absent.
 | el | 101 | 101 | none |
 | it | 106 | 98 | observe 8, think-like 8 |
 | ru | 301 | 225 | observe 73, think-like 64, checklist below 52, quiz below 18, ccq 18 |
-| fr | 1,101 | 314 | memory-trick 735, quiz below 328, CCQ missing 49 |
+| fr | 1,101 | 375 | memory-trick 674, quiz below 328, CCQ missing 49 |
 | en | 269 | 247 | no lesson page fails; 22 non-lesson pages remain (see below) |
 | de | 32 | 21 | checklist 11, observe 11, mistakes 10, think-like 10 |
 | br | 22 | 0 | observe 22, rule 20, quiz below 19 |
@@ -669,3 +669,23 @@ and juridical rather than morphological, so the tricks had to name the mechanism
 - Totals: memory-trick coverage **1,379 (46.0%)**; profile meets **1,177 of 2,137** (full 968/1,782,
   compact 209/355).
 - C2 grammar: 60 of 121 done, 61 remaining — one batch closes C2.
+
+### Batch twenty-two — French C2 complete (121 grammar pages)
+
+The last 61 C2 grammar pages, which closes the level. **French C2: 137 of 137 topic pages.**
+
+This slice is the institutional and interactional half of C2 — procedure, protocol, the conduct of
+meetings, legal drafting — where the trick has to name what a wording *does* rather than what it says:
+
+- `syntaxe-de-maintien-de-lordre-du-jour-...` — "Tenir l'ordre du jour est un acte de procédure : le
+  report doit être vérifiable (une séance, une heure), sinon il devient un enterrement."
+- `nuances-juridiques-des-contrats-de-sponsoring-de-prestige` — "Le sponsoring achète une visibilité,
+  le mécénat la refuse. Confondre les deux, c'est préparer une requalification fiscale."
+- `principe-du-poids-final-...` — "La fin de phrase porte l'information décisive : le lecteur retient
+  la dernière position."
+
+- **61 pages, 61 meets.** **French C2 complete at 137 of 137.**
+- French meets 480 → 541; failing French pages 787 → 726.
+- Totals: memory-trick coverage **1,440 (48.0%)**; profile meets **1,238 of 2,137** (full 1,029/1,782,
+  compact 209/355).
+- French closed levels: **B1 (263), C2 (137)**. Remaining: C1 129, B2 209, A2 202, A1 186.
