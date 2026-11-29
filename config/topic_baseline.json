@@ -9,7 +9,7 @@
     "rule": 2274,
     "think-like": 2140,
     "mistakes": 2258,
-    "memory-trick": 779,
+    "memory-trick": 789,
     "connects": 1821,
     "checklist": 2866,
     "quiz": 2887
@@ -25,8 +25,8 @@
     "7": 63,
     "8": 299,
     "9": 47,
-    "10": 1260,
-    "11": 360
+    "10": 1250,
+    "11": 370
   },
   "extras": {
     "page-head": 2979,
@@ -115,21 +115,21 @@
     "grammar-full": {
       "n": 1782,
       "scored": 1782,
-      "meets": 359,
-      "fails": 1423,
+      "meets": 369,
+      "fails": 1413,
       "failure_breakdown": {
         "ccq": 70,
         "checklist": 21,
         "mistakes": 53,
         "quiz": 435,
-        "sections": 1422
+        "sections": 1412
       },
       "missing_sections": {
         "ccq": 67,
         "checklist": 10,
         "connects": 39,
         "examples": 47,
-        "memory-trick": 1345,
+        "memory-trick": 1335,
         "mistakes": 16,
         "observe": 103,
         "quiz": 20,
@@ -148,14 +148,14 @@
   },
   "profile_scoring": {
     "scored": 2137,
-    "meets": 564,
-    "fails": 1573,
+    "meets": 574,
+    "fails": 1563,
     "breakdown": {
       "ccq": 70,
       "checklist": 135,
       "mistakes": 115,
       "quiz": 491,
-      "sections": 1558
+      "sections": 1548
     }
   },
   "gaps_by_lang": {
@@ -363,14 +363,14 @@
     "ru": {
       "pages": 301,
       "scored": 301,
-      "meets": 151,
-      "fails": 150,
+      "meets": 161,
+      "fails": 140,
       "missing_sections": {
         "ccq": 18,
         "checklist": 13,
         "connects": 2,
         "examples": 2,
-        "memory-trick": 89,
+        "memory-trick": 79,
         "mistakes": 18,
         "observe": 73,
         "quiz": 4,
@@ -383,7 +383,7 @@
         "checklist": 52,
         "mistakes": 13,
         "quiz": 18,
-        "sections": 150
+        "sections": 140
       }
     },
     "tt": {
@@ -412,7 +412,7 @@
     "grammar": {
       "n": 2137,
       "median": 10,
-      "full11": 360,
+      "full11": 370,
       "ge9": 1667
     },
     "vocabulary": {
@@ -510,7 +510,7 @@
     "ru": {
       "n": 301,
       "median": 11,
-      "full11": 151,
+      "full11": 161,
       "ge9": 227,
       "thin": 18
     },
@@ -705,8 +705,8 @@
     },
     "ru/b2": {
       "n": 36,
-      "median": 10.0,
-      "full11": 10
+      "median": 11.0,
+      "full11": 20
     },
     "ru/c1": {
       "n": 28,
