@@ -331,7 +331,7 @@ and are `None` when the panel is absent.
 |---|---:|---:|---|
 | el | 101 | 101 | none |
 | it | 106 | 98 | observe 8, think-like 8 |
-| ru | 301 | 225 | observe 73, think-like 64, checklist below 52, quiz below 18, ccq 18 |
+| ru | 301 | 262 | observe 36, think-like 27, quiz below 18, ccq 18, mistakes 18 |
 | fr | 1,101 | **1,101** | — **complete** |
 | en | 269 | 247 | no lesson page fails; 22 non-lesson pages remain (see below) |
 | de | 32 | 21 | checklist 11, observe 11, mistakes 10, think-like 10 |
@@ -1091,3 +1091,26 @@ formation, `il est` versus `c'est` with and without the article, COD against COI
 - Totals: profile meets **1,964 of 2,137**; `rule` coverage 2,291, CCQ 1,781.
 - French is now the second fully complete language after English, and the first with the full
   eleven-section grammar shape enforced throughout.
+
+### Batch forty-three — Russian: observe and think-like on thirty-seven pages
+
+The census put 76 of the 173 remaining failures in Russian, and the largest single group was 37 pages
+missing exactly `observe` and `think-like`.
+
+**A near miss worth recording.** Those pages carry `<div class="box mint"><h3>&#128065;&#65039; Обрати
+внимание</h3>` — an eye emoji and a prompt to notice something. It looked like an entity-encoding bug, so
+the first move was to make the audit decode HTML entities before matching sections. That fix is real and
+worth keeping — `&#128064;` (👀) now matches where it previously did not — but it changed nothing here,
+because `&#128065;` is 👁 (one eye) and the block is "Обрати внимание" (*pay attention*), a tip, not a
+guided-observation prompt. The audit was right to call the section missing. The pages needed the section,
+not an encoding repair. Checking the codepoint before rewriting sixty pages is what prevented a wrong fix.
+
+Each page then got a genuine `👀 Что вы замечаете?` box built from its own table — the two-form contrast in
+`chislitelnye-i-padezh` ("1 кни́га, 2 кни́ги, 5 книг"), the two "can"s in `moch-i-umet`, the three
+question intonations in `intonatsiya` — plus a `💭 Думайте как носитель языка` box contrasting Russian with
+the English habit, and a second checklist item, since the compact profile requires two.
+
+- **37 pages, 37 meets.** Russian meets 225 → 262; Russian failures 76 → 39.
+- Totals: profile meets **2,001 of 2,137**; `observe` coverage 2,195, `think-like` 2,272.
+- Every word of the new Russian text also occurs elsewhere in the Russian corpus (checked after
+  normalising the stress accents).

@@ -87,6 +87,10 @@ Seven such links were repaired during the A1 completion; check new pages for the
 - French paths are `manuals/fr/<module>/<level>/topics/`, where module is `grammar`, `vocabulary` or `communication` — not `manuals/fr/<level>/`.; all 131 grammar pages linked from the 65 B1 lessons are written, and the 123 remaining topics are the unlinked extension pages.
 - The old boilerplate counts are stale: the documented `Voici un exemple clair` detector matches 0 of 3,011 topic pages (verified 2026-11-29).
 - German, Spanish, Italian, Portuguese, Russian, Greek A1 and A2: all written.
+- **Remaining profile failures: 136 of 2,137** — Russian 39, English 22, Breton 22, German 11, Italian 8,
+  Spanish 6, and a tail of 4–6 each in ba/cv/hy/ka/pt/tt. Greek and French are clean.
+- **The audit decodes HTML entities before matching sections**, so `&#128064;` counts as 👀. But note
+  `&#128065;` is 👁 (one eye), not 👀 — a tip box headed "Обрати внимание" is *not* the observation section.
 - English A1 to C2: all written; it is the reference for tone and page shape.
 - Renderer/template audit: three densities (full grammar, compact grammar, vocab/communication); `manual-core.js` is a studio-only preview, not the page renderer. See `docs/RENDERER_AUDIT.md`.
 - Renderer contract: `config/topic_sections.json` → generated `shared/studio/topic-contract.js` (drift-guarded); baseline `config/topic_baseline.json`; CI runs `scripts/audit_renderer.py --check-baseline` report-only.

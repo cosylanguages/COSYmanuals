@@ -121,16 +121,19 @@ def page_section_hits(contract, text):
         scan.close()
     except Exception:
         pass
+    # Pages encode the same glyph either literally or as a numeric entity
+    # (&#128065; vs 👀); both render identically, so match on the decoded form too.
+    decoded = html.unescape(text)
     hits = []
     for spec in sorted(contract["sections"], key=lambda s: s["order"]):
-        if any(term in text for term in spec.get("any_of", [])):
+        if any(term in text or term in decoded for term in spec.get("any_of", [])):
             hits.append(spec["id"])
             continue
         emoji = spec.get("heading_emoji")
         if not emoji:
             continue
         excluded = set(spec.get("exclude_ancestors") or [])
-        if any(emoji in heading and not (ancestors & excluded)
+        if any(emoji in html.unescape(heading) and not (ancestors & excluded)
                for heading, ancestors in scan.headings):
             hits.append(spec["id"])
     return hits

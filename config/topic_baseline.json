@@ -4,10 +4,10 @@
   "coverage": {
     "theme": 2979,
     "examples": 1975,
-    "observe": 2158,
+    "observe": 2195,
     "ccq": 1781,
     "rule": 2291,
-    "think-like": 2235,
+    "think-like": 2272,
     "mistakes": 2263,
     "memory-trick": 2114,
     "connects": 1848,
@@ -21,9 +21,9 @@
     "3": 279,
     "4": 132,
     "5": 293,
-    "6": 156,
+    "6": 119,
     "7": 29,
-    "8": 247,
+    "8": 284,
     "10": 2,
     "11": 1752
   },
@@ -93,22 +93,22 @@
     "grammar-compact": {
       "n": 355,
       "scored": 355,
-      "meets": 212,
-      "fails": 143,
+      "meets": 249,
+      "fails": 106,
       "failure_breakdown": {
-        "checklist": 114,
+        "checklist": 78,
         "mistakes": 62,
         "quiz": 56,
-        "sections": 129
+        "sections": 92
       },
       "missing_sections": {
         "checklist": 59,
         "mistakes": 62,
-        "observe": 128,
+        "observe": 91,
         "quiz": 34,
         "rule": 39,
         "theme": 32,
-        "think-like": 87
+        "think-like": 50
       }
     },
     "grammar-full": {
@@ -147,14 +147,14 @@
   },
   "profile_scoring": {
     "scored": 2137,
-    "meets": 1964,
-    "fails": 173,
+    "meets": 2001,
+    "fails": 136,
     "breakdown": {
       "ccq": 20,
-      "checklist": 135,
+      "checklist": 99,
       "mistakes": 86,
       "quiz": 84,
-      "sections": 159
+      "sections": 122
     }
   },
   "gaps_by_lang": {
@@ -345,26 +345,26 @@
     "ru": {
       "pages": 301,
       "scored": 301,
-      "meets": 225,
-      "fails": 76,
+      "meets": 262,
+      "fails": 39,
       "missing_sections": {
         "ccq": 18,
         "checklist": 13,
         "connects": 2,
         "examples": 2,
         "mistakes": 18,
-        "observe": 73,
+        "observe": 36,
         "quiz": 4,
         "rule": 5,
         "theme": 4,
-        "think-like": 64
+        "think-like": 27
       },
       "failing_checks": {
         "ccq": 2,
-        "checklist": 52,
+        "checklist": 16,
         "mistakes": 13,
         "quiz": 18,
-        "sections": 76
+        "sections": 39
       }
     },
     "tt": {
