@@ -39,7 +39,7 @@ test('a language pack is used when present', function () {
 });
 
 test('languages without a pack fall back to English', function () {
-  assert.strictEqual(M.labelsFor({ iso: 'ba' }).quizTitle, 'Quick check');
+  assert.strictEqual(M.labelsFor({ iso: 'xx' }).quizTitle, 'Quick check');
 });
 
 test('topic labels override the pack', function () {
@@ -84,8 +84,23 @@ test('templates leave unknown placeholders and fill known ones', function () {
 });
 
 test('rendered pages contain no undefined label', function () {
-  ['en', 'fr', 'de', 'es', 'it', 'pt', 'ru', 'el'].forEach(function (iso) {
+  Object.keys(M.CONTRACT.labels.packs).forEach(function (iso) {
     assert.strictEqual(M.renderTopicPage(full(iso)).indexOf('undefined'), -1, iso);
+  });
+});
+
+test('the six added packs are translated, not English', function () {
+  const expected = {
+    ba: 'Һорауҙар', br: 'Amprouadenn hag obererezh', cv: 'Ыйтусем',
+    hy: 'Հարցաշար', ka: 'ქვიზი', tt: 'Сораулар'
+  };
+  Object.keys(expected).forEach(function (iso) {
+    const L = M.labelsFor({ iso: iso });
+    assert.strictEqual(L.quizTitle, expected[iso], iso);
+    assert.notStrictEqual(L.languageName, 'English', iso);
+    const html = M.renderTopicPage(full(iso));
+    assert.strictEqual(html.indexOf('Quick check'), -1, iso + ' leaked English');
+    assert.strictEqual(html.indexOf('Common mistakes'), -1, iso + ' leaked English');
   });
 });
 

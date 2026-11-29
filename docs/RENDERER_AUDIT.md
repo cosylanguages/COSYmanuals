@@ -260,9 +260,10 @@ and are `None` when the panel is absent.
 
 ## 14. Phase 3b step 3c: localized page copy (implemented)
 
-- The contract now carries `labels`: an English default pack plus `fr`, `de`, `es`, `it`, `pt`,
-  `ru`, `el`. Values follow the headings already shipped in those manuals; languages without a
-  pack fall back to English.
+- The contract now carries `labels`: an English default plus packs for all 14 studio languages
+  (`ba`, `br`, `cv`, `de`, `el`, `es`, `fr`, `hy`, `it`, `ka`, `pt`, `ru`, `tt`). Wording follows
+  the headings already shipped in each manual; any future language without a pack falls back to
+  English.
 - `labelsFor(topic)` merges English → language pack → `topic.labels`, so any page can override a
   string. `fillTemplate` resolves `{language}`, `{module}` and `{level}`.
 - Every page-copy string now comes from the pack: formula, outcome, platform link, observation,
