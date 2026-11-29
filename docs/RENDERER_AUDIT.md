@@ -329,7 +329,7 @@ and are `None` when the panel is absent.
 
 | lang | pages | meets | largest gaps |
 |---|---:|---:|---|
-| el | 101 | 75 | missing memory-trick 26 (only gap) |
+| el | 101 | 85 | missing memory-trick 16 (only gap) |
 | it | 106 | 0 | memory-trick 98, observe 8, think-like 8 |
 | ru | 301 | 0 | memory-trick 240, observe 73, think-like 64, checklist below 52 |
 | fr | 1,101 | 8 | memory-trick 1,041, quiz below 328, CCQ missing 49 |
@@ -349,15 +349,14 @@ and are `None` when the panel is absent.
   English (69); then **observe/rule** on Breton (22/20) and Turkish (2 each).
 - This is a read-only report. No page under `manuals/` was edited.
 
-## 19. Greek memory-trick pilot (75 of 101 pages)
+## 19. Greek memory-trick pilot (85 of 101 pages)
 
-- A2 continues with the passive voice, reported speech, indirect questions, the aorist
-  imperative, advice clauses, plans and promises, future pairs, modern comparatives,
-  subjunctive aorist and subjunctive wishes.
+- A2 now covers everyday functions: shopping and returns, job ads, skills, negotiation,
+  public services, professional email, pharmacy, neighbourhood, customs and phone calls.
 - Each block sits between mistakes and connects, uses the Greek label `💡 Μνημονικός κανόνας`,
   and its copy is a short compression of that page's existing rule — no new grammar claims.
-- Greek moves from **0 to 75 meets**; the remaining **26** pages fail only on the memory trick
-  (the "how this manual works" page plus 25 A2 pages).
-- Totals after the pilot: memory-trick coverage **504 (16.7%)**; profile meets **289 of 2,137**
-  (full 84/1,782, compact 205/355).
-- The other 26 Greek pages are pending explicit approval. No other language was edited.
+- Greek moves from **0 to 85 meets**; the remaining **16** pages fail only on the memory trick
+  (the "how this manual works" page plus 15 A2 pages).
+- Totals after the pilot: memory-trick coverage **514 (17.1%)**; profile meets **299 of 2,137**
+  (full 94/1,782, compact 205/355).
+- The other 16 Greek pages are pending explicit approval. No other language was edited.
