@@ -332,7 +332,7 @@ and are `None` when the panel is absent.
 | el | 101 | 101 | none |
 | it | 106 | 98 | observe 8, think-like 8 |
 | ru | 301 | 225 | observe 73, think-like 64, checklist below 52, quiz below 18, ccq 18 |
-| fr | 1,101 | 504 | memory-trick 545, quiz below 328, CCQ missing 49 |
+| fr | 1,101 | 564 | memory-trick 485, quiz below 328, CCQ missing 49 |
 | en | 269 | 247 | no lesson page fails; 22 non-lesson pages remain (see below) |
 | de | 32 | 21 | checklist 11, observe 11, mistakes 10, think-like 10 |
 | br | 22 | 0 | observe 22, rule 20, quiz below 19 |
@@ -732,3 +732,23 @@ nominalisation-stylistics pages. Two tricks that carry the distinction the page 
   compact 209/355).
 - French closed levels: **B1 (263), C1 (144), C2 (137)** — 544 of 1,101 pages. Remaining: B2 209,
   A2 202, A1 186.
+
+### Batch twenty-five — B2 grammar, pages 1 to 60
+
+B2 measured clean like C1: 209 failing pages, all grammar, all missing only the memory trick.
+
+The slice is the conditionnel block — press conditionnel, negotiation conditionnel, mixed conditionnel,
+past conditionnel — plus the connector families, which is where B2 actually gets hard: the connectors
+are near-synonyms that differ in what they do to the argument.
+
+- `connecteurs-de-contraste-tandis-que-x-est-vrai-y-demeure` — "Tandis que juxtapose, en revanche
+  oppose, or renverse : ils ne contrastent pas, ils hiérarchisent."
+- `connecteurs-dhypothese-au-cas-ou-a-moins-que-a-supposer-que` — "Le connecteur impose le mode :
+  au cas où → conditionnel, à supposer que → subjonctif."
+- `conditionnel-dinformation-non-confirmee-dans-les-depeches-de-presse` — "Le conditionnel de presse
+  ne dit ni futur ni hypothèse : il dit « nous rapportons sans garantir »."
+
+- **60 pages, 60 meets.** French meets 670 → 730; failing French pages 597 → 537.
+- Totals: memory-trick coverage **1,629 (54.3%)**; profile meets **1,427 of 2,137** (full 1,218/1,782,
+  compact 209/355).
+- B2 grammar: 60 of 209 done, 149 remaining.
