@@ -240,3 +240,20 @@ and are `None` when the panel is absent.
   explicitly in `quality.yml` and `studio-tests.yml`, because `node --test` does not auto-discover
   `tests/test_*.js`.
 - No page was edited; the encoding is correct and unchanged.
+
+## 13. Phase 3b step 3b: page profiles (implemented)
+
+- **Per-profile minimums.** `grammar-full` keeps 3 CCQs / 3 quiz / 2 mistakes / 2 checklist.
+  `grammar-compact` requires the 7 shipped sections and only 1 quiz / 1 mistake / 2 checklist,
+  measured across 259 compact grammar pages (235 have 1 quiz, 198 have 1 mistake, 201 have 2
+  checklist items).
+- **Profile-aware readiness.** `manual-core` exposes `densityFor`, `densitySpec`,
+  `requiredSections`, and `minimumsFor`. Checks only the profile's sections are required; content
+  outside the profile is optional (warn) and never blocks publishing.
+- **Content-driven rendering.** Formula, observation, CCQ, native, mistakes, checklist and quiz
+  boxes are emitted only when they have content, so a compact page cannot ship empty panels.
+- **Studio.** A "Page profile" selector sits next to Module, populated from the contract and
+  filtered by module; drafts persist the chosen profile and `createBlankTopic` carries `density`.
+- **Tests.** `tests/test_density_profile.js` covers defaults, required sections, per-profile
+  minimums, readiness and rendered shape; it runs explicitly in both workflows.
+- **Baseline unchanged.** The audit does not score profiles yet; this is authoring support only.

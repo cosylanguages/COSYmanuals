@@ -76,7 +76,7 @@
 
   function createBlankTopic(overrides) {
     return Object.assign({
-      iso: 'en', module: 'grammar', level: 'a1', slug: '', title: '', subtitle: '', eyebrow: '',
+      iso: 'en', module: 'grammar', level: 'a1', density: '', slug: '', title: '', subtitle: '', eyebrow: '',
       formula: { formula: '', examples: ['', ''] },
       outcome: '',
       notice: '',
@@ -108,21 +108,46 @@
 
   // ---- Readiness ---------------------------------------------------------
 
-  function checkQuestions(label, qs, min, add) {
+  function checkQuestions(id, qs, min, add, optionsMin, name) {
+    const label = name || id;
+    const minOpts = optionsMin || MIN.optionsPerQuestion;
     const items = list(qs);
     const filled = items.filter(function (q) { return q && text(q.question); });
-    add(label, filled.length >= min ? 'ok' : 'error', label,
+    add(id, filled.length >= min ? 'ok' : 'error', label,
       filled.length >= min ? filled.length + ' questions' : 'Needs at least ' + min + ' questions (has ' + filled.length + ').');
     items.forEach(function (q, i) {
       if (!q || !text(q.question)) return;
       const opts = list(q.options).map(text).filter(Boolean);
       const n = i + 1;
-      if (opts.length < MIN.optionsPerQuestion) add(label + '-opts-' + n, 'error', label + ' ' + n, 'Needs at least ' + MIN.optionsPerQuestion + ' answer options.');
+      if (opts.length < minOpts) add(id + '-opts-' + n, 'error', label + ' ' + n, 'Needs at least ' + minOpts + ' answer options.');
       else if (!Number.isInteger(q.correct) || q.correct < 0 || q.correct >= list(q.options).length || !text(list(q.options)[q.correct])) {
-        add(label + '-correct-' + n, 'error', label + ' ' + n, 'Mark which answer is correct.');
+        add(id + '-correct-' + n, 'error', label + ' ' + n, 'Mark which answer is correct.');
       }
-      if (!text(q.explanation)) add(label + '-expl-' + n, 'error', label + ' ' + n, 'Add an explanation of the correct answer.');
+      if (!text(q.explanation)) add(id + '-expl-' + n, 'error', label + ' ' + n, 'Add an explanation of the correct answer.');
     });
+  }
+
+  // ---- Page profiles -----------------------------------------------------
+
+  const DEFAULT_DENSITY = { grammar: 'grammar-full', vocabulary: 'vocabulary', communication: 'communication' };
+
+  function densityFor(topic) {
+    const t = topic || {};
+    if (text(t.density) && Contract.densities[t.density]) return t.density;
+    return DEFAULT_DENSITY[t.module] || 'grammar-full';
+  }
+
+  function densitySpec(topic) {
+    return Contract.densities[densityFor(topic)] || Contract.densities['grammar-full'];
+  }
+
+  /** Section ids required by the topic's profile; empty means no fixed sections. */
+  function requiredSections(topic) {
+    return list(densitySpec(topic).sections);
+  }
+
+  function minimumsFor(topic) {
+    return Object.assign({}, Contract.studio_minimums, densitySpec(topic).minimums || {});
   }
 
   /** Checks for the topic standard. Same shape every COSY studio uses. */
@@ -130,6 +155,17 @@
     const t = topic || {};
     const checks = [];
     const add = function (id, level, label, detail) { checks.push(Core.makeCheck(id, level, label, detail)); };
+
+    const density = densityFor(t);
+    const required = requiredSections(t);
+    const m = minimumsFor(t);
+    const req = function (id) { return required.indexOf(id) !== -1; };
+    const note = function (id) { return req(id) ? '' : ' (optional in ' + density + ')'; };
+    function sectionCheck(id, reqId, present, valid, label, okDetail, missingDetail) {
+      if (!req(reqId) && !present) return;
+      add(id, valid ? 'ok' : (req(reqId) ? 'error' : 'warn'), label,
+        valid ? okDetail : missingDetail + note(reqId));
+    }
 
     const idProblems = [];
     if (!LANGUAGES[t.iso]) idProblems.push('Choose a language.');
@@ -141,35 +177,54 @@
     add('title', text(t.title) ? 'ok' : 'error', 'Title', text(t.title) ? '' : 'Add a title.');
     add('subtitle', text(t.subtitle) ? 'ok' : 'warn', 'Subtitle', text(t.subtitle) ? '' : 'A subtitle appears under the title and in the page description.');
 
+    sectionCheck('theme', 'theme', !!text(t.eyebrow), !!text(t.eyebrow), '1 Thematic anchor',
+      '', 'Add an eyebrow label such as "A1 · Grammar".');
+
     const f = t.formula || {};
     const fx = list(f.examples).map(text).filter(Boolean);
-    add('formula', text(f.formula) && fx.length >= 2 ? 'ok' : 'error', '1 Formula and key examples',
-      text(f.formula) && fx.length >= 2 ? '' : 'Needs a formula and at least 2 examples.');
-    add('outcome', text(t.outcome) ? 'ok' : 'warn', 'What you can communicate', text(t.outcome) ? '' : 'Say what the learner can do after this page.');
-    add('notice', text(t.notice) ? 'ok' : 'error', '3 Guided observation', text(t.notice) ? '' : 'Add the "What do you notice?" question.');
-    checkQuestions('ccq', t.ccqs, MIN.ccqs, add);
+    sectionCheck('formula', 'examples', !!text(f.formula) || fx.length > 0, !!text(f.formula) && fx.length >= 2,
+      '2 Situational examples', fx.length + ' examples', 'Needs a formula and at least 2 examples.');
+
+    add('outcome', text(t.outcome) ? 'ok' : 'warn', 'What you can communicate',
+      text(t.outcome) ? '' : 'Say what the learner can do after this page.');
+    sectionCheck('notice', 'observe', !!text(t.notice), !!text(t.notice), '3 Guided observation',
+      '', 'Add the "What do you notice?" question.');
+
+    const ccqs = list(t.ccqs);
+    const filledCcqs = ccqs.filter(function (q) { return q && text(q.question); });
+    if (req('ccq') || filledCcqs.length) checkQuestions('ccq', ccqs, m.ccq, add, m.optionsPerQuestion, '4 Concept check (CCQs)');
 
     const r = t.rule || {};
     const paras = list(r.paragraphs).map(text).filter(Boolean);
     const table = r.table && list(r.table.headers).length && list(r.table.rows).length;
-    add('rule', paras.length || table ? 'ok' : 'error', '5 Main rule', paras.length || table ? '' : 'Add a rule paragraph or a table.');
+    sectionCheck('rule', 'rule', !!(paras.length || table), !!(paras.length || table), '5 Main rule',
+      '', 'Add a rule paragraph or a table.');
     if (table) {
       const cols = r.table.headers.length;
       const ragged = r.table.rows.some(function (row) { return list(row).length !== cols; });
       add('table-shape', ragged ? 'error' : 'ok', 'Rule table', ragged ? 'Every row needs ' + cols + ' cells.' : '');
     }
 
-    add('native', text(t.native) ? 'ok' : 'error', '6 Think like a native speaker', text(t.native) ? '' : 'Explain the logic of this structure.');
+    sectionCheck('native', 'think-like', !!text(t.native), !!text(t.native), '6 Think like a native speaker',
+      '', 'Explain the logic of this structure.');
     add('why', text(t.why) ? 'ok' : 'warn', 'Why this matters', text(t.why) ? '' : 'Optional but expected.');
 
-    const mistakes = list(t.mistakes).filter(function (m) { return m && text(m.wrong) && text(m.right); });
-    add('mistakes', mistakes.length >= MIN.mistakes ? 'ok' : 'error', '7 Common mistakes',
-      mistakes.length >= MIN.mistakes ? mistakes.length + ' pairs' : 'Needs at least ' + MIN.mistakes + ' wrong/right pairs.');
-    add('connects', text(t.connects) ? 'ok' : 'warn', '9 Connects to', text(t.connects) ? '' : 'Link this topic to what the learner already knows.');
+    const mistakes = list(t.mistakes).filter(function (m2) { return m2 && text(m2.wrong) && text(m2.right); });
+    sectionCheck('mistakes', 'mistakes', mistakes.length > 0, mistakes.length >= m.mistakes, '7 Common mistakes',
+      mistakes.length + ' pairs', 'Needs at least ' + m.mistakes + ' wrong/right pairs.');
+
+    if (req('connects') || text(t.connects)) {
+      add('connects', text(t.connects) ? 'ok' : 'warn', '9 Connects to what you already know',
+        text(t.connects) ? '' : 'Link this topic to what the learner already knows.' + note('connects'));
+    }
+
     const checklist = list(t.checklist).map(text).filter(Boolean);
-    add('checklist', checklist.length >= MIN.checklist ? 'ok' : 'error', '10 Self-assessment checklist',
-      checklist.length >= MIN.checklist ? checklist.length + ' items' : 'Needs at least ' + MIN.checklist + ' items.');
-    checkQuestions('quiz', t.quiz, MIN.quiz, add);
+    sectionCheck('checklist', 'checklist', checklist.length > 0, checklist.length >= m.checklist,
+      '10 Self-assessment checklist', checklist.length + ' items', 'Needs at least ' + m.checklist + ' items.');
+
+    const quiz = list(t.quiz);
+    const filledQuiz = quiz.filter(function (q) { return q && text(q.question); });
+    if (req('quiz') || filledQuiz.length) checkQuestions('quiz', quiz, m.quiz, add, m.optionsPerQuestion, '11 Diagnostic quiz');
 
     const leaks = FORBIDDEN_PATTERNS.filter(function (p) { return allStrings(t, []).join('\n').indexOf(p) !== -1; });
     add('teacher-notes', leaks.length ? 'error' : 'ok', 'No raw teacher notes',
@@ -236,9 +291,12 @@
       (text(t.subtitle) ? ' <p class="subtitle">' + escapeHtml(t.subtitle) + '</p>\n' : '') +
       ' <hr class="rule">\n</div>');
 
-    out.push('<div class="box mint">\n <h3>⚡ Formula &amp; Key Examples</h3>\n' +
-      ' <p><code>' + escapeHtml(f.formula) + '</code></p>\n <ul>' +
-      list(f.examples).map(text).filter(Boolean).map(function (e) { return '<li>' + inline(e) + '</li>'; }).join('') + '</ul>\n</div>');
+    const formulaExamples = list(f.examples).map(text).filter(Boolean);
+    if (text(f.formula) || formulaExamples.length) {
+      out.push('<div class="box mint">\n <h3>⚡ Formula &amp; Key Examples</h3>\n' +
+        ' <p><code>' + escapeHtml(f.formula) + '</code></p>\n <ul>' +
+        formulaExamples.map(function (e) { return '<li>' + inline(e) + '</li>'; }).join('') + '</ul>\n</div>');
+    }
 
     if (text(t.outcome)) {
       out.push('<div class="box outcome-banner"><strong>🎯 What you can communicate after this page:</strong> ' + inline(t.outcome) + '</div>');
@@ -248,11 +306,14 @@
       ' <strong>📖 Full Interactive Lesson:</strong>\n Practice this topic on COSYplatform:\n' +
       ' <a href="' + escapeHtml(platformUrl(t)) + '" target="_blank" rel="noopener">Open Lesson on COSYplatform →</a>\n</div>');
 
-    out.push('<div class="box mint">\n <h3>👀 What do you notice?</h3>\n <p>' + inline(t.notice) + '</p>\n</div>');
+    if (text(t.notice)) out.push('<div class="box mint">\n <h3>👀 What do you notice?</h3>\n <p>' + inline(t.notice) + '</p>\n</div>');
 
-    out.push('<div class="ccq-panel" data-quiz="' + quizData(t.ccqs) + '">\n' +
-      ' <div class="quiz-head"><h3>💡 Check your understanding</h3><span class="quiz-score">Score: 0 / ' +
-      list(t.ccqs).filter(function (q) { return q && text(q.question); }).length + '</span></div>\n' + renderQuestions(t.ccqs) + '\n</div>');
+    const ccqItems = list(t.ccqs).filter(function (q) { return q && text(q.question); });
+    if (ccqItems.length) {
+      out.push('<div class="ccq-panel" data-quiz="' + quizData(t.ccqs) + '">\n' +
+        ' <div class="quiz-head"><h3>💡 Check your understanding</h3><span class="quiz-score">Score: 0 / ' +
+        ccqItems.length + '</span></div>\n' + renderQuestions(t.ccqs) + '\n</div>');
+    }
 
     const r = t.rule || {};
     if (r.table && list(r.table.headers).length && list(r.table.rows).length) {
@@ -265,28 +326,37 @@
     if (paras.length) out.push('<div class="box rule-box">' + paras.map(function (p) { return '<p>' + inline(p) + '</p>'; }).join('') + '</div>');
 
     if (text(t.why)) out.push('<div class="box why">\n <h3>&#9733; Why this matters</h3>\n <p>' + inline(t.why) + '</p>\n</div>');
-    out.push('<div class="box native">\n <h3>&#128173; Think like a native speaker</h3>\n <p>' + inline(t.native) + '</p>\n</div>');
+    if (text(t.native)) out.push('<div class="box native">\n <h3>&#128173; Think like a native speaker</h3>\n <p>' + inline(t.native) + '</p>\n</div>');
     if (text(t.pronunciation)) out.push('<div class="pron-callout">\n <h3>🗣️ Pronunciation Note</h3>\n <p>' + inline(t.pronunciation) + '</p>\n</div>');
 
     const ex = list(t.examples).map(text).filter(Boolean);
     if (ex.length) out.push('<div class="examples"><span class="label">More examples</span><ul>' + ex.map(function (e) { return '<li>' + inline(e) + '</li>'; }).join('') + '</ul></div>');
 
-    out.push('<div class="mistakes">\n <div class="m-title">&#9888;&#65039; Common mistakes</div>\n' +
-      list(t.mistakes).filter(function (m) { return m && text(m.wrong) && text(m.right); }).map(function (m) {
-        return ' <div class="mflip">\n  <div class="wrong-line"><span class="x">&#10060;</span><span class="wrong-text">' + inline(m.wrong) + '</span></div>\n' +
-          '  <span class="hint">tap to see the correct form</span>\n' +
-          '  <div class="right-line"><span class="c">&#9989;</span><span>' + inline(m.right) + '</span></div>\n </div>';
-      }).join('\n') + '\n</div>');
+    const mistakeItems = list(t.mistakes).filter(function (m) { return m && text(m.wrong) && text(m.right); });
+    if (mistakeItems.length) {
+      out.push('<div class="mistakes">\n <div class="m-title">&#9888;&#65039; Common mistakes</div>\n' +
+        mistakeItems.map(function (m) {
+          return ' <div class="mflip">\n  <div class="wrong-line"><span class="x">&#10060;</span><span class="wrong-text">' + inline(m.wrong) + '</span></div>\n' +
+            '  <span class="hint">tap to see the correct form</span>\n' +
+            '  <div class="right-line"><span class="c">&#9989;</span><span>' + inline(m.right) + '</span></div>\n </div>';
+        }).join('\n') + '\n</div>');
+    }
 
     if (text(t.connects)) out.push('<div class="box connect">\n <h3>🔗 Connects to what you already know</h3>\n <p>' + inline(t.connects) + '</p>\n</div>');
 
-    out.push('<div class="checklist" data-key="' + escapeHtml(t.slug) + '">\n <h3>&#127919; Can you already use this?</h3>\n ' +
-      list(t.checklist).map(text).filter(Boolean).map(function (c) { return '<label class="check-item"><input type="checkbox"><span>' + inline(c) + '</span></label>'; }).join('') +
-      '\n <div class="check-progress"></div>\n</div>');
+    const checkItems = list(t.checklist).map(text).filter(Boolean);
+    if (checkItems.length) {
+      out.push('<div class="checklist" data-key="' + escapeHtml(t.slug) + '">\n <h3>&#127919; Can you already use this?</h3>\n ' +
+        checkItems.map(function (c) { return '<label class="check-item"><input type="checkbox"><span>' + inline(c) + '</span></label>'; }).join('') +
+        '\n <div class="check-progress"></div>\n</div>');
+    }
 
-    out.push('<div class="quiz-panel" data-quiz="' + quizData(t.quiz) + '">\n <div class="quiz-head"><h2>Quick check</h2><span class="quiz-score">Score: 0 / ' +
-      list(t.quiz).filter(function (q) { return q && text(q.question); }).length + '</span></div>\n' + renderQuestions(t.quiz) +
-      '\n <p class="celebration-msg">🎉 Progress Celebration: You have completed this topic!</p>\n <button type="button" class="quiz-reset">Reset quiz</button>\n</div>');
+    const quizItems = list(t.quiz).filter(function (q) { return q && text(q.question); });
+    if (quizItems.length) {
+      out.push('<div class="quiz-panel" data-quiz="' + quizData(t.quiz) + '">\n <div class="quiz-head"><h2>Quick check</h2><span class="quiz-score">Score: 0 / ' +
+        quizItems.length + '</span></div>\n' + renderQuestions(t.quiz) +
+        '\n <p class="celebration-msg">🎉 Progress Celebration: You have completed this topic!</p>\n <button type="button" class="quiz-reset">Reset quiz</button>\n</div>');
+    }
 
     const pager = [];
     if (t.prev && text(t.prev.slug)) pager.push('<a class="prev" href="../topics/' + escapeHtml(t.prev.slug) + '.html"><span class="dir">&larr; Previous</span><span class="ttl">' + escapeHtml(t.prev.title || t.prev.slug) + '</span></a>');
@@ -420,6 +490,7 @@
     parseQuestions: parseQuestions, formatQuestions: formatQuestions, parseTable: parseTable, formatTable: formatTable,
     parseMistakes: parseMistakes, formatMistakes: formatMistakes,
     LANGUAGES: LANGUAGES, MODULES: MODULES, LEVELS: LEVELS, MIN: MIN, CONTRACT: Contract,
+    densityFor: densityFor, densitySpec: densitySpec, requiredSections: requiredSections, minimumsFor: minimumsFor,
     FORBIDDEN_PATTERNS: FORBIDDEN_PATTERNS,
     escapeHtml: escapeHtml, inline: inline, quizData: quizData, parseQuizData: parseQuizData,
     createBlankTopic: createBlankTopic, blankQuestion: blankQuestion,

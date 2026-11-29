@@ -83,11 +83,13 @@
     "grammar-full": {
       "modules": ["grammar"],
       "sections": ["theme", "examples", "observe", "ccq", "rule", "think-like", "mistakes", "memory-trick", "connects", "checklist", "quiz"],
+      "minimums": {"ccq": 3, "quiz": 3, "mistakes": 2, "checklist": 2, "optionsPerQuestion": 2},
       "status": "dominant in fr, ru, it, el and part of en"
     },
     "grammar-compact": {
       "modules": ["grammar"],
       "sections": ["theme", "observe", "rule", "think-like", "mistakes", "checklist", "quiz"],
+      "minimums": {"quiz": 1, "mistakes": 1, "checklist": 2},
       "status": "de, es, pt, tt, ba, cv, hy, ka, br A1"
     },
     "vocabulary": {

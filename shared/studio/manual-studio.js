@@ -15,12 +15,27 @@
   fill(form.iso, Object.keys(M.LANGUAGES), M.LANGUAGES);
   fill(form.module, M.MODULES);
   fill(form.level, M.LEVELS);
+  var DENSITY_LABELS = {
+    'grammar-full': 'Grammar · full (11 sections)',
+    'grammar-compact': 'Grammar · compact (7 sections)',
+    'vocabulary': 'Vocabulary widgets',
+    'communication': 'Communication widgets'
+  };
+  function densityKeys(module) {
+    return Object.keys(M.CONTRACT.densities).filter(function (k) {
+      return M.CONTRACT.densities[k].modules.indexOf(module) !== -1;
+    });
+  }
+  function fillDensity(module) {
+    fill(form.density, densityKeys(module), DENSITY_LABELS);
+  }
+  fillDensity(form.module.value);
 
   function read() {
     var f = form;
     var paras = f.paragraphs.value.split(/\n\s*\n/).map(function (p) { return p.replace(/\s*\n\s*/g, ' ').trim(); }).filter(Boolean);
     return {
-      iso: f.iso.value, module: f.module.value, level: f.level.value,
+      iso: f.iso.value, module: f.module.value, level: f.level.value, density: f.density.value,
       slug: f.slug.value.trim(), title: f.title.value.trim(), subtitle: f.subtitle.value.trim(), eyebrow: f.eyebrow.value.trim(),
       formula: { formula: f.formula.value.trim(), examples: lines(f.formulaExamples.value) },
       outcome: f.outcome.value.trim(), notice: f.notice.value.trim(),
@@ -39,6 +54,9 @@
   function write(t) {
     var f = form;
     f.iso.value = t.iso; f.module.value = t.module; f.level.value = t.level;
+    fillDensity(t.module);
+    var keys = densityKeys(t.module);
+    f.density.value = keys.indexOf(t.density) !== -1 ? t.density : (keys[0] || '');
     f.slug.value = t.slug || ''; f.title.value = t.title || ''; f.subtitle.value = t.subtitle || ''; f.eyebrow.value = t.eyebrow || '';
     f.formula.value = (t.formula && t.formula.formula) || '';
     f.formulaExamples.value = ((t.formula && t.formula.examples) || []).join('\n');
@@ -85,6 +103,7 @@
     return { t: t, sum: sum };
   }
 
+  form.module.addEventListener('change', function () { fillDensity(form.module.value); refresh(); });
   form.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(refresh, 250); });
   document.getElementById('ms-page').onclick = function () { var r = refresh(); if (r.sum.canPublish) download(r.t.slug + '.html', 'text/html', M.renderTopicPage(r.t)); };
   document.getElementById('ms-stub').onclick = function () { var r = refresh(); if (r.sum.canPublish) download(r.t.slug + '.html', 'text/html', M.renderStub(r.t)); };

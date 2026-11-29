@@ -22,6 +22,11 @@
         "status": "manuals/en/communication/a1/COMMUNICATION_STANDARD.md; outside the 11-section grammar standard"
       },
       "grammar-compact": {
+        "minimums": {
+          "checklist": 2,
+          "mistakes": 1,
+          "quiz": 1
+        },
         "modules": [
           "grammar"
         ],
@@ -37,6 +42,13 @@
         "status": "de, es, pt, tt, ba, cv, hy, ka, br A1"
       },
       "grammar-full": {
+        "minimums": {
+          "ccq": 3,
+          "checklist": 2,
+          "mistakes": 2,
+          "optionsPerQuestion": 2,
+          "quiz": 3
+        },
         "modules": [
           "grammar"
         ],
