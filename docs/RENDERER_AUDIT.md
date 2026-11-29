@@ -332,7 +332,7 @@ and are `None` when the panel is absent.
 | el | 101 | 101 | none |
 | it | 106 | 98 | observe 8, think-like 8 |
 | ru | 301 | 225 | observe 73, think-like 64, checklist below 52, quiz below 18, ccq 18 |
-| fr | 1,101 | 888 | memory-trick 161, quiz below 151, CCQ missing 49 |
+| fr | 1,101 | 905 | memory-trick 144, quiz below 134, CCQ missing 49 |
 | en | 269 | 247 | no lesson page fails; 22 non-lesson pages remain (see below) |
 | de | 32 | 21 | checklist 11, observe 11, mistakes 10, think-like 10 |
 | br | 22 | 0 | observe 22, rule 20, quiz below 19 |
@@ -900,3 +900,22 @@ The question pages converge on one habit, which is what the tricks teach:
 - Totals: memory-trick coverage **1,953 (64.9%)**; profile meets **1,751 of 2,137** (full 1,542/1,782,
   compact 209/355).
 - A2: 197 of 224 done, 27 remaining (17 uniform pages, then 10 that also lack panels).
+
+### Batch thirty-four — last 17 uniform A2 pages
+
+The uniform A2 pages are done. This slice was the verb block: auxiliaries, pronominal verbs of sensation
+and reciprocity, irregular futures, impersonal weather, and the verbs of project with their two
+constructions.
+
+Two pages earned a trick by distinguishing verbs that look interchangeable:
+
+- `verbes-de-defaut-et-de-probleme-…` — "ne pas fonctionner (panne), manquer (absence), être cassé (bris),
+  être abîmé (détérioration) : chaque verbe dit un défaut différent."
+- `verbes-suivis-de-linfinitif-…` — "Infinitif direct pour espérer, compter, vouloir ; de + infinitif pour
+  envisager, prévoir, essayer."
+
+- **17 pages, 17 meets.** French meets 1,054 → 1,071; failing French pages 213 → 196.
+- Totals: memory-trick coverage **1,970 (65.5%)**; profile meets **1,768 of 2,137** (full 1,559/1,782,
+  compact 209/355).
+- A2: 214 of 224 done. **10 pages remain**, and they are not uniform: each lacks `observe`, `connects`
+  and the quiz panel entirely.
