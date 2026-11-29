@@ -332,7 +332,7 @@ and are `None` when the panel is absent.
 | el | 101 | 101 | none |
 | it | 106 | 98 | observe 8, think-like 8 |
 | ru | 301 | 225 | observe 73, think-like 64, checklist below 52, quiz below 18, ccq 18 |
-| fr | 1,101 | 950 | memory-trick 99, quiz below 99, CCQ missing 49 |
+| fr | 1,101 | 985 | memory-trick 64, quiz below 64, CCQ missing 49 |
 | en | 269 | 247 | no lesson page fails; 22 non-lesson pages remain (see below) |
 | de | 32 | 21 | checklist 11, observe 11, mistakes 10, think-like 10 |
 | br | 22 | 0 | observe 22, rule 20, quiz below 19 |
@@ -972,3 +972,17 @@ each — "Après être, pas d'article ; après c'est, l'article revient", "Devan
 - Totals: memory-trick coverage **2,015 (67.1%)**; profile meets **1,813 of 2,137** (full 1,604/1,782,
   compact 209/355).
 - A1: 43 of 194 done, 151 remaining (99 uniform, then the 52 structural).
+
+### Batch thirty-seven — A1 pages 36 to 70
+
+The A1 service formulas: asking the way, ordering, asking permission, offering help, hotel departure, the
+bill. Then the first grammar: `être`, the partitive with `faire`, `il y a`, the imperative, and the two
+past-time indicators.
+
+A1 tricks stay short and decision-shaped: "Sport : jouer à ; instrument : jouer de — ne jamais mélanger",
+"le + jour = habitude, sans article = prochain jour", "Devant une ville : à ; pays masculin : au."
+
+- **35 pages, 35 meets.** French meets 950 → 985; failing French pages 151 → 116.
+- Totals: memory-trick coverage **2,050 (68.2%)**; profile meets **1,848 of 2,137** (full 1,639/1,782,
+  compact 209/355).
+- A1: 78 of 194 done, 116 remaining (64 uniform, then the 52 structural).
