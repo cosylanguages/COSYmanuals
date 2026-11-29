@@ -1,0 +1,1361 @@
+{
+  "generated_at": "2026-11-29",
+  "generated_from": "catalog/pages.json",
+  "languages": [
+    {
+      "code": "en",
+      "flag": "🇬🇧",
+      "home": "manuals/en/index.html",
+      "modules": [
+        {
+          "label": "Grammar",
+          "level": "A1",
+          "meta": "70 topics",
+          "path": "manuals/en/grammar/a1/index.html"
+        },
+        {
+          "label": "Grammar",
+          "level": "A2",
+          "meta": "47 topics",
+          "path": "manuals/en/grammar/a2/index.html"
+        },
+        {
+          "label": "Grammar",
+          "level": "B1",
+          "meta": "48 topics",
+          "path": "manuals/en/grammar/b1/index.html"
+        },
+        {
+          "label": "Grammar",
+          "level": "B2",
+          "meta": "47 topics",
+          "path": "manuals/en/grammar/b2/index.html"
+        },
+        {
+          "label": "Grammar",
+          "level": "C1",
+          "meta": "26 topics",
+          "path": "manuals/en/grammar/c1/index.html"
+        },
+        {
+          "label": "Grammar",
+          "level": "C2",
+          "meta": "20 topics",
+          "path": "manuals/en/grammar/c2/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "A1",
+          "meta": "81 topics",
+          "path": "manuals/en/vocabulary/a1/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "A2",
+          "meta": "18 topics",
+          "path": "manuals/en/vocabulary/a2/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "B1",
+          "meta": "32 topics",
+          "path": "manuals/en/vocabulary/b1/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "B2",
+          "meta": "27 topics",
+          "path": "manuals/en/vocabulary/b2/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "C1",
+          "meta": "22 topics",
+          "path": "manuals/en/vocabulary/c1/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "C2",
+          "meta": "5 topics",
+          "path": "manuals/en/vocabulary/c2/index.html"
+        },
+        {
+          "label": "Communication",
+          "level": "A1",
+          "meta": "30 topics",
+          "path": "manuals/en/communication/a1/index.html"
+        },
+        {
+          "label": "Communication",
+          "level": "A2",
+          "meta": "10 topics",
+          "path": "manuals/en/communication/a2/index.html"
+        },
+        {
+          "label": "Communication",
+          "level": "B1",
+          "meta": "49 topics",
+          "path": "manuals/en/communication/b1/index.html"
+        },
+        {
+          "label": "Communication",
+          "level": "B2",
+          "meta": "10 topics",
+          "path": "manuals/en/communication/b2/index.html"
+        },
+        {
+          "label": "Communication",
+          "level": "C1",
+          "meta": "10 topics",
+          "path": "manuals/en/communication/c1/index.html"
+        },
+        {
+          "label": "Communication",
+          "level": "C2",
+          "meta": "5 topics",
+          "path": "manuals/en/communication/c2/index.html"
+        }
+      ],
+      "name": "English",
+      "print": "manuals/en/print/index.html",
+      "teacher": "manuals/en/teacher-access.html",
+      "tracks": [
+        {
+          "label": "General",
+          "level": "A1",
+          "meta": "3 manuals",
+          "path": "manuals/en/general/a1/index.html"
+        },
+        {
+          "label": "General",
+          "level": "A2",
+          "meta": "3 manuals",
+          "path": "manuals/en/general/a2/index.html"
+        },
+        {
+          "label": "General",
+          "level": "B1",
+          "meta": "3 manuals",
+          "path": "manuals/en/general/b1/index.html"
+        },
+        {
+          "label": "General",
+          "level": "B2",
+          "meta": "3 manuals",
+          "path": "manuals/en/general/b2/index.html"
+        },
+        {
+          "label": "General",
+          "level": "C1",
+          "meta": "3 manuals",
+          "path": "manuals/en/general/c1/index.html"
+        },
+        {
+          "label": "General",
+          "level": "C2",
+          "meta": "3 manuals",
+          "path": "manuals/en/general/c2/index.html"
+        },
+        {
+          "label": "Spoken",
+          "level": "A1",
+          "meta": "3 manuals",
+          "path": "manuals/en/spoken/a1/index.html"
+        },
+        {
+          "label": "Spoken",
+          "level": "A2",
+          "meta": "3 manuals",
+          "path": "manuals/en/spoken/a2/index.html"
+        },
+        {
+          "label": "Spoken",
+          "level": "B1",
+          "meta": "3 manuals",
+          "path": "manuals/en/spoken/b1/index.html"
+        },
+        {
+          "label": "Spoken",
+          "level": "B2",
+          "meta": "3 manuals",
+          "path": "manuals/en/spoken/b2/index.html"
+        },
+        {
+          "label": "Spoken",
+          "level": "C1",
+          "meta": "3 manuals",
+          "path": "manuals/en/spoken/c1/index.html"
+        },
+        {
+          "label": "Spoken",
+          "level": "C2",
+          "meta": "3 manuals",
+          "path": "manuals/en/spoken/c2/index.html"
+        },
+        {
+          "label": "Exam",
+          "level": "B1",
+          "meta": "3 manuals",
+          "path": "manuals/en/exam/b1/index.html"
+        },
+        {
+          "label": "Exam",
+          "level": "B2",
+          "meta": "3 manuals",
+          "path": "manuals/en/exam/b2/index.html"
+        },
+        {
+          "label": "Exam",
+          "level": "C1",
+          "meta": "3 manuals",
+          "path": "manuals/en/exam/c1/index.html"
+        },
+        {
+          "label": "Exam",
+          "level": "C2",
+          "meta": "3 manuals",
+          "path": "manuals/en/exam/c2/index.html"
+        },
+        {
+          "label": "Professional",
+          "level": "B1",
+          "meta": "3 manuals",
+          "path": "manuals/en/professional/b1/index.html"
+        },
+        {
+          "label": "Professional",
+          "level": "B2",
+          "meta": "3 manuals",
+          "path": "manuals/en/professional/b2/index.html"
+        },
+        {
+          "label": "Professional",
+          "level": "C1",
+          "meta": "3 manuals",
+          "path": "manuals/en/professional/c1/index.html"
+        },
+        {
+          "label": "Professional",
+          "level": "C2",
+          "meta": "3 manuals",
+          "path": "manuals/en/professional/c2/index.html"
+        },
+        {
+          "label": "Travelling",
+          "level": "A1",
+          "meta": "3 manuals",
+          "path": "manuals/en/travelling/a1/index.html"
+        },
+        {
+          "label": "Travelling",
+          "level": "A2",
+          "meta": "3 manuals",
+          "path": "manuals/en/travelling/a2/index.html"
+        },
+        {
+          "label": "Travelling",
+          "level": "B1",
+          "meta": "3 manuals",
+          "path": "manuals/en/travelling/b1/index.html"
+        },
+        {
+          "label": "Relocation",
+          "level": "A2",
+          "meta": "3 manuals",
+          "path": "manuals/en/relocation/a2/index.html"
+        },
+        {
+          "label": "Relocation",
+          "level": "B1",
+          "meta": "3 manuals",
+          "path": "manuals/en/relocation/b1/index.html"
+        },
+        {
+          "label": "Relocation",
+          "level": "B2",
+          "meta": "3 manuals",
+          "path": "manuals/en/relocation/b2/index.html"
+        },
+        {
+          "label": "Relocation",
+          "level": "C1",
+          "meta": "3 manuals",
+          "path": "manuals/en/relocation/c1/index.html"
+        }
+      ]
+    },
+    {
+      "code": "fr",
+      "flag": "🇫🇷",
+      "home": "manuals/fr/index.html",
+      "modules": [
+        {
+          "label": "Grammar",
+          "level": "A1",
+          "meta": "194 topics",
+          "path": "manuals/fr/grammar/a1/index.html"
+        },
+        {
+          "label": "Grammar",
+          "level": "A2",
+          "meta": "202 topics",
+          "path": "manuals/fr/grammar/a2/index.html"
+        },
+        {
+          "label": "Grammar",
+          "level": "B1",
+          "meta": "246 topics",
+          "path": "manuals/fr/grammar/b1/index.html"
+        },
+        {
+          "label": "Grammar",
+          "level": "B2",
+          "meta": "209 topics",
+          "path": "manuals/fr/grammar/b2/index.html"
+        },
+        {
+          "label": "Grammar",
+          "level": "C1",
+          "meta": "129 topics",
+          "path": "manuals/fr/grammar/c1/index.html"
+        },
+        {
+          "label": "Grammar",
+          "level": "C2",
+          "meta": "121 topics",
+          "path": "manuals/fr/grammar/c2/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "A1",
+          "meta": "70 topics",
+          "path": "manuals/fr/vocabulary/a1/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "A2",
+          "meta": "12 topics",
+          "path": "manuals/fr/vocabulary/a2/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "B1",
+          "meta": "7 topics",
+          "path": "manuals/fr/vocabulary/b1/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "B2",
+          "meta": "6 topics",
+          "path": "manuals/fr/vocabulary/b2/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "C1",
+          "meta": "5 topics",
+          "path": "manuals/fr/vocabulary/c1/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "C2",
+          "meta": "6 topics",
+          "path": "manuals/fr/vocabulary/c2/index.html"
+        },
+        {
+          "label": "Communication",
+          "level": "A1",
+          "meta": "10 topics",
+          "path": "manuals/fr/communication/a1/index.html"
+        },
+        {
+          "label": "Communication",
+          "level": "A2",
+          "meta": "10 topics",
+          "path": "manuals/fr/communication/a2/index.html"
+        },
+        {
+          "label": "Communication",
+          "level": "B1",
+          "meta": "10 topics",
+          "path": "manuals/fr/communication/b1/index.html"
+        },
+        {
+          "label": "Communication",
+          "level": "B2",
+          "meta": "10 topics",
+          "path": "manuals/fr/communication/b2/index.html"
+        },
+        {
+          "label": "Communication",
+          "level": "C1",
+          "meta": "10 topics",
+          "path": "manuals/fr/communication/c1/index.html"
+        },
+        {
+          "label": "Communication",
+          "level": "C2",
+          "meta": "10 topics",
+          "path": "manuals/fr/communication/c2/index.html"
+        }
+      ],
+      "name": "French",
+      "print": "manuals/fr/print/index.html",
+      "teacher": "manuals/fr/teacher-access.html",
+      "tracks": [
+        {
+          "label": "General",
+          "level": "A1",
+          "meta": "3 manuals",
+          "path": "manuals/fr/general/a1/index.html"
+        },
+        {
+          "label": "General",
+          "level": "A2",
+          "meta": "3 manuals",
+          "path": "manuals/fr/general/a2/index.html"
+        },
+        {
+          "label": "General",
+          "level": "B1",
+          "meta": "3 manuals",
+          "path": "manuals/fr/general/b1/index.html"
+        },
+        {
+          "label": "General",
+          "level": "B2",
+          "meta": "3 manuals",
+          "path": "manuals/fr/general/b2/index.html"
+        },
+        {
+          "label": "General",
+          "level": "C1",
+          "meta": "3 manuals",
+          "path": "manuals/fr/general/c1/index.html"
+        },
+        {
+          "label": "General",
+          "level": "C2",
+          "meta": "3 manuals",
+          "path": "manuals/fr/general/c2/index.html"
+        },
+        {
+          "label": "Spoken",
+          "level": "A1",
+          "meta": "3 manuals",
+          "path": "manuals/fr/spoken/a1/index.html"
+        },
+        {
+          "label": "Spoken",
+          "level": "A2",
+          "meta": "3 manuals",
+          "path": "manuals/fr/spoken/a2/index.html"
+        },
+        {
+          "label": "Spoken",
+          "level": "B1",
+          "meta": "3 manuals",
+          "path": "manuals/fr/spoken/b1/index.html"
+        },
+        {
+          "label": "Spoken",
+          "level": "B2",
+          "meta": "3 manuals",
+          "path": "manuals/fr/spoken/b2/index.html"
+        },
+        {
+          "label": "Spoken",
+          "level": "C1",
+          "meta": "3 manuals",
+          "path": "manuals/fr/spoken/c1/index.html"
+        },
+        {
+          "label": "Spoken",
+          "level": "C2",
+          "meta": "3 manuals",
+          "path": "manuals/fr/spoken/c2/index.html"
+        },
+        {
+          "label": "Exam",
+          "level": "B1",
+          "meta": "Index",
+          "path": "manuals/fr/exam/b1/index.html"
+        },
+        {
+          "label": "Exam",
+          "level": "B2",
+          "meta": "Index",
+          "path": "manuals/fr/exam/b2/index.html"
+        },
+        {
+          "label": "Exam",
+          "level": "C1",
+          "meta": "Index",
+          "path": "manuals/fr/exam/c1/index.html"
+        },
+        {
+          "label": "Exam",
+          "level": "C2",
+          "meta": "Index",
+          "path": "manuals/fr/exam/c2/index.html"
+        },
+        {
+          "label": "Professional",
+          "level": "B1",
+          "meta": "3 manuals",
+          "path": "manuals/fr/professional/b1/index.html"
+        },
+        {
+          "label": "Professional",
+          "level": "B2",
+          "meta": "3 manuals",
+          "path": "manuals/fr/professional/b2/index.html"
+        },
+        {
+          "label": "Professional",
+          "level": "C1",
+          "meta": "3 manuals",
+          "path": "manuals/fr/professional/c1/index.html"
+        },
+        {
+          "label": "Professional",
+          "level": "C2",
+          "meta": "3 manuals",
+          "path": "manuals/fr/professional/c2/index.html"
+        },
+        {
+          "label": "Travelling",
+          "level": "A1",
+          "meta": "3 manuals",
+          "path": "manuals/fr/travelling/a1/index.html"
+        },
+        {
+          "label": "Travelling",
+          "level": "A2",
+          "meta": "3 manuals",
+          "path": "manuals/fr/travelling/a2/index.html"
+        },
+        {
+          "label": "Travelling",
+          "level": "B1",
+          "meta": "3 manuals",
+          "path": "manuals/fr/travelling/b1/index.html"
+        }
+      ]
+    },
+    {
+      "code": "ru",
+      "flag": "🇷🇺",
+      "home": "manuals/ru/index.html",
+      "modules": [
+        {
+          "label": "Grammar",
+          "level": "A1",
+          "meta": "112 topics",
+          "path": "manuals/ru/grammar/a1/index.html"
+        },
+        {
+          "label": "Grammar",
+          "level": "A2",
+          "meta": "55 topics",
+          "path": "manuals/ru/grammar/a2/index.html"
+        },
+        {
+          "label": "Grammar",
+          "level": "B1",
+          "meta": "47 topics",
+          "path": "manuals/ru/grammar/b1/index.html"
+        },
+        {
+          "label": "Grammar",
+          "level": "B2",
+          "meta": "36 topics",
+          "path": "manuals/ru/grammar/b2/index.html"
+        },
+        {
+          "label": "Grammar",
+          "level": "C1",
+          "meta": "28 topics",
+          "path": "manuals/ru/grammar/c1/index.html"
+        },
+        {
+          "label": "Grammar",
+          "level": "C2",
+          "meta": "20 topics",
+          "path": "manuals/ru/grammar/c2/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "A1",
+          "meta": "37 topics",
+          "path": "manuals/ru/vocabulary/a1/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "A2",
+          "meta": "11 topics",
+          "path": "manuals/ru/vocabulary/a2/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "B1",
+          "meta": "6 topics",
+          "path": "manuals/ru/vocabulary/b1/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "B2",
+          "meta": "5 topics",
+          "path": "manuals/ru/vocabulary/b2/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "C1",
+          "meta": "4 topics",
+          "path": "manuals/ru/vocabulary/c1/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "C2",
+          "meta": "4 topics",
+          "path": "manuals/ru/vocabulary/c2/index.html"
+        },
+        {
+          "label": "Communication",
+          "level": "A1",
+          "meta": "10 topics",
+          "path": "manuals/ru/communication/a1/index.html"
+        },
+        {
+          "label": "Communication",
+          "level": "A2",
+          "meta": "10 topics",
+          "path": "manuals/ru/communication/a2/index.html"
+        },
+        {
+          "label": "Communication",
+          "level": "B1",
+          "meta": "10 topics",
+          "path": "manuals/ru/communication/b1/index.html"
+        },
+        {
+          "label": "Communication",
+          "level": "B2",
+          "meta": "10 topics",
+          "path": "manuals/ru/communication/b2/index.html"
+        },
+        {
+          "label": "Communication",
+          "level": "C1",
+          "meta": "11 topics",
+          "path": "manuals/ru/communication/c1/index.html"
+        },
+        {
+          "label": "Communication",
+          "level": "C2",
+          "meta": "11 topics",
+          "path": "manuals/ru/communication/c2/index.html"
+        }
+      ],
+      "name": "Russian",
+      "print": "manuals/ru/print/index.html",
+      "teacher": "manuals/ru/teacher-access.html",
+      "tracks": [
+        {
+          "label": "General",
+          "level": "A1",
+          "meta": "3 manuals",
+          "path": "manuals/ru/general/a1/index.html"
+        },
+        {
+          "label": "General",
+          "level": "A2",
+          "meta": "3 manuals",
+          "path": "manuals/ru/general/a2/index.html"
+        },
+        {
+          "label": "General",
+          "level": "B1",
+          "meta": "3 manuals",
+          "path": "manuals/ru/general/b1/index.html"
+        },
+        {
+          "label": "General",
+          "level": "B2",
+          "meta": "3 manuals",
+          "path": "manuals/ru/general/b2/index.html"
+        },
+        {
+          "label": "General",
+          "level": "C1",
+          "meta": "3 manuals",
+          "path": "manuals/ru/general/c1/index.html"
+        },
+        {
+          "label": "General",
+          "level": "C2",
+          "meta": "3 manuals",
+          "path": "manuals/ru/general/c2/index.html"
+        },
+        {
+          "label": "Spoken",
+          "level": "A1",
+          "meta": "3 manuals",
+          "path": "manuals/ru/spoken/a1/index.html"
+        },
+        {
+          "label": "Spoken",
+          "level": "A2",
+          "meta": "3 manuals",
+          "path": "manuals/ru/spoken/a2/index.html"
+        },
+        {
+          "label": "Spoken",
+          "level": "B1",
+          "meta": "3 manuals",
+          "path": "manuals/ru/spoken/b1/index.html"
+        },
+        {
+          "label": "Spoken",
+          "level": "B2",
+          "meta": "3 manuals",
+          "path": "manuals/ru/spoken/b2/index.html"
+        },
+        {
+          "label": "Spoken",
+          "level": "C1",
+          "meta": "3 manuals",
+          "path": "manuals/ru/spoken/c1/index.html"
+        },
+        {
+          "label": "Spoken",
+          "level": "C2",
+          "meta": "3 manuals",
+          "path": "manuals/ru/spoken/c2/index.html"
+        },
+        {
+          "label": "Professional",
+          "level": "B1",
+          "meta": "3 manuals",
+          "path": "manuals/ru/professional/b1/index.html"
+        },
+        {
+          "label": "Professional",
+          "level": "B2",
+          "meta": "3 manuals",
+          "path": "manuals/ru/professional/b2/index.html"
+        },
+        {
+          "label": "Professional",
+          "level": "C1",
+          "meta": "3 manuals",
+          "path": "manuals/ru/professional/c1/index.html"
+        },
+        {
+          "label": "Professional",
+          "level": "C2",
+          "meta": "3 manuals",
+          "path": "manuals/ru/professional/c2/index.html"
+        },
+        {
+          "label": "Travelling",
+          "level": "A1",
+          "meta": "3 manuals",
+          "path": "manuals/ru/travelling/a1/index.html"
+        },
+        {
+          "label": "Travelling",
+          "level": "A2",
+          "meta": "3 manuals",
+          "path": "manuals/ru/travelling/a2/index.html"
+        },
+        {
+          "label": "Travelling",
+          "level": "B1",
+          "meta": "3 manuals",
+          "path": "manuals/ru/travelling/b1/index.html"
+        }
+      ]
+    },
+    {
+      "code": "de",
+      "flag": "🇩🇪",
+      "home": "manuals/de/index.html",
+      "modules": [
+        {
+          "label": "Grammar",
+          "level": "A1",
+          "meta": "27 topics",
+          "path": "manuals/de/grammar/a1/index.html"
+        },
+        {
+          "label": "Grammar",
+          "level": "A2",
+          "meta": "5 topics",
+          "path": "manuals/de/grammar/a2/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "A1",
+          "meta": "26 topics",
+          "path": "manuals/de/vocabulary/a1/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "A2",
+          "meta": "4 topics",
+          "path": "manuals/de/vocabulary/a2/index.html"
+        }
+      ],
+      "name": "German",
+      "print": "manuals/de/print/index.html",
+      "teacher": "manuals/de/teacher-access.html",
+      "tracks": [
+        {
+          "label": "General",
+          "level": "A1",
+          "meta": "3 manuals",
+          "path": "manuals/de/general/a1/index.html"
+        },
+        {
+          "label": "General",
+          "level": "A2",
+          "meta": "3 manuals",
+          "path": "manuals/de/general/a2/index.html"
+        },
+        {
+          "label": "General",
+          "level": "B1",
+          "meta": "3 manuals",
+          "path": "manuals/de/general/b1/index.html"
+        },
+        {
+          "label": "General",
+          "level": "B2",
+          "meta": "3 manuals",
+          "path": "manuals/de/general/b2/index.html"
+        },
+        {
+          "label": "General",
+          "level": "C1",
+          "meta": "3 manuals",
+          "path": "manuals/de/general/c1/index.html"
+        }
+      ]
+    },
+    {
+      "code": "es",
+      "flag": "🇪🇸",
+      "home": "manuals/es/index.html",
+      "modules": [
+        {
+          "label": "Grammar",
+          "level": "A1",
+          "meta": "27 topics",
+          "path": "manuals/es/grammar/a1/index.html"
+        },
+        {
+          "label": "Grammar",
+          "level": "A2",
+          "meta": "10 topics",
+          "path": "manuals/es/grammar/a2/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "A1",
+          "meta": "25 topics",
+          "path": "manuals/es/vocabulary/a1/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "A2",
+          "meta": "4 topics",
+          "path": "manuals/es/vocabulary/a2/index.html"
+        }
+      ],
+      "name": "Spanish",
+      "print": "manuals/es/print/index.html",
+      "teacher": "manuals/es/teacher-access.html",
+      "tracks": [
+        {
+          "label": "General",
+          "level": "A1",
+          "meta": "3 manuals",
+          "path": "manuals/es/general/a1/index.html"
+        },
+        {
+          "label": "General",
+          "level": "A2",
+          "meta": "3 manuals",
+          "path": "manuals/es/general/a2/index.html"
+        },
+        {
+          "label": "General",
+          "level": "B1",
+          "meta": "3 manuals",
+          "path": "manuals/es/general/b1/index.html"
+        },
+        {
+          "label": "General",
+          "level": "B2",
+          "meta": "3 manuals",
+          "path": "manuals/es/general/b2/index.html"
+        },
+        {
+          "label": "General",
+          "level": "C1",
+          "meta": "3 manuals",
+          "path": "manuals/es/general/c1/index.html"
+        }
+      ]
+    },
+    {
+      "code": "it",
+      "flag": "🇮🇹",
+      "home": "manuals/it/index.html",
+      "modules": [
+        {
+          "label": "Grammar",
+          "level": "A1",
+          "meta": "29 topics",
+          "path": "manuals/it/grammar/a1/index.html"
+        },
+        {
+          "label": "Grammar",
+          "level": "A2",
+          "meta": "36 topics",
+          "path": "manuals/it/grammar/a2/index.html"
+        },
+        {
+          "label": "Grammar",
+          "level": "B1",
+          "meta": "41 topics",
+          "path": "manuals/it/grammar/b1/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "A1",
+          "meta": "25 topics",
+          "path": "manuals/it/vocabulary/a1/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "A2",
+          "meta": "4 topics",
+          "path": "manuals/it/vocabulary/a2/index.html"
+        },
+        {
+          "label": "Communication",
+          "level": "A1",
+          "meta": "17 topics",
+          "path": "manuals/it/communication/a1/index.html"
+        }
+      ],
+      "name": "Italian",
+      "print": "manuals/it/print/index.html",
+      "teacher": "manuals/it/teacher-access.html",
+      "tracks": [
+        {
+          "label": "General",
+          "level": "A1",
+          "meta": "3 manuals",
+          "path": "manuals/it/general/a1/index.html"
+        }
+      ]
+    },
+    {
+      "code": "pt",
+      "flag": "🇵🇹",
+      "home": "manuals/pt/index.html",
+      "modules": [
+        {
+          "label": "Grammar",
+          "level": "A1",
+          "meta": "25 topics",
+          "path": "manuals/pt/grammar/a1/index.html"
+        },
+        {
+          "label": "Grammar",
+          "level": "A2",
+          "meta": "10 topics",
+          "path": "manuals/pt/grammar/a2/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "A1",
+          "meta": "25 topics",
+          "path": "manuals/pt/vocabulary/a1/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "A2",
+          "meta": "4 topics",
+          "path": "manuals/pt/vocabulary/a2/index.html"
+        }
+      ],
+      "name": "Portuguese",
+      "print": "manuals/pt/print/index.html",
+      "teacher": "manuals/pt/teacher-access.html",
+      "tracks": [
+        {
+          "label": "General",
+          "level": "A1",
+          "meta": "3 manuals",
+          "path": "manuals/pt/general/a1/index.html"
+        },
+        {
+          "label": "General",
+          "level": "A2",
+          "meta": "3 manuals",
+          "path": "manuals/pt/general/a2/index.html"
+        },
+        {
+          "label": "General",
+          "level": "B1",
+          "meta": "3 manuals",
+          "path": "manuals/pt/general/b1/index.html"
+        },
+        {
+          "label": "General",
+          "level": "B2",
+          "meta": "3 manuals",
+          "path": "manuals/pt/general/b2/index.html"
+        },
+        {
+          "label": "General",
+          "level": "C1",
+          "meta": "3 manuals",
+          "path": "manuals/pt/general/c1/index.html"
+        }
+      ]
+    },
+    {
+      "code": "el",
+      "flag": "🇬🇷",
+      "home": "manuals/el/index.html",
+      "modules": [
+        {
+          "label": "Grammar",
+          "level": "A1",
+          "meta": "56 topics",
+          "path": "manuals/el/grammar/a1/index.html"
+        },
+        {
+          "label": "Grammar",
+          "level": "A2",
+          "meta": "45 topics",
+          "path": "manuals/el/grammar/a2/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "A1",
+          "meta": "23 topics",
+          "path": "manuals/el/vocabulary/a1/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "A2",
+          "meta": "4 topics",
+          "path": "manuals/el/vocabulary/a2/index.html"
+        },
+        {
+          "label": "Communication",
+          "level": "A1",
+          "meta": "17 topics",
+          "path": "manuals/el/communication/a1/index.html"
+        }
+      ],
+      "name": "Greek",
+      "print": "manuals/el/print/index.html",
+      "teacher": "manuals/el/teacher-access.html",
+      "tracks": [
+        {
+          "label": "General",
+          "level": "A1",
+          "meta": "3 manuals",
+          "path": "manuals/el/general/a1/index.html"
+        },
+        {
+          "label": "Exam",
+          "level": "C1",
+          "meta": "3 manuals",
+          "path": "manuals/el/exam/c1/index.html"
+        }
+      ]
+    },
+    {
+      "code": "hy",
+      "flag": "🇦🇲",
+      "home": "manuals/hy/index.html",
+      "modules": [
+        {
+          "label": "Grammar",
+          "level": "A1",
+          "meta": "25 topics",
+          "path": "manuals/hy/grammar/a1/index.html"
+        },
+        {
+          "label": "Grammar",
+          "level": "A2",
+          "meta": "2 topics",
+          "path": "manuals/hy/grammar/a2/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "A1",
+          "meta": "11 topics",
+          "path": "manuals/hy/vocabulary/a1/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "A2",
+          "meta": "2 topics",
+          "path": "manuals/hy/vocabulary/a2/index.html"
+        }
+      ],
+      "name": "Armenian",
+      "print": "manuals/hy/print/index.html",
+      "teacher": "manuals/hy/teacher-access.html",
+      "tracks": [
+        {
+          "label": "General",
+          "level": "A1",
+          "meta": "3 manuals",
+          "path": "manuals/hy/general/a1/index.html"
+        },
+        {
+          "label": "General",
+          "level": "C1",
+          "meta": "3 manuals",
+          "path": "manuals/hy/general/c1/index.html"
+        }
+      ]
+    },
+    {
+      "code": "ka",
+      "flag": "🇬🇪",
+      "home": "manuals/ka/index.html",
+      "modules": [
+        {
+          "label": "Grammar",
+          "level": "A1",
+          "meta": "24 topics",
+          "path": "manuals/ka/grammar/a1/index.html"
+        },
+        {
+          "label": "Grammar",
+          "level": "A2",
+          "meta": "2 topics",
+          "path": "manuals/ka/grammar/a2/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "A1",
+          "meta": "11 topics",
+          "path": "manuals/ka/vocabulary/a1/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "A2",
+          "meta": "2 topics",
+          "path": "manuals/ka/vocabulary/a2/index.html"
+        }
+      ],
+      "name": "Georgian",
+      "print": "manuals/ka/print/index.html",
+      "teacher": "manuals/ka/teacher-access.html",
+      "tracks": [
+        {
+          "label": "General",
+          "level": "A1",
+          "meta": "3 manuals",
+          "path": "manuals/ka/general/a1/index.html"
+        },
+        {
+          "label": "General",
+          "level": "C1",
+          "meta": "3 manuals",
+          "path": "manuals/ka/general/c1/index.html"
+        }
+      ]
+    },
+    {
+      "code": "ba",
+      "flag": "🏴",
+      "home": "manuals/ba/index.html",
+      "modules": [
+        {
+          "label": "Grammar",
+          "level": "A1",
+          "meta": "24 topics",
+          "path": "manuals/ba/grammar/a1/index.html"
+        },
+        {
+          "label": "Grammar",
+          "level": "A2",
+          "meta": "2 topics",
+          "path": "manuals/ba/grammar/a2/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "A1",
+          "meta": "11 topics",
+          "path": "manuals/ba/vocabulary/a1/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "A2",
+          "meta": "2 topics",
+          "path": "manuals/ba/vocabulary/a2/index.html"
+        }
+      ],
+      "name": "Bashkir",
+      "print": "manuals/ba/print/index.html",
+      "teacher": "manuals/ba/teacher-access.html",
+      "tracks": [
+        {
+          "label": "General",
+          "level": "A1",
+          "meta": "3 manuals",
+          "path": "manuals/ba/general/a1/index.html"
+        },
+        {
+          "label": "General",
+          "level": "B2",
+          "meta": "3 manuals",
+          "path": "manuals/ba/general/b2/index.html"
+        }
+      ]
+    },
+    {
+      "code": "br",
+      "flag": "🏴",
+      "home": "manuals/br/index.html",
+      "modules": [
+        {
+          "label": "Grammar",
+          "level": "A1",
+          "meta": "19 topics",
+          "path": "manuals/br/grammar/a1/index.html"
+        },
+        {
+          "label": "Grammar",
+          "level": "A2",
+          "meta": "3 topics",
+          "path": "manuals/br/grammar/a2/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "A1",
+          "meta": "21 topics",
+          "path": "manuals/br/vocabulary/a1/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "A2",
+          "meta": "2 topics",
+          "path": "manuals/br/vocabulary/a2/index.html"
+        }
+      ],
+      "name": "Breton",
+      "print": "manuals/br/print/index.html",
+      "teacher": "manuals/br/teacher-access.html",
+      "tracks": [
+        {
+          "label": "General",
+          "level": "A1",
+          "meta": "3 manuals",
+          "path": "manuals/br/general/a1/index.html"
+        },
+        {
+          "label": "General",
+          "level": "A2",
+          "meta": "3 manuals",
+          "path": "manuals/br/general/a2/index.html"
+        },
+        {
+          "label": "General",
+          "level": "B1",
+          "meta": "3 manuals",
+          "path": "manuals/br/general/b1/index.html"
+        },
+        {
+          "label": "General",
+          "level": "B2",
+          "meta": "3 manuals",
+          "path": "manuals/br/general/b2/index.html"
+        }
+      ]
+    },
+    {
+      "code": "cv",
+      "flag": "🏴",
+      "home": "manuals/cv/index.html",
+      "modules": [
+        {
+          "label": "Grammar",
+          "level": "A1",
+          "meta": "26 topics",
+          "path": "manuals/cv/grammar/a1/index.html"
+        },
+        {
+          "label": "Grammar",
+          "level": "A2",
+          "meta": "2 topics",
+          "path": "manuals/cv/grammar/a2/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "A1",
+          "meta": "11 topics",
+          "path": "manuals/cv/vocabulary/a1/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "A2",
+          "meta": "2 topics",
+          "path": "manuals/cv/vocabulary/a2/index.html"
+        }
+      ],
+      "name": "Chuvash",
+      "print": "manuals/cv/print/index.html",
+      "teacher": "manuals/cv/teacher-access.html",
+      "tracks": []
+    },
+    {
+      "code": "tt",
+      "flag": "🏴",
+      "home": "manuals/tt/index.html",
+      "modules": [
+        {
+          "label": "Grammar",
+          "level": "A2",
+          "meta": "2 topics",
+          "path": "manuals/tt/grammar/a2/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "A2",
+          "meta": "2 topics",
+          "path": "manuals/tt/vocabulary/a2/index.html"
+        }
+      ],
+      "name": "Tatar",
+      "print": "manuals/tt/print/index.html",
+      "teacher": "manuals/tt/teacher-access.html",
+      "tracks": [
+        {
+          "label": "General",
+          "level": "A1",
+          "meta": "3 manuals",
+          "path": "manuals/tt/general/a1/index.html"
+        },
+        {
+          "label": "General",
+          "level": "B2",
+          "meta": "3 manuals",
+          "path": "manuals/tt/general/b2/index.html"
+        }
+      ]
+    }
+  ]
+}

@@ -28,6 +28,16 @@ EOF
 A link from an A1 page to an A2 page must be written `../../a2/topics/<slug>.html`, not bare `<slug>.html`.
 Seven such links were repaired during the A1 completion; check new pages for the same mistake.
 
+## Library architecture (pending decisions)
+- Proposal + decision record: `docs/LIBRARY_ARCHITECTURE.md`. Read it before any
+  "one shell / many manuals" work.
+- Do **not** re-root content to `manuals/<skill>/...`: URLs, relative asset depth and
+  COSYplatform deep links depend on language-first `manuals/<lang>/<kind>/<level>/`.
+- Accent colour is burgundy `#6b202b` in `shared/css/tokens.css`; `#0abbb5` is absent and
+  fails WCAG AA as text (2.39:1). Recolouring is an ecosystem rebrand, not a token edit.
+- Two page renderers exist (Python `fr_topic_build` batch scripts, and
+  `shared/studio/manual-core.js`); they can drift. Consolidation is a tracked decision.
+
 ## Status (last update)
 - French A1: 202/202 written. French A2: 202/202 written.
 - French B1: 123 of 246 written; all 131 grammar pages linked from the 65 B1 lessons are written, and the 123 remaining topics are the unlinked extension pages.
