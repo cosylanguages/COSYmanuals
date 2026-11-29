@@ -332,7 +332,7 @@ and are `None` when the panel is absent.
 | el | 101 | 101 | none |
 | it | 106 | 98 | observe 8, think-like 8 |
 | ru | 301 | 225 | observe 73, think-like 64, checklist below 52, quiz below 18, ccq 18 |
-| fr | 1,101 | 440 | memory-trick 609, quiz below 328, CCQ missing 49 |
+| fr | 1,101 | 504 | memory-trick 545, quiz below 328, CCQ missing 49 |
 | en | 269 | 247 | no lesson page fails; 22 non-lesson pages remain (see below) |
 | de | 32 | 21 | checklist 11, observe 11, mistakes 10, think-like 10 |
 | br | 22 | 0 | observe 22, rule 20, quiz below 19 |
@@ -712,3 +712,23 @@ legal:
 - Totals: memory-trick coverage **1,505 (50.2%)**; profile meets **1,303 of 2,137** (full 1,094/1,782,
   compact 209/355).
 - C1 grammar: 65 of 129 done, 64 remaining — one batch closes C1.
+
+### Batch twenty-four — French C1 complete (129 grammar pages)
+
+The last 64 C1 grammar pages, which closes the level. **French C1: 144 of 144 topic pages.**
+
+This slice is the subjunctive block (concessive, normative, courtesy) plus the participial and the
+nominalisation-stylistics pages. Two tricks that carry the distinction the page exists for:
+
+- `propositions-adverbiales-de-concession` — "bien que et quoique concèdent un fait reconnu
+  (subjonctif) ; alors que et même si présentent un fait constaté ou hypothétique (indicatif). Le mode
+  dit si le fait est admis."
+- `tournures-passives-et-factitives-faire-infinitif` — "La direction ne révise pas, elle fait
+  réviser. C'est ainsi qu'on désigne le responsable sans le nommer."
+
+- **64 pages, 64 meets.** **French C1 complete at 144 of 144.**
+- French meets 606 → 670; failing French pages 661 → 597.
+- Totals: memory-trick coverage **1,569 (52.3%)**; profile meets **1,367 of 2,137** (full 1,158/1,782,
+  compact 209/355).
+- French closed levels: **B1 (263), C1 (144), C2 (137)** — 544 of 1,101 pages. Remaining: B2 209,
+  A2 202, A1 186.
