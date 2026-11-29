@@ -345,7 +345,8 @@ and are `None` when the panel is absent.
 | tt | 26 | 22 | checklist below 2, checklist/mistakes/observe missing 2 |
 
 - Highest leverage, in order: **memory trick** on French (1,041) and English (215) — Russian is done
-  except 15 custom-anchor pages; then **quiz count** on French (328 below) and
+  except 15 A1 pages whose mint box is already an attention note; then **quiz count** on French
+  (328 below) and
   English (69); then **observe/rule** on Breton (22/20) and Turkish (2 each).
 - This is a read-only report. No page under `manuals/` was edited.
 
@@ -445,8 +446,8 @@ and are `None` when the panel is absent.
   in literary prose, ironic framing, particle scope, and register transformation.
 - The audit detector accepts the `💡` heading, so these pages count as memory-trick coverage even
   though the class is `mint`, not `memory`. This keeps the Russian manual visually consistent.
-- Russian moves from **0 to 225 meets**; **15 pages** still miss the hint, all of them custom-anchor
-  pages with no connect box, and 73 and 64 pages still
+- Russian moves from **0 to 225 meets**; **15 pages** still miss the hint, all A1 grammar-full pages
+  that already use `box mint` for an "👁️ Обрати внимание" note, and 73 and 64 pages still
   miss `observe` and `think-like`, so Russian needs more than memory work.
 - Totals after this batch: memory-trick coverage **853 (28.3%)**; profile meets **638 of 2,137**
   (full 433/1,782, compact 205/355).
