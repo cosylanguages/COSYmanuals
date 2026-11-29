@@ -43,7 +43,7 @@
       },
       "grammar-full": {
         "minimums": {
-          "ccq": 3,
+          "ccq": 2,
           "checklist": 2,
           "mistakes": 2,
           "optionsPerQuestion": 2,
@@ -645,7 +645,7 @@
     ],
     "standard": "CONTENT_ARCHITECTURE.md §3 / manuals/en/grammar/a1/GRAMMAR_STANDARD.md",
     "studio_minimums": {
-      "ccq": 3,
+      "ccq": 2,
       "checklist": 2,
       "mistakes": 2,
       "optionsPerQuestion": 2,

@@ -83,7 +83,7 @@
     "grammar-full": {
       "modules": ["grammar"],
       "sections": ["theme", "examples", "observe", "ccq", "rule", "think-like", "mistakes", "memory-trick", "connects", "checklist", "quiz"],
-      "minimums": {"ccq": 3, "quiz": 3, "mistakes": 2, "checklist": 2, "optionsPerQuestion": 2},
+      "minimums": {"ccq": 2, "quiz": 3, "mistakes": 2, "checklist": 2, "optionsPerQuestion": 2},
       "status": "dominant in fr, ru, it, el and part of en"
     },
     "grammar-compact": {
@@ -547,7 +547,7 @@
     }
   },
   "studio_minimums": {
-    "ccq": 3,
+    "ccq": 2,
     "quiz": 3,
     "mistakes": 2,
     "checklist": 2,

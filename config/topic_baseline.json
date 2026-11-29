@@ -54,28 +54,28 @@
   "scoring": "profile-aware: each page is scored against the closest contract density; vocabulary/communication are counted but not scored",
   "profile_minima": {
     "communication": {
-      "ccq": 3,
+      "ccq": 2,
       "quiz": 3,
       "mistakes": 2,
       "checklist": 2,
       "optionsPerQuestion": 2
     },
     "grammar-compact": {
-      "ccq": 3,
+      "ccq": 2,
       "quiz": 1,
       "mistakes": 1,
       "checklist": 2,
       "optionsPerQuestion": 2
     },
     "grammar-full": {
-      "ccq": 3,
+      "ccq": 2,
       "quiz": 3,
       "mistakes": 2,
       "checklist": 2,
       "optionsPerQuestion": 2
     },
     "vocabulary": {
-      "ccq": 3,
+      "ccq": 2,
       "quiz": 3,
       "mistakes": 2,
       "checklist": 2,
@@ -115,10 +115,10 @@
     "grammar-full": {
       "n": 1754,
       "scored": 1754,
-      "meets": 1,
-      "fails": 1753,
+      "meets": 832,
+      "fails": 922,
       "failure_breakdown": {
-        "ccq": 1741,
+        "ccq": 36,
         "checklist": 23,
         "mistakes": 47,
         "quiz": 435,
@@ -149,10 +149,10 @@
   },
   "profile_scoring": {
     "scored": 2137,
-    "meets": 229,
-    "fails": 1908,
+    "meets": 1060,
+    "fails": 1077,
     "breakdown": {
-      "ccq": 1741,
+      "ccq": 36,
       "checklist": 135,
       "mistakes": 107,
       "quiz": 489,

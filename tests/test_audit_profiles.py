@@ -45,9 +45,14 @@ class ProfileTests(unittest.TestCase):
         self.assertEqual(missing, ["observe"])
         self.assertEqual(failures, ["sections"])
 
-    def test_full_requires_three_ccqs(self):
-        _, failures = audit.profile_failures(CONTRACT, "grammar-full", FULL, 2, 3, 2, 2)
+    def test_full_requires_two_ccqs(self):
+        _, failures = audit.profile_failures(CONTRACT, "grammar-full", FULL, 1, 3, 2, 2)
         self.assertEqual(failures, ["ccq"])
+
+    def test_full_passes_at_the_documented_two_ccqs(self):
+        missing, failures = audit.profile_failures(CONTRACT, "grammar-full", FULL, 2, 3, 2, 2)
+        self.assertEqual(missing, [])
+        self.assertEqual(failures, [])
 
     def test_full_requires_all_sections(self):
         hits = [s for s in FULL if s != "memory-trick"]

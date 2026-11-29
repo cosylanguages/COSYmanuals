@@ -243,7 +243,8 @@ and are `None` when the panel is absent.
 
 ## 13. Phase 3b step 3b: page profiles (implemented)
 
-- **Per-profile minimums.** `grammar-full` keeps 3 CCQs / 3 quiz / 2 mistakes / 2 checklist.
+- **Per-profile minimums.** `grammar-full` keeps 2 CCQs / 3 quiz / 2 mistakes / 2 checklist
+  (the CCQ floor was lowered from 3 in §16).
   `grammar-compact` requires the 7 shipped sections and only 1 quiz / 1 mistake / 2 checklist,
   measured across 259 compact grammar pages (235 have 1 quiz, 198 have 1 mistake, 201 have 2
   checklist items).
@@ -283,10 +284,19 @@ and are `None` when the panel is absent.
   2 mistakes / 2 checklist; compact 1 quiz / 1 mistake / 2 checklist, no CCQ.
 - The baseline now records `scoring`, `profile_minima`, `profiles` and `profile_scoring`.
   `--check-baseline` compares profile compliance and flags a drop as a regression.
-- Current result: **2,137 grammar pages scored**. Compact: 383 (228 meet). Full: 1,754 (1 meets).
-  Vocabulary/communication: 874 counted, unscored.
-- Full-profile failure is dominated by the known CCQ gap: **1,741 pages fail the 3-CCQ floor**
-  because 1,711 full pages ship the documented 2 CCQs (`GRAMMAR_STANDARD.md` allows 2–4).
-  Other full gaps: missing `memory-trick` 471, `observe` 233, `think-like` 210. Lowering the
-  studio floor to 2 or enriching pages is a policy decision, not a scoring bug.
+- At the original 3-CCQ floor the result was 2,137 scored / 229 meets: full 1,754 (1 meet),
+  compact 383 (228 meet). That exposed the CCQ gap resolved in §16.
 - No page was edited; the numbers changed because the measurement changed.
+
+## 16. Phase 3b step 3e: CCQ floor aligned to the documented standard
+
+- `GRAMMAR_STANDARD.md` requires **2–4 CCQs**; 1,711 full pages ship 2. The studio floor was 3,
+  so profile scoring flagged 1,741 pages for a rule the corpus never followed.
+- `studio_minimums.ccq` and `grammar-full.minimums.ccq` are now **2**. Compact has no CCQ
+  requirement. Nothing else changed.
+- Effect: profile-scored meets **229 → 1,060 of 2,137 (49.6%)**. Full **1 → 832 of 1,754
+  (47.4%)**; compact unchanged at 228 of 383.
+- Remaining failures: sections 734 (`memory-trick` 471, `observe` 233, `think-like` 210,
+  `mistakes` 78, `checklist` 69, …), quiz 489, checklist 135, mistakes 107, CCQ 36.
+- `tests/test_audit_profiles.py` now asserts full passes at 2 CCQs and fails at 1; the baseline
+  was regenerated. No page was edited.
