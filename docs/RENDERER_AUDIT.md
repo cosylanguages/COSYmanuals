@@ -332,7 +332,7 @@ and are `None` when the panel is absent.
 | el | 101 | 101 | none |
 | it | 106 | 98 | observe 8, think-like 8 |
 | ru | 301 | 225 | observe 73, think-like 64, checklist below 52, quiz below 18, ccq 18 |
-| fr | 1,101 | 68 | memory-trick 981, quiz below 328, CCQ missing 49 |
+| fr | 1,101 | 128 | memory-trick 921, quiz below 328, CCQ missing 49 |
 | en | 269 | 247 | no lesson page fails; 22 non-lesson pages remain (see below) |
 | de | 32 | 21 | checklist 11, observe 11, mistakes 10, think-like 10 |
 | br | 22 | 0 | observe 22, rule 20, quiz below 19 |
@@ -594,3 +594,21 @@ autrement dit; the three levels of a réclamation) rather than restating the rul
   (full 722/1,782, compact 209/355).
 - Remaining French: 186 B1 grammar pages, then B1 communication and vocabulary, then the same
   single-block job across B2, C1, C2, A2 and A1.
+
+### Batch eighteen — B1 grammar, pages 61 to 120
+
+Sixty more B1 grammar pages, same one-block job, same filename order. These pages are almost all
+professional-register topics (the conditionnel of engagement, the formules of a letter, the gérondif
+of a workshop), so each trick had to compress a register rule rather than a morphology rule:
+
+- `futur-simple-pour-prendre-des-engagements-fermes` — "Engagement écrit → futur simple. Intention
+  immédiate → futur proche. Le futur simple ferme la porte aux excuses."
+- `je-ne-saurais-trop-vous-remercier-pour` — "Litote : ne cherchez pas de négation, il n'y en a pas."
+- `formules-epistolaires-pour-la-gestion-de-sinistre` — "Cinq éléments. Il en manque un, le dossier
+  revient."
+
+- **60 pages, 60 meets.** French meets 234 → 294; failing French pages 1,033 → 973.
+- Totals: memory-trick coverage **1,193 (39.8%)**; profile meets **991 of 2,137** (full 782/1,782,
+  compact 209/355).
+- Remaining French: 126 B1 grammar pages, then B1 communication (10) and vocabulary (7), then B2 209,
+  C1 129, C2 121, A2 202, A1 186.
