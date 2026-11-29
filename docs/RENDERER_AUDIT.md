@@ -332,7 +332,7 @@ and are `None` when the panel is absent.
 | el | 101 | 101 | none |
 | it | 106 | 98 | observe 8, think-like 8 |
 | ru | 301 | 225 | observe 73, think-like 64, checklist below 52, quiz below 18, ccq 18 |
-| fr | 1,101 | 783 | memory-trick 266, quiz below 256, CCQ missing 49 |
+| fr | 1,101 | 818 | memory-trick 231, quiz below 221, CCQ missing 49 |
 | en | 269 | 247 | no lesson page fails; 22 non-lesson pages remain (see below) |
 | de | 32 | 21 | checklist 11, observe 11, mistakes 10, think-like 10 |
 | br | 22 | 0 | observe 22, rule 20, quiz below 19 |
@@ -849,3 +849,22 @@ a single item at index 0, and asserts that no `<p class="` fragment survives the
 - Totals: memory-trick coverage **1,848 (61.4%)**; profile meets **1,646 of 2,137** (full 1,437/1,782,
   compact 209/355).
 - A2: 92 of 224 done, 132 remaining (122 uniform pages, then 10 that also lack panels).
+
+### Batch thirty-one — A2 grammar, pages 71 to 105
+
+Thirty-five pages, and this slice is where A2 stops being phrasebook and starts being grammar: the
+superlative, the relative pronouns, the gérondif, the partitive/quantity split, and the synthesis pages
+that recombine everything.
+
+The synthesis pages needed tricks that name the *skeleton* rather than a rule, because their content is
+already a list:
+
+- `structure-dun-court-texte-explicatif` — "Fait, cause, conséquence, exemple, conclusion : chaque
+  mouvement est signalé par un connecteur."
+- `synthese-des-demandes-polies-des-reclamations-…` — "Une réclamation suit l'ordre constat, conséquence,
+  demande : on expose avant de demander."
+
+- **35 pages, 35 meets.** French meets 949 → 984; failing French pages 318 → 283.
+- Totals: memory-trick coverage **1,883 (62.6%)**; profile meets **1,681 of 2,137** (full 1,472/1,782,
+  compact 209/355).
+- A2: 127 of 224 done, 97 remaining (87 uniform pages, then 10 that also lack panels).
