@@ -332,7 +332,7 @@ and are `None` when the panel is absent.
 | el | 101 | 101 | none |
 | it | 106 | 98 | observe 8, think-like 8 |
 | ru | 301 | 225 | observe 73, think-like 64, checklist below 52, quiz below 18, ccq 18 |
-| fr | 1,101 | 188 | memory-trick 861, quiz below 328, CCQ missing 49 |
+| fr | 1,101 | 254 | memory-trick 795, quiz below 328, CCQ missing 49 |
 | en | 269 | 247 | no lesson page fails; 22 non-lesson pages remain (see below) |
 | de | 32 | 21 | checklist 11, observe 11, mistakes 10, think-like 10 |
 | br | 22 | 0 | observe 22, rule 20, quiz below 19 |
@@ -629,3 +629,25 @@ pages (passé composé against imparfait), so most tricks had to isolate one dec
 - Totals: memory-trick coverage **1,253 (41.8%)**; profile meets **1,051 of 2,137** (full 842/1,782,
   compact 209/355).
 - B1 grammar: 180 of 246 done, 66 remaining — one more batch, then B1 grammar closes.
+
+### Batch twenty — French B1 complete (246 grammar pages)
+
+The last 66 B1 grammar pages, which closes the level. One correction to the plan: the seventeen B1
+communication and vocabulary pages needed nothing. They already passed, with their own
+"Astuce mnémonique" label, and were never part of the 246 failures — the batch was 66 pages, not 83.
+
+This slice is the conditional and voice block (si + imparfait, si j'avais su, the passif across
+procedures and traditions) plus the synthesis pages. Two tricks worth quoting, because they carry the
+distinction the page exists for:
+
+- `verbes-modaux-dobligation-dans-lurgence` — "Dans l'urgence, impératif ou présent, jamais le
+  conditionnel : « il faudrait peut-être évacuer » laisse le doute, « évacuez » sauve."
+- `vous-feriez-mieux-de-il-vaut-mieux` — "« Vous feriez mieux de » s'adresse à qui n'a pas encore agi ;
+  « vous auriez mieux fait de » regarde le passé et reproche."
+
+- **66 pages, 66 meets.** **French B1 is complete: 263 of 263 topic pages** (246 grammar, 10
+  communication, 7 vocabulary).
+- French meets 354 → 420; failing French pages 913 → 847.
+- Totals: memory-trick coverage **1,319 (44.0%)**; profile meets **1,117 of 2,137** (full 908/1,782,
+  compact 209/355).
+- Remaining French: B2 209, C1 129, C2 121 (uniform one-block), A2 202, A1 186 (irregular).
