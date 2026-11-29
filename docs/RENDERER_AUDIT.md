@@ -332,7 +332,7 @@ and are `None` when the panel is absent.
 | el | 101 | 101 | none |
 | it | 106 | 98 | observe 8, think-like 8 |
 | ru | 301 | 225 | observe 73, think-like 64, checklist below 52, quiz below 18, ccq 18 |
-| fr | 1,101 | 254 | memory-trick 795, quiz below 328, CCQ missing 49 |
+| fr | 1,101 | 314 | memory-trick 735, quiz below 328, CCQ missing 49 |
 | en | 269 | 247 | no lesson page fails; 22 non-lesson pages remain (see below) |
 | de | 32 | 21 | checklist 11, observe 11, mistakes 10, think-like 10 |
 | br | 22 | 0 | observe 22, rule 20, quiz below 19 |
@@ -651,3 +651,21 @@ distinction the page exists for:
 - Totals: memory-trick coverage **1,319 (44.0%)**; profile meets **1,117 of 2,137** (full 908/1,782,
   compact 209/355).
 - Remaining French: B2 209, C1 129, C2 121 (uniform one-block), A2 202, A1 186 (irregular).
+
+### Batch twenty-one — C2 grammar, pages 1 to 60
+
+C2 opened. The level's 137 pages split by module: 121 grammar pages each missing only the memory
+trick, and the 16 communication and vocabulary pages already passing. The C2 material is rhetorical
+and juridical rather than morphological, so the tricks had to name the mechanism:
+
+- `grand-showcase-c2-...` — "Au niveau C2, les outils ne se voient pas. L'outil visible est un outil
+  manqué."
+- `formulations-passives-et-impersonnelles-desquive` — "Le passif d'esquive est pire que
+  l'impersonnel : l'action est nommée, l'auteur disparaît."
+- `controle-precis-de-la-portee-...` — "notamment ouvre la liste, exclusivement la ferme. Écrire
+  notamment pour dire exclusivement laisse une extension que le texte ne voulait pas."
+
+- **60 pages, 60 meets.** French meets 420 → 480; failing French pages 847 → 787.
+- Totals: memory-trick coverage **1,379 (46.0%)**; profile meets **1,177 of 2,137** (full 968/1,782,
+  compact 209/355).
+- C2 grammar: 60 of 121 done, 61 remaining — one batch closes C2.
