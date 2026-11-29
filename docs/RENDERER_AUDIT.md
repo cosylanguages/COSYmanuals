@@ -332,7 +332,7 @@ and are `None` when the panel is absent.
 | el | 101 | 101 | none |
 | it | 106 | 98 | observe 8, think-like 8 |
 | ru | 301 | 225 | observe 73, think-like 64, checklist below 52, quiz below 18, ccq 18 |
-| fr | 1,101 | 1,049 | CCQ missing 49, examples 24, connects 10, rule 7, mistakes 7 |
+| fr | 1,101 | 1,060 | CCQ missing 38, examples 24, connects 10, rule 7, mistakes 7 |
 | en | 269 | 247 | no lesson page fails; 22 non-lesson pages remain (see below) |
 | de | 32 | 21 | checklist 11, observe 11, mistakes 10, think-like 10 |
 | br | 22 | 0 | observe 22, rule 20, quiz below 19 |
@@ -1024,3 +1024,28 @@ Two tricks worth quoting because they compress a rule into a single check:
 - Totals: memory-trick coverage **2,114 (70.4%)**; profile meets **1,912 of 2,137** (full 1,703/1,782,
   compact 209/355).
 - A1: 142 of 194 done. The remaining 52 have no CCQ panel at all.
+
+### Batch forty — CCQ panels built from scratch, eleven pages
+
+The last group of French pages is not trick-and-quiz work. These pages come from an **older template** with
+no `<section id>` at all: they carry rule, examples, memory trick, mistakes, checklist and a quiz panel,
+but **no CCQ panel whatsoever**, so `item_count` returns `None` and the section check fails outright.
+
+This batch is a **pilot that grew into a sub-group**. Five pages were written first to prove the panel
+markup against the audit — `aller`, `articles-partitifs`, `articles`, `avoir`, `ce-cet-cette-ces` — and the
+five went from failing to meeting with no other change. The remaining six pages of the same shape
+(`heure`, `imperatif`, `je-voudrais`, `verbes-ir`, `verbes-re`, `vouloir-infinitif`) followed.
+
+The panel is the compliant markup, byte-for-byte: `<section id="ccq">` wrapping `<div class="ccq-panel"
+data-quiz='[…]'>` with a `print-key`, an `<h3>💡 Vérifiez votre compréhension (CCQ)</h3>` head, and two
+`qitem`s of two options each. It is inserted before the rule box (or before `mistakes` where a page has no
+rule box), which is where the contract puts it.
+
+The CCQ questions are deliberately different in kind from the quiz items already on these pages: the quiz
+tests production ("Je ___ au cinéma"), the CCQ tests understanding ("Peut-on employer aller seul pour
+exprimer le futur ?"). Each explains itself.
+
+- **11 pages, 11 meets.** French meets 1,049 → 1,060; failing French pages 52 → 41.
+- Totals: profile meets **1,923 of 2,137** (full 1,714/1,782, compact 209/355); CCQ coverage 1,743.
+- **38 French pages still have no CCQ panel**; 41 fail in total, the difference being pages that miss
+  other sections too.
