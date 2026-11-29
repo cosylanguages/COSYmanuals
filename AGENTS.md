@@ -54,7 +54,7 @@ Seven such links were repaired during the A1 completion; check new pages for the
 - Memory trick is section 8: model `memoryTrick`, rendered as `box memory`, label `memoryTitle`; detector uses heading ancestry (💡 outside CCQ/quiz panels). Required in `grammar-full` only.
 - Greek memory-trick pilot: complete; 101/101 pages carry `box memory`, 0 gaps.
 - Italian memory-trick pilot: complete — all 98 scored pages carry a memory block (A1, A2 and 33 B1); remaining 8 fails are observe/think-like only, and 8 compact B1 pages are unscored.
-- Russian memory-trick pilot: 225/301 pages done (all levels A1–C2 complete); uses the existing Russian `box mint` + `💡 Как запомнить` shape. The 15 remaining pages are A1 grammar-full pages that already use `box mint` for an "👁️ Обрати внимание" note, so the memory box needs a second mint block or another anchor; placement decision pending.
+- Russian memory-trick pilot: 240/301 pages done — complete. Every Russian page that requires a memory trick has one; uses the existing Russian `box mint` + `💡 Как запомнить` shape, and the 15 A1 pages that already carried an "👁️ Обрати внимание" mint note now have a second mint block after it. 61 Russian pages still lack the hint but their compact profile does not require it.
 - Page profiles: topic `density` selects a contract profile (`grammar-full` 11 sections; `grammar-compact` 7 with 1 quiz/1 mistake/2 checklist); readiness and rendering follow it.
 - Page copy: `Contract.labels` (en default + all 13 other studio languages) → `labelsFor(topic)`; topic-level `labels` overrides any string; escape all labels.
 - `data-quiz` is entity-escaped by `quizData()`; read it with `manual-core.parseQuizData`, not raw `JSON.parse`.

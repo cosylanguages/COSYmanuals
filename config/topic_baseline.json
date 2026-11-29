@@ -9,7 +9,7 @@
     "rule": 2274,
     "think-like": 2140,
     "mistakes": 2258,
-    "memory-trick": 853,
+    "memory-trick": 868,
     "connects": 1821,
     "checklist": 2866,
     "quiz": 2887
@@ -22,10 +22,10 @@
     "4": 132,
     "5": 294,
     "6": 156,
-    "7": 63,
-    "8": 299,
-    "9": 47,
-    "10": 1186,
+    "7": 49,
+    "8": 313,
+    "9": 46,
+    "10": 1187,
     "11": 434
   },
   "extras": {
@@ -129,7 +129,7 @@
         "checklist": 10,
         "connects": 39,
         "examples": 47,
-        "memory-trick": 1271,
+        "memory-trick": 1256,
         "mistakes": 16,
         "observe": 103,
         "quiz": 20,
@@ -370,7 +370,6 @@
         "checklist": 13,
         "connects": 2,
         "examples": 2,
-        "memory-trick": 15,
         "mistakes": 18,
         "observe": 73,
         "quiz": 4,
@@ -690,7 +689,7 @@
     },
     "ru/a1": {
       "n": 115,
-      "median": 7,
+      "median": 8,
       "full11": 48
     },
     "ru/a2": {

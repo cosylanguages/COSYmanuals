@@ -344,10 +344,9 @@ and are `None` when the panel is absent.
 | ka | 26 | 20 | checklist below 4, checklist/mistakes/observe missing 2 |
 | tt | 26 | 22 | checklist below 2, checklist/mistakes/observe missing 2 |
 
-- Highest leverage, in order: **memory trick** on French (1,041) and English (215) — Russian is done
-  except 15 A1 pages whose mint box is already an attention note; then **quiz count** on French
-  (328 below) and
-  English (69); then **observe/rule** on Breton (22/20) and Turkish (2 each).
+- Highest leverage, in order: **memory trick** on French (1,041) and English (215) — Russian is
+  complete; then **quiz count** on French (328 below) and English (69); then **observe/rule** on
+  Breton (22/20) and Turkish (2 each).
 - This is a read-only report. No page under `manuals/` was edited.
 
 ## 19. Greek memory-trick pilot (101 of 101 pages, complete)
@@ -379,7 +378,7 @@ and are `None` when the panel is absent.
 - Totals after this batch: memory-trick coverage **628 (20.8%)**; profile meets **413 of 2,137**
   (full 208/1,782, compact 205/355).
 
-## 21. Russian memory-trick pilot (225 of 301 pages, all levels complete)
+## 21. Russian memory-trick pilot (240 of 301 pages, complete)
 
 - Twenty A1 pages now carry the Russian hint `💡 Как запомнить` inside a `box mint`, matching the 61
   Russian pages that already used that shape. Batch one covers alphabet sounds and core constructions
@@ -443,11 +442,17 @@ and are `None` when the panel is absent.
   negation, higher-register morphological variants, parallelism and chiasmus, and dense legal
   nominalisation. Batch twenty-four closes C2: IK-6 and IK-7 intonation, official and legal syntax,
   Socratic dialogue, negotiation leverage, nested hypotheticals, semantic word-order shifts, inversion
-  in literary prose, ironic framing, particle scope, and register transformation.
+  in literary prose, ironic framing, particle scope, and register transformation. Batch twenty-five
+  closes the A1 set: the future tense, personal pronoun cases, любить versus нравиться, много/мало/
+  сколько, plural formation, frequency adverbs, gender traps, the imperative, place prepositions, the
+  prepositional case, adjective agreement, possessive pronouns, question words, polite хотел бы, and
+  final devoicing. These 15 pages keep their existing "👁️ Обрати внимание" note and gain a second
+  mint block with the `💡 Как запомнить` heading.
 - The audit detector accepts the `💡` heading, so these pages count as memory-trick coverage even
   though the class is `mint`, not `memory`. This keeps the Russian manual visually consistent.
-- Russian moves from **0 to 225 meets**; **15 pages** still miss the hint, all A1 grammar-full pages
-  that already use `box mint` for an "👁️ Обрати внимание" note, and 73 and 64 pages still
-  miss `observe` and `think-like`, so Russian needs more than memory work.
-- Totals after this batch: memory-trick coverage **853 (28.3%)**; profile meets **638 of 2,137**
+- Russian moves from **0 to 240 pages carrying the hint**, so no Russian page that requires a memory
+  trick is without one. Meets stays at **225** because those 15 A1 pages still miss `observe`, `ccq`
+  and `think-like`; 73 and 64 pages still miss `observe` and `think-like`, so Russian needs more than
+  memory work.
+- Totals after this batch: memory-trick coverage **868 (28.8%)**; profile meets **638 of 2,137**
   (full 433/1,782, compact 205/355).
