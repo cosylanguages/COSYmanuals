@@ -333,7 +333,7 @@ and are `None` when the panel is absent.
 | it | 106 | 98 | observe 8, think-like 8 |
 | ru | 301 | 225 | observe 73, think-like 64, checklist below 52, quiz below 18, ccq 18 |
 | fr | 1,101 | 8 | memory-trick 1,041, quiz below 328, CCQ missing 49 |
-| en | 269 | 211 | think-like 51, observe 45, rule 32, quiz below 25, mistakes 25 |
+| en | 269 | 233 | think-like 29, observe 27, rule 30, mistakes 25, checklist 22 |
 | de | 32 | 21 | checklist 11, observe 11, mistakes 10, think-like 10 |
 | br | 22 | 0 | observe 22, rule 20, quiz below 19 |
 | es | 37 | 31 | checklist/mistakes/observe/theme/think-like 6 each |
@@ -457,7 +457,7 @@ and are `None` when the panel is absent.
 - Totals after this batch: memory-trick coverage **868 (28.8%)**; profile meets **638 of 2,137**
   (full 433/1,782, compact 205/355).
 
-## 22. English memory-trick pass (batch fourteen, C2 complete)
+## 22. English memory-trick pass (batch fifteen, A2 complete)
 
 - The Russian pilot finished first, so English is next: 215 of its 269 topic pages are
   `grammar-full` and lack the hint.
@@ -536,8 +536,12 @@ and are `None` when the panel is absent.
 - Batch fourteen completes all nineteen C2 pages: a memory hint, an observe box, a native box, a third
   quiz question and, on six of them, a connects box. **19 pages, 19 meets.** C2 now converts **20 of
   20**.
-- Totals after batch fourteen: memory-trick coverage **1072 (35.6%)**; profile meets **835 of 2,137**
-  (full 626/1,782, compact 209/355).
+- Batch fifteen completes all twenty-two A2 pages. The measured gap was narrower than the old notes
+  said: eighteen needed `observe`, all twenty-two needed `think-like`, eighteen needed a third quiz
+  question, two needed a formation table, one a `connects` box and fifteen a second `mistakes` item.
+  **22 pages, 22 meets.** A2 now converts **22 of 22**.
+- Totals after batch fifteen: memory-trick coverage **1072 (35.6%)**; profile meets **857 of 2,137**
+  (full 648/1,782, compact 209/355).
 - Every level from A1 content to C2 is now closed except the pages listed below. The only memory-trick
   gaps left in English are the eleven A1 chapter-overview pages, which are held back deliberately.
 - **No single-section batch remains.** Every other English gap sits on a page that is missing two or
