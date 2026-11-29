@@ -1,0 +1,189 @@
+# Renderer audit — Phase 3a (read-only)
+
+**Date:** 2026-11-29
+**Status:** investigation only. No page under `manuals/**` was read-modified or written.
+**Question:** can the Python page builders and `shared/studio/manual-core.js` be unified
+into one renderer, and in what order?
+
+**Answer up front:** not by making `manual-core.js` canonical. It is a stricter, English-only
+authoring preview that would reject **99.8%** of the published pages. The safe path is
+contract-first: freeze the shipped page shape, add a machine-readable section contract, align
+the studio renderer to it, and gate new pages with the audit — without re-rendering existing pages.
+
+Reproduce: `python3 scripts/audit_renderer.py` (or `--json`).
+
+---
+
+## 1. What actually renders what
+
+| Artifact | Role | Scope |
+|---|---|---|
+| `scripts/lang_topic_build.py`, `fr_topic_build.py`, `en_topic_build.py`, `fr_page_build.py`, `*_hubs.py` | Offline Python builders that wrote the committed HTML | 2,137 grammar + 874 vocab/comm topic pages |
+| `shared/studio/manual-core.js` (391 lines) | Browser authoring/preview renderer used only by `shared/studio/studio.html` | 1 page references it |
+| `manuals/**/*.html` | Committed static output | 3,011 topic pages (catalog `kind=topic`) |
+
+`manual-core.js` is **not** in the published-page path. It shares the component vocabulary
+(`ccq-panel`, `quiz-panel`, `mflip`, `checklist`, `table-wrap`, `box why/native/connect`,
+`pron-callout`) but not the section set, the copy language, or the minimums.
+
+The catalog does not record which Python builder produced a given page, so the audit
+classifies pages by their emitted markers instead of by generator.
+
+## 2. Scope of the data
+
+Catalog `kind=topic`: **3,011** pages.
+
+| module | pages | median section score (0–11) | 11/11 |
+|---|---:|---:|---:|
+| grammar | 2,137 | 11 | 1,161 |
+| communication | 270 | 6 | 0 |
+| vocabulary | 604 | 3 | 0 |
+
+Vocabulary and communication pages follow their own standards
+(`manuals/en/communication/a1/COMMUNICATION_STANDARD.md`; vocabulary uses `vocab-word` /
+`vocab-def` / `vocab-ex` widgets). They are out of scope for an 11-section grammar renderer and
+are included above only to show that "topic" is not one shape.
+
+## 3. Three densities in the grammar pages
+
+1. **Full grammar** — French (1,101 pages, median 11/11), plus Greek, Italian, Russian higher
+   levels, and part of English. Has `page-head`, `gv-open`, `section.examples`, `ccq-panel`,
+   `table-wrap` + `rule-box`, `box why`, `box native`, `pron-callout`, a second examples block,
+   `mistakes` (2×`mflip`), `box connect`, `checklist`, `quiz-panel`.
+2. **Compact grammar** — German A1, Spanish, Portuguese, Turkic languages. Has `page-head`,
+   `table-wrap`, `box mint` (👀), `box native` (sometimes carrying 💡 as the memory trick),
+   1×`mflip`, 2×`check-item`, 1-question `quiz-panel`, `pager`. No CCQ, `why`, `pron`, `connect`,
+   `outcome-banner` or second examples block.
+3. **Vocabulary / communication widgets** — different component sets and standards.
+
+Chrome is already shared: the same design tokens and component classes appear in every density.
+The divergence is the **section set and copy**, not the visual system.
+
+## 4. Spec vs the two renderers
+
+Spec = `CONTENT_ARCHITECTURE.md` §3 / `manuals/en/grammar/a1/GRAMMAR_STANDARD.md`.
+
+| # | Section | Full Python | Compact Python | `manual-core.js` |
+|---:|---|---|---|---|
+| 1 | Thematic anchor | ✅ `eyebrow` | ✅ `eyebrow` | ✅ `eyebrow` |
+| 2 | Situational examples | ✅ `gv-open` + `examples` | ⬜ (examples inside table) | ⬜ (uses a "Formula & Key Examples" box) |
+| 3 | Guided observation 👀 | ✅ `box mint` | ✅ `box mint` | ✅ `box mint` |
+| 4 | CCQ | ✅ `ccq-panel` (usually 2) | ⬜ none | ✅ `ccq-panel`, **min 3** |
+| 5 | Rule / formula | ✅ `table-wrap` + `rule-box` | ✅ `table-wrap` only | ✅ table + `rule-box` |
+| 6 | Think like a native | ✅ `box why` + `box native` | ✅ `box native` | ✅ `box why` + `box native` |
+| 7 | Common mistakes | ✅ `mistakes`, 2×`mflip` | ✅ `mistakes`, 1×`mflip` | ✅ `mistakes`, **min 2** |
+| 8 | Memory trick 💡 | ⬜ no component | ◐ 💡 inside `box native` | ⬜ no component |
+| 9 | Connects to… | ✅ `box connect` | ⬜ none | ✅ `box connect` |
+| 10 | Checklist | ✅ 3×`check-item` | ✅ 2×`check-item` | ✅ **min 2** |
+| 11 | Diagnostic quiz | ✅ `quiz-panel` (1–4 Qs) | ✅ 1 Q | ✅ `quiz-panel`, **min 3** |
+
+Extras only in the full Python template: `outcome-banner`, `pron-callout`, second examples block.
+Extras only in the studio renderer: a `platform-link` box (still a `TODO`) and a top
+"⚡ Formula & Key Examples" box. **Neither renderer implements spec item 8** (dedicated memory
+trick); `💡` is used only as a CCQ heading in code.
+
+## 5. Measured conformance (3,011 topic pages)
+
+Component coverage (detectors accept localized ids and alternate classes):
+
+| Section | pages | share |
+|---|---:|---:|
+| theme | 2,979 | 98.9% |
+| examples | 1,940 | 64.4% |
+| observe | 2,081 | 69.1% |
+| ccq | 1,732 | 57.5% |
+| rule | 2,274 | 75.5% |
+| think-like | 2,140 | 71.1% |
+| mistakes | 2,258 | 75.0% |
+| memory trick | 1,759 | 58.4% |
+| connects | 1,821 | 60.5% |
+| checklist | 2,866 | 95.2% |
+| quiz | 2,887 | 95.9% |
+
+Structure score (0–11 components present): median **10**; 1,161 pages at **11/11** (38.6%);
+1,713 at **≥9** (56.9%).
+
+Grammar by language:
+
+| lang | n | median | 11/11 | ≥9 | thin (≤5) |
+|---|---:|---:|---:|---:|---:|
+| fr | 1,101 | 11 | 1,031 | 1,042 | 1 |
+| en | 269 | 10 | 130 | 238 | 22 |
+| ru | 301 | 10 | 0 | 227 | 19 |
+| el | 101 | 10 | 0 | 101 | 0 |
+| it | 106 | 10 | 0 | 98 | 8 |
+| de | 32 | 8 | 0 | 0 | 11 |
+| es | 37 | 8 | 0 | 0 | 6 |
+| pt | 35 | 8 | 0 | 0 | 4 |
+| ba / cv / hy / ka / tt | 26–28 each | 8 | 0 | 0 | 2 each |
+| br | 22 | 6 | 0 | 0 | 3 |
+
+**84 grammar pages score ≤5** (German 11, English 22, Russian 19, Italian 8, others fewer);
+`de/a2` has 5 pages at median 2. These are content gaps, not renderer differences — unifying the
+renderer will not fix them.
+
+### Studio minimums would reject almost everything
+
+`manual-core.js` enforces `ccqs >= 3, quiz >= 3, mistakes >= 2, checklist >= 2`:
+
+- pages meeting **all**: **6 of 3,011 (0.2%)**
+- failing at least one: **3,005 (99.8%)**
+  - CCQ below 3: 2,995
+  - quiz below 3: 1,595
+  - mistakes below 2: 1,227
+  - checklist below 2: 211
+
+Why: the shipped standard is **2 CCQs**, while the studio demands 3.
+
+- CCQ items/page: 2 → **1,711 pages**, 3 → 16, none → 1,282
+- Quiz items/page: 1 → **929**, 2 → 359, 3 → 711, 4 → 703, none → 247, invalid `data-quiz` JSON → 60
+
+## 6. Findings
+
+- **F1.** There is no single template to unify: three densities exist, and two of them are
+  intentional (grammar vs vocabulary/communication standards).
+- **F2.** `manual-core.js` cannot become canonical without either rewriting thousands of pages or
+  relaxing its minimums. It is an authoring preview, not the page renderer.
+- **F3.** Spec item 8 (memory trick) is unimplemented in both renderers; compact pages overload
+  `box native` with 💡.
+- **F4.** The shared layer that already works is the component/class vocabulary and tokens. That is
+  the right contract boundary.
+- **F5.** 60 pages have `data-quiz` values that are not valid JSON; any single data-driven renderer
+  must validate or tolerate them first.
+- **F6.** The `AGENTS.md` "still boilerplate" status is stale: the documented detector
+  (`Voici un exemple clair`) matches **0 of 3,011** pages. Do not plan work around stale counts.
+
+## 7. Recommendation
+
+**Do not** make `manual-core.js` the single renderer and regenerate pages. **Do** adopt a
+contract-first consolidation:
+
+1. **Freeze pages.** No re-render; no section edits.
+2. **Write the contract** as machine-readable `config/topic_sections.json` (11 sections, allowed
+   encodings per density: full / compact / vocab / communication) plus a short human doc.
+3. **Add the audit to CI** in report-only mode first, with a baseline snapshot so a new page cannot
+   silently drop sections; later make regressions fail.
+4. **Align `manual-core.js` to the contract**: configurable minimums (not hardcoded 3/3/2/2),
+   localized copy (not English-only), support the compact density, resolve or remove the
+   `platform-link` TODO, and validate `data-quiz` JSON.
+5. **Only then** decide whether pages should be generated from structured data (a much larger
+   project). The audit shows the prerequisite — a single contract — is missing today.
+
+Migration order is deliberately bottom-up: contract → studio alignment → CI guard → optional
+regeneration. Nothing in this order touches `manuals/**`.
+
+## 8. Non-goals
+
+- No page rewrites, no section additions/removals, no re-rendering.
+- No colour/token changes.
+- No manual re-rooting or path moves.
+- No deletion of the existing Python builders.
+- No claim that the studio minimums are wrong — only that they are a different standard from the
+  pages that shipped.
+
+## 9. Caveats
+
+The audit is heuristic. Detectors accept localized section ids (`contexte`/`regle`/`pratique`,
+`contesto`/`regola`/`pratica`, …) and alternate classes, and `💡` can appear in body copy, so
+section 8 coverage overstates a dedicated memory-trick component. `data-quiz` counts are parsed
+from the `ccq-panel` / `quiz-panel` attributes and are `None` when the panel is absent.

@@ -41,6 +41,7 @@ Seven such links were repaired during the A1 completion; check new pages for the
 ## Status (last update)
 - French A1: 202/202 written. French A2: 202/202 written.
 - French B1: 123 of 246 written; all 131 grammar pages linked from the 65 B1 lessons are written, and the 123 remaining topics are the unlinked extension pages.
-- French B2 200, C1 129, C2 121 still boilerplate.
+- The old boilerplate counts are stale: the documented `Voici un exemple clair` detector matches 0 of 3,011 topic pages (verified 2026-11-29).
 - German, Spanish, Italian, Portuguese, Russian, Greek A1 and A2: all written.
 - English A1 to C2: all written; it is the reference for tone and page shape.
+- Renderer/template audit: three densities (full grammar, compact grammar, vocab/communication); `manual-core.js` is a studio-only preview, not the page renderer. See `docs/RENDERER_AUDIT.md`.
