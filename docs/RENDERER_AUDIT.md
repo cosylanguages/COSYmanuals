@@ -332,7 +332,7 @@ and are `None` when the panel is absent.
 | el | 101 | 101 | none |
 | it | 106 | 98 | observe 8, think-like 8 |
 | ru | 301 | 225 | observe 73, think-like 64, checklist below 52, quiz below 18, ccq 18 |
-| fr | 1,101 | 853 | memory-trick 196, quiz below 186, CCQ missing 49 |
+| fr | 1,101 | 888 | memory-trick 161, quiz below 151, CCQ missing 49 |
 | en | 269 | 247 | no lesson page fails; 22 non-lesson pages remain (see below) |
 | de | 32 | 21 | checklist 11, observe 11, mistakes 10, think-like 10 |
 | br | 22 | 0 | observe 22, rule 20, quiz below 19 |
@@ -884,3 +884,19 @@ exceptions are not:
 - Totals: memory-trick coverage **1,918 (63.7%)**; profile meets **1,716 of 2,137** (full 1,507/1,782,
   compact 209/355).
 - A2: 162 of 224 done, 62 remaining (52 uniform pages, then 10 that also lack panels).
+
+### Batch thirty-three — A2 grammar, pages 141 to 175
+
+Thirty-five pages, mostly *asking*: formal inversion, permission, appointment slots, country prepositions,
+the pronouns `en`, `y` and `on`, and the relative pronouns in their simplest form.
+
+The question pages converge on one habit, which is what the tricks teach:
+
+- `questions-formelles-inversees` — "Verbe + trait d'union + pronom sujet ; au passé composé l'auxiliaire
+  s'inverse ; un -t- s'intercale devant il, elle, on."
+- `pronom-y-…` — "y remplace un lieu ou une chose en à ; pour une personne, on emploie lui / leur."
+
+- **35 pages, 35 meets.** French meets 1,019 → 1,054; failing French pages 248 → 213.
+- Totals: memory-trick coverage **1,953 (64.9%)**; profile meets **1,751 of 2,137** (full 1,542/1,782,
+  compact 209/355).
+- A2: 197 of 224 done, 27 remaining (17 uniform pages, then 10 that also lack panels).
