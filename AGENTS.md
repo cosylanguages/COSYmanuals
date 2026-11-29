@@ -30,6 +30,8 @@ EOF
 ## Page gotchas
 - `data-quiz` appears on **both** the CCQ panel and the quiz panel. A first-match replace hits the CCQ
   panel; scope any quiz edit to the substring starting at `<div class="quiz-panel"`.
+- Slicing a quiz panel at the bare string `celebration-msg` cuts the `<p class="` tag in half. Slice at
+  `<p class="celebration-msg"` instead, and assert `'<p class="' not in panel` afterwards.
 - A grammar page needs **quiz >= 3, CCQ >= 2, mistakes >= 2, checklist >= 2** to meet the profile.
   A page can have every section and still fail on counts alone.
 
@@ -63,7 +65,9 @@ Seven such links were repaired during the A1 completion; check new pages for the
 **French C2 is complete — 137 of 137 topic pages** (batches twenty-one and twenty-two). French closed levels: B1 (263), C2 (137).
 **French C1 is complete — 144 of 144 topic pages** (batches twenty-three and twenty-four). French closed levels: **B1 (263), C1 (144), C2 (137) — 544 of 1,101 pages.**
 **French B2 is complete — 225 of 225 topic pages** (batches twenty-five to twenty-eight). French closed levels: **B1 (263), B2 (225), C1 (144), C2 (137) — 769 of 1,101 pages.**
-- Remaining French: A2 202, A1 186 (irregular).
+- Remaining French: A2 grammar 167 (batch twenty-nine did 35 of 202), A1 186 (irregular).
+- **A2 needs tricks AND quiz items**: every A2 page had 1 exercise item against a minimum of 3, so each
+  page takes 1 trick + 2 items. 10 of them also lack `observe`/`connects`/quiz panels entirely.
 - French label convention: grammar pages use "Astuce mémotechnique" (51 uses in grammar/a1), communication pages use "Astuce mnémonique" (10 per level). Follow the module's existing label.
 - French paths are `manuals/fr/<module>/<level>/topics/`, where module is `grammar`, `vocabulary` or `communication` — not `manuals/fr/<level>/`.; all 131 grammar pages linked from the 65 B1 lessons are written, and the 123 remaining topics are the unlinked extension pages.
 - The old boilerplate counts are stale: the documented `Voici un exemple clair` detector matches 0 of 3,011 topic pages (verified 2026-11-29).

@@ -332,7 +332,7 @@ and are `None` when the panel is absent.
 | el | 101 | 101 | none |
 | it | 106 | 98 | observe 8, think-like 8 |
 | ru | 301 | 225 | observe 73, think-like 64, checklist below 52, quiz below 18, ccq 18 |
-| fr | 1,101 | 711 | memory-trick 336, quiz below 326, CCQ missing 49 |
+| fr | 1,101 | 748 | memory-trick 301, quiz below 291, CCQ missing 49 |
 | en | 269 | 247 | no lesson page fails; 22 non-lesson pages remain (see below) |
 | de | 32 | 21 | checklist 11, observe 11, mistakes 10, think-like 10 |
 | br | 22 | 0 | observe 22, rule 20, quiz below 19 |
@@ -811,3 +811,25 @@ too — so a naive first-match replace lands in the wrong panel and silently cha
   compact 209/355).
 - French closed levels: **B1 (263), B2 (225), C1 (144), C2 (137) — 769 of 1,101 pages.** Remaining: A2
   202, A1 186.
+
+### Batch twenty-nine — A2 grammar, first 35 pages (tricks plus quiz items)
+
+A2 measured differently from the upper levels and the measurement changed the plan: **every A2 page
+carried a single exercise item against a minimum of three.** So each page needed a memory trick *and*
+two further quiz items — 35 tricks and 70 items in this batch.
+
+Both writing traps bit on the first attempt and both are now recorded in `AGENTS.md`:
+
+1. `data-quiz` occurs on the CCQ panel as well as the quiz panel — scope edits from
+   `<div class="quiz-panel"`.
+2. Slicing the panel at the string `celebration-msg` cuts the `<p class="` tag in half and produces
+   broken markup. Slice at `<p class="celebration-msg"`.
+
+After the fix, all 35 pages verify structurally: 3 qitems = 3 `data-quiz` entries = score `/ 3` = print
+key `/ 3`, no stray tags.
+
+- **35 pages, 35 meets.** French meets 879 → 914; failing French pages 390 → 355.
+- Totals: memory-trick coverage **1,813 (60.2%)**; profile meets **1,611 of 2,137** (full 1,402/1,782,
+  compact 209/355).
+- A2: 57 of 224 done, 167 remaining (192 pages still to receive tricks + quiz items; 10 of them also
+  lack `observe`/`connects`/quiz panels).
