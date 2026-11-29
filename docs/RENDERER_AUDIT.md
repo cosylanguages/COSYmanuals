@@ -332,7 +332,7 @@ and are `None` when the panel is absent.
 | el | 101 | 101 | none |
 | it | 106 | 98 | observe 8, think-like 8 |
 | ru | 301 | 225 | observe 73, think-like 64, checklist below 52, quiz below 18, ccq 18 |
-| fr | 1,101 | 1,020 | CCQ missing 49, memory-trick 29, quiz below 29 |
+| fr | 1,101 | 1,049 | CCQ missing 49, examples 24, connects 10, rule 7, mistakes 7 |
 | en | 269 | 247 | no lesson page fails; 22 non-lesson pages remain (see below) |
 | de | 32 | 21 | checklist 11, observe 11, mistakes 10, think-like 10 |
 | br | 22 | 0 | observe 22, rule 20, quiz below 19 |
@@ -1005,3 +1005,22 @@ subject, with être it follows it in gender and number.
   compact 209/355).
 - A1: 113 of 194 done, 81 remaining (29 uniform, then the 52 structural). The structural group is now
   the bulk of what is left.
+
+### Batch thirty-nine — last twenty-nine uniform A1 pages
+
+The core A1 grammar, now all covered: `être` (twice, from two angles), `s'appeler`, the first-group
+`-er` verbs with the `-ger` exception, pronominal verbs, the subjunctive, the superlative, opinion verbs,
+and the three syntheses.
+
+Two tricks worth quoting because they compress a rule into a single check:
+
+- `verbes-en-er-groupe-1-au-present` — "Les verbes en -ger gardent un e devant a et o : nous mangeons,
+  je mangeais."
+- `traiter comme / dans` — "comme + métier sans article ; dans + lieu avec article."
+
+- **29 pages, 29 meets. The uniform A1 group is complete.**
+- French meets 1,020 → 1,049; failing French pages 81 → **52 — and those 52 are exactly the structural
+  group**, so nothing routine is left in French.
+- Totals: memory-trick coverage **2,114 (70.4%)**; profile meets **1,912 of 2,137** (full 1,703/1,782,
+  compact 209/355).
+- A1: 142 of 194 done. The remaining 52 have no CCQ panel at all.
