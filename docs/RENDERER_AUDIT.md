@@ -329,7 +329,7 @@ and are `None` when the panel is absent.
 
 | lang | pages | meets | largest gaps |
 |---|---:|---:|---|
-| el | 101 | 15 | missing memory-trick 86 (only gap) |
+| el | 101 | 25 | missing memory-trick 76 (only gap) |
 | it | 106 | 0 | memory-trick 98, observe 8, think-like 8 |
 | ru | 301 | 0 | memory-trick 240, observe 73, think-like 64, checklist below 52 |
 | fr | 1,101 | 8 | memory-trick 1,041, quiz below 328, CCQ missing 49 |
@@ -349,16 +349,16 @@ and are `None` when the panel is absent.
   English (69); then **observe/rule** on Breton (22/20) and Turkish (2 each).
 - This is a read-only report. No page under `manuals/` was edited.
 
-## 19. Greek memory-trick pilot (15 of 101 pages)
+## 19. Greek memory-trick pilot (25 of 101 pages)
 
-- Fifteen A1 pages now carry `box memory`: the first five (`aftos-ekeinos`,
+- Twenty-five A1 pages now carry `box memory`: the first five (`aftos-ekeinos`,
   `arthra-oristiko-kai-aoristo`, `aoristos-kanonika-rimata`, `mellontas-tha`,
-  `arnitikes-protaseis-den-vs-min`) plus ten covering cause/result connectors, irregular verbs
-  1–2, irregular aorist, numbers/dates, time adverbs, present groups A/B, and frequency/manner
-  adverbs.
+  `arnitikes-protaseis-den-vs-min`), then ten on connectors, irregular verbs/aorist, numbers,
+  adverbs and present groups, then ten on object pronouns, particles, adjective agreement,
+  question words, time, quantity, countable nouns, αρέσει, μπορώ and weather.
 - Each block sits between mistakes and connects, uses the Greek label `💡 Μνημονικός κανόνας`,
   and its copy is a short compression of that page's existing rule — no new grammar claims.
-- Greek moves from **0 to 15 meets**; the remaining **86** pages fail only on the memory trick.
-- Totals after the pilot: memory-trick coverage **444 (14.7%)**; profile meets **229 of 2,137**
-  (full 24/1,782, compact 205/355).
-- The other 86 Greek pages are pending explicit approval. No other language was edited.
+- Greek moves from **0 to 25 meets**; the remaining **76** pages fail only on the memory trick.
+- Totals after the pilot: memory-trick coverage **454 (15.1%)**; profile meets **239 of 2,137**
+  (full 34/1,782, compact 205/355).
+- The other 76 Greek pages are pending explicit approval. No other language was edited.
