@@ -332,7 +332,7 @@ and are `None` when the panel is absent.
 | el | 101 | 101 | none |
 | it | 106 | 98 | observe 8, think-like 8 |
 | ru | 301 | 225 | observe 73, think-like 64, checklist below 52, quiz below 18, ccq 18 |
-| fr | 1,101 | 613 | memory-trick 435, quiz below 328, CCQ missing 49 |
+| fr | 1,101 | 662 | memory-trick 385, quiz below 328, CCQ missing 49 |
 | en | 269 | 247 | no lesson page fails; 22 non-lesson pages remain (see below) |
 | de | 32 | 21 | checklist 11, observe 11, mistakes 10, think-like 10 |
 | br | 22 | 0 | observe 22, rule 20, quiz below 19 |
@@ -771,3 +771,23 @@ The formulas needed tricks about *order*, because order is the whole content:
 - Totals: memory-trick coverage **1,679 (56.0%)**; profile meets **1,476 of 2,137** (full 1,267/1,782,
   compact 209/355).
 - B2 grammar: 110 of 209 done, 99 remaining.
+
+### Batch twenty-seven — B2 grammar, pages 111 to 160
+
+Fifty pages, and the densest grammatical slice of the level: the passive family (state, chancellery,
+distancing, objective presentation), the participle/adjective-verbal distinction, the relative and
+demonstrative pronouns, and the subjunctive/mode pages.
+
+The distinction that repeats across this slice is *function*, not form:
+
+- `passif-a-valeur-detat` — "État (la zone est classée) contre événement (la zone a été classée) : la
+  description emploie l'état, le récit emploie l'événement."
+- `participes-presents-et-adjectifs-descriptifs` — "Participe présent = action, invariable ; adjectif
+  verbal = qualité, accordé."
+- `propositions-subordonnees-de-condition-et-dhypothese-delicate` — "Jamais de conditionnel après si.
+  Au cas où, lui, appelle le conditionnel — c'est le seul endroit où il vit."
+
+- **50 pages, 50 meets.** French meets 780 → 830; failing French pages 488 → 439.
+- Totals: memory-trick coverage **1,729 (57.7%)**; profile meets **1,525 of 2,137** (full 1,316/1,782,
+  compact 209/355).
+- B2 grammar: 160 of 209 done, 49 remaining — one batch closes B2.
