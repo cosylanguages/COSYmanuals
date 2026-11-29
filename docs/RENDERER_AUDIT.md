@@ -330,7 +330,7 @@ and are `None` when the panel is absent.
 | lang | pages | meets | largest gaps |
 |---|---:|---:|---|
 | el | 101 | 101 | none |
-| it | 106 | 40 | memory-trick 58, observe 8, think-like 8 |
+| it | 106 | 50 | memory-trick 48, observe 8, think-like 8 |
 | ru | 301 | 0 | memory-trick 240, observe 73, think-like 64, checklist below 52 |
 | fr | 1,101 | 8 | memory-trick 1,041, quiz below 328, CCQ missing 49 |
 | en | 269 | 14 | memory-trick 215, think-like 116, observe 83, quiz below 69 |
@@ -344,7 +344,7 @@ and are `None` when the panel is absent.
 | ka | 26 | 20 | checklist below 4, checklist/mistakes/observe missing 2 |
 | tt | 26 | 22 | checklist below 2, checklist/mistakes/observe missing 2 |
 
-- Highest leverage, in order: **memory trick** on Greek (101 pages, their only gap), Italian (58),
+- Highest leverage, in order: **memory trick** on Greek (101 pages, their only gap), Italian (48),
   Russian (240), French (1,041) and English (215); then **quiz count** on French (328 below) and
   English (69); then **observe/rule** on Breton (22/20) and Turkish (2 each).
 - This is a read-only report. No page under `manuals/` was edited.
@@ -361,17 +361,18 @@ and are `None` when the panel is absent.
   (full 110/1,782, compact 205/355).
 - No Greek page remains. No other language was edited.
 
-## 20. Italian memory-trick pilot (40 of 106 pages, A1 complete)
+## 20. Italian memory-trick pilot (50 of 106 pages, A1 complete)
 
-- Forty pages now carry `box memory` with the Italian label `💡 Trucco mnemonico`. A1 is complete
-  (29 pages). The eleven A2 pages start with future simple and add the conditional, irregular
-  future, imperfetto, trapassato, the partitive article, ci/ne, indirect, combined and
-  direct/indirect pronouns, and obligation.
+- Fifty pages now carry `box memory` with the Italian label `💡 Trucco mnemonico`. A1 is complete
+  (29 pages). A2 now covers future and conditional forms, imperfetto, trapassato, pronouns,
+  obligation, the passive, comparative/superlative, imperative with pronouns, the second
+  conditional, se + present, auxiliary choice, passato vs imperfetto, stare per, fare/farsi and
+  molto/poco/troppo.
 - Each block sits between mistakes and connects and compresses the page's existing rule.
-- Italian moves from **0 to 40 meets**; **58 pages** still miss the memory trick.
+- Italian moves from **0 to 50 meets**; **48 pages** still miss the memory trick.
 - A further **8 pages** also miss `observe` and `think-like`, so memory insertions alone cannot
   close Italian; those eight need separate approval.
-- Because those eight pages overlap the failing set, the memory gaps (58) are fewer than the total
-  failures (66).
-- Totals after this batch: memory-trick coverage **570 (18.9%)**; profile meets **355 of 2,137**
-  (full 150/1,782, compact 205/355).
+- Because those eight pages overlap the failing set, the memory gaps (48) are fewer than the total
+  failures (56).
+- Totals after this batch: memory-trick coverage **580 (19.3%)**; profile meets **365 of 2,137**
+  (full 160/1,782, compact 205/355).
