@@ -329,7 +329,7 @@ and are `None` when the panel is absent.
 
 | lang | pages | meets | largest gaps |
 |---|---:|---:|---|
-| el | 101 | 55 | missing memory-trick 46 (only gap) |
+| el | 101 | 65 | missing memory-trick 36 (only gap) |
 | it | 106 | 0 | memory-trick 98, observe 8, think-like 8 |
 | ru | 301 | 0 | memory-trick 240, observe 73, think-like 64, checklist below 52 |
 | fr | 1,101 | 8 | memory-trick 1,041, quiz below 328, CCQ missing 49 |
@@ -349,15 +349,15 @@ and are `None` when the panel is absent.
   English (69); then **observe/rule** on Breton (22/20) and Turkish (2 each).
 - This is a read-only report. No page under `manuals/` was edited.
 
-## 19. Greek memory-trick pilot (55 of 101 pages)
+## 19. Greek memory-trick pilot (65 of 101 pages)
 
-- All but one A1 page now carry `box memory` (55 of 56); this batch covers Greek in the world,
-  the self-introduction unit, pronunciation and stress, the alphabet, present vs habit,
-  basic prepositions, υπάρχει/υπάρχουν, superlatives and subjunctive with να.
+- Every A1 page except the meta page now carries `box memory`; this batch opens A2 with
+  irregular comparatives, relative `που`, aorist vs imperfect, aorist, adverbs from adjectives,
+  object clitics, clitics with the imperative, and the two futures.
 - Each block sits between mistakes and connects, uses the Greek label `💡 Μνημονικός κανόνας`,
   and its copy is a short compression of that page's existing rule — no new grammar claims.
-- Greek moves from **0 to 55 meets**; the remaining **46** pages fail only on the memory trick
-  (the "how this manual works" page plus 45 A2 pages).
-- Totals after the pilot: memory-trick coverage **484 (16.1%)**; profile meets **269 of 2,137**
-  (full 64/1,782, compact 205/355).
-- The other 46 Greek pages are pending explicit approval. No other language was edited.
+- Greek moves from **0 to 65 meets**; the remaining **36** pages fail only on the memory trick
+  (the "how this manual works" page plus 35 A2 pages).
+- Totals after the pilot: memory-trick coverage **494 (16.4%)**; profile meets **279 of 2,137**
+  (full 74/1,782, compact 205/355).
+- The other 36 Greek pages are pending explicit approval. No other language was edited.

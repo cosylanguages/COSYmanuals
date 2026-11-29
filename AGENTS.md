@@ -52,7 +52,7 @@ Seven such links were repaired during the A1 completion; check new pages for the
 - Audit scoring is profile-aware: closest contract density by Jaccard; vocabulary/communication counted but unscored. CCQ floor is 2 (standard allows 2–4).
 - `python3 scripts/audit_renderer.py --gaps` prints per-language backlog (`missing:` vs `below:`); baseline stores `gaps_by_lang`.
 - Memory trick is section 8: model `memoryTrick`, rendered as `box memory`, label `memoryTitle`; detector uses heading ancestry (💡 outside CCQ/quiz panels). Required in `grammar-full` only.
-- Greek memory-trick pilot: 55/101 pages done (55/56 A1); 46 remain (1 A1 meta + 45 A2).
+- Greek memory-trick pilot: 65/101 pages done (A1 complete except the meta page); 36 remain (1 A1 meta + 35 A2).
 - Page profiles: topic `density` selects a contract profile (`grammar-full` 11 sections; `grammar-compact` 7 with 1 quiz/1 mistake/2 checklist); readiness and rendering follow it.
 - Page copy: `Contract.labels` (en default + all 13 other studio languages) → `labelsFor(topic)`; topic-level `labels` overrides any string; escape all labels.
 - `data-quiz` is entity-escaped by `quizData()`; read it with `manual-core.parseQuizData`, not raw `JSON.parse`.
