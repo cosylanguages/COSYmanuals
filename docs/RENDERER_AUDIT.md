@@ -332,7 +332,7 @@ and are `None` when the panel is absent.
 | el | 101 | 101 | none |
 | it | 106 | 98 | observe 8, think-like 8 |
 | ru | 301 | 225 | observe 73, think-like 64, checklist below 52, quiz below 18, ccq 18 |
-| fr | 1,101 | 1,081 | CCQ missing 17, connects 10, rule 7, observe 6, examples 3 |
+| fr | 1,101 | **1,101** | — **complete** |
 | en | 269 | 247 | no lesson page fails; 22 non-lesson pages remain (see below) |
 | de | 32 | 21 | checklist 11, observe 11, mistakes 10, think-like 10 |
 | br | 22 | 0 | observe 22, rule 20, quiz below 19 |
@@ -1070,3 +1070,24 @@ The lesson for the remaining pages: measure the profile **after** the insert, no
 - Totals: profile meets **1,944 of 2,137** (full 1,735/1,782, compact 209/355); `examples` coverage 1,972,
   CCQ 1,764.
 - 17 French pages still lack a CCQ panel.
+
+### Batch forty-two — French complete, twenty pages
+
+The last twenty. Every remaining gap was written in one pass: CCQ panels on seventeen, `connects` on ten,
+`observe` on six, `examples` on three, `rule` on seven, `think-like` on one, and mistake pairs on the three
+pages that still had fewer than two flips.
+
+**`rule` is not a rule box.** The contract detects the rule section by `class="table-wrap"` or `<table`,
+not by the "Règle :" paragraph. Seven pages carried a perfectly good prose rule and still counted as
+missing the section, because what they lacked was the **formation table**. Adding a two-to-four row table
+to each closed all seven. Worth remembering: the section named `rule` means *the table*, and a page can
+say the rule in words while failing the check.
+
+The tables written here are the pages' own material in tabular form — the three registers of question
+formation, `il est` versus `c'est` with and without the article, COD against COI by pronoun, the
+`sur/sous/dans/entre` set, and `à/en/au/aux` for towns and countries.
+
+- **20 pages, 20 meets.** French meets 1,081 → **1,101 of 1,101 — zero failures.**
+- Totals: profile meets **1,964 of 2,137**; `rule` coverage 2,291, CCQ 1,781.
+- French is now the second fully complete language after English, and the first with the full
+  eleven-section grammar shape enforced throughout.
