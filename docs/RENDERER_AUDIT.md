@@ -332,7 +332,7 @@ and are `None` when the panel is absent.
 | el | 101 | 101 | none |
 | it | 106 | 98 | observe 8, think-like 8 |
 | ru | 301 | 225 | observe 73, think-like 64, checklist below 52, quiz below 18, ccq 18 |
-| fr | 1,101 | 662 | memory-trick 385, quiz below 328, CCQ missing 49 |
+| fr | 1,101 | 711 | memory-trick 336, quiz below 326, CCQ missing 49 |
 | en | 269 | 247 | no lesson page fails; 22 non-lesson pages remain (see below) |
 | de | 32 | 21 | checklist 11, observe 11, mistakes 10, think-like 10 |
 | br | 22 | 0 | observe 22, rule 20, quiz below 19 |
@@ -791,3 +791,23 @@ The distinction that repeats across this slice is *function*, not form:
 - Totals: memory-trick coverage **1,729 (57.7%)**; profile meets **1,525 of 2,137** (full 1,316/1,782,
   compact 209/355).
 - B2 grammar: 160 of 209 done, 49 remaining — one batch closes B2.
+
+### Batch twenty-eight — French B2 complete (209 grammar pages)
+
+The last 49 B2 pages, which closes the level. **French B2: 225 of 225 topic pages.**
+
+This slice is the subjunctive at full extension (concession, purpose, fear, wish, impersonal regulation)
+plus the refutation and negotiation formulas and the advanced statistics/trend vocabulary.
+
+Two pages did **not** close on tricks alone, and the measure caught it: `exprimer-la-necessite-et-l-
+urgence-…` and `noms-de-la-sante-emotionnelle-et-du-soutien` each carried a single exercise item
+against a contract minimum of three. Both were given two further items (data-quiz, score and print key
+updated together). Note for future batches: `data-quiz` occurs twice per page — the CCQ panel carries it
+too — so a naive first-match replace lands in the wrong panel and silently changes the CCQ count.
+
+- **49 pages, 49 meets.** **French B2 complete at 225 of 225.**
+- French meets 830 → 879; failing French pages 439 → 390.
+- Totals: memory-trick coverage **1,778 (59.1%)**; profile meets **1,576 of 2,137** (full 1,367/1,782,
+  compact 209/355).
+- French closed levels: **B1 (263), B2 (225), C1 (144), C2 (137) — 769 of 1,101 pages.** Remaining: A2
+  202, A1 186.
