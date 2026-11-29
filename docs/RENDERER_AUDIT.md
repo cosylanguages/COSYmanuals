@@ -333,7 +333,7 @@ and are `None` when the panel is absent.
 | it | 106 | 98 | observe 8, think-like 8 |
 | ru | 301 | 225 | observe 73, think-like 64, checklist below 52, quiz below 18, ccq 18 |
 | fr | 1,101 | 8 | memory-trick 1,041, quiz below 328, CCQ missing 49 |
-| en | 269 | 139 | think-like 116, observe 83, quiz below 69, memory-trick 55 |
+| en | 269 | 139 | think-like 116, observe 83, quiz below 69, memory-trick 30 |
 | de | 32 | 21 | checklist 11, observe 11, mistakes 10, think-like 10 |
 | br | 22 | 0 | observe 22, rule 20, quiz below 19 |
 | es | 37 | 31 | checklist/mistakes/observe/theme/think-like 6 each |
@@ -344,7 +344,7 @@ and are `None` when the panel is absent.
 | ka | 26 | 20 | checklist below 4, checklist/mistakes/observe missing 2 |
 | tt | 26 | 22 | checklist below 2, checklist/mistakes/observe missing 2 |
 
-- Highest leverage, in order: **memory trick** on French (1,041) and English (55) — Russian is
+- Highest leverage, in order: **memory trick** on French (1,041) and English (30) — Russian is
   complete; then **quiz count** on French (328 below) and English (69); then **observe/rule** on
   Breton (22/20) and Turkish (2 each).
 - This is a read-only report. No page under `manuals/` was edited.
@@ -457,7 +457,7 @@ and are `None` when the panel is absent.
 - Totals after this batch: memory-trick coverage **868 (28.8%)**; profile meets **638 of 2,137**
   (full 433/1,782, compact 205/355).
 
-## 22. English memory-trick pass (batch eight, 160 of 215 pages, B2 complete)
+## 22. English memory-trick pass (batch nine, 185 of 215 pages, C1 complete)
 
 - The Russian pilot finished first, so English is next: 215 of its 269 topic pages are
   `grammar-full` and lack the hint.
@@ -470,10 +470,11 @@ and are `None` when the panel is absent.
   there was/were, the verb be, word order, intensifiers, and like/love/hate.
 - Each hint is a one-line compression of the page's existing rule box. No rule was changed and no
   new grammar claim was added.
-- Meets rose by **4**, **7**, **12**, **12**, **20**, **23**, **20** and **27** across batches one to
-  eight. B2 converts perfectly (47 of 47) and B1 almost perfectly (43 of 47), because those pages
-  already carry every other required section. Every level through B2 is now closed; only C1 (25), C2
-  (19) and the eleven A1 overview pages remain. `think-like` (116) is English’s largest gap.
+- Meets rose by **4**, **7**, **12**, **12**, **20**, **23**, **20**, **27** and **0** across batches
+  one to nine. B2 converts perfectly (47 of 47) and B1 almost perfectly (43 of 47), because those
+  pages already carry every other required section. C1 converts at **0 of 25**, because its pages are
+  structurally thinner: every one also lacks `think-like`, `observe` and a quiz. Level, not hint
+  quality, decides conversion. `think-like` (116) is English’s largest gap.
 - Batch three moves to A2 and covers twenty pages: as...as, comparatives and superlatives, could,
   defining relative clauses, do versus make, both/either/neither, purpose with to and for, the first
   conditional, future time clauses, must versus have to, how-questions, however/although/because/so,
@@ -511,8 +512,18 @@ and are `None` when the panel is absent.
   expressions, prefixes, the present tense review, reflexive versus reciprocal pronouns, relative
   clauses, reporting verbs with prepositions, rhetorical questions and parallelism, deduction, subject
   agreement, suffixes, used to versus would, verb patterns, and the -ever words.
+- Batch nine closes C1 with twenty-five pages: advanced connectors, hedging and academic stance,
+  passive and causative, punctuation mechanics, concession and proportion, modifier placement, clefts,
+  cohesion and substitution, concessive conditionals, inversion in forecasting and argumentation,
+  formulaic subjunctives, fronting and end weight, the mandative subjunctive in legislation, mixed
+  conditionals, speculation and deduction, participle clauses, sentence variety, fronting with passive
+  reporting, and theme/rheme packaging.
+- **Batch nine added no meets.** All twenty-five C1 pages also lack `think-like`, `observe` and a quiz
+  panel (0 of 25 have three or more quiz questions), so the hint was one of four missing pieces. The
+  same holds for C2: all 19 lack `think-like`, 13 lack `observe` and 6 lack `connects`. C1/C2 cannot
+  be closed by hints alone.
 - Eleven A1 pages remain in the backlog: the `part-1` to `part-11` chapter-overview pages. They are
   chapter landing pages, so a memory trick there summarises a chapter rather than one rule; that is
   an editorial decision, not a mechanical one, and they are held back.
-- Totals after batch eight: memory-trick coverage **1028 (34.1%)**; profile meets **763 of 2,137**
-  (full 558/1,782, compact 205/355).
+- Totals after batch nine: memory-trick coverage **1053 (35.0%)**; profile meets **763 of 2,137**
+  (full 558/1,782, compact 205/355), unchanged by batch nine.
