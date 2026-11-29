@@ -333,7 +333,7 @@ and are `None` when the panel is absent.
 | it | 106 | 98 | observe 8, think-like 8 |
 | ru | 301 | 225 | observe 73, think-like 64, checklist below 52, quiz below 18, ccq 18 |
 | fr | 1,101 | 8 | memory-trick 1,041, quiz below 328, CCQ missing 49 |
-| en | 269 | 14 | memory-trick 215, think-like 116, observe 83, quiz below 69 |
+| en | 269 | 18 | memory-trick 205, think-like 116, observe 83, quiz below 69 |
 | de | 32 | 21 | checklist 11, observe 11, mistakes 10, think-like 10 |
 | br | 22 | 0 | observe 22, rule 20, quiz below 19 |
 | es | 37 | 31 | checklist/mistakes/observe/theme/think-like 6 each |
@@ -344,7 +344,7 @@ and are `None` when the panel is absent.
 | ka | 26 | 20 | checklist below 4, checklist/mistakes/observe missing 2 |
 | tt | 26 | 22 | checklist below 2, checklist/mistakes/observe missing 2 |
 
-- Highest leverage, in order: **memory trick** on French (1,041) and English (215) — Russian is
+- Highest leverage, in order: **memory trick** on French (1,041) and English (205) — Russian is
   complete; then **quiz count** on French (328 below) and English (69); then **observe/rule** on
   Breton (22/20) and Turkish (2 each).
 - This is a read-only report. No page under `manuals/` was edited.
@@ -456,3 +456,19 @@ and are `None` when the panel is absent.
   memory work.
 - Totals after this batch: memory-trick coverage **868 (28.8%)**; profile meets **638 of 2,137**
   (full 433/1,782, compact 205/355).
+
+## 22. English memory-trick pass (batch one, 10 of 215 pages)
+
+- The Russian pilot finished first, so English is next: 215 of its 269 topic pages are
+  `grammar-full` and lack the hint.
+- English already had two competing shapes for this block: `box mint` on five pages and a plain
+  `box` on five, both with the `&#128161; Memory trick` heading. Batch one standardises on
+  `box mint`, placed after the mistakes block and before the connect box, matching `articles.html`.
+- Batch one covers adjectives, adverbs of frequency, adverbs of manner, can/can't, countable and
+  uncountable nouns, demonstratives, going to, have got, I'd like, and imperatives.
+- Each hint is a one-line compression of the page's existing rule box. No rule was changed and no
+  new grammar claim was added.
+- Meets rises by only **4** (10 pages carry the hint, but six of them still miss `think-like` or
+  `observe`), which is why coverage and meets move at different rates in this language.
+- Totals after this batch: memory-trick coverage **878 (29.2%)**; profile meets **642 of 2,137**
+  (full 437/1,782, compact 205/355).
