@@ -332,7 +332,7 @@ and are `None` when the panel is absent.
 | el | 101 | 101 | none |
 | it | 106 | 98 | observe 8, think-like 8 |
 | ru | 301 | 225 | observe 73, think-like 64, checklist below 52, quiz below 18, ccq 18 |
-| fr | 1,101 | 1,060 | CCQ missing 38, examples 24, connects 10, rule 7, mistakes 7 |
+| fr | 1,101 | 1,081 | CCQ missing 17, connects 10, rule 7, observe 6, examples 3 |
 | en | 269 | 247 | no lesson page fails; 22 non-lesson pages remain (see below) |
 | de | 32 | 21 | checklist 11, observe 11, mistakes 10, think-like 10 |
 | br | 22 | 0 | observe 22, rule 20, quiz below 19 |
@@ -1049,3 +1049,24 @@ exprimer le futur ?"). Each explains itself.
 - Totals: profile meets **1,923 of 2,137** (full 1,714/1,782, compact 209/355); CCQ coverage 1,743.
 - **38 French pages still have no CCQ panel**; 41 fail in total, the difference being pages that miss
   other sections too.
+
+### Batch forty-one — examples and CCQ on twenty-one pages
+
+Twenty-one legacy pages lacked exactly the same two things: the `examples` block and the CCQ panel. Both
+were written from the page's own table, so the examples illustrate the rule already on the page rather
+than introducing new material — `adverbes-frequence` gets "Je vais souvent au cinéma / Il ne fume jamais /
+Nous mangeons souvent ensemble", which are the table's own three frequency rows.
+
+**A trap worth recording: adding sections can raise the bar.** Six of these pages had only **one**
+`mflip`, and while they were missing `examples` and `ccq` their closest profile was the lighter one, which
+does not require two mistake flips. The moment the two blocks landed, the pages moved to `grammar-full`,
+which demands `mistakes >= 2` — and six pages that had just been given their missing sections *still*
+failed, on a requirement that had been invisible a minute earlier. Each got a second genuine error pair
+(`Elle est petite et font` → `mais forte`, `ils faisent` → `ils font`, `j'ai lisé` → `j'ai lu`, and so on).
+
+The lesson for the remaining pages: measure the profile **after** the insert, not before.
+
+- **21 pages, 21 meets.** French meets 1,060 → 1,081; failing French pages 41 → 20.
+- Totals: profile meets **1,944 of 2,137** (full 1,735/1,782, compact 209/355); `examples` coverage 1,972,
+  CCQ 1,764.
+- 17 French pages still lack a CCQ panel.

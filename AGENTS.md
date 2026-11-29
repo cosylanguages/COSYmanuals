@@ -65,9 +65,12 @@ Seven such links were repaired during the A1 completion; check new pages for the
 **French C2 is complete — 137 of 137 topic pages** (batches twenty-one and twenty-two). French closed levels: B1 (263), C2 (137).
 **French C1 is complete — 144 of 144 topic pages** (batches twenty-three and twenty-four). French closed levels: **B1 (263), C1 (144), C2 (137) — 544 of 1,101 pages.**
 **French B2 is complete — 225 of 225 topic pages** (batches twenty-five to twenty-eight). French closed levels: **B1 (263), B2 (225), C1 (144), C2 (137) — 769 of 1,101 pages.**
-- Remaining French: **A1 only, 41 failing of 194** — the **legacy-template group** (no `<section id>` at
-  all). 38 still lack a CCQ panel; between them also missing examples 24, connects 10, rule 7,
-  mistakes 7, observe 5. Everything uniform is done.
+- Remaining French: **A1 only, 20 failing of 194** — the **legacy-template group** (no `<section id>` at
+  all). 17 still lack a CCQ panel; between them also missing connects 10, rule 7, observe 6, examples 3.
+  Everything uniform is done.
+- **Adding sections can raise the bar:** a page missing `examples`/`ccq` may sit in a lighter density
+  profile; once the blocks land it can move to `grammar-full`, which then demands `mistakes >= 2` etc.
+  Always re-measure the profile *after* inserting, not before.
 - **CCQ panels are inserted as `<section id="ccq">` + `<div class="ccq-panel" data-quiz='[...]'>`** before
   the rule box (or before `mistakes` when there is no rule box). Proven in batch forty on 11 pages.
 - French grammar topic totals (authoritative, from `--gaps`): A1 194, A2 202, B1 246, B2 209, C1 129,
