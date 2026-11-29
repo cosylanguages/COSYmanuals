@@ -330,7 +330,7 @@ and are `None` when the panel is absent.
 | lang | pages | meets | largest gaps |
 |---|---:|---:|---|
 | el | 101 | 101 | none |
-| it | 106 | 10 | memory-trick 88, observe 8, think-like 8 |
+| it | 106 | 20 | memory-trick 78, observe 8, think-like 8 |
 | ru | 301 | 0 | memory-trick 240, observe 73, think-like 64, checklist below 52 |
 | fr | 1,101 | 8 | memory-trick 1,041, quiz below 328, CCQ missing 49 |
 | en | 269 | 14 | memory-trick 215, think-like 116, observe 83, quiz below 69 |
@@ -344,7 +344,7 @@ and are `None` when the panel is absent.
 | ka | 26 | 20 | checklist below 4, checklist/mistakes/observe missing 2 |
 | tt | 26 | 22 | checklist below 2, checklist/mistakes/observe missing 2 |
 
-- Highest leverage, in order: **memory trick** on Greek (101 pages, their only gap), Italian (88),
+- Highest leverage, in order: **memory trick** on Greek (101 pages, their only gap), Italian (78),
   Russian (240), French (1,041) and English (215); then **quiz count** on French (328 below) and
   English (69); then **observe/rule** on Breton (22/20) and Turkish (2 each).
 - This is a read-only report. No page under `manuals/` was edited.
@@ -361,14 +361,15 @@ and are `None` when the panel is absent.
   (full 110/1,782, compact 205/355).
 - No Greek page remains. No other language was edited.
 
-## 20. Italian memory-trick pilot (10 of 106 pages)
+## 20. Italian memory-trick pilot (20 of 106 pages)
 
-- Ten A1 pages now carry `box memory` with the Italian label `💡 Trucco mnemonico`: adjectives,
-  definite and indefinite articles, frequency/manner adverbs, c'è/ci sono, comparatives and
-  superlatives, basic conjunctions, demonstratives, essere/avere and noun gender.
+- Twenty A1 pages now carry `box memory` with the Italian label `💡 Trucco mnemonico`: the first
+  ten (adjectives, articles, adverbs, c'è/ci sono, comparatives, conjunctions, demonstratives,
+  essere/avere, gender) plus imperative, question words, negation, numbers/time, passato prossimo,
+  passato prossimo vs imperfetto, prepositions and the regular present.
 - Each block sits between mistakes and connects and compresses the page's existing rule.
-- Italian moves from **0 to 10 meets**; **88 pages** still miss the memory trick.
+- Italian moves from **0 to 20 meets**; **78 pages** still miss the memory trick.
 - A further **8 pages** also miss `observe` and `think-like`, so memory insertions alone cannot
   close Italian; those eight need separate approval.
-- Totals after this batch: memory-trick coverage **540 (17.9%)**; profile meets **325 of 2,137**
-  (full 120/1,782, compact 205/355).
+- Totals after this batch: memory-trick coverage **550 (18.3%)**; profile meets **335 of 2,137**
+  (full 130/1,782, compact 205/355).
