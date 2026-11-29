@@ -331,7 +331,7 @@ and are `None` when the panel is absent.
 |---|---:|---:|---|
 | el | 101 | 101 | none |
 | it | 106 | 98 | observe 8, think-like 8 |
-| ru | 301 | 114 | memory-trick 126, observe 73, think-like 64, checklist below 52 |
+| ru | 301 | 124 | memory-trick 116, observe 73, think-like 64, checklist below 52 |
 | fr | 1,101 | 8 | memory-trick 1,041, quiz below 328, CCQ missing 49 |
 | en | 269 | 14 | memory-trick 215, think-like 116, observe 83, quiz below 69 |
 | de | 32 | 21 | checklist 11, observe 11, mistakes 10, think-like 10 |
@@ -344,7 +344,7 @@ and are `None` when the panel is absent.
 | ka | 26 | 20 | checklist below 4, checklist/mistakes/observe missing 2 |
 | tt | 26 | 22 | checklist below 2, checklist/mistakes/observe missing 2 |
 
-- Highest leverage, in order: **memory trick** on Russian (126), French (1,041) and English (215); then **quiz count** on French (328 below) and
+- Highest leverage, in order: **memory trick** on Russian (116), French (1,041) and English (215); then **quiz count** on French (328 below) and
   English (69); then **observe/rule** on Breton (22/20) and Turkish (2 each).
 - This is a read-only report. No page under `manuals/` was edited.
 
@@ -377,7 +377,7 @@ and are `None` when the panel is absent.
 - Totals after this batch: memory-trick coverage **628 (20.8%)**; profile meets **413 of 2,137**
   (full 208/1,782, compact 205/355).
 
-## 21. Russian memory-trick pilot (114 of 301 pages, B1 under way)
+## 21. Russian memory-trick pilot (124 of 301 pages, B1 under way)
 
 - Twenty A1 pages now carry the Russian hint `💡 Как запомнить` inside a `box mint`, matching the 61
   Russian pages that already used that shape. Batch one covers alphabet sounds and core constructions
@@ -408,10 +408,13 @@ and are `None` when the panel is absent.
   (imperfective and perfective), the adverbial-participle norm, active participles, and fractions.
   Batch twelve covers phraseological collocations, verb government, figurative motion verbs, prefix
   overview, verbs of thinking and speech, pronoun shift in reported speech, indirect questions with
-  ли, short passive participles, себя/свой, and verbal nouns.
+  ли, short passive participles, себя/свой, and verbal nouns. Batch thirteen covers negative pronouns,
+  relative pronouns, the passive with an instrumental agent, emphatic word order, polite requests,
+  clarifying constructions, из-под/из-за, participle punctuation, partitive genitive, and syntactic
+  synonymy.
 - The audit detector accepts the `💡` heading, so these pages count as memory-trick coverage even
   though the class is `mint`, not `memory`. This keeps the Russian manual visually consistent.
-- Russian moves from **0 to 114 meets**; **126 pages** still miss the hint, and 73 and 64 pages still
+- Russian moves from **0 to 124 meets**; **116 pages** still miss the hint, and 73 and 64 pages still
   miss `observe` and `think-like`, so Russian needs more than memory work.
-- Totals after this batch: memory-trick coverage **742 (24.6%)**; profile meets **527 of 2,137**
-  (full 322/1,782, compact 205/355).
+- Totals after this batch: memory-trick coverage **752 (25.0%)**; profile meets **537 of 2,137**
+  (full 332/1,782, compact 205/355).
