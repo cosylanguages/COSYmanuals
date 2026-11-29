@@ -332,7 +332,7 @@ and are `None` when the panel is absent.
 | el | 101 | 101 | none |
 | it | 106 | 98 | observe 8, think-like 8 |
 | ru | 301 | 225 | observe 73, think-like 64, checklist below 52, quiz below 18, ccq 18 |
-| fr | 1,101 | 375 | memory-trick 674, quiz below 328, CCQ missing 49 |
+| fr | 1,101 | 440 | memory-trick 609, quiz below 328, CCQ missing 49 |
 | en | 269 | 247 | no lesson page fails; 22 non-lesson pages remain (see below) |
 | de | 32 | 21 | checklist 11, observe 11, mistakes 10, think-like 10 |
 | br | 22 | 0 | observe 22, rule 20, quiz below 19 |
@@ -689,3 +689,26 @@ meetings, legal drafting — where the trick has to name what a wording *does* r
 - Totals: memory-trick coverage **1,440 (48.0%)**; profile meets **1,238 of 2,137** (full 1,029/1,782,
   compact 209/355).
 - French closed levels: **B1 (263), C2 (137)**. Remaining: C1 129, B2 209, A2 202, A1 186.
+
+### Batch twenty-three — C1 grammar, pages 1 to 65
+
+C1 measured clean before writing: 129 failing pages, all grammar, every one missing only the memory
+trick. No module split to correct this time.
+
+The slice is dominated by inversion — after negatives, in hypotheticals, in literary prose — plus the
+register pages and the nominalisation pair. Inversion tricks had to name the constraint that makes it
+legal:
+
+- `inversion-du-sujet-et-anteposition-de-ladjectif-ou-du-participe` — "Les adjectifs courts et
+  fréquents s'antéposent, les relationnels (budgétaire, réglementaire) jamais : l'antéposition n'est
+  pas une liberté."
+- `inversion-du-sujet-apres-les-adverbes-de-tete-a-peine-peut-etre-aussi` — "Aussi en tête ne veut
+  pas dire « également » mais « c'est pourquoi » : faux ami redoutable, car la phrase garde un sens
+  plausible si l'on se trompe."
+- `inversion-conditionnelle-de-refutation` — "La réfutation la plus élégante est celle qui donne
+  raison."
+
+- **65 pages, 65 meets.** French meets 541 → 606; failing French pages 726 → 661.
+- Totals: memory-trick coverage **1,505 (50.2%)**; profile meets **1,303 of 2,137** (full 1,094/1,782,
+  compact 209/355).
+- C1 grammar: 65 of 129 done, 64 remaining — one batch closes C1.
