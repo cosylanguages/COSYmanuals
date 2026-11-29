@@ -52,7 +52,10 @@ Seven such links were repaired during the A1 completion; check new pages for the
 
 ## Status (last update)
 - French A1: 202/202 written. French A2: 202/202 written.
-- French B1: 123 of 246 written; all 131 grammar pages linked from the 65 B1 lessons are written, and the 123 remaining topics are the unlinked extension pages.
+- **French: no page is boilerplate.** The `Voici un exemple clair` detector finds nothing in `manuals/fr`; the "B2 200 / C1 129 / C2 121 boilerplate" note was wrong. All French pages are written lessons.
+- **French is a one-block campaign.** 1,041 of 1,093 French failures are a single missing memory trick. Adding one `box mint` "Astuce mémotechnique" per page converts 1:1. Batch seventeen did 60 of the 246 B1 grammar pages (French meets 174 → 234); 186 B1 grammar pages remain, then B1 communication/vocabulary, then B2, C1, C2, A2, A1.
+- French label convention: grammar pages use "Astuce mémotechnique" (51 uses in grammar/a1), communication pages use "Astuce mnémonique" (10 per level). Follow the module's existing label.
+- French paths are `manuals/fr/<module>/<level>/topics/`, where module is `grammar`, `vocabulary` or `communication` — not `manuals/fr/<level>/`.; all 131 grammar pages linked from the 65 B1 lessons are written, and the 123 remaining topics are the unlinked extension pages.
 - The old boilerplate counts are stale: the documented `Voici un exemple clair` detector matches 0 of 3,011 topic pages (verified 2026-11-29).
 - German, Spanish, Italian, Portuguese, Russian, Greek A1 and A2: all written.
 - English A1 to C2: all written; it is the reference for tone and page shape.

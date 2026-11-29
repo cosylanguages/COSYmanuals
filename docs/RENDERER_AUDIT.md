@@ -332,7 +332,7 @@ and are `None` when the panel is absent.
 | el | 101 | 101 | none |
 | it | 106 | 98 | observe 8, think-like 8 |
 | ru | 301 | 225 | observe 73, think-like 64, checklist below 52, quiz below 18, ccq 18 |
-| fr | 1,101 | 8 | memory-trick 1,041, quiz below 328, CCQ missing 49 |
+| fr | 1,101 | 68 | memory-trick 981, quiz below 328, CCQ missing 49 |
 | en | 269 | 247 | no lesson page fails; 22 non-lesson pages remain (see below) |
 | de | 32 | 21 | checklist 11, observe 11, mistakes 10, think-like 10 |
 | br | 22 | 0 | observe 22, rule 20, quiz below 19 |
@@ -562,3 +562,35 @@ and are `None` when the panel is absent.
 - Cost per meet: a single-section batch writes one block per page and now converts nothing. A
   whole-page batch writes three blocks per page and converts every page. The second is cheaper per
   meet despite costing more per page.
+
+## 23. French memory-trick pass (batch seventeen, B1 grammar started)
+
+The French campaign began with measurement, and the measurement contradicted the older notes twice.
+**No French page is boilerplate**: the `Voici un exemple clair` detector finds nothing anywhere in
+`manuals/fr`, so the 200 B2 / 129 C1 / 121 C2 pages recorded as unwritten are in fact written lessons
+that fail on one section. And that section is almost always the same one:
+
+| Level | Failing pages | Missing memory trick | Other gaps |
+|---|---:|---:|---|
+| A1 | 186 | 134 | quiz below 134, CCQ 49, examples 24 |
+| A2 | 202 | 202 | observe 10, connects 10, quiz 10 |
+| B1 | 246 | 246 | none |
+| B2 | 209 | 209 | quiz 2 |
+| C1 | 129 | 129 | none |
+| C2 | 121 | 121 | none |
+
+So 1,041 of the 1,093 French failures are a single missing block, which makes the campaign a
+one-block-per-page job with a 1:1 yield — the opposite of the English batch nine that wrote one
+section per page and converted nothing, because there the section was not the one the profile
+required.
+
+Batch seventeen writes the first 60 of the 246 B1 grammar pages, in filename order, one
+`box mint` "Astuce mémotechnique" each, placed before the mistakes block. Every trick states the
+contrast the page teaches (bien que + subjonctif against même si + indicatif; c'est-à-dire against
+autrement dit; the three levels of a réclamation) rather than restating the rule.
+
+- **60 pages, 60 meets.** French meets 174 → 234; failing French pages 1,093 → 1,033.
+- Totals after batch seventeen: memory-trick coverage **1,133 (37.8%)**; profile meets **931 of 2,137**
+  (full 722/1,782, compact 209/355).
+- Remaining French: 186 B1 grammar pages, then B1 communication and vocabulary, then the same
+  single-block job across B2, C1, C2, A2 and A1.

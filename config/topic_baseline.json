@@ -9,7 +9,7 @@
     "rule": 2284,
     "think-like": 2234,
     "mistakes": 2261,
-    "memory-trick": 1073,
+    "memory-trick": 1133,
     "connects": 1828,
     "checklist": 2866,
     "quiz": 2887
@@ -25,8 +25,8 @@
     "7": 41,
     "8": 251,
     "9": 31,
-    "10": 1044,
-    "11": 662
+    "10": 984,
+    "11": 722
   },
   "extras": {
     "page-head": 2979,
@@ -115,21 +115,21 @@
     "grammar-full": {
       "n": 1782,
       "scored": 1782,
-      "meets": 662,
-      "fails": 1120,
+      "meets": 722,
+      "fails": 1060,
       "failure_breakdown": {
         "ccq": 69,
         "checklist": 21,
         "mistakes": 33,
         "quiz": 366,
-        "sections": 1120
+        "sections": 1060
       },
       "missing_sections": {
         "ccq": 67,
         "checklist": 10,
         "connects": 32,
         "examples": 36,
-        "memory-trick": 1051,
+        "memory-trick": 991,
         "mistakes": 13,
         "observe": 42,
         "quiz": 20,
@@ -148,14 +148,14 @@
   },
   "profile_scoring": {
     "scored": 2137,
-    "meets": 871,
-    "fails": 1266,
+    "meets": 931,
+    "fails": 1206,
     "breakdown": {
       "ccq": 69,
       "checklist": 135,
       "mistakes": 95,
       "quiz": 422,
-      "sections": 1252
+      "sections": 1192
     }
   },
   "gaps_by_lang": {
@@ -277,13 +277,13 @@
     "fr": {
       "pages": 1101,
       "scored": 1101,
-      "meets": 8,
-      "fails": 1093,
+      "meets": 68,
+      "fails": 1033,
       "missing_sections": {
         "ccq": 49,
         "connects": 20,
         "examples": 24,
-        "memory-trick": 1041,
+        "memory-trick": 981,
         "mistakes": 2,
         "observe": 16,
         "quiz": 10,
@@ -293,7 +293,7 @@
       "failing_checks": {
         "mistakes": 7,
         "quiz": 328,
-        "sections": 1093
+        "sections": 1033
       }
     },
     "hy": {
@@ -408,7 +408,7 @@
     "grammar": {
       "n": 2137,
       "median": 10,
-      "full11": 662,
+      "full11": 722,
       "ge9": 1737
     },
     "vocabulary": {
@@ -471,7 +471,7 @@
     "fr": {
       "n": 1101,
       "median": 10,
-      "full11": 0,
+      "full11": 60,
       "ge9": 1073,
       "thin": 1
     },
@@ -622,7 +622,7 @@
     "fr/b1": {
       "n": 246,
       "median": 10.0,
-      "full11": 0
+      "full11": 60
     },
     "fr/b2": {
       "n": 209,
