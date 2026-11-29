@@ -12,6 +12,9 @@
 - Boilerplate pages contain the literal string `Voici un exemple clair`. It is the reliable detector for
   unwritten topics.
 
+- `node --test` auto-discovers only `*.test.js` / `*.test.mjs`. Files named `tests/test_*.js` are
+  plain harnesses and must be invoked explicitly (see `quality.yml`, `studio-tests.yml`).
+
 ## Checks worth running after a batch
 ```bash
 python3 scripts/build_catalog.py

@@ -217,7 +217,9 @@ and are `None` when the panel is absent.
 - **CI drift guard**: `quality.yml` regenerates the contract and fails if
   `shared/studio/topic-contract.js` changes — the same pattern as the library check.
 - **Test**: `tests/test_topic_contract.js` asserts the generated module deep-equals the JSON, the
-  11 sections are in order, and `manual-core.MIN` derives from `studio_minimums`.
+  11 sections are in order, and `manual-core.MIN` derives from `studio_minimums`. It runs explicitly
+  in `quality.yml` and `studio-tests.yml`, because `node --test` does not auto-discover
+  `tests/test_*.js`.
 - **Not done yet** (step 3): localized copy, compact-density profile, `data-quiz` validation, and
   the `platform-link` TODO. Minimums are now configuration, but their *values* are unchanged, so
   the audit baseline is untouched.
@@ -234,5 +236,7 @@ and are `None` when the panel is absent.
 - **Audit fix:** `scripts/audit_renderer.py` HTML-unescapes `data-quiz` before parsing. The only
   baseline change is the expected one: quiz buckets move 60 values from `-1` (invalid) to `2`.
 - **Tests:** `tests/test_quiz_data.js` covers plain/escaped/round-trip/invalid cases and scans every
-  `data-quiz` attribute under `manuals/` (thousands) asserting they all parse.
+  `data-quiz` attribute under `manuals/` (thousands) asserting they all parse. Both suites run
+  explicitly in `quality.yml` and `studio-tests.yml`, because `node --test` does not auto-discover
+  `tests/test_*.js`.
 - No page was edited; the encoding is correct and unchanged.

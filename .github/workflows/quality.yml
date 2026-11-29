@@ -43,6 +43,10 @@ jobs:
         run: node scripts/validate-catalog.mjs
       - name: Run automated tests
         run: node --test
+      - name: Run renderer contract tests
+        run: |
+          node tests/test_topic_contract.js
+          node tests/test_quiz_data.js
       - name: Audit edited English lesson links (report only; repository baseline checked separately)
         run: node scripts/check-internal-links.mjs manuals/en/grammar/a1/topics/part-1-building-blocks.html
       - name: Test keyboard, responsive layout, accessibility, and print output
