@@ -332,7 +332,7 @@ and are `None` when the panel is absent.
 | el | 101 | 101 | none |
 | it | 106 | 98 | observe 8, think-like 8 |
 | ru | 301 | 225 | observe 73, think-like 64, checklist below 52, quiz below 18, ccq 18 |
-| fr | 1,101 | 748 | memory-trick 301, quiz below 291, CCQ missing 49 |
+| fr | 1,101 | 783 | memory-trick 266, quiz below 256, CCQ missing 49 |
 | en | 269 | 247 | no lesson page fails; 22 non-lesson pages remain (see below) |
 | de | 32 | 21 | checklist 11, observe 11, mistakes 10, think-like 10 |
 | br | 22 | 0 | observe 22, rule 20, quiz below 19 |
@@ -831,5 +831,21 @@ key `/ 3`, no stray tags.
 - **35 pages, 35 meets.** French meets 879 → 914; failing French pages 390 → 355.
 - Totals: memory-trick coverage **1,813 (60.2%)**; profile meets **1,611 of 2,137** (full 1,402/1,782,
   compact 209/355).
-- A2: 57 of 224 done, 167 remaining (192 pages still to receive tricks + quiz items; 10 of them also
-  lack `observe`/`connects`/quiz panels).
+- A2: 57 of 224 done, 167 remaining.
+
+### Batch thirty — A2 grammar, pages 36 to 70
+
+Thirty-five pages: the service-and-repair formulas (lost object, missed connection, faulty shower, card
+opposition, minibar dispute) and the modal/imperative block.
+
+The formulas here are *procedures*, so the tricks fix the order of moves: complain, locate, describe,
+then ask for the remedy. The modal pages needed the criterion instead: `pouvoir` = capacité ou
+permission, `devoir` = obligation, and at the conditional `devrais` = conseil.
+
+The script that writes these batches now reads the existing answers from `data-quiz` rather than assuming
+a single item at index 0, and asserts that no `<p class="` fragment survives the panel slice.
+
+- **35 pages, 35 meets.** French meets 914 → 949; failing French pages 355 → 318.
+- Totals: memory-trick coverage **1,848 (61.4%)**; profile meets **1,646 of 2,137** (full 1,437/1,782,
+  compact 209/355).
+- A2: 92 of 224 done, 132 remaining (122 uniform pages, then 10 that also lack panels).

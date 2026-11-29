@@ -9,7 +9,7 @@
     "rule": 2284,
     "think-like": 2234,
     "mistakes": 2261,
-    "memory-trick": 1813,
+    "memory-trick": 1848,
     "connects": 1828,
     "checklist": 2866,
     "quiz": 2887
@@ -25,8 +25,8 @@
     "7": 41,
     "8": 251,
     "9": 31,
-    "10": 304,
-    "11": 1402
+    "10": 269,
+    "11": 1437
   },
   "extras": {
     "page-head": 2979,
@@ -44,9 +44,9 @@
     "None": 1281
   },
   "quiz_hist": {
-    "1": 892,
+    "1": 857,
     "2": 394,
-    "3": 817,
+    "3": 852,
     "4": 703,
     "5": 2,
     "None": 203
@@ -115,21 +115,21 @@
     "grammar-full": {
       "n": 1782,
       "scored": 1782,
-      "meets": 1402,
-      "fails": 380,
+      "meets": 1437,
+      "fails": 345,
       "failure_breakdown": {
         "ccq": 69,
         "checklist": 21,
         "mistakes": 33,
-        "quiz": 329,
-        "sections": 380
+        "quiz": 294,
+        "sections": 345
       },
       "missing_sections": {
         "ccq": 67,
         "checklist": 10,
         "connects": 32,
         "examples": 36,
-        "memory-trick": 311,
+        "memory-trick": 276,
         "mistakes": 13,
         "observe": 42,
         "quiz": 20,
@@ -148,14 +148,14 @@
   },
   "profile_scoring": {
     "scored": 2137,
-    "meets": 1611,
-    "fails": 526,
+    "meets": 1646,
+    "fails": 491,
     "breakdown": {
       "ccq": 69,
       "checklist": 135,
       "mistakes": 95,
-      "quiz": 385,
-      "sections": 512
+      "quiz": 350,
+      "sections": 477
     }
   },
   "gaps_by_lang": {
@@ -277,13 +277,13 @@
     "fr": {
       "pages": 1101,
       "scored": 1101,
-      "meets": 748,
-      "fails": 353,
+      "meets": 783,
+      "fails": 318,
       "missing_sections": {
         "ccq": 49,
         "connects": 20,
         "examples": 24,
-        "memory-trick": 301,
+        "memory-trick": 266,
         "mistakes": 2,
         "observe": 16,
         "quiz": 10,
@@ -292,8 +292,8 @@
       },
       "failing_checks": {
         "mistakes": 7,
-        "quiz": 291,
-        "sections": 353
+        "quiz": 256,
+        "sections": 318
       }
     },
     "hy": {
@@ -408,7 +408,7 @@
     "grammar": {
       "n": 2137,
       "median": 11,
-      "full11": 1402,
+      "full11": 1437,
       "ge9": 1737
     },
     "vocabulary": {
@@ -471,7 +471,7 @@
     "fr": {
       "n": 1101,
       "median": 11,
-      "full11": 740,
+      "full11": 775,
       "ge9": 1073,
       "thin": 1
     },
@@ -617,7 +617,7 @@
     "fr/a2": {
       "n": 202,
       "median": 10.0,
-      "full11": 35
+      "full11": 70
     },
     "fr/b1": {
       "n": 246,
