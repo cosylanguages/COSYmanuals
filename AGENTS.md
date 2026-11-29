@@ -41,6 +41,15 @@ Seven such links were repaired during the A1 completion; check new pages for the
 - Two page renderers exist (Python `fr_topic_build` batch scripts, and
   `shared/studio/manual-core.js`); they can drift. Consolidation is a tracked decision.
 
+## Deploy recovery
+- If a Pages run ends `pages build and deployment → deploy failure` while the build job succeeded, the
+  log says `Fetching artifact metadata failed`. That is a GitHub-side transient fault, not a repo fault.
+- The automation token cannot re-run jobs or request a Pages rebuild (both return
+  `403 Resource not accessible by integration`), and the git credential helper authenticates as a
+  read-only identity. The working recovery is an empty commit on `main`:
+  `git commit --allow-empty -m "Retrigger Pages deployment"` then push with the user's PAT via an
+  askpass helper (`git -c credential.helper= push` with `GIT_ASKPASS`).
+
 ## Status (last update)
 - French A1: 202/202 written. French A2: 202/202 written.
 - French B1: 123 of 246 written; all 131 grammar pages linked from the 65 B1 lessons are written, and the 123 remaining topics are the unlinked extension pages.
