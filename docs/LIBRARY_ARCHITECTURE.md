@@ -162,9 +162,10 @@ are then derived from it.
 | D4 | Shell rendering | static-generated / runtime cartridge | **static-generated** (print/offline/gating) | `library/` build |
 | D5 | Root `index.html` role | keep as "gated portal" / rebuild as open library entry | **rebuild as open library entry** (its copy contradicts the 2026-11-16 open-access decision and hardcodes `#6b202b` inline) | shell work |
 
-**Status 2026-11-29:** D1–D4 accepted and applied in Phase 1; D5 applied in Phase 2b — the
-root entry copy is corrected and now links to `library/index.html`; the legacy Supabase grid
-is retained and labelled "legacy viewer" (its login redirect JS is intentionally untouched).
+**Status 2026-11-29:** D1–D4 accepted and applied in Phase 1; D5 applied — the root entry
+copy is corrected, links to `library/index.html`, and the legacy Supabase catalog grid, modal
+and inline viewer script were removed. The root is now static; protected-manual sign-in lives
+only in the studio renderer and the publisher.
 
 ---
 
@@ -206,6 +207,11 @@ python3 scripts/build_library.py   # writes library/{index.html,library.json,lib
   output, so the catalog cannot change without regenerating), then runs
   `node scripts/check-internal-links.mjs --strict library` (fails on any broken card link).
   The generator is deterministic (byte-identical on rerun), so this check is stable.
+- **Root entry (`index.html`):** now a short static page (hero, bootcamps, footer). The gated
+  Supabase grid, modal, `<style>` block, `marked` CDN and inline viewer script are gone, so no
+  inline code calls Supabase. Shared `auth-sso.js` / `cms-editor.js` and the Supabase SDK remain
+  for ecosystem SSO and the founder editor. `tests/test_login_redirect.js` now asserts only the
+  studio renderer and publisher redirects.
 
 Two Tatar A1 level hubs were skipped because `manuals/tt/grammar/a1/index.html` and
 `manuals/tt/vocabulary/a1/index.html` are redirect stubs pointing at a non-existent path
