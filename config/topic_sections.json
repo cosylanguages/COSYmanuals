@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "standard": "CONTENT_ARCHITECTURE.md §3 / manuals/en/grammar/a1/GRAMMAR_STANDARD.md",
+  "boilerplate_marker": "Voici un exemple clair",
+  "sections": [
+    {
+      "id": "theme",
+      "order": 1,
+      "name": "Thematic anchor",
+      "any_of": ["class=\"eyebrow\""]
+    },
+    {
+      "id": "examples",
+      "order": 2,
+      "name": "Situational context examples",
+      "any_of": ["class=\"examples\"", "gv-open", "gv-lines"]
+    },
+    {
+      "id": "observe",
+      "order": 3,
+      "name": "Guided observation",
+      "any_of": ["👀"]
+    },
+    {
+      "id": "ccq",
+      "order": 4,
+      "name": "Concept check (CCQs)",
+      "any_of": ["ccq-panel", "CCQ"]
+    },
+    {
+      "id": "rule",
+      "order": 5,
+      "name": "Main rule and formula",
+      "any_of": ["class=\"table-wrap\"", "<table"]
+    },
+    {
+      "id": "think-like",
+      "order": 6,
+      "name": "Think like a native",
+      "any_of": ["class=\"box native\"", "class=\"box why\""]
+    },
+    {
+      "id": "mistakes",
+      "order": 7,
+      "name": "Common mistakes",
+      "any_of": ["class=\"mflip\""]
+    },
+    {
+      "id": "memory-trick",
+      "order": 8,
+      "name": "Memory trick",
+      "any_of": ["💡"]
+    },
+    {
+      "id": "connects",
+      "order": 9,
+      "name": "Connects to",
+      "any_of": ["class=\"box connect\""]
+    },
+    {
+      "id": "checklist",
+      "order": 10,
+      "name": "Self-assessment checklist",
+      "any_of": ["class=\"check-item\""]
+    },
+    {
+      "id": "quiz",
+      "order": 11,
+      "name": "Diagnostic quiz",
+      "any_of": ["quiz-panel"]
+    }
+  ],
+  "extras": {
+    "page-head": ["class=\"page-head\""],
+    "outcome-banner": ["outcome-banner"],
+    "gv-open": ["gv-open"],
+    "rule-box": ["class=\"box rule-box\""],
+    "pron": ["pron-callout"],
+    "second-examples": {"count_of": "class=\"examples\"", "at_least": 2},
+    "pager": ["class=\"pager\""]
+  },
+  "densities": {
+    "grammar-full": {
+      "modules": ["grammar"],
+      "sections": ["theme", "examples", "observe", "ccq", "rule", "think-like", "mistakes", "memory-trick", "connects", "checklist", "quiz"],
+      "status": "dominant in fr, ru, it, el and part of en"
+    },
+    "grammar-compact": {
+      "modules": ["grammar"],
+      "sections": ["theme", "observe", "rule", "think-like", "mistakes", "checklist", "quiz"],
+      "status": "de, es, pt, tt, ba, cv, hy, ka, br A1"
+    },
+    "vocabulary": {
+      "modules": ["vocabulary"],
+      "sections": [],
+      "status": "separate vocabulary widgets (vocab-word / vocab-def / vocab-ex); outside the 11-section grammar standard"
+    },
+    "communication": {
+      "modules": ["communication"],
+      "sections": [],
+      "status": "manuals/en/communication/a1/COMMUNICATION_STANDARD.md; outside the 11-section grammar standard"
+    }
+  },
+  "panels": {
+    "ccq": {"class": "ccq-panel", "attribute": "data-quiz"},
+    "quiz": {"class": "quiz-panel", "attribute": "data-quiz"}
+  },
+  "studio_minimums": {
+    "ccq": 3,
+    "quiz": 3,
+    "mistakes": 2,
+    "checklist": 2,
+    "optionsPerQuestion": 2
+  }
+}

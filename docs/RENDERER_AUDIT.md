@@ -187,3 +187,19 @@ The audit is heuristic. Detectors accept localized section ids (`contexte`/`regl
 `contesto`/`regola`/`pratica`, …) and alternate classes, and `💡` can appear in body copy, so
 section 8 coverage overstates a dedicated memory-trick component. `data-quiz` counts are parsed
 from the `ccq-panel` / `quiz-panel` attributes and are `None` when the panel is absent.
+
+## 10. Phase 3b step 1 (implemented)
+
+- **`config/topic_sections.json`** — the machine-readable contract: 11 ordered sections with
+  accepted detectors, extras, the four densities, panel definitions, and the studio minimums.
+  The audit reads the contract, so changing what "a section is" means editing JSON, not the script.
+- **`config/topic_baseline.json`** — snapshot of the current metrics (3,011 topics, 0 boilerplate),
+  written with `python3 scripts/audit_renderer.py --write-baseline`.
+- **CI**: `quality.yml` runs `python3 scripts/audit_renderer.py --check-baseline` on every push
+  and PR. It is **report-only**: it prints coverage and median drift and never fails the job.
+  `--strict-baseline` exits non-zero on regressions and is reserved for a later phase once the
+  current drift is understood.
+- Refactoring proof: the contract-aware audit reproduces the pre-refactor report exactly, apart
+  from one added `contract:` line.
+- Updating the baseline is deliberate: change the pages, run `--write-baseline`, and commit the
+  baseline diff together with the content change that justifies it.
