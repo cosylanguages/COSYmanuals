@@ -158,6 +158,255 @@
       "sections": 1908
     }
   },
+  "gaps_by_lang": {
+    "ba": {
+      "pages": 26,
+      "scored": 26,
+      "meets": 21,
+      "fails": 5,
+      "missing_sections": {
+        "checklist": 2,
+        "mistakes": 2,
+        "observe": 2
+      },
+      "failing_checks": {
+        "checklist": 3,
+        "sections": 2
+      }
+    },
+    "br": {
+      "pages": 22,
+      "scored": 22,
+      "meets": 0,
+      "fails": 22,
+      "missing_sections": {
+        "checklist": 3,
+        "mistakes": 3,
+        "observe": 22,
+        "quiz": 1,
+        "rule": 20,
+        "theme": 1,
+        "think-like": 1
+      },
+      "failing_checks": {
+        "quiz": 19,
+        "sections": 22
+      }
+    },
+    "cv": {
+      "pages": 28,
+      "scored": 28,
+      "meets": 24,
+      "fails": 4,
+      "missing_sections": {
+        "checklist": 2,
+        "mistakes": 2,
+        "observe": 2
+      },
+      "failing_checks": {
+        "checklist": 2,
+        "sections": 2
+      }
+    },
+    "de": {
+      "pages": 32,
+      "scored": 32,
+      "meets": 21,
+      "fails": 11,
+      "missing_sections": {
+        "checklist": 11,
+        "mistakes": 10,
+        "observe": 11,
+        "quiz": 8,
+        "rule": 1,
+        "theme": 5,
+        "think-like": 10
+      },
+      "failing_checks": {
+        "quiz": 2,
+        "sections": 11
+      }
+    },
+    "el": {
+      "pages": 101,
+      "scored": 101,
+      "meets": 0,
+      "fails": 101,
+      "missing_sections": {
+        "memory-trick": 101
+      },
+      "failing_checks": {
+        "sections": 101
+      }
+    },
+    "en": {
+      "pages": 269,
+      "scored": 269,
+      "meets": 14,
+      "fails": 255,
+      "missing_sections": {
+        "checklist": 22,
+        "connects": 17,
+        "examples": 21,
+        "memory-trick": 215,
+        "mistakes": 25,
+        "observe": 83,
+        "quiz": 22,
+        "rule": 32,
+        "theme": 12,
+        "think-like": 116
+      },
+      "failing_checks": {
+        "ccq": 1,
+        "mistakes": 17,
+        "quiz": 69,
+        "sections": 254
+      }
+    },
+    "es": {
+      "pages": 37,
+      "scored": 37,
+      "meets": 31,
+      "fails": 6,
+      "missing_sections": {
+        "checklist": 6,
+        "mistakes": 6,
+        "observe": 6,
+        "quiz": 5,
+        "theme": 6,
+        "think-like": 6
+      },
+      "failing_checks": {
+        "quiz": 1,
+        "sections": 6
+      }
+    },
+    "fr": {
+      "pages": 1101,
+      "scored": 1101,
+      "meets": 8,
+      "fails": 1093,
+      "missing_sections": {
+        "ccq": 49,
+        "connects": 20,
+        "examples": 24,
+        "memory-trick": 1041,
+        "mistakes": 2,
+        "observe": 16,
+        "quiz": 10,
+        "rule": 7,
+        "think-like": 1
+      },
+      "failing_checks": {
+        "mistakes": 7,
+        "quiz": 328,
+        "sections": 1093
+      }
+    },
+    "hy": {
+      "pages": 27,
+      "scored": 27,
+      "meets": 22,
+      "fails": 5,
+      "missing_sections": {
+        "checklist": 2,
+        "mistakes": 2,
+        "observe": 2
+      },
+      "failing_checks": {
+        "checklist": 3,
+        "sections": 2
+      }
+    },
+    "it": {
+      "pages": 106,
+      "scored": 106,
+      "meets": 0,
+      "fails": 106,
+      "missing_sections": {
+        "memory-trick": 98,
+        "observe": 8,
+        "think-like": 8
+      },
+      "failing_checks": {
+        "sections": 106
+      }
+    },
+    "ka": {
+      "pages": 26,
+      "scored": 26,
+      "meets": 20,
+      "fails": 6,
+      "missing_sections": {
+        "checklist": 2,
+        "mistakes": 2,
+        "observe": 2
+      },
+      "failing_checks": {
+        "checklist": 4,
+        "sections": 2
+      }
+    },
+    "pt": {
+      "pages": 35,
+      "scored": 35,
+      "meets": 31,
+      "fails": 4,
+      "missing_sections": {
+        "checklist": 4,
+        "mistakes": 4,
+        "observe": 4,
+        "quiz": 4,
+        "rule": 1,
+        "theme": 4,
+        "think-like": 4
+      },
+      "failing_checks": {
+        "sections": 4
+      }
+    },
+    "ru": {
+      "pages": 301,
+      "scored": 301,
+      "meets": 0,
+      "fails": 301,
+      "missing_sections": {
+        "ccq": 18,
+        "checklist": 13,
+        "connects": 2,
+        "examples": 2,
+        "memory-trick": 240,
+        "mistakes": 18,
+        "observe": 73,
+        "quiz": 4,
+        "rule": 5,
+        "theme": 4,
+        "think-like": 64
+      },
+      "failing_checks": {
+        "ccq": 2,
+        "checklist": 52,
+        "mistakes": 13,
+        "quiz": 18,
+        "sections": 301
+      }
+    },
+    "tt": {
+      "pages": 26,
+      "scored": 26,
+      "meets": 22,
+      "fails": 4,
+      "missing_sections": {
+        "checklist": 2,
+        "mistakes": 2,
+        "observe": 2
+      },
+      "failing_checks": {
+        "checklist": 2,
+        "sections": 2
+      }
+    }
+  },
   "by_module": {
     "communication": {
       "n": 270,

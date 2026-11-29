@@ -15,6 +15,7 @@ Usage:
   python3 scripts/audit_renderer.py --write-baseline
   python3 scripts/audit_renderer.py --check-baseline            # report only
   python3 scripts/audit_renderer.py --check-baseline --strict-baseline
+  python3 scripts/audit_renderer.py --gaps                      # per-language backlog
 """
 import html
 import json
@@ -188,6 +189,8 @@ def compute(contract):
     profiles = {k: {"n": 0, "scored": 0, "meets": 0, "fails": 0,
                     "failure_breakdown": Counter(), "missing_sections": Counter()}
                 for k in densities}
+    gaps = defaultdict(lambda: {"pages": 0, "scored": 0, "meets": 0, "fails": 0,
+                                "missing_sections": Counter(), "failing_checks": Counter()})
     scored = meets = 0
     fail_breakdown = Counter()
     missing_breakdown = Counter()
@@ -232,6 +235,7 @@ def compute(contract):
         prof = profiles[density]
         prof["n"] += 1
         required = contract["densities"][density].get("sections") or []
+        missing, failures = [], []
         if required:
             prof["scored"] += 1
             scored += 1
@@ -248,6 +252,20 @@ def compute(contract):
             else:
                 prof["meets"] += 1
                 meets += 1
+        if module == "grammar":
+            gap = gaps[lang]
+            gap["pages"] += 1
+            if required:
+                gap["scored"] += 1
+                if failures:
+                    gap["fails"] += 1
+                    for name in failures:
+                        if name not in missing:
+                            gap["failing_checks"][name] += 1
+                    for sid in missing:
+                        gap["missing_sections"][sid] += 1
+                else:
+                    gap["meets"] += 1
 
         b = by_module[module]
         b["n"] += 1
@@ -288,6 +306,11 @@ def compute(contract):
                      for k, v in sorted(profiles.items())},
         "profile_scoring": {"scored": scored, "meets": meets, "fails": scored - meets,
                             "breakdown": dict(sorted(fail_breakdown.items()))},
+        "gaps_by_lang": {lang: {"pages": gap["pages"], "scored": gap["scored"],
+                                "meets": gap["meets"], "fails": gap["fails"],
+                                "missing_sections": dict(sorted(gap["missing_sections"].items())),
+                                "failing_checks": dict(sorted(gap["failing_checks"].items()))}
+                         for lang, gap in sorted(gaps.items())},
         "by_module": {k: {"n": v["n"], "median": median(v["scores"]),
                           "full11": v["full"], "ge9": v["ge9"]}
                       for k, v in sorted(by_module.items())},
@@ -351,6 +374,19 @@ def print_report(m, contract):
             print(f"  {k:6}n={v['n']:4} median={v['median']:4.1f} 11/11={v['full11']}")
 
 
+def print_gaps(metrics):
+    print("\ngaps by language (grammar pages, profile-scored):")
+    print(f"  {'lang':4} {'pages':>5} {'scored':>7} {'meets':>6} {'fails':>6}  top gaps")
+    for lang, gap in metrics["gaps_by_lang"].items():
+        items = [("missing:" + k, v) for k, v in gap["missing_sections"].items()]
+        items += [("below:" + k, v) for k, v in gap["failing_checks"].items() if k != "sections"]
+        items.sort(key=lambda kv: (-kv[1], kv[0]))
+        top = ", ".join(f"{k}={v}" for k, v in items[:5]) or "-"
+        print(f"  {lang:4} {gap['pages']:5d} {gap['scored']:7d} {gap['meets']:6d} "
+              f"{gap['fails']:6d}  {top}")
+    print("  (missing = section absent; below = present but under the profile minimum; pages can fail several)")
+
+
 def compare(base, cur):
     out, regressions = [], []
     bt, ct = base["topics"], cur["topics"]
@@ -400,6 +436,10 @@ def main():
             json.dump(metrics, fh, indent=2)
             fh.write("\n")
         print(f"wrote config/topic_baseline.json ({metrics['topics']} topics)")
+        return
+
+    if "--gaps" in sys.argv:
+        print_gaps(metrics)
         return
 
     if "--check-baseline" in sys.argv:

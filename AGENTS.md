@@ -50,6 +50,7 @@ Seven such links were repaired during the A1 completion; check new pages for the
 - Renderer/template audit: three densities (full grammar, compact grammar, vocab/communication); `manual-core.js` is a studio-only preview, not the page renderer. See `docs/RENDERER_AUDIT.md`.
 - Renderer contract: `config/topic_sections.json` → generated `shared/studio/topic-contract.js` (drift-guarded); baseline `config/topic_baseline.json`; CI runs `scripts/audit_renderer.py --check-baseline` report-only.
 - Audit scoring is profile-aware: closest contract density by Jaccard; vocabulary/communication counted but unscored. CCQ floor is 2 (standard allows 2–4).
+- `python3 scripts/audit_renderer.py --gaps` prints per-language backlog (`missing:` vs `below:`); baseline stores `gaps_by_lang`.
 - Memory trick is section 8: model `memoryTrick`, rendered as `box memory`, label `memoryTitle`; detector uses heading ancestry (💡 outside CCQ/quiz panels). Required in `grammar-full` only.
 - Page profiles: topic `density` selects a contract profile (`grammar-full` 11 sections; `grammar-compact` 7 with 1 quiz/1 mistake/2 checklist); readiness and rendering follow it.
 - Page copy: `Contract.labels` (en default + all 13 other studio languages) → `labelsFor(topic)`; topic-level `labels` overrides any string; escape all labels.

@@ -318,3 +318,33 @@ and are `None` when the panel is absent.
   detector just said they did.
 - Tests: a 💡 heading inside a CCQ panel is not a memory trick; a 💡 heading in a box is; the full
   profile requires the field. Baseline regenerated. No page under `manuals/` was edited.
+
+## 18. Phase 3b step 3g: per-language gap report
+
+- `python3 scripts/audit_renderer.py --gaps` prints grammar compliance by language. The same data
+  is stored under `gaps_by_lang` in the baseline, so it can be diffed between runs.
+- Columns: pages, profile-scored, meets, fails, and the five largest gaps. `missing:` means the
+  section is absent; `below:` means it is present but under the profile minimum. A page can fail
+  several checks.
+
+| lang | pages | meets | largest gaps |
+|---|---:|---:|---|
+| el | 101 | 0 | missing memory-trick 101 (only gap) |
+| it | 106 | 0 | memory-trick 98, observe 8, think-like 8 |
+| ru | 301 | 0 | memory-trick 240, observe 73, think-like 64, checklist below 52 |
+| fr | 1,101 | 8 | memory-trick 1,041, quiz below 328, CCQ missing 49 |
+| en | 269 | 14 | memory-trick 215, think-like 116, observe 83, quiz below 69 |
+| de | 32 | 21 | checklist 11, observe 11, mistakes 10, think-like 10 |
+| br | 22 | 0 | observe 22, rule 20, quiz below 19 |
+| es | 37 | 31 | checklist/mistakes/observe/theme/think-like 6 each |
+| pt | 35 | 31 | checklist/mistakes/observe/quiz/theme 4 each |
+| ba | 26 | 21 | checklist below 3, checklist/mistakes/observe missing 2 |
+| cv | 28 | 24 | checklist below 2, checklist/mistakes/observe missing 2 |
+| hy | 27 | 22 | checklist below 3, checklist/mistakes/observe missing 2 |
+| ka | 26 | 20 | checklist below 4, checklist/mistakes/observe missing 2 |
+| tt | 26 | 22 | checklist below 2, checklist/mistakes/observe missing 2 |
+
+- Highest leverage, in order: **memory trick** on Greek (101 pages, their only gap), Italian (98),
+  Russian (240), French (1,041) and English (215); then **quiz count** on French (328 below) and
+  English (69); then **observe/rule** on Breton (22/20) and Turkish (2 each).
+- This is a read-only report. No page under `manuals/` was edited.
