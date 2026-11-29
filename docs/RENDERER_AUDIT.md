@@ -257,3 +257,17 @@ and are `None` when the panel is absent.
 - **Tests.** `tests/test_density_profile.js` covers defaults, required sections, per-profile
   minimums, readiness and rendered shape; it runs explicitly in both workflows.
 - **Baseline unchanged.** The audit does not score profiles yet; this is authoring support only.
+
+## 14. Phase 3b step 3c: localized page copy (implemented)
+
+- The contract now carries `labels`: an English default pack plus `fr`, `de`, `es`, `it`, `pt`,
+  `ru`, `el`. Values follow the headings already shipped in those manuals; languages without a
+  pack fall back to English.
+- `labelsFor(topic)` merges English → language pack → `topic.labels`, so any page can override a
+  string. `fillTemplate` resolves `{language}`, `{module}` and `{level}`.
+- Every page-copy string now comes from the pack: formula, outcome, platform link, observation,
+  CCQ, score, why, native, pronunciation, more examples, mistakes, connects, checklist, quiz,
+  celebration, reset, pager, footer and back link. Labels are escaped before output.
+- Studio readiness labels remain English UI chrome; only the rendered page is localized.
+- `tests/test_labels.js` (10 tests) covers defaults, fallback, per-topic overrides, pack
+  completeness, French/English rendering, escaping and missing values; it runs in both workflows.

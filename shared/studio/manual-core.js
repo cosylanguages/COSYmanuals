@@ -150,6 +150,18 @@
     return Object.assign({}, Contract.studio_minimums, densitySpec(topic).minimums || {});
   }
 
+  function labelsFor(topic) {
+    const t = topic || {};
+    const packs = Contract.labels.packs;
+    return Object.assign({}, packs[Contract.labels.default] || {}, packs[t.iso] || {}, t.labels || {});
+  }
+
+  function fillTemplate(template, vars) {
+    return String(template || '').replace(/\{(\w+)\}/g, function (m, key) {
+      return vars[key] !== undefined ? String(vars[key]) : m;
+    });
+  }
+
   /** Checks for the topic standard. Same shape every COSY studio uses. */
   function getReadiness(topic) {
     const t = topic || {};
@@ -283,6 +295,7 @@
   /** The text between <main> and </main>: this is what a protected record stores as `body`. */
   function renderMain(topic) {
     const t = topic;
+    const L = labelsFor(t);
     const f = t.formula || {};
     const out = [];
     out.push('<div class="page-head">\n' +
@@ -293,25 +306,25 @@
 
     const formulaExamples = list(f.examples).map(text).filter(Boolean);
     if (text(f.formula) || formulaExamples.length) {
-      out.push('<div class="box mint">\n <h3>⚡ Formula &amp; Key Examples</h3>\n' +
+      out.push('<div class="box mint">\n <h3>' + escapeHtml(L.formulaTitle) + '</h3>\n' +
         ' <p><code>' + escapeHtml(f.formula) + '</code></p>\n <ul>' +
         formulaExamples.map(function (e) { return '<li>' + inline(e) + '</li>'; }).join('') + '</ul>\n</div>');
     }
 
     if (text(t.outcome)) {
-      out.push('<div class="box outcome-banner"><strong>🎯 What you can communicate after this page:</strong> ' + inline(t.outcome) + '</div>');
+      out.push('<div class="box outcome-banner"><strong>' + escapeHtml(L.outcome) + '</strong> ' + inline(t.outcome) + '</div>');
     }
 
     out.push('<div class="box platform-link">\n <!-- TODO: Verify COSYplatform lesson availability for ' + escapeHtml(t.iso + '/' + t.level + '/' + t.slug) + ' -->\n' +
-      ' <strong>📖 Full Interactive Lesson:</strong>\n Practice this topic on COSYplatform:\n' +
-      ' <a href="' + escapeHtml(platformUrl(t)) + '" target="_blank" rel="noopener">Open Lesson on COSYplatform →</a>\n</div>');
+      ' <strong>' + escapeHtml(L.platformLabel) + '</strong>\n ' + escapeHtml(L.platformPractice) + '\n' +
+      ' <a href="' + escapeHtml(platformUrl(t)) + '" target="_blank" rel="noopener">' + escapeHtml(L.platformOpen) + '</a>\n</div>');
 
-    if (text(t.notice)) out.push('<div class="box mint">\n <h3>👀 What do you notice?</h3>\n <p>' + inline(t.notice) + '</p>\n</div>');
+    if (text(t.notice)) out.push('<div class="box mint">\n <h3>' + escapeHtml(L.observeTitle) + '</h3>\n <p>' + inline(t.notice) + '</p>\n</div>');
 
     const ccqItems = list(t.ccqs).filter(function (q) { return q && text(q.question); });
     if (ccqItems.length) {
       out.push('<div class="ccq-panel" data-quiz="' + quizData(t.ccqs) + '">\n' +
-        ' <div class="quiz-head"><h3>💡 Check your understanding</h3><span class="quiz-score">Score: 0 / ' +
+        ' <div class="quiz-head"><h3>' + escapeHtml(L.ccqTitle) + '</h3><span class="quiz-score">' + escapeHtml(L.score) + ' 0 / ' +
         ccqItems.length + '</span></div>\n' + renderQuestions(t.ccqs) + '\n</div>');
     }
 
@@ -325,42 +338,42 @@
     const paras = list(r.paragraphs).map(text).filter(Boolean);
     if (paras.length) out.push('<div class="box rule-box">' + paras.map(function (p) { return '<p>' + inline(p) + '</p>'; }).join('') + '</div>');
 
-    if (text(t.why)) out.push('<div class="box why">\n <h3>&#9733; Why this matters</h3>\n <p>' + inline(t.why) + '</p>\n</div>');
-    if (text(t.native)) out.push('<div class="box native">\n <h3>&#128173; Think like a native speaker</h3>\n <p>' + inline(t.native) + '</p>\n</div>');
-    if (text(t.pronunciation)) out.push('<div class="pron-callout">\n <h3>🗣️ Pronunciation Note</h3>\n <p>' + inline(t.pronunciation) + '</p>\n</div>');
+    if (text(t.why)) out.push('<div class="box why">\n <h3>' + escapeHtml(L.whyTitle) + '</h3>\n <p>' + inline(t.why) + '</p>\n</div>');
+    if (text(t.native)) out.push('<div class="box native">\n <h3>' + escapeHtml(L.nativeTitle) + '</h3>\n <p>' + inline(t.native) + '</p>\n</div>');
+    if (text(t.pronunciation)) out.push('<div class="pron-callout">\n <h3>' + escapeHtml(L.pronunciationTitle) + '</h3>\n <p>' + inline(t.pronunciation) + '</p>\n</div>');
 
     const ex = list(t.examples).map(text).filter(Boolean);
-    if (ex.length) out.push('<div class="examples"><span class="label">More examples</span><ul>' + ex.map(function (e) { return '<li>' + inline(e) + '</li>'; }).join('') + '</ul></div>');
+    if (ex.length) out.push('<div class="examples"><span class="label">' + escapeHtml(L.moreExamples) + '</span><ul>' + ex.map(function (e) { return '<li>' + inline(e) + '</li>'; }).join('') + '</ul></div>');
 
     const mistakeItems = list(t.mistakes).filter(function (m) { return m && text(m.wrong) && text(m.right); });
     if (mistakeItems.length) {
-      out.push('<div class="mistakes">\n <div class="m-title">&#9888;&#65039; Common mistakes</div>\n' +
+      out.push('<div class="mistakes">\n <div class="m-title">' + escapeHtml(L.mistakesTitle) + '</div>\n' +
         mistakeItems.map(function (m) {
           return ' <div class="mflip">\n  <div class="wrong-line"><span class="x">&#10060;</span><span class="wrong-text">' + inline(m.wrong) + '</span></div>\n' +
-            '  <span class="hint">tap to see the correct form</span>\n' +
+            '  <span class="hint">' + escapeHtml(L.mistakeHint) + '</span>\n' +
             '  <div class="right-line"><span class="c">&#9989;</span><span>' + inline(m.right) + '</span></div>\n </div>';
         }).join('\n') + '\n</div>');
     }
 
-    if (text(t.connects)) out.push('<div class="box connect">\n <h3>🔗 Connects to what you already know</h3>\n <p>' + inline(t.connects) + '</p>\n</div>');
+    if (text(t.connects)) out.push('<div class="box connect">\n <h3>' + escapeHtml(L.connectsTitle) + '</h3>\n <p>' + inline(t.connects) + '</p>\n</div>');
 
     const checkItems = list(t.checklist).map(text).filter(Boolean);
     if (checkItems.length) {
-      out.push('<div class="checklist" data-key="' + escapeHtml(t.slug) + '">\n <h3>&#127919; Can you already use this?</h3>\n ' +
+      out.push('<div class="checklist" data-key="' + escapeHtml(t.slug) + '">\n <h3>' + escapeHtml(L.checklistTitle) + '</h3>\n ' +
         checkItems.map(function (c) { return '<label class="check-item"><input type="checkbox"><span>' + inline(c) + '</span></label>'; }).join('') +
         '\n <div class="check-progress"></div>\n</div>');
     }
 
     const quizItems = list(t.quiz).filter(function (q) { return q && text(q.question); });
     if (quizItems.length) {
-      out.push('<div class="quiz-panel" data-quiz="' + quizData(t.quiz) + '">\n <div class="quiz-head"><h2>Quick check</h2><span class="quiz-score">Score: 0 / ' +
+      out.push('<div class="quiz-panel" data-quiz="' + quizData(t.quiz) + '">\n <div class="quiz-head"><h2>' + escapeHtml(L.quizTitle) + '</h2><span class="quiz-score">' + escapeHtml(L.score) + ' 0 / ' +
         quizItems.length + '</span></div>\n' + renderQuestions(t.quiz) +
-        '\n <p class="celebration-msg">🎉 Progress Celebration: You have completed this topic!</p>\n <button type="button" class="quiz-reset">Reset quiz</button>\n</div>');
+        '\n <p class="celebration-msg">' + escapeHtml(L.celebration) + '</p>\n <button type="button" class="quiz-reset">' + escapeHtml(L.resetQuiz) + '</button>\n</div>');
     }
 
     const pager = [];
-    if (t.prev && text(t.prev.slug)) pager.push('<a class="prev" href="../topics/' + escapeHtml(t.prev.slug) + '.html"><span class="dir">&larr; Previous</span><span class="ttl">' + escapeHtml(t.prev.title || t.prev.slug) + '</span></a>');
-    if (t.next && text(t.next.slug)) pager.push('<a class="next" href="../topics/' + escapeHtml(t.next.slug) + '.html"><span class="dir">Next &rarr;</span><span class="ttl">' + escapeHtml(t.next.title || t.next.slug) + '</span></a>');
+    if (t.prev && text(t.prev.slug)) pager.push('<a class="prev" href="../topics/' + escapeHtml(t.prev.slug) + '.html"><span class="dir">' + escapeHtml(L.previous) + '</span><span class="ttl">' + escapeHtml(t.prev.title || t.prev.slug) + '</span></a>');
+    if (t.next && text(t.next.slug)) pager.push('<a class="next" href="../topics/' + escapeHtml(t.next.slug) + '.html"><span class="dir">' + escapeHtml(L.next) + '</span><span class="ttl">' + escapeHtml(t.next.title || t.next.slug) + '</span></a>');
     if (pager.length) out.push('<div class="pager">' + pager.join('') + '</div>');
 
     return out.join('\n\n');
@@ -373,8 +386,11 @@
   function renderTopicPage(topic, options) {
     const t = topic;
     const opts = options || {};
-    const langName = LANGUAGES[t.iso] || t.iso;
-    const moduleName = t.module ? t.module.charAt(0).toUpperCase() + t.module.slice(1) : '';
+    const L = labelsFor(t);
+    const levelName = String(t.level).toUpperCase();
+    const langName = L.languageName || LANGUAGES[t.iso] || t.iso;
+    const moduleName = (L.modules && L.modules[t.module]) || (t.module ? t.module.charAt(0).toUpperCase() + t.module.slice(1) : '');
+    const footerText = fillTemplate(L.footerLine, { language: langName, module: moduleName, level: levelName });
     return '<!DOCTYPE html>\n<html lang="' + escapeHtml(t.iso) + '" data-lang-theme="' + escapeHtml(t.iso) + '">\n<head>\n' +
       '<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n' +
       '<title>' + escapeHtml(t.title) + ' · COSYlanguages</title>\n' +
@@ -384,8 +400,8 @@
       '<link rel="stylesheet" href="../assets/style.css">\n</head>\n<body>\n' +
       '<nav id="cosy-nav" aria-label="Main navigation"></nav>\n\n<main class="container">' + renderMain(t) + '</main>' +
       '<footer class="site">\n <div class="container">\n' +
-      ' <div>COSYlanguages · ' + escapeHtml(langName) + ' ' + escapeHtml(moduleName) + ' Manual, Level ' + escapeHtml(String(t.level).toUpperCase()) + ' · interactive web edition</div>\n' +
-      ' <div><a href="../index.html">&larr; Back to the ' + escapeHtml(String(t.level).toUpperCase()) + ' index</a></div>\n </div>\n</footer>\n' +
+      ' <div>COSYlanguages · ' + escapeHtml(footerText) + '</div>\n' +
+      ' <div><a href="../index.html">' + escapeHtml(fillTemplate(L.backToIndex, { level: levelName })) + '</a></div>\n </div>\n</footer>\n' +
       '<script src="../assets/app.js"></script>\n</body>\n</html>\n';
   }
 
@@ -491,6 +507,7 @@
     parseMistakes: parseMistakes, formatMistakes: formatMistakes,
     LANGUAGES: LANGUAGES, MODULES: MODULES, LEVELS: LEVELS, MIN: MIN, CONTRACT: Contract,
     densityFor: densityFor, densitySpec: densitySpec, requiredSections: requiredSections, minimumsFor: minimumsFor,
+    labelsFor: labelsFor, fillTemplate: fillTemplate,
     FORBIDDEN_PATTERNS: FORBIDDEN_PATTERNS,
     escapeHtml: escapeHtml, inline: inline, quizData: quizData, parseQuizData: parseQuizData,
     createBlankTopic: createBlankTopic, blankQuestion: blankQuestion,
