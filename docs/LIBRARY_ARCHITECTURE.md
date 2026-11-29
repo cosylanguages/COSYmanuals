@@ -162,8 +162,9 @@ are then derived from it.
 | D4 | Shell rendering | static-generated / runtime cartridge | **static-generated** (print/offline/gating) | `library/` build |
 | D5 | Root `index.html` role | keep as "gated portal" / rebuild as open library entry | **rebuild as open library entry** (its copy contradicts the 2026-11-16 open-access decision and hardcodes `#6b202b` inline) | shell work |
 
-**Status 2026-11-29:** D1–D4 accepted and applied in Phase 1; D5 accepted in principle,
-not yet implemented (root `index.html` is unchanged).
+**Status 2026-11-29:** D1–D4 accepted and applied in Phase 1; D5 applied in Phase 2b — the
+root entry copy is corrected and now links to `library/index.html`; the legacy Supabase grid
+is retained and labelled "legacy viewer" (its login redirect JS is intentionally untouched).
 
 ---
 
