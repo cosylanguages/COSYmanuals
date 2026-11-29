@@ -136,7 +136,7 @@ renderer will not fix them.
 Why: the shipped standard is **2 CCQs**, while the studio demands 3.
 
 - CCQ items/page: 2 → **1,711 pages**, 3 → 16, none → 1,282
-- Quiz items/page: 1 → **929**, 2 → 359, 3 → 711, 4 → 703, none → 247, invalid `data-quiz` JSON → 60
+- Quiz items/page: 1 → **929**, 2 → 419, 3 → 711, 4 → 703, none → 247 (the 60 values once reported as invalid were entity-escaped, not corrupt)
 
 ## 6. Findings
 
@@ -148,8 +148,9 @@ Why: the shipped standard is **2 CCQs**, while the studio demands 3.
   `box native` with 💡.
 - **F4.** The shared layer that already works is the component/class vocabulary and tokens. That is
   the right contract boundary.
-- **F5.** 60 pages have `data-quiz` values that are not valid JSON; any single data-driven renderer
-  must validate or tolerate them first.
+- **F5.** The 60 `data-quiz` values once flagged as invalid are `&quot;`-escaped — the intended
+  `quizData()` encoding, valid after HTML-entity decoding. `parseQuizData` now decodes and validates
+  them, and a full-repo test proves every shipped attribute parses.
 - **F6.** The `AGENTS.md` "still boilerplate" status is stale: the documented detector
   (`Voici un exemple clair`) matches **0 of 3,011** pages. Do not plan work around stale counts.
 
@@ -186,7 +187,8 @@ regeneration. Nothing in this order touches `manuals/**`.
 The audit is heuristic. Detectors accept localized section ids (`contexte`/`regle`/`pratique`,
 `contesto`/`regola`/`pratica`, …) and alternate classes, and `💡` can appear in body copy, so
 section 8 coverage overstates a dedicated memory-trick component. `data-quiz` counts are parsed
-from the `ccq-panel` / `quiz-panel` attributes and are `None` when the panel is absent.
+from the `ccq-panel` / `quiz-panel` attributes after HTML-entity decoding (the shipped encoding),
+and are `None` when the panel is absent.
 
 ## 10. Phase 3b step 1 (implemented)
 
@@ -219,3 +221,18 @@ from the `ccq-panel` / `quiz-panel` attributes and are `None` when the panel is 
 - **Not done yet** (step 3): localized copy, compact-density profile, `data-quiz` validation, and
   the `platform-link` TODO. Minimums are now configuration, but their *values* are unchanged, so
   the audit baseline is untouched.
+
+## 12. Phase 3b step 3a: data-quiz validation (implemented)
+
+- **Root cause:** the 60 values flagged as invalid JSON were `&quot;`-escaped
+  (`[{&quot;correct&quot;: 1}]`) on French C1 communication pages. That is exactly what
+  `quizData()` emits so the key survives a double-quoted attribute; browsers entity-decode it.
+  The audit was parsing raw source without decoding.
+- **Shared parser:** `manual-core.parseQuizData(raw)` decodes entities, parses, requires an array of
+  `{correct: <number>}` entries, and throws a contextual `Invalid data-quiz JSON` error.
+  `quizData` is now exported too, so the round-trip is testable.
+- **Audit fix:** `scripts/audit_renderer.py` HTML-unescapes `data-quiz` before parsing. The only
+  baseline change is the expected one: quiz buckets move 60 values from `-1` (invalid) to `2`.
+- **Tests:** `tests/test_quiz_data.js` covers plain/escaped/round-trip/invalid cases and scans every
+  `data-quiz` attribute under `manuals/` (thousands) asserting they all parse.
+- No page was edited; the encoding is correct and unchanged.

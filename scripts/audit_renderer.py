@@ -16,6 +16,7 @@ Usage:
   python3 scripts/audit_renderer.py --check-baseline            # report only
   python3 scripts/audit_renderer.py --check-baseline --strict-baseline
 """
+import html
 import json
 import os
 import re
@@ -54,7 +55,7 @@ def item_count(rx, text):
     if not m:
         return None
     try:
-        return len(json.loads(m.group(1)))
+        return len(json.loads(html.unescape(m.group(1))))
     except Exception:
         return -1
 

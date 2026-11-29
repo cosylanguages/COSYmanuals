@@ -196,6 +196,35 @@
       .map(function (q) { return { correct: q.correct }; })));
   }
 
+  const HTML_ENTITIES = { '&quot;': '"', '&#39;': "'", '&apos;': "'", '&lt;': '<', '&gt;': '>', '&amp;': '&' };
+
+  function decodeEntities(value) {
+    return String(value).replace(/&(quot|#39|apos|lt|gt|amp);/g, function (m) { return HTML_ENTITIES[m]; });
+  }
+
+  /** Parse a data-quiz attribute, including the entity-escaped form quizData emits. */
+  function parseQuizData(raw) {
+    if (Array.isArray(raw)) return raw;
+    if (raw === null || raw === undefined) return [];
+    const decoded = decodeEntities(raw).trim();
+    if (!decoded) return [];
+    let parsed;
+    try {
+      parsed = JSON.parse(decoded);
+    } catch (e) {
+      throw new Error('Invalid data-quiz JSON: ' + e.message + ' — near: ' + decoded.slice(0, 80));
+    }
+    if (!Array.isArray(parsed)) {
+      throw new Error('Invalid data-quiz JSON: expected an array, got ' + typeof parsed);
+    }
+    parsed.forEach(function (item, i) {
+      if (!item || typeof item !== 'object' || typeof item.correct !== 'number') {
+        throw new Error('Invalid data-quiz entry ' + (i + 1) + ': expected {correct: <number>}');
+      }
+    });
+    return parsed;
+  }
+
   /** The text between <main> and </main>: this is what a protected record stores as `body`. */
   function renderMain(topic) {
     const t = topic;
@@ -392,7 +421,7 @@
     parseMistakes: parseMistakes, formatMistakes: formatMistakes,
     LANGUAGES: LANGUAGES, MODULES: MODULES, LEVELS: LEVELS, MIN: MIN, CONTRACT: Contract,
     FORBIDDEN_PATTERNS: FORBIDDEN_PATTERNS,
-    escapeHtml: escapeHtml, inline: inline,
+    escapeHtml: escapeHtml, inline: inline, quizData: quizData, parseQuizData: parseQuizData,
     createBlankTopic: createBlankTopic, blankQuestion: blankQuestion,
     topicPath: topicPath, canonicalId: canonicalId, platformUrl: platformUrl,
     getReadiness: getReadiness,

@@ -46,3 +46,4 @@ Seven such links were repaired during the A1 completion; check new pages for the
 - English A1 to C2: all written; it is the reference for tone and page shape.
 - Renderer/template audit: three densities (full grammar, compact grammar, vocab/communication); `manual-core.js` is a studio-only preview, not the page renderer. See `docs/RENDERER_AUDIT.md`.
 - Renderer contract: `config/topic_sections.json` → generated `shared/studio/topic-contract.js` (drift-guarded); baseline `config/topic_baseline.json`; CI runs `scripts/audit_renderer.py --check-baseline` report-only.
+- `data-quiz` is entity-escaped by `quizData()`; read it with `manual-core.parseQuizData`, not raw `JSON.parse`.
