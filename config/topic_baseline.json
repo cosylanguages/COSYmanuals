@@ -4,15 +4,15 @@
   "coverage": {
     "theme": 2979,
     "examples": 1951,
-    "observe": 2142,
+    "observe": 2152,
     "ccq": 1732,
     "rule": 2284,
     "think-like": 2234,
     "mistakes": 2261,
-    "memory-trick": 1970,
-    "connects": 1828,
+    "memory-trick": 1980,
+    "connects": 1838,
     "checklist": 2866,
-    "quiz": 2887
+    "quiz": 2897
   },
   "score_hist": {
     "0": 19,
@@ -22,11 +22,11 @@
     "4": 132,
     "5": 294,
     "6": 156,
-    "7": 41,
+    "7": 31,
     "8": 251,
     "9": 31,
     "10": 147,
-    "11": 1559
+    "11": 1569
   },
   "extras": {
     "page-head": 2979,
@@ -46,10 +46,10 @@
   "quiz_hist": {
     "1": 735,
     "2": 394,
-    "3": 974,
+    "3": 984,
     "4": 703,
     "5": 2,
-    "None": 203
+    "None": 193
   },
   "scoring": "profile-aware: each page is scored against the closest contract density; vocabulary/communication are counted but not scored",
   "profile_minima": {
@@ -115,24 +115,24 @@
     "grammar-full": {
       "n": 1782,
       "scored": 1782,
-      "meets": 1559,
-      "fails": 223,
+      "meets": 1569,
+      "fails": 213,
       "failure_breakdown": {
         "ccq": 69,
         "checklist": 21,
         "mistakes": 33,
-        "quiz": 172,
-        "sections": 223
+        "quiz": 162,
+        "sections": 213
       },
       "missing_sections": {
         "ccq": 67,
         "checklist": 10,
-        "connects": 32,
+        "connects": 22,
         "examples": 36,
-        "memory-trick": 154,
+        "memory-trick": 144,
         "mistakes": 13,
-        "observe": 42,
-        "quiz": 20,
+        "observe": 32,
+        "quiz": 10,
         "rule": 16,
         "think-like": 28
       }
@@ -148,14 +148,14 @@
   },
   "profile_scoring": {
     "scored": 2137,
-    "meets": 1768,
-    "fails": 369,
+    "meets": 1778,
+    "fails": 359,
     "breakdown": {
       "ccq": 69,
       "checklist": 135,
       "mistakes": 95,
-      "quiz": 228,
-      "sections": 355
+      "quiz": 218,
+      "sections": 345
     }
   },
   "gaps_by_lang": {
@@ -277,23 +277,22 @@
     "fr": {
       "pages": 1101,
       "scored": 1101,
-      "meets": 905,
-      "fails": 196,
+      "meets": 915,
+      "fails": 186,
       "missing_sections": {
         "ccq": 49,
-        "connects": 20,
+        "connects": 10,
         "examples": 24,
-        "memory-trick": 144,
+        "memory-trick": 134,
         "mistakes": 2,
-        "observe": 16,
-        "quiz": 10,
+        "observe": 6,
         "rule": 7,
         "think-like": 1
       },
       "failing_checks": {
         "mistakes": 7,
         "quiz": 134,
-        "sections": 196
+        "sections": 186
       }
     },
     "hy": {
@@ -408,8 +407,8 @@
     "grammar": {
       "n": 2137,
       "median": 11,
-      "full11": 1559,
-      "ge9": 1737
+      "full11": 1569,
+      "ge9": 1747
     },
     "vocabulary": {
       "n": 604,
@@ -471,8 +470,8 @@
     "fr": {
       "n": 1101,
       "median": 11,
-      "full11": 897,
-      "ge9": 1073,
+      "full11": 907,
+      "ge9": 1083,
       "thin": 1
     },
     "hy": {
@@ -617,7 +616,7 @@
     "fr/a2": {
       "n": 202,
       "median": 11.0,
-      "full11": 192
+      "full11": 202
     },
     "fr/b1": {
       "n": 246,

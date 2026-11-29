@@ -332,7 +332,7 @@ and are `None` when the panel is absent.
 | el | 101 | 101 | none |
 | it | 106 | 98 | observe 8, think-like 8 |
 | ru | 301 | 225 | observe 73, think-like 64, checklist below 52, quiz below 18, ccq 18 |
-| fr | 1,101 | 905 | memory-trick 144, quiz below 134, CCQ missing 49 |
+| fr | 1,101 | 915 | memory-trick 134, quiz below 134, CCQ missing 49 |
 | en | 269 | 247 | no lesson page fails; 22 non-lesson pages remain (see below) |
 | de | 32 | 21 | checklist 11, observe 11, mistakes 10, think-like 10 |
 | br | 22 | 0 | observe 22, rule 20, quiz below 19 |
@@ -919,3 +919,34 @@ Two pages earned a trick by distinguishing verbs that look interchangeable:
   compact 209/355).
 - A2: 214 of 224 done. **10 pages remain**, and they are not uniform: each lacks `observe`, `connects`
   and the quiz panel entirely.
+
+### Batch thirty-five — the ten A2 pages with missing sections
+
+Ten A2 pages were not uniform: they had theme, examples, CCQ, rule, think-like, mistakes and checklist,
+but no `observe`, no memory trick, no `connects` and no quiz panel at all. They are the ten oldest A2
+topics — `le-futur-simple`, `limparfait-de-lindicatif`, `passe-compose-vs-imparfait`, `les-pronoms-en-et-y`
+and their neighbours.
+
+Each received three blocks built from its own content rather than from prose I invented:
+
+- the **observe** block quotes the page's own formation table ("Observez le tableau : « Si tu veux, on
+  part. » · « S'il pleut, nous resterons. » · « Si tu peux, appelle-moi. »").
+- the **trick** states the operative rule in one line.
+- the **connects** block links two sibling A2 pages, with labels taken from those pages' own `<h1>`.
+- the **quiz** panel holds three items, each with two options and an explanation.
+
+**One trap worth recording.** `observe` is detected by a literal `👀` anywhere in the file, *not* by a
+decoded heading, so writing the HTML entity `&#128064;` silently fails the section check even though the
+page renders correctly. The memory trick, by contrast, is matched on the decoded heading text, so
+`&#128161;` works there. Both now use the literal emoji in these ten pages.
+
+- **10 pages, 10 meets. A2 is complete: 202 of 202.**
+- French meets 905 → 915; failing French pages 196 → 186, all of them A1.
+- Totals: memory-trick coverage **1,980**; `observe` **2,152**; profile meets **1,778 of 2,137**
+  (full 1,569/1,782, compact 209/355).
+
+### Corrected denominators
+
+The per-level counts used in earlier notes were inflated. The grammar topic totals are A1 194, A2 202,
+B1 246, B2 209, C1 129, C2 121 — which sums to the 1,101 French pages the audit scores. A2 was described
+as "224" and A1 as "274"; both were wrong, and A2 closed at 202 of 202 rather than 224.
