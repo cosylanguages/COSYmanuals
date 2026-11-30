@@ -1,6 +1,11 @@
-// COSYlanguages A2 Lessico Italiano · Motore d'Interactivité
+// COSYlanguages A2 Lessico Italiano · Motore di interattività
 (function(){
  "use strict";
+ function initFlashcards(){
+   document.querySelectorAll('.flashcard').forEach(function(card){
+     card.addEventListener('click', function(){ card.classList.toggle('flipped'); });
+   });
+ }
  function initChecklists(){
    document.querySelectorAll('.checklist[data-key]').forEach(function(box){
      var key = 'cosy-it-vocab-a2-' + box.getAttribute('data-key');
@@ -50,6 +55,7 @@
    });
  }
  document.addEventListener('DOMContentLoaded', function(){
+   initFlashcards();
    initChecklists();
    initQuizzes();
  });
