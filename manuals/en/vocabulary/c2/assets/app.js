@@ -1,5 +1,14 @@
 /* COSYlanguages · Level C1 Vocabulary Manual Interactive Assets */
 document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('.flashcard').forEach(card => {
+    card.setAttribute('tabindex', '0');
+    const toggle = () => card.classList.toggle('flipped');
+    card.addEventListener('click', toggle);
+    card.addEventListener('keydown', e => {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); }
+    });
+  });
+
   document.querySelectorAll('.mflip').forEach(card => {
     card.addEventListener('click', () => {
       card.classList.toggle('revealed');
