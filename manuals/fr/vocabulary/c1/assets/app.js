@@ -1,6 +1,16 @@
 // COSYlanguages Lexique Français · Interactivité
 (function(){
  "use strict";
+ function initFlashcards(){
+   document.querySelectorAll('.flashcard').forEach(function(card){
+     card.setAttribute('tabindex', '0');
+     function toggle(){ card.classList.toggle('flipped'); }
+     card.addEventListener('click', toggle);
+     card.addEventListener('keydown', function(e){
+       if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); toggle(); }
+     });
+   });
+ }
  function initChecklists(){
    document.querySelectorAll('.checklist[data-key]').forEach(function(box){
      var key = 'cosy-fr-vocab-' + box.getAttribute('data-key');
@@ -57,5 +67,6 @@
  document.addEventListener('DOMContentLoaded', function(){
    initChecklists();
    initQuizzes();
+   initFlashcards();
  });
 })();
