@@ -1,5 +1,14 @@
 // COSYlanguages Russian Vocabulary Manual Interactivity
 document.addEventListener("DOMContentLoaded", () => {
+  // Flashcard flip
+  document.querySelectorAll(".flashcard").forEach((card) => {
+    card.setAttribute("tabindex", "0");
+    const toggle = () => card.classList.toggle("flipped");
+    card.addEventListener("click", toggle);
+    card.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); }
+    });
+  });
   // Checklist Persistence
   const checklist = document.querySelector(".checklist");
   if (checklist) {
