@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "generated": "2026-11-28T14:07:15Z",
-  "count": 2137,
+  "generated": "2026-11-30T01:17:21Z",
+  "count": 2138,
   "id_format": "<lang>-<level>-<slug>",
   "points": [
     {
@@ -8473,6 +8473,16 @@
       "subtitle": "J'y vais, j'y pense, il s'y intéresse.",
       "path": "manuals/fr/grammar/a2/topics/pronom-y-remplacement-dun-lieu-a-nom.html",
       "url": "https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a2/topics/pronom-y-remplacement-dun-lieu-a-nom.html"
+    },
+    {
+      "id": "fr-a2-pronoms-relatifs-dont-complement-introduit-par-de",
+      "lang": "fr",
+      "level": "a2",
+      "slug": "pronoms-relatifs-dont-complement-introduit-par-de",
+      "title": "Le pronom relatif dont",
+      "subtitle": "La personne dont je parle, le livre dont j'ai besoin, l'auteur dont j'ai lu trois romans.",
+      "path": "manuals/fr/grammar/a2/topics/pronoms-relatifs-dont-complement-introduit-par-de.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a2/topics/pronoms-relatifs-dont-complement-introduit-par-de.html"
     },
     {
       "id": "fr-a2-pronoms-relatifs-simples-cest-un-film-qui-cest-un-acteur-que",
@@ -17190,7 +17200,7 @@
       "level": "b1",
       "slug": "congiuntivo-imperfetto",
       "title": "Il Congiuntivo Imperfetto",
-      "subtitle": "La concordanza dei tempi nel passato e le ipotesi ipotetiche",
+      "subtitle": "La concordanza dei tempi nel passato e le ipotesi con «se».",
       "path": "manuals/it/grammar/b1/topics/congiuntivo-imperfetto.html",
       "url": "https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/b1/topics/congiuntivo-imperfetto.html"
     },
@@ -17220,7 +17230,7 @@
       "level": "b1",
       "slug": "congiuntivo-presente",
       "title": "Il Congiuntivo Presente",
-      "subtitle": "Esprimere opinioni, dubbi, desideri e stati d'animo",
+      "subtitle": "Esprimere opinioni, dubbi, desideri e stati d'animo.",
       "path": "manuals/it/grammar/b1/topics/congiuntivo-presente.html",
       "url": "https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/b1/topics/congiuntivo-presente.html"
     },
