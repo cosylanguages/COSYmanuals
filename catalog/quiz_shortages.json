@@ -4274,7 +4274,7 @@
     {
       "path": "manuals/es/grammar/a1/topics/adverbios-frecuencia-modo.html",
       "panel": 1,
-      "questions": 1
+      "questions": 2
     },
     {
       "path": "manuals/es/grammar/a1/topics/articulos-definidos.html",
@@ -4294,7 +4294,7 @@
     {
       "path": "manuals/es/grammar/a1/topics/demostrativos.html",
       "panel": 1,
-      "questions": 1
+      "questions": 2
     },
     {
       "path": "manuals/es/grammar/a1/topics/es-presente-reg.html",
@@ -4304,7 +4304,7 @@
     {
       "path": "manuals/es/grammar/a1/topics/genero-sustantivos.html",
       "panel": 1,
-      "questions": 1
+      "questions": 2
     },
     {
       "path": "manuals/es/grammar/a1/topics/hay-vs-esta.html",
@@ -4314,7 +4314,7 @@
     {
       "path": "manuals/es/grammar/a1/topics/imperativo.html",
       "panel": 1,
-      "questions": 1
+      "questions": 2
     },
     {
       "path": "manuals/es/grammar/a1/topics/interrogativos.html",
@@ -4334,12 +4334,12 @@
     {
       "path": "manuals/es/grammar/a1/topics/plural-sustantivos.html",
       "panel": 1,
-      "questions": 1
+      "questions": 2
     },
     {
       "path": "manuals/es/grammar/a1/topics/posesivos.html",
       "panel": 1,
-      "questions": 1
+      "questions": 2
     },
     {
       "path": "manuals/es/grammar/a1/topics/preposiciones-lugar.html",
@@ -4367,18 +4367,8 @@
       "questions": 1
     },
     {
-      "path": "manuals/es/grammar/a1/topics/preterito-indefinido-vs-perfecto.html",
-      "panel": 2,
-      "questions": 1
-    },
-    {
       "path": "manuals/es/grammar/a1/topics/preterito-perfecto.html",
       "panel": 1,
-      "questions": 1
-    },
-    {
-      "path": "manuals/es/grammar/a1/topics/preterito-perfecto.html",
-      "panel": 2,
       "questions": 1
     },
     {
@@ -4394,7 +4384,7 @@
     {
       "path": "manuals/es/grammar/a1/topics/verbos-reflexivos.html",
       "panel": 1,
-      "questions": 1
+      "questions": 2
     },
     {
       "path": "manuals/es/grammar/a2/topics/el-condicional-simple.html",
@@ -4933,6 +4923,11 @@
     },
     {
       "path": "manuals/fr/grammar/a1/topics/acceptez-vous-la-carte-bancaire.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/fr/grammar/a1/topics/accord-des-adjectifs.html",
       "panel": 1,
       "questions": 2
     },
