@@ -1,21 +1,17 @@
 {
   "generated_by": "scripts/audit_content_filler.py",
   "totals": {
-    "pages": 28,
-    "hits": 82,
+    "pages": 22,
+    "hits": 70,
     "by_lang": {
-      "en": 82
+      "en": 70
     },
     "by_level": {
       "a1": 29,
       "b1": 7,
-      "c1": 46
+      "c1": 34
     },
     "top_patterns": [
-      [
-        "Review foundational rules or connect this topic to related structures in the",
-        19
-      ],
       [
         "This structure provides explicit grammatical function and clarity.",
         16
@@ -29,12 +25,16 @@
         16
       ],
       [
-        "This demonstrates proper grammatical form and function for this structure.",
-        8
+        "Review foundational rules or connect this topic to related structures in the",
+        13
       ],
       [
         "Focus on natural sentence rhythm: emphasize the main content words when expressing",
         7
+      ],
+      [
+        "This demonstrates proper grammatical form and function for this structure.",
+        2
       ]
     ]
   },
@@ -224,66 +224,6 @@
         "Review foundational rules or connect this topic to related structures in the": 1,
         "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
         "matching subject, verb, and modifier agreements": 1
-      }
-    },
-    {
-      "path": "manuals/en/grammar/c1/topics/fronting-and-end-weight-principle-in-market-analysis.html",
-      "lang": "en",
-      "level": "c1",
-      "hits": 2,
-      "patterns": {
-        "This demonstrates proper grammatical form and function for this structure.": 1,
-        "Review foundational rules or connect this topic to related structures in the": 1
-      }
-    },
-    {
-      "path": "manuals/en/grammar/c1/topics/inversion-after-negative-and-limiting-adverbials.html",
-      "lang": "en",
-      "level": "c1",
-      "hits": 2,
-      "patterns": {
-        "This demonstrates proper grammatical form and function for this structure.": 1,
-        "Review foundational rules or connect this topic to related structures in the": 1
-      }
-    },
-    {
-      "path": "manuals/en/grammar/c1/topics/inverted-conditionals-for-formal-argumentation.html",
-      "lang": "en",
-      "level": "c1",
-      "hits": 2,
-      "patterns": {
-        "This demonstrates proper grammatical form and function for this structure.": 1,
-        "Review foundational rules or connect this topic to related structures in the": 1
-      }
-    },
-    {
-      "path": "manuals/en/grammar/c1/topics/inverted-conditionals-with-should-were-had.html",
-      "lang": "en",
-      "level": "c1",
-      "hits": 2,
-      "patterns": {
-        "This demonstrates proper grammatical form and function for this structure.": 1,
-        "Review foundational rules or connect this topic to related structures in the": 1
-      }
-    },
-    {
-      "path": "manuals/en/grammar/c1/topics/mandative-subjunctive-in-formal-legislation-and-mandates.html",
-      "lang": "en",
-      "level": "c1",
-      "hits": 2,
-      "patterns": {
-        "This demonstrates proper grammatical form and function for this structure.": 1,
-        "Review foundational rules or connect this topic to related structures in the": 1
-      }
-    },
-    {
-      "path": "manuals/en/grammar/c1/topics/mixed-conditionals-for-past-present-hypothesizing.html",
-      "lang": "en",
-      "level": "c1",
-      "hits": 2,
-      "patterns": {
-        "This demonstrates proper grammatical form and function for this structure.": 1,
-        "Review foundational rules or connect this topic to related structures in the": 1
       }
     },
     {
