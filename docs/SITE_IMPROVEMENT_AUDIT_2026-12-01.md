@@ -39,7 +39,7 @@ and the browser smoke suite.
 | Catalogued pages | 4,725 |
 | Topic pages | 3,012 (2,998 real, 14 redirect) |
 | Languages | 14 |
-| Grammar pages meeting the full profile | 1,969 of 2,138 at audit start; 2,060 of 2,106 lesson pages after remediation |
+| Grammar pages meeting the full profile | 1,969 of 2,138 at audit start; 2,084 of 2,106 lesson pages after remediation |
 | Grammar profile failures | 169 |
 | Pages flagged by the catalog language check | 36 |
 | Pages with English template leaks | 50 |
@@ -165,17 +165,15 @@ presenting the directory as a finished product. The same rule applies to the one
 
 ## 4. Content quality and classification
 
-### 4.1 The 46 profile failures are concentrated and fixable
+### 4.1 The remaining 22 profile failures are all Breton
 
 | Language | Fails | What is missing |
 |---|---:|---|
 | Breton | 22 | almost every section; 20 pages have no rule table |
-| Bashkir, Armenian, Georgian, Chuvash, Tatar | 4–6 each | checklist, mistakes, observe |
-| Russian, German, English, Spanish, Portuguese, Italian, French, Greek | 0 | complete |
+| Russian, German, English, Spanish, Portuguese, French, Italian, Greek, Bashkir, Armenian, Georgian, Chuvash, Tatar | 0 | complete |
 
-Breton is not a backlog; it is an unfinished library. The remaining tail is section insertion.
-Russian is closed: its eleven A2 compact pages, five A1 compact pages and eighteen A1 full pages were
-completed in the same pass.
+Breton is not a backlog; it is an unfinished library. The other tail languages are closed: their
+remaining pages only needed a checklist item, or an observation box, two mistake cards and a checklist.
 
 ### 4.2 Non-lesson pages are excluded, not scored
 

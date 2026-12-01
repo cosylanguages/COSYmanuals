@@ -4,14 +4,14 @@
   "coverage": {
     "theme": 2979,
     "examples": 2026,
-    "observe": 2251,
+    "observe": 2261,
     "ccq": 1835,
     "rule": 2289,
     "think-like": 2318,
-    "mistakes": 2292,
+    "mistakes": 2302,
     "memory-trick": 2127,
     "connects": 1897,
-    "checklist": 2891,
+    "checklist": 2901,
     "quiz": 2909
   },
   "score_hist": {
@@ -20,10 +20,10 @@
     "2": 54,
     "3": 277,
     "4": 130,
-    "5": 272,
+    "5": 262,
     "6": 118,
     "7": 40,
-    "8": 247,
+    "8": 257,
     "11": 1819
   },
   "extras": {
@@ -92,18 +92,18 @@
     "grammar-compact": {
       "n": 287,
       "scored": 287,
-      "meets": 241,
-      "fails": 46,
+      "meets": 265,
+      "fails": 22,
       "failure_breakdown": {
-        "checklist": 27,
-        "mistakes": 13,
+        "checklist": 3,
+        "mistakes": 3,
         "quiz": 20,
-        "sections": 32
+        "sections": 22
       },
       "missing_sections": {
-        "checklist": 13,
-        "mistakes": 13,
-        "observe": 32,
+        "checklist": 3,
+        "mistakes": 3,
+        "observe": 22,
         "quiz": 1,
         "rule": 20,
         "theme": 1,
@@ -129,8 +129,8 @@
   },
   "profile_scoring": {
     "scored": 2106,
-    "meets": 2060,
-    "fails": 46,
+    "meets": 2084,
+    "fails": 22,
     "excluded_nonlessons": 32,
     "excluded_paths": [
       "manuals/de/grammar/a1/topics/de.html",
@@ -167,27 +167,20 @@
       "manuals/ru/grammar/a1/topics/ru.html"
     ],
     "breakdown": {
-      "checklist": 27,
-      "mistakes": 13,
+      "checklist": 3,
+      "mistakes": 3,
       "quiz": 20,
-      "sections": 32
+      "sections": 22
     }
   },
   "gaps_by_lang": {
     "ba": {
       "pages": 26,
       "scored": 26,
-      "meets": 21,
-      "fails": 5,
-      "missing_sections": {
-        "checklist": 2,
-        "mistakes": 2,
-        "observe": 2
-      },
-      "failing_checks": {
-        "checklist": 3,
-        "sections": 2
-      }
+      "meets": 26,
+      "fails": 0,
+      "missing_sections": {},
+      "failing_checks": {}
     },
     "br": {
       "pages": 22,
@@ -211,17 +204,10 @@
     "cv": {
       "pages": 28,
       "scored": 28,
-      "meets": 24,
-      "fails": 4,
-      "missing_sections": {
-        "checklist": 2,
-        "mistakes": 2,
-        "observe": 2
-      },
-      "failing_checks": {
-        "checklist": 2,
-        "sections": 2
-      }
+      "meets": 28,
+      "fails": 0,
+      "missing_sections": {},
+      "failing_checks": {}
     },
     "de": {
       "pages": 31,
@@ -266,17 +252,10 @@
     "hy": {
       "pages": 27,
       "scored": 27,
-      "meets": 22,
-      "fails": 5,
-      "missing_sections": {
-        "checklist": 2,
-        "mistakes": 2,
-        "observe": 2
-      },
-      "failing_checks": {
-        "checklist": 3,
-        "sections": 2
-      }
+      "meets": 27,
+      "fails": 0,
+      "missing_sections": {},
+      "failing_checks": {}
     },
     "it": {
       "pages": 106,
@@ -289,17 +268,10 @@
     "ka": {
       "pages": 26,
       "scored": 26,
-      "meets": 20,
-      "fails": 6,
-      "missing_sections": {
-        "checklist": 2,
-        "mistakes": 2,
-        "observe": 2
-      },
-      "failing_checks": {
-        "checklist": 4,
-        "sections": 2
-      }
+      "meets": 26,
+      "fails": 0,
+      "missing_sections": {},
+      "failing_checks": {}
     },
     "pt": {
       "pages": 34,
@@ -320,17 +292,10 @@
     "tt": {
       "pages": 26,
       "scored": 26,
-      "meets": 22,
-      "fails": 4,
-      "missing_sections": {
-        "checklist": 2,
-        "mistakes": 2,
-        "observe": 2
-      },
-      "failing_checks": {
-        "checklist": 2,
-        "sections": 2
-      }
+      "meets": 26,
+      "fails": 0,
+      "missing_sections": {},
+      "failing_checks": {}
     }
   },
   "by_module": {
@@ -359,7 +324,7 @@
       "median": 8.0,
       "full11": 0,
       "ge9": 0,
-      "thin": 2
+      "thin": 0
     },
     "br": {
       "n": 22,
@@ -373,7 +338,7 @@
       "median": 8.0,
       "full11": 0,
       "ge9": 0,
-      "thin": 2
+      "thin": 0
     },
     "de": {
       "n": 31,
@@ -415,7 +380,7 @@
       "median": 8,
       "full11": 0,
       "ge9": 0,
-      "thin": 2
+      "thin": 0
     },
     "it": {
       "n": 106,
@@ -429,7 +394,7 @@
       "median": 8.0,
       "full11": 0,
       "ge9": 0,
-      "thin": 2
+      "thin": 0
     },
     "pt": {
       "n": 34,
@@ -450,7 +415,7 @@
       "median": 8.0,
       "full11": 0,
       "ge9": 0,
-      "thin": 2
+      "thin": 0
     }
   },
   "by_lang_level": {
@@ -461,7 +426,7 @@
     },
     "ba/a2": {
       "n": 2,
-      "median": 5.0,
+      "median": 8.0,
       "full11": 0
     },
     "br/a1": {
@@ -481,7 +446,7 @@
     },
     "cv/a2": {
       "n": 2,
-      "median": 5.0,
+      "median": 8.0,
       "full11": 0
     },
     "de/a1": {
@@ -581,7 +546,7 @@
     },
     "hy/a2": {
       "n": 2,
-      "median": 5.0,
+      "median": 8.0,
       "full11": 0
     },
     "it/a1": {
@@ -606,7 +571,7 @@
     },
     "ka/a2": {
       "n": 2,
-      "median": 5.0,
+      "median": 8.0,
       "full11": 0
     },
     "pt/a1": {
@@ -656,7 +621,7 @@
     },
     "tt/a2": {
       "n": 2,
-      "median": 5.0,
+      "median": 8.0,
       "full11": 0
     }
   }
