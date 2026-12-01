@@ -5038,11 +5038,6 @@
     },
     {
       "path": "manuals/fr/grammar/a1/topics/futur-simple.html",
-      "panel": 1,
-      "questions": 2
-    },
-    {
-      "path": "manuals/fr/grammar/a1/topics/futur-simple.html",
       "panel": 2,
       "questions": 2
     },
@@ -5098,11 +5093,6 @@
     },
     {
       "path": "manuals/fr/grammar/a1/topics/imparfait-vs-passe-compose.html",
-      "panel": 1,
-      "questions": 2
-    },
-    {
-      "path": "manuals/fr/grammar/a1/topics/imparfait.html",
       "panel": 1,
       "questions": 2
     },
@@ -5343,17 +5333,7 @@
     },
     {
       "path": "manuals/fr/grammar/a1/topics/passe-compose-etre-1.html",
-      "panel": 1,
-      "questions": 2
-    },
-    {
-      "path": "manuals/fr/grammar/a1/topics/passe-compose-etre-1.html",
       "panel": 2,
-      "questions": 2
-    },
-    {
-      "path": "manuals/fr/grammar/a1/topics/passe-compose-etre-2.html",
-      "panel": 1,
       "questions": 2
     },
     {
@@ -5368,11 +5348,6 @@
     },
     {
       "path": "manuals/fr/grammar/a1/topics/passe-compose-vs-imparfait-initiation.html",
-      "panel": 1,
-      "questions": 2
-    },
-    {
-      "path": "manuals/fr/grammar/a1/topics/passe-recent.html",
       "panel": 1,
       "questions": 2
     },
@@ -12190,11 +12165,6 @@
       "path": "manuals/ru/grammar/a1/topics/budushchee-vremya.html",
       "panel": 2,
       "questions": 2
-    },
-    {
-      "path": "manuals/ru/grammar/a1/topics/budushchee-vremya.html",
-      "panel": 3,
-      "questions": 1
     },
     {
       "path": "manuals/ru/grammar/a1/topics/chisla-dni-mesyatsy.html",

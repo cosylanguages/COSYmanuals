@@ -207,10 +207,10 @@ Add front-matter or a small badge:
 The correction link can open a prefilled GitHub issue with the page path and the section.
 That single link turns every reader into a potential contributor.
 
-### 4.5 Quiz depth pilot: German, Spanish and Portuguese
+### 4.5 Full-profile quiz depth complete
 
-All 59 short `grammar-full` quiz panels in German, Spanish and Portuguese now have three questions:
-108 page-specific grammar checks were added, not generic filler. The CCQ panels remain at two, the
+All 65 short `grammar-full` quiz panels across every language now have three questions: 115
+page-specific grammar checks were added, not generic filler. The CCQ panels remain at two, the
 contract floor. Eight duplicated A2 quiz panels in Spanish and Portuguese were removed so learners see
 one quiz with three distinct questions rather than the same question twice.
 
@@ -219,8 +219,8 @@ grammar, where the profile allows them.
 
 The pilot exposed two detector gaps. `shuffle_quiz_keys.py` only recognises `<div class="qitem">`
 with no extra attributes, and `audit_renderer.py` only reads single-quoted `data-quiz` attributes.
-German and Spanish/Portuguese pages touched by the batch were normalised accordingly; keep new qitems
-attribute-free and keep rewritten panels single-quoted.
+Pages touched by the batch were normalised accordingly; keep new qitems attribute-free and keep
+rewritten panels single-quoted.
 
 ### 4.6 Track manuals and Markdown drift
 
@@ -406,7 +406,7 @@ use them, archive the legacy publishing scripts, and reconcile the security revi
 ### Next month
 
 1. Keep the profile audit green as new pages are added; the content backlog is now empty.
-2. Bring every full-profile quiz panel to three questions and add one "why" line per distractor. German, Spanish and Portuguese pilot complete (59 panels).
+2. Bring every full-profile quiz panel to three questions and add one "why" line per distractor. All full-profile panels complete (65 panels).
 3. Pilot audio on 20 A1 pages and images on 20 concrete A1 vocabulary pages.
 4. Build the smallest teacher kit: one page per level.
 5. Publish the speaking-club host guide and twelve session plans.
