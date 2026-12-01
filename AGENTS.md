@@ -43,6 +43,8 @@ EOF
 ```
 
 ## Page gotchas
+- Non-lesson pages live in `config/nonlesson_topics.json`; `audit_renderer.load_topics()` filters them and
+  reports `profile_scoring.excluded_nonlessons`. Keep the list explicit rather than inferring from filename.
 - German A2 pages that use `gv-*` blocks must link `shared/styles/visuals.css`; without it `.gv-lookup` is
   inline and long URLs overflow a 390 px viewport. `manual-look.css` now wraps long headings with
   `overflow-wrap: break-word` (German compounds were forcing horizontal scroll).
@@ -105,10 +107,10 @@ Seven such links were repaired during the A1 completion; check new pages for the
 - French paths are `manuals/fr/<module>/<level>/topics/`, where module is `grammar`, `vocabulary` or `communication` — not `manuals/fr/<level>/`.; all 131 grammar pages linked from the 65 B1 lessons are written, and the 123 remaining topics are the unlinked extension pages.
 - The old boilerplate counts are stale: the documented `Voici un exemple clair` detector matches 0 of 3,011 topic pages (verified 2026-11-29).
 - German, Spanish, Italian, Portuguese, Russian, Greek A1 and A2: all written.
-- **Remaining profile failures: 111 of 2,138** — Russian 39, English 23 (redirect stubs and chapter
-  overviews, not lessons), Breton 22, one hub each in German, Spanish and Portuguese (`de.html`, `es.html`,
-  `pt.html`), and a tail of 4–6 each in ba/cv/hy/ka/tt. Greek, French and Italian are clean. All German,
-  Spanish and Portuguese lesson pages meet; the three remaining failures in those languages are level hubs.
+- **Remaining profile failures: 84 of 2,110 lesson pages** — Russian 38, Breton 22, and a tail of 4–6 each
+  in ba/cv/hy/ka/tt. German, English, Spanish, Portuguese, French, Italian and Greek are clean. The audit
+  excludes 28 non-lesson pages through `config/nonlesson_topics.json`: level hubs, English redirect stubs,
+  English chapter overviews and the English A2 study guide. They stay catalogued and on the site.
 - **The audit decodes HTML entities before matching sections**, so `&#128064;` counts as 👀. But note
   `&#128065;` is 👁 (one eye), not 👀 — a tip box headed "Обрати внимание" is *not* the observation section.
 - English A1 to C2: all written; it is the reference for tone and page shape.

@@ -1,55 +1,54 @@
 {
-  "topics": 3012,
+  "topics": 2984,
   "boilerplate": 0,
   "coverage": {
     "theme": 2980,
     "examples": 2024,
-    "observe": 2208,
-    "ccq": 1784,
-    "rule": 2292,
-    "think-like": 2275,
-    "mistakes": 2264,
-    "memory-trick": 2117,
-    "connects": 1851,
-    "checklist": 2867,
-    "quiz": 2898
+    "observe": 2220,
+    "ccq": 1817,
+    "rule": 2289,
+    "think-like": 2296,
+    "mistakes": 2279,
+    "memory-trick": 2127,
+    "connects": 1895,
+    "checklist": 2883,
+    "quiz": 2910
   },
   "score_hist": {
-    "0": 19,
-    "1": 25,
-    "2": 67,
-    "3": 288,
-    "4": 133,
-    "5": 290,
-    "6": 120,
-    "7": 29,
-    "8": 249,
-    "9": 35,
+    "0": 4,
+    "1": 22,
+    "2": 54,
+    "3": 277,
+    "4": 132,
+    "5": 284,
+    "6": 119,
+    "7": 40,
+    "8": 251,
     "10": 2,
-    "11": 1755
+    "11": 1799
   },
   "extras": {
-    "page-head": 2980,
-    "outcome-banner": 2209,
+    "page-head": 2968,
+    "outcome-banner": 2207,
     "gv-open": 630,
-    "rule-box": 1818,
-    "pron": 1689,
+    "rule-box": 1816,
+    "pron": 1687,
     "second-examples": 1597,
-    "pager": 1755
+    "pager": 2957
   },
   "ccq_hist": {
     "1": 2,
-    "2": 1764,
+    "2": 1797,
     "3": 16,
-    "None": 1230
+    "None": 1169
   },
   "quiz_hist": {
-    "1": 599,
-    "2": 394,
-    "3": 1121,
-    "4": 703,
+    "1": 587,
+    "2": 403,
+    "3": 1157,
+    "4": 715,
     "5": 2,
-    "None": 193
+    "None": 120
   },
   "scoring": "profile-aware: each page is scored against the closest contract density; vocabulary/communication are counted but not scored",
   "profile_minima": {
@@ -92,50 +91,45 @@
       "missing_sections": {}
     },
     "grammar-compact": {
-      "n": 309,
-      "scored": 309,
-      "meets": 214,
-      "fails": 95,
+      "n": 291,
+      "scored": 291,
+      "meets": 227,
+      "fails": 64,
       "failure_breakdown": {
-        "checklist": 69,
-        "mistakes": 53,
-        "quiz": 47,
-        "sections": 81
+        "checklist": 44,
+        "mistakes": 29,
+        "quiz": 23,
+        "sections": 50
       },
       "missing_sections": {
-        "checklist": 50,
-        "mistakes": 53,
-        "observe": 79,
-        "quiz": 25,
-        "rule": 39,
-        "theme": 23,
-        "think-like": 39
+        "checklist": 25,
+        "mistakes": 29,
+        "observe": 49,
+        "quiz": 4,
+        "rule": 24,
+        "theme": 4,
+        "think-like": 9
       }
     },
     "grammar-full": {
-      "n": 1829,
-      "scored": 1829,
-      "meets": 1755,
-      "fails": 74,
+      "n": 1819,
+      "scored": 1819,
+      "meets": 1799,
+      "fails": 20,
       "failure_breakdown": {
-        "ccq": 63,
-        "checklist": 30,
-        "mistakes": 54,
-        "quiz": 70,
-        "sections": 74
+        "ccq": 20,
+        "checklist": 11,
+        "mistakes": 14,
+        "quiz": 18,
+        "sections": 20
       },
       "missing_sections": {
-        "ccq": 61,
-        "checklist": 19,
-        "connects": 56,
-        "examples": 12,
-        "memory-trick": 20,
-        "mistakes": 20,
-        "observe": 28,
-        "quiz": 19,
-        "rule": 10,
-        "theme": 9,
-        "think-like": 37
+        "ccq": 18,
+        "connects": 2,
+        "examples": 2,
+        "mistakes": 1,
+        "observe": 18,
+        "think-like": 18
       }
     },
     "vocabulary": {
@@ -148,15 +142,46 @@
     }
   },
   "profile_scoring": {
-    "scored": 2138,
-    "meets": 1969,
-    "fails": 169,
+    "scored": 2110,
+    "meets": 2026,
+    "fails": 84,
+    "excluded_nonlessons": 28,
+    "excluded_paths": [
+      "manuals/de/grammar/a1/topics/de.html",
+      "manuals/en/grammar/a1/topics/en-articles.html",
+      "manuals/en/grammar/a1/topics/en-be.html",
+      "manuals/en/grammar/a1/topics/en-future-going-to.html",
+      "manuals/en/grammar/a1/topics/en-have.html",
+      "manuals/en/grammar/a1/topics/en-past-simple.html",
+      "manuals/en/grammar/a1/topics/en-plurals.html",
+      "manuals/en/grammar/a1/topics/en-possessives.html",
+      "manuals/en/grammar/a1/topics/en-present-simple.html",
+      "manuals/en/grammar/a1/topics/en-pronouns.html",
+      "manuals/en/grammar/a1/topics/en-there-is.html",
+      "manuals/en/grammar/a1/topics/en-word-order.html",
+      "manuals/en/grammar/a1/topics/en.html",
+      "manuals/en/grammar/a1/topics/part-1-building-blocks.html",
+      "manuals/en/grammar/a1/topics/part-10-tense-system.html",
+      "manuals/en/grammar/a1/topics/part-11-questions-negation.html",
+      "manuals/en/grammar/a1/topics/part-2-nouns-possession.html",
+      "manuals/en/grammar/a1/topics/part-3-articles-determiners.html",
+      "manuals/en/grammar/a1/topics/part-4-pronouns.html",
+      "manuals/en/grammar/a1/topics/part-5-adjectives-comparisons.html",
+      "manuals/en/grammar/a1/topics/part-6-adverbs.html",
+      "manuals/en/grammar/a1/topics/part-7-quantifiers.html",
+      "manuals/en/grammar/a1/topics/part-8-prepositions.html",
+      "manuals/en/grammar/a1/topics/part-9-verbs-modals.html",
+      "manuals/en/grammar/a2/topics/confusing-grammar-guide.html",
+      "manuals/es/grammar/a1/topics/es.html",
+      "manuals/pt/grammar/a1/topics/pt.html",
+      "manuals/ru/grammar/a1/topics/ru.html"
+    ],
     "breakdown": {
-      "ccq": 63,
-      "checklist": 99,
-      "mistakes": 107,
-      "quiz": 117,
-      "sections": 155
+      "ccq": 20,
+      "checklist": 55,
+      "mistakes": 43,
+      "quiz": 41,
+      "sections": 70
     }
   },
   "gaps_by_lang": {
@@ -210,27 +235,12 @@
       }
     },
     "de": {
-      "pages": 32,
-      "scored": 32,
-      "meets": 8,
-      "fails": 24,
-      "missing_sections": {
-        "ccq": 16,
-        "checklist": 11,
-        "connects": 16,
-        "memory-trick": 3,
-        "mistakes": 10,
-        "observe": 8,
-        "quiz": 8,
-        "rule": 1,
-        "theme": 5,
-        "think-like": 10
-      },
-      "failing_checks": {
-        "mistakes": 8,
-        "quiz": 15,
-        "sections": 24
-      }
+      "pages": 31,
+      "scored": 31,
+      "meets": 31,
+      "fails": 0,
+      "missing_sections": {},
+      "failing_checks": {}
     },
     "el": {
       "pages": 101,
@@ -241,60 +251,28 @@
       "failing_checks": {}
     },
     "en": {
-      "pages": 269,
-      "scored": 269,
-      "meets": 246,
-      "fails": 23,
-      "missing_sections": {
-        "checklist": 22,
-        "connects": 11,
-        "examples": 10,
-        "memory-trick": 11,
-        "mistakes": 22,
-        "observe": 22,
-        "quiz": 22,
-        "rule": 22,
-        "theme": 12,
-        "think-like": 22
-      },
-      "failing_checks": {
-        "sections": 23
-      }
+      "pages": 245,
+      "scored": 245,
+      "meets": 245,
+      "fails": 0,
+      "missing_sections": {},
+      "failing_checks": {}
     },
     "es": {
-      "pages": 37,
-      "scored": 37,
-      "meets": 22,
-      "fails": 15,
-      "missing_sections": {
-        "ccq": 12,
-        "checklist": 6,
-        "connects": 12,
-        "memory-trick": 3,
-        "mistakes": 6,
-        "observe": 2,
-        "quiz": 5,
-        "theme": 6,
-        "think-like": 6
-      },
-      "failing_checks": {
-        "mistakes": 6,
-        "quiz": 10,
-        "sections": 15
-      }
+      "pages": 36,
+      "scored": 36,
+      "meets": 36,
+      "fails": 0,
+      "missing_sections": {},
+      "failing_checks": {}
     },
     "fr": {
       "pages": 1102,
       "scored": 1102,
-      "meets": 1101,
-      "fails": 1,
-      "missing_sections": {
-        "ccq": 1,
-        "connects": 1
-      },
-      "failing_checks": {
-        "sections": 1
-      }
+      "meets": 1102,
+      "fails": 0,
+      "missing_sections": {},
+      "failing_checks": {}
     },
     "hy": {
       "pages": 27,
@@ -314,15 +292,10 @@
     "it": {
       "pages": 106,
       "scored": 106,
-      "meets": 100,
-      "fails": 6,
-      "missing_sections": {
-        "observe": 6,
-        "think-like": 6
-      },
-      "failing_checks": {
-        "sections": 6
-      }
+      "meets": 106,
+      "fails": 0,
+      "missing_sections": {},
+      "failing_checks": {}
     },
     "ka": {
       "pages": 26,
@@ -340,51 +313,36 @@
       }
     },
     "pt": {
-      "pages": 35,
-      "scored": 35,
-      "meets": 20,
-      "fails": 15,
-      "missing_sections": {
-        "ccq": 14,
-        "checklist": 4,
-        "connects": 14,
-        "memory-trick": 3,
-        "mistakes": 4,
-        "observe": 1,
-        "quiz": 4,
-        "rule": 1,
-        "theme": 4,
-        "think-like": 4
-      },
-      "failing_checks": {
-        "mistakes": 7,
-        "quiz": 11,
-        "sections": 15
-      }
+      "pages": 34,
+      "scored": 34,
+      "meets": 34,
+      "fails": 0,
+      "missing_sections": {},
+      "failing_checks": {}
     },
     "ru": {
-      "pages": 301,
-      "scored": 301,
+      "pages": 300,
+      "scored": 300,
       "meets": 262,
-      "fails": 39,
+      "fails": 38,
       "missing_sections": {
         "ccq": 18,
-        "checklist": 13,
+        "checklist": 12,
         "connects": 2,
         "examples": 2,
-        "mistakes": 18,
-        "observe": 36,
-        "quiz": 4,
-        "rule": 5,
-        "theme": 4,
-        "think-like": 27
+        "mistakes": 17,
+        "observe": 35,
+        "quiz": 3,
+        "rule": 4,
+        "theme": 3,
+        "think-like": 26
       },
       "failing_checks": {
         "ccq": 2,
         "checklist": 16,
         "mistakes": 13,
         "quiz": 18,
-        "sections": 39
+        "sections": 38
       }
     },
     "tt": {
@@ -411,10 +369,10 @@
       "ge9": 0
     },
     "grammar": {
-      "n": 2138,
+      "n": 2110,
       "median": 11.0,
-      "full11": 1755,
-      "ge9": 1792
+      "full11": 1799,
+      "ge9": 1801
     },
     "vocabulary": {
       "n": 604,
@@ -446,11 +404,11 @@
       "thin": 2
     },
     "de": {
-      "n": 32,
-      "median": 8.0,
-      "full11": 0,
-      "ge9": 13,
-      "thin": 10
+      "n": 31,
+      "median": 11,
+      "full11": 16,
+      "ge9": 16,
+      "thin": 0
     },
     "el": {
       "n": 101,
@@ -460,23 +418,23 @@
       "thin": 0
     },
     "en": {
-      "n": 269,
+      "n": 245,
       "median": 11,
-      "full11": 238,
-      "ge9": 239,
-      "thin": 22
+      "full11": 237,
+      "ge9": 237,
+      "thin": 0
     },
     "es": {
-      "n": 37,
-      "median": 8,
-      "full11": 0,
-      "ge9": 9,
-      "thin": 6
+      "n": 36,
+      "median": 8.0,
+      "full11": 14,
+      "ge9": 14,
+      "thin": 0
     },
     "fr": {
       "n": 1102,
       "median": 11.0,
-      "full11": 1091,
+      "full11": 1092,
       "ge9": 1092,
       "thin": 0
     },
@@ -492,7 +450,7 @@
       "median": 11.0,
       "full11": 100,
       "ge9": 100,
-      "thin": 6
+      "thin": 0
     },
     "ka": {
       "n": 26,
@@ -502,18 +460,18 @@
       "thin": 2
     },
     "pt": {
-      "n": 35,
-      "median": 8,
-      "full11": 0,
-      "ge9": 11,
-      "thin": 4
+      "n": 34,
+      "median": 8.0,
+      "full11": 14,
+      "ge9": 14,
+      "thin": 0
     },
     "ru": {
-      "n": 301,
-      "median": 11,
+      "n": 300,
+      "median": 11.0,
       "full11": 225,
       "ge9": 227,
-      "thin": 18
+      "thin": 17
     },
     "tt": {
       "n": 26,
@@ -555,13 +513,13 @@
       "full11": 0
     },
     "de/a1": {
-      "n": 27,
-      "median": 8,
-      "full11": 0
+      "n": 26,
+      "median": 11.0,
+      "full11": 16
     },
     "de/a2": {
       "n": 5,
-      "median": 2,
+      "median": 7,
       "full11": 0
     },
     "el/a1": {
@@ -575,13 +533,13 @@
       "full11": 45
     },
     "en/a1": {
-      "n": 81,
-      "median": 11,
-      "full11": 54
+      "n": 58,
+      "median": 11.0,
+      "full11": 53
     },
     "en/a2": {
-      "n": 47,
-      "median": 11,
+      "n": 46,
+      "median": 11.0,
       "full11": 46
     },
     "en/b1": {
@@ -605,9 +563,9 @@
       "full11": 19
     },
     "es/a1": {
-      "n": 27,
-      "median": 8,
-      "full11": 0
+      "n": 26,
+      "median": 11.0,
+      "full11": 14
     },
     "es/a2": {
       "n": 10,
@@ -617,7 +575,7 @@
     "fr/a1": {
       "n": 194,
       "median": 11.0,
-      "full11": 183
+      "full11": 184
     },
     "fr/a2": {
       "n": 203,
@@ -680,9 +638,9 @@
       "full11": 0
     },
     "pt/a1": {
-      "n": 25,
-      "median": 8,
-      "full11": 0
+      "n": 24,
+      "median": 11.0,
+      "full11": 14
     },
     "pt/a2": {
       "n": 10,
@@ -690,8 +648,8 @@
       "full11": 0
     },
     "ru/a1": {
-      "n": 115,
-      "median": 8,
+      "n": 114,
+      "median": 8.0,
       "full11": 48
     },
     "ru/a2": {

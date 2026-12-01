@@ -17,6 +17,7 @@ Usage:
   python3 scripts/audit_renderer.py --check-baseline --strict-baseline
   python3 scripts/audit_renderer.py --gaps                      # per-language backlog
 """
+import fnmatch
 import html
 import json
 import os
@@ -28,6 +29,8 @@ from html.parser import HTMLParser
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CATALOG = os.path.join(ROOT, "catalog", "pages.json")
+NONLESSON_PATH = os.path.join(ROOT, "config", "nonlesson_topics.json")
+EXCLUDED = []
 CONTRACT_PATH = os.path.join(ROOT, "config", "topic_sections.json")
 BASELINE_PATH = os.path.join(ROOT, "config", "topic_baseline.json")
 REL_CONTRACT = "config/topic_sections.json"
@@ -38,10 +41,15 @@ def load_contract():
 
 
 def load_topics():
+    global EXCLUDED
     data = json.load(open(CATALOG, encoding="utf-8"))
     idx = {c: i for i, c in enumerate(data["columns"])}
-    return [(r[idx["lang"]], r[idx["module"]], r[idx["level"]], r[idx["path"]])
-            for r in data["rows"] if r[idx["kind"]] == "topic"]
+    rows = [r for r in data["rows"] if r[idx["kind"]] == "topic"]
+    rules = json.load(open(NONLESSON_PATH, encoding="utf-8"))["exclude"]
+    EXCLUDED = [r for r in rows
+                if any(fnmatch.fnmatch(r[idx["path"]], rule["glob"]) for rule in rules)]
+    keep = [r for r in rows if r not in EXCLUDED]
+    return [(r[idx["lang"]], r[idx["module"]], r[idx["level"]], r[idx["path"]]) for r in keep]
 
 
 def panel_regex(spec):
@@ -308,6 +316,8 @@ def compute(contract):
                          "missing_sections": dict(sorted(v["missing_sections"].items()))}
                      for k, v in sorted(profiles.items())},
         "profile_scoring": {"scored": scored, "meets": meets, "fails": scored - meets,
+                            "excluded_nonlessons": len(EXCLUDED),
+                            "excluded_paths": sorted(r[0] for r in EXCLUDED),
                             "breakdown": dict(sorted(fail_breakdown.items()))},
         "gaps_by_lang": {lang: {"pages": gap["pages"], "scored": gap["scored"],
                                 "meets": gap["meets"], "fails": gap["fails"],

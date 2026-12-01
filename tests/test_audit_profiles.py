@@ -77,3 +77,20 @@ class ProfileTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
+
+
+class NonLessonTests(unittest.TestCase):
+    def test_hubs_and_overviews_are_not_scored_as_lessons(self):
+        rows = audit.load_topics()
+        paths = [row[3] for row in rows]
+        self.assertNotIn("manuals/en/grammar/a1/topics/en.html", paths)
+        self.assertNotIn("manuals/es/grammar/a1/topics/es.html", paths)
+        self.assertNotIn("manuals/en/grammar/a1/topics/part-2-nouns-possession.html", paths)
+        self.assertGreaterEqual(len(audit.EXCLUDED), 20)
+
+    def test_exclusions_have_a_reason(self):
+        import json
+        rules = json.load(open(os.path.join(ROOT, "config", "nonlesson_topics.json"), encoding="utf-8"))
+        for rule in rules["exclude"]:
+            self.assertTrue(rule["glob"])
+            self.assertTrue(rule["reason"])
