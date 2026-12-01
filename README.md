@@ -33,7 +33,7 @@ Counts are topic pages that are written and in git (not placeholders). They come
 | Georgian (`ka`) | A1–A2 | 39 | A1 and A2. |
 | Tatar (`tt`) | A1–A2 | 53 | A1 and A2. |
 
-Pages that are not part of the public lesson surface (print booklets, teacher-access and admin pages) carry `noindex`; the catalog records their status. There is no unfinished lesson left behind a banner: the `Voici un exemple clair` boilerplate detector returns zero across all manuals.
+Pages that are not part of the public lesson surface (print booklets, teacher-access and admin pages) carry `noindex`; the catalog records their status. No topic lesson is boilerplate: the `Voici un exemple clair` detector returns zero across all manuals. A small set of mixed-language `general/` track pages remains quarantined behind a review banner and `noindex` until a native speaker rewrites them.
 
 ## Open content and privacy
 
