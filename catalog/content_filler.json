@@ -1,14 +1,14 @@
 {
   "generated_by": "scripts/audit_content_filler.py",
   "totals": {
-    "pages": 76,
-    "hits": 198,
+    "pages": 68,
+    "hits": 170,
     "by_lang": {
-      "en": 198
+      "en": 170
     },
     "by_level": {
       "a1": 39,
-      "a2": 34,
+      "a2": 6,
       "b1": 7,
       "c1": 68,
       "c2": 50
@@ -16,7 +16,7 @@
     "top_patterns": [
       [
         "Review foundational rules or connect this topic to related structures in the",
-        59
+        51
       ],
       [
         "This demonstrates proper grammatical form and function for this structure.",
@@ -24,19 +24,19 @@
       ],
       [
         "This structure provides explicit grammatical function and clarity.",
-        30
+        24
       ],
       [
         "Accurate form and agreement choices prevent misunderstandings.",
-        30
+        24
       ],
       [
         "matching subject, verb, and modifier agreements",
-        30
+        24
       ],
       [
         "Focus on natural sentence rhythm: emphasize the main content words when expressing",
-        17
+        15
       ]
     ]
   },
@@ -201,54 +201,6 @@
       }
     },
     {
-      "path": "manuals/en/grammar/a2/topics/could.html",
-      "lang": "en",
-      "level": "a2",
-      "hits": 4,
-      "patterns": {
-        "This structure provides explicit grammatical function and clarity.": 1,
-        "Accurate form and agreement choices prevent misunderstandings.": 1,
-        "Review foundational rules or connect this topic to related structures in the": 1,
-        "matching subject, verb, and modifier agreements": 1
-      }
-    },
-    {
-      "path": "manuals/en/grammar/a2/topics/future-time-clauses.html",
-      "lang": "en",
-      "level": "a2",
-      "hits": 4,
-      "patterns": {
-        "This structure provides explicit grammatical function and clarity.": 1,
-        "Accurate form and agreement choices prevent misunderstandings.": 1,
-        "Review foundational rules or connect this topic to related structures in the": 1,
-        "matching subject, verb, and modifier agreements": 1
-      }
-    },
-    {
-      "path": "manuals/en/grammar/a2/topics/past-continuous.html",
-      "lang": "en",
-      "level": "a2",
-      "hits": 4,
-      "patterns": {
-        "This structure provides explicit grammatical function and clarity.": 1,
-        "Accurate form and agreement choices prevent misunderstandings.": 1,
-        "Review foundational rules or connect this topic to related structures in the": 1,
-        "matching subject, verb, and modifier agreements": 1
-      }
-    },
-    {
-      "path": "manuals/en/grammar/a2/topics/past-perfect.html",
-      "lang": "en",
-      "level": "a2",
-      "hits": 4,
-      "patterns": {
-        "This structure provides explicit grammatical function and clarity.": 1,
-        "Accurate form and agreement choices prevent misunderstandings.": 1,
-        "Review foundational rules or connect this topic to related structures in the": 1,
-        "matching subject, verb, and modifier agreements": 1
-      }
-    },
-    {
       "path": "manuals/en/grammar/a2/topics/past-simple-review.html",
       "lang": "en",
       "level": "a2",
@@ -264,26 +216,6 @@
       "hits": 1,
       "patterns": {
         "Review foundational rules or connect this topic to related structures in the": 1
-      }
-    },
-    {
-      "path": "manuals/en/grammar/a2/topics/present-perfect-ever-never-for-since.html",
-      "lang": "en",
-      "level": "a2",
-      "hits": 2,
-      "patterns": {
-        "Review foundational rules or connect this topic to related structures in the": 1,
-        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1
-      }
-    },
-    {
-      "path": "manuals/en/grammar/a2/topics/present-perfect-form-use.html",
-      "lang": "en",
-      "level": "a2",
-      "hits": 2,
-      "patterns": {
-        "Review foundational rules or connect this topic to related structures in the": 1,
-        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1
       }
     },
     {
@@ -312,30 +244,6 @@
       "hits": 1,
       "patterns": {
         "Review foundational rules or connect this topic to related structures in the": 1
-      }
-    },
-    {
-      "path": "manuals/en/grammar/a2/topics/used-to.html",
-      "lang": "en",
-      "level": "a2",
-      "hits": 4,
-      "patterns": {
-        "This structure provides explicit grammatical function and clarity.": 1,
-        "Accurate form and agreement choices prevent misunderstandings.": 1,
-        "Review foundational rules or connect this topic to related structures in the": 1,
-        "matching subject, verb, and modifier agreements": 1
-      }
-    },
-    {
-      "path": "manuals/en/grammar/a2/topics/will-vs-going-to.html",
-      "lang": "en",
-      "level": "a2",
-      "hits": 4,
-      "patterns": {
-        "This structure provides explicit grammatical function and clarity.": 1,
-        "Accurate form and agreement choices prevent misunderstandings.": 1,
-        "Review foundational rules or connect this topic to related structures in the": 1,
-        "matching subject, verb, and modifier agreements": 1
       }
     },
     {
