@@ -13,17 +13,9 @@ The manuals are structurally consistent. The remaining quality risk is not a mis
 
 ## Current baseline
 
-22 pages, 70 hits, all in English:
+**0 pages, 0 hits.** The backlog started at 116 pages / 371 hits. The rewrite pass cleared all 116 pages and 371 hits, ending with the ten A1 chapter-overview pages. Those are now chapter review checks rather than rule-level lessons: each asks one question from its own chapter (plurals, articles, pronouns, tense choice and so on).
 
-| Level | Hits |
-|---|---:|
-| A1 | 29 |
-| A2 | 0 |
-| B1 | 7 |
-| C1 | 34 |
-| C2 | 0 |
-
-A2 and C2 are clean. The remaining A1 hits are the ten chapter-overview `part-*` pages, not lessons; they need a chapter-level summary rather than a rule-level quiz. The main queue is C1, where the same generic copy is most visibly wrong. The rewrite pass has cleared 94 pages and 301 hits, starting with the highest-frequency A1 and A2 lessons.
+The audit remains in CI so a future generator change cannot silently reintroduce the generic copy.
 
 ## How to rewrite a page
 

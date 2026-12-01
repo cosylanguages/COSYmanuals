@@ -165,9 +165,9 @@ Seven such links were repaired during the A1 completion; check new pages for the
   A second engine in the eight C1/C2 scripts (EN vocabulary and EN/FR/RU grammar) ignored
   `data-quiz` entirely and treated option 0 as correct, so its Quick check could also score the
   wrong answer. All now use the `data-quiz` engine. Test both panels after touching a level script.
-- **Content-filler pass cleared 94 pages.** 116 pages / 371 hits → 22 pages / 70 hits
-  (A1 172 → 29, A2 74 → 0, C1 68 → 34, C2 50 → 0). A2 and C2 are clean; the A1 remainder
-  is the ten `part-*` chapter overviews. Rewrites keep the existing correct-option indices,
-  then `shuffle_quiz_keys.py --apply` rebalances and updates the print keys.
+- **Content-filler backlog is zero.** 116 pages / 371 hits → 0 / 0. A2 and C2 closed first,
+  then C1, then the ten A1 `part-*` chapter overviews. The overview pages now carry chapter-level
+  review checks instead of rule-level lesson copy. Keep the audit in CI; a generator change can
+  reintroduce the templates.
 - **The `word-order` A1 page is structurally unusual:** its CCQ panel sits *before* `<main>`, so a
   next-section slice removes the page head and every following section. Slice at `</div>\n\n<main`.
