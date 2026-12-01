@@ -80,7 +80,7 @@ Seven such links were repaired during the A1 completion; check new pages for the
 **French C2 is complete — 137 of 137 topic pages** (batches twenty-one and twenty-two). French closed levels: B1 (263), C2 (137).
 **French C1 is complete — 144 of 144 topic pages** (batches twenty-three and twenty-four). French closed levels: **B1 (263), C1 (144), C2 (137) — 544 of 1,101 pages.**
 **French B2 is complete — 225 of 225 topic pages** (batches twenty-five to twenty-eight). French closed levels: **B1 (263), B2 (225), C1 (144), C2 (137) — 769 of 1,101 pages.**
-- **French is complete: 1,101 of 1,101 meet, zero failures** (batch forty-two, A1 last twenty pages).
+- **French is complete: 1,102 of 1,102 meet, zero failures** (batch forty-two, A1 last twenty pages).
   French is the second complete language after English and the first with the full eleven-section shape
   enforced throughout.
 - **The `rule` section is detected by `class="table-wrap"` or `<table`, not by the "Règle :" paragraph.**
@@ -102,8 +102,9 @@ Seven such links were repaired during the A1 completion; check new pages for the
 - French paths are `manuals/fr/<module>/<level>/topics/`, where module is `grammar`, `vocabulary` or `communication` — not `manuals/fr/<level>/`.; all 131 grammar pages linked from the 65 B1 lessons are written, and the 123 remaining topics are the unlinked extension pages.
 - The old boilerplate counts are stale: the documented `Voici un exemple clair` detector matches 0 of 3,011 topic pages (verified 2026-11-29).
 - German, Spanish, Italian, Portuguese, Russian, Greek A1 and A2: all written.
-- **Remaining profile failures: 136 of 2,137** — Russian 39, English 22, Breton 22, German 11, Italian 8,
-  Spanish 6, and a tail of 4–6 each in ba/cv/hy/ka/pt/tt. Greek and French are clean.
+- **Remaining profile failures: 153 of 2,138** — Russian 39, German 24, English 23 (redirect stubs and
+  chapter overviews, not lessons), Breton 22, Portuguese 15, Spanish 6 legacy `g-card` pages, and a tail of
+  4–6 each in ba/cv/hy/ka/tt. Greek, French and Italian are clean.
 - **The audit decodes HTML entities before matching sections**, so `&#128064;` counts as 👀. But note
   `&#128065;` is 👁 (one eye), not 👀 — a tip box headed "Обрати внимание" is *not* the observation section.
 - English A1 to C2: all written; it is the reference for tone and page shape.
@@ -113,7 +114,7 @@ Seven such links were repaired during the A1 completion; check new pages for the
 - `python3 scripts/audit_renderer.py --gaps` prints per-language backlog (`missing:` vs `below:`); baseline stores `gaps_by_lang`.
 - Memory trick is section 8: model `memoryTrick`, rendered as `box memory`, label `memoryTitle`; detector uses heading ancestry (💡 outside CCQ/quiz panels). Required in `grammar-full` only.
 - Greek memory-trick pilot: complete; 101/101 pages carry `box memory`, 0 gaps.
-- Italian memory-trick pilot: complete — all 98 scored pages carry a memory block (A1, A2 and 33 B1); remaining 8 fails are observe/think-like only, and 8 compact B1 pages are unscored.
+- Italian is complete: 106 of 106 meet. Six B1 compact pages got topic-specific observe and native-speaker blocks in the December content pass; the other pages already met.
 - English memory-trick pass: 185 of 215 `grammar-full` pages done — A1 content, A2, B1, B2 and C1 all complete. Only C2 (19) and the eleven A1 overview pages remain. C1 hints added **zero** meets: every C1 page also lacks `think-like`, `observe` and a quiz panel, and C2 pages lack `think-like` (19), `observe` (13) and `connects` (6). Hints alone cannot close C1/C2.
 - **Measure before choosing the next section.** Ask the audit which pages fail on *one* section only; those convert 1:1. Batch ten found 21 A1 pages failing on `think-like` alone and converted all 21. Outside those, **no English page fails on `think-like` alone**, so the remaining 95 cannot be closed one section at a time. Gap counts (`think-like 95`, `observe 83`) are not yield counts.
 - English think-like gaps by level: a1 25, a2 22, b1 4, b2 0, c1 25, c2 19.

@@ -10,6 +10,8 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const PAGES = [
   '/manuals/en/grammar/a1/topics/part-1-building-blocks.html',
   '/manuals/fr/grammar/a1/topics/genre-des-noms-1.html',
+  '/manuals/es/grammar/a1/topics/demostrativos.html',
+  '/manuals/it/grammar/b1/topics/connettivi-testuali.html',
   '/manuals/fr/index.html',
   '/manuals/br/index.html'
 ];
