@@ -165,7 +165,7 @@ presenting the directory as a finished product. The same rule applies to the one
 
 ## 4. Content quality and classification
 
-### 4.1 The 153 profile failures are concentrated and fixable
+### 4.1 The 142 profile failures are concentrated and fixable
 
 | Language | Fails | What is missing |
 |---|---:|---|
@@ -174,7 +174,7 @@ presenting the directory as a finished product. The same rule applies to the one
 | Breton | 22 | almost every section; 20 pages have no rule table |
 | English | 23 | non-lesson overview/redirect pages, not real failures |
 | Spanish | 6 | six legacy `g-card` pages need a full rewrite |
-| Portuguese | 15 | CCQ, connects, quiz length, mistakes |
+| Portuguese | 4 | four legacy `g-card` pages need a full rewrite |
 | Italian | 0 | complete |
 | Bashkir, Armenian, Georgian, Chuvash, Tatar | 4–6 each | checklist, mistakes, observe |
 | French | 0 | complete |

@@ -102,8 +102,8 @@ Seven such links were repaired during the A1 completion; check new pages for the
 - French paths are `manuals/fr/<module>/<level>/topics/`, where module is `grammar`, `vocabulary` or `communication` — not `manuals/fr/<level>/`.; all 131 grammar pages linked from the 65 B1 lessons are written, and the 123 remaining topics are the unlinked extension pages.
 - The old boilerplate counts are stale: the documented `Voici un exemple clair` detector matches 0 of 3,011 topic pages (verified 2026-11-29).
 - German, Spanish, Italian, Portuguese, Russian, Greek A1 and A2: all written.
-- **Remaining profile failures: 153 of 2,138** — Russian 39, German 24, English 23 (redirect stubs and
-  chapter overviews, not lessons), Breton 22, Portuguese 15, Spanish 6 legacy `g-card` pages, and a tail of
+- **Remaining profile failures: 142 of 2,138** — Russian 39, German 24, English 23 (redirect stubs and
+  chapter overviews, not lessons), Breton 22, Spanish 6 and Portuguese 4 legacy `g-card` pages, and a tail of
   4–6 each in ba/cv/hy/ka/tt. Greek, French and Italian are clean.
 - **The audit decodes HTML entities before matching sections**, so `&#128064;` counts as 👀. But note
   `&#128065;` is 👁 (one eye), not 👀 — a tip box headed "Обрати внимание" is *not* the observation section.
