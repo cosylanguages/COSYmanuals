@@ -662,11 +662,6 @@
       "questions": 2
     },
     {
-      "path": "manuals/de/grammar/a1/topics/bestimmter-unbestimmter-artikel.html",
-      "panel": 1,
-      "questions": 1
-    },
-    {
       "path": "manuals/de/grammar/a1/topics/dativ-kasus.html",
       "panel": 1,
       "questions": 2
@@ -702,24 +697,9 @@
       "questions": 2
     },
     {
-      "path": "manuals/de/grammar/a1/topics/komparativ-und-superlativ.html",
-      "panel": 1,
-      "questions": 1
-    },
-    {
-      "path": "manuals/de/grammar/a1/topics/konjunktionen-grundlegend.html",
-      "panel": 1,
-      "questions": 1
-    },
-    {
       "path": "manuals/de/grammar/a1/topics/modalverben.html",
       "panel": 1,
       "questions": 2
-    },
-    {
-      "path": "manuals/de/grammar/a1/topics/negation-nicht-kein.html",
-      "panel": 1,
-      "questions": 1
     },
     {
       "path": "manuals/de/grammar/a1/topics/nominativ-und-akkusativ.html",
@@ -728,18 +708,8 @@
     },
     {
       "path": "manuals/de/grammar/a1/topics/perfekt.html",
-      "panel": 1,
-      "questions": 2
-    },
-    {
-      "path": "manuals/de/grammar/a1/topics/perfekt.html",
       "panel": 2,
       "questions": 2
-    },
-    {
-      "path": "manuals/de/grammar/a1/topics/personalpronomen.html",
-      "panel": 1,
-      "questions": 1
     },
     {
       "path": "manuals/de/grammar/a1/topics/possessivartikel.html",
@@ -747,29 +717,9 @@
       "questions": 2
     },
     {
-      "path": "manuals/de/grammar/a1/topics/praepositionen-ort.html",
-      "panel": 1,
-      "questions": 1
-    },
-    {
-      "path": "manuals/de/grammar/a1/topics/praepositionen-zeit.html",
-      "panel": 1,
-      "questions": 1
-    },
-    {
-      "path": "manuals/de/grammar/a1/topics/praesens-regelmaessig.html",
-      "panel": 1,
-      "questions": 1
-    },
-    {
       "path": "manuals/de/grammar/a1/topics/praesens-regelmaessig.html",
       "panel": 2,
       "questions": 2
-    },
-    {
-      "path": "manuals/de/grammar/a1/topics/sein-und-haben.html",
-      "panel": 1,
-      "questions": 1
     },
     {
       "path": "manuals/de/grammar/a1/topics/w-fragen-und-ja-nein-fragen.html",
@@ -780,11 +730,6 @@
       "path": "manuals/de/grammar/a1/topics/wortstellung-v2.html",
       "panel": 1,
       "questions": 2
-    },
-    {
-      "path": "manuals/de/grammar/a1/topics/zahlen-uhrzeit-datum.html",
-      "panel": 1,
-      "questions": 1
     },
     {
       "path": "manuals/de/vocabulary/a1/topics/aussprache-grundlagen.html",

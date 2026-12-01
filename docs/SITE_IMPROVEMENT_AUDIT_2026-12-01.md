@@ -207,7 +207,18 @@ Add front-matter or a small badge:
 The correction link can open a prefilled GitHub issue with the page path and the section.
 That single link turns every reader into a potential contributor.
 
-### 4.5 Track manuals and Markdown drift
+### 4.5 Quiz depth pilot: German
+
+All 11 German `grammar-full` quiz panels that had fewer than three questions now have three.
+The additions are page-specific grammar checks, not generic filler; the German CCQ panels remain at
+two, which is the contract floor. `catalog/quiz_shortages.json` still lists 1-2 question panels in
+vocabulary, communication and compact grammar, where the profile allows them.
+
+The pilot also exposed one detector gap: `shuffle_quiz_keys.py` only recognises
+`<div class="qitem">` with no extra attributes. A German page used an inline style and was silently
+skipped. Its markup is normalised; future qitems should stay attribute-free.
+
+### 4.6 Track manuals and Markdown drift
 
 `general/`, `exam/`, `professional/`, `spoken/`, `travelling/` and `relocation/` are track
 manuals, not lessons. They are useful summaries, but they are counted with lessons and some
@@ -391,7 +402,7 @@ use them, archive the legacy publishing scripts, and reconcile the security revi
 ### Next month
 
 1. Keep the profile audit green as new pages are added; the content backlog is now empty.
-2. Bring every full-profile quiz panel to three questions and add one "why" line per distractor.
+2. Bring every full-profile quiz panel to three questions and add one "why" line per distractor. German pilot complete (11 panels).
 3. Pilot audio on 20 A1 pages and images on 20 concrete A1 vocabulary pages.
 4. Build the smallest teacher kit: one page per level.
 5. Publish the speaking-club host guide and twelve session plans.

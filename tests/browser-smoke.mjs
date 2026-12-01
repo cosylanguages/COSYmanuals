@@ -13,6 +13,7 @@ const PAGES = [
   '/manuals/es/grammar/a1/topics/demostrativos.html',
   '/manuals/es/grammar/a1/topics/es-estar.html',
   '/manuals/de/grammar/a1/topics/de-artikel.html',
+  '/manuals/de/grammar/a1/topics/komparativ-und-superlativ.html',
   '/manuals/de/grammar/a2/topics/wechselpraepositionen.html',
   '/manuals/ru/grammar/a1/topics/alfavit.html',
   '/manuals/ru/grammar/a2/topics/soslagatelnoe-naklonenie-by.html',
