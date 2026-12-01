@@ -672,6 +672,21 @@
       "questions": 2
     },
     {
+      "path": "manuals/de/grammar/a1/topics/de-artikel.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/de/grammar/a1/topics/de-sein.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/de/grammar/a1/topics/de-verben.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
       "path": "manuals/de/grammar/a1/topics/demonstrativpronomen.html",
       "panel": 1,
       "questions": 2
@@ -770,16 +785,6 @@
       "path": "manuals/de/grammar/a1/topics/zahlen-uhrzeit-datum.html",
       "panel": 1,
       "questions": 1
-    },
-    {
-      "path": "manuals/de/grammar/a2/topics/perfekt-mit-haben-und-sein.html",
-      "panel": 1,
-      "questions": 2
-    },
-    {
-      "path": "manuals/de/grammar/a2/topics/praeteritum-modalverben.html",
-      "panel": 1,
-      "questions": 2
     },
     {
       "path": "manuals/de/vocabulary/a1/topics/aussprache-grundlagen.html",

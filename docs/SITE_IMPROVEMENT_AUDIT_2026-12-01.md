@@ -165,12 +165,12 @@ presenting the directory as a finished product. The same rule applies to the one
 
 ## 4. Content quality and classification
 
-### 4.1 The 121 profile failures are concentrated and fixable
+### 4.1 The 111 profile failures are concentrated and fixable
 
 | Language | Fails | What is missing |
 |---|---:|---|
 | Russian | 39 | `observe`, `think-like`, quiz length, CCQ, mistakes |
-| German | 11 | ten legacy/compact lessons plus the `de.html` hub |
+| German | 1 | `de.html` is a level hub, not a lesson |
 | Breton | 22 | almost every section; 20 pages have no rule table |
 | English | 23 | non-lesson overview/redirect pages, not real failures |
 | Spanish | 1 | `es.html` is a level hub, not a lesson |

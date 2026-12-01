@@ -12,6 +12,8 @@ const PAGES = [
   '/manuals/fr/grammar/a1/topics/genre-des-noms-1.html',
   '/manuals/es/grammar/a1/topics/demostrativos.html',
   '/manuals/es/grammar/a1/topics/es-estar.html',
+  '/manuals/de/grammar/a1/topics/de-artikel.html',
+  '/manuals/de/grammar/a2/topics/wechselpraepositionen.html',
   '/manuals/pt/grammar/a1/topics/pt-ser-estar.html',
   '/manuals/it/grammar/b1/topics/connettivi-testuali.html',
   '/manuals/fr/index.html',

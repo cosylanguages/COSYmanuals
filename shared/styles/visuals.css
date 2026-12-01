@@ -145,9 +145,9 @@ figure.gv { margin:1.2rem 0; }
   border-inline-start:5px solid var(--gv-accent); border-radius:var(--gv-radius); }
 .gv-lookup-kicker { font-size:.72rem; font-weight:800; letter-spacing:.06em; text-transform:uppercase; color:var(--gv-accent); }
 .gv-lookup-text { margin:0; flex:1 1 16rem; font-size:.95rem; }
-.gv-lookup-action { display:flex; flex-direction:column; gap:.15rem; }
+.gv-lookup-action { display:flex; flex-direction:column; gap:.15rem; min-width:0; max-width:100%; }
 .gv-lookup-link { font-weight:700; color:var(--gv-accent); text-decoration:underline; white-space:nowrap; }
-.gv-lookup-url { font-size:.72rem; color:var(--gv-faint); word-break:break-all; }
+.gv-lookup-url { font-size:.72rem; color:var(--gv-faint); word-break:break-all; overflow-wrap:anywhere; }
 
 @media print {
   .gv-case-role { break-inside:avoid; padding:.35rem .5rem; }
