@@ -1816,15 +1816,6 @@
       ]
     },
     {
-      "path": "manuals/tt/index.html",
-      "lang": "tt",
-      "noindex": true,
-      "leaks": 1,
-      "strings": [
-        "Vocabulary"
-      ]
-    },
-    {
       "path": "manuals/tt/print/index.html",
       "lang": "tt",
       "noindex": true,
