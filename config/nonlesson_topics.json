@@ -1,13 +1,45 @@
 {
   "description": "Pages catalogued under topics/ that are navigation or overview pages, not language lessons. The renderer audit and the profile scoring exclude them; they stay in the catalog and on the site.",
   "exclude": [
-    {"glob": "manuals/*/grammar/*/topics/de.html", "reason": "level hub"},
-    {"glob": "manuals/*/grammar/*/topics/en.html", "reason": "level hub"},
-    {"glob": "manuals/*/grammar/*/topics/es.html", "reason": "level hub"},
-    {"glob": "manuals/*/grammar/*/topics/pt.html", "reason": "level hub"},
-    {"glob": "manuals/*/grammar/*/topics/ru.html", "reason": "level hub"},
-    {"glob": "manuals/en/grammar/a1/topics/en-*.html", "reason": "redirect stub"},
-    {"glob": "manuals/en/grammar/a1/topics/part-*.html", "reason": "chapter overview"},
-    {"glob": "manuals/en/grammar/a2/topics/confusing-grammar-guide.html", "reason": "cross-topic study guide"}
+    {
+      "glob": "manuals/*/grammar/*/topics/de.html",
+      "reason": "level hub"
+    },
+    {
+      "glob": "manuals/*/grammar/*/topics/en.html",
+      "reason": "level hub"
+    },
+    {
+      "glob": "manuals/*/grammar/*/topics/es.html",
+      "reason": "level hub"
+    },
+    {
+      "glob": "manuals/*/grammar/*/topics/pt.html",
+      "reason": "level hub"
+    },
+    {
+      "glob": "manuals/*/grammar/*/topics/ru.html",
+      "reason": "level hub"
+    },
+    {
+      "glob": "manuals/en/grammar/a1/topics/en-*.html",
+      "reason": "redirect stub"
+    },
+    {
+      "glob": "manuals/en/grammar/a1/topics/part-*.html",
+      "reason": "chapter overview"
+    },
+    {
+      "glob": "manuals/en/grammar/a2/topics/confusing-grammar-guide.html",
+      "reason": "cross-topic study guide"
+    },
+    {
+      "glob": "manuals/ru/grammar/a1/topics/ru-*.html",
+      "reason": "redirect stub"
+    },
+    {
+      "glob": "manuals/ru/grammar/a1/topics/part-*.html",
+      "reason": "chapter overview"
+    }
   ]
 }

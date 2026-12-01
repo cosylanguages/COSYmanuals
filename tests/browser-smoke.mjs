@@ -14,6 +14,8 @@ const PAGES = [
   '/manuals/es/grammar/a1/topics/es-estar.html',
   '/manuals/de/grammar/a1/topics/de-artikel.html',
   '/manuals/de/grammar/a2/topics/wechselpraepositionen.html',
+  '/manuals/ru/grammar/a1/topics/alfavit.html',
+  '/manuals/ru/grammar/a2/topics/soslagatelnoe-naklonenie-by.html',
   '/manuals/pt/grammar/a1/topics/pt-ser-estar.html',
   '/manuals/it/grammar/b1/topics/connettivi-testuali.html',
   '/manuals/fr/index.html',

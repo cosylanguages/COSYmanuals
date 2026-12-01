@@ -1,54 +1,53 @@
 {
-  "topics": 2984,
+  "topics": 2980,
   "boilerplate": 0,
   "coverage": {
-    "theme": 2980,
-    "examples": 2024,
-    "observe": 2220,
-    "ccq": 1817,
+    "theme": 2979,
+    "examples": 2026,
+    "observe": 2251,
+    "ccq": 1835,
     "rule": 2289,
-    "think-like": 2296,
-    "mistakes": 2279,
+    "think-like": 2318,
+    "mistakes": 2292,
     "memory-trick": 2127,
-    "connects": 1895,
-    "checklist": 2883,
-    "quiz": 2910
+    "connects": 1897,
+    "checklist": 2891,
+    "quiz": 2909
   },
   "score_hist": {
-    "0": 4,
+    "0": 1,
     "1": 22,
     "2": 54,
     "3": 277,
-    "4": 132,
-    "5": 284,
-    "6": 119,
+    "4": 130,
+    "5": 272,
+    "6": 118,
     "7": 40,
-    "8": 251,
-    "10": 2,
-    "11": 1799
+    "8": 247,
+    "11": 1819
   },
   "extras": {
-    "page-head": 2968,
-    "outcome-banner": 2207,
+    "page-head": 2967,
+    "outcome-banner": 2206,
     "gv-open": 630,
     "rule-box": 1816,
-    "pron": 1687,
+    "pron": 1686,
     "second-examples": 1597,
-    "pager": 2957
+    "pager": 2953
   },
   "ccq_hist": {
     "1": 2,
-    "2": 1797,
+    "2": 1817,
     "3": 16,
-    "None": 1169
+    "None": 1145
   },
   "quiz_hist": {
-    "1": 587,
-    "2": 403,
-    "3": 1157,
+    "1": 570,
+    "2": 402,
+    "3": 1174,
     "4": 715,
     "5": 2,
-    "None": 120
+    "None": 117
   },
   "scoring": "profile-aware: each page is scored against the closest contract density; vocabulary/communication are counted but not scored",
   "profile_minima": {
@@ -91,46 +90,33 @@
       "missing_sections": {}
     },
     "grammar-compact": {
-      "n": 291,
-      "scored": 291,
-      "meets": 227,
-      "fails": 64,
+      "n": 287,
+      "scored": 287,
+      "meets": 241,
+      "fails": 46,
       "failure_breakdown": {
-        "checklist": 44,
-        "mistakes": 29,
-        "quiz": 23,
-        "sections": 50
+        "checklist": 27,
+        "mistakes": 13,
+        "quiz": 20,
+        "sections": 32
       },
       "missing_sections": {
-        "checklist": 25,
-        "mistakes": 29,
-        "observe": 49,
-        "quiz": 4,
-        "rule": 24,
-        "theme": 4,
-        "think-like": 9
+        "checklist": 13,
+        "mistakes": 13,
+        "observe": 32,
+        "quiz": 1,
+        "rule": 20,
+        "theme": 1,
+        "think-like": 1
       }
     },
     "grammar-full": {
       "n": 1819,
       "scored": 1819,
-      "meets": 1799,
-      "fails": 20,
-      "failure_breakdown": {
-        "ccq": 20,
-        "checklist": 11,
-        "mistakes": 14,
-        "quiz": 18,
-        "sections": 20
-      },
-      "missing_sections": {
-        "ccq": 18,
-        "connects": 2,
-        "examples": 2,
-        "mistakes": 1,
-        "observe": 18,
-        "think-like": 18
-      }
+      "meets": 1819,
+      "fails": 0,
+      "failure_breakdown": {},
+      "missing_sections": {}
     },
     "vocabulary": {
       "n": 604,
@@ -142,10 +128,10 @@
     }
   },
   "profile_scoring": {
-    "scored": 2110,
-    "meets": 2026,
-    "fails": 84,
-    "excluded_nonlessons": 28,
+    "scored": 2106,
+    "meets": 2060,
+    "fails": 46,
+    "excluded_nonlessons": 32,
     "excluded_paths": [
       "manuals/de/grammar/a1/topics/de.html",
       "manuals/en/grammar/a1/topics/en-articles.html",
@@ -174,14 +160,17 @@
       "manuals/en/grammar/a2/topics/confusing-grammar-guide.html",
       "manuals/es/grammar/a1/topics/es.html",
       "manuals/pt/grammar/a1/topics/pt.html",
+      "manuals/ru/grammar/a1/topics/part-1-building-blocks.html",
+      "manuals/ru/grammar/a1/topics/ru-be.html",
+      "manuals/ru/grammar/a1/topics/ru-nouns-gender.html",
+      "manuals/ru/grammar/a1/topics/ru-pronouns.html",
       "manuals/ru/grammar/a1/topics/ru.html"
     ],
     "breakdown": {
-      "ccq": 20,
-      "checklist": 55,
-      "mistakes": 43,
-      "quiz": 41,
-      "sections": 70
+      "checklist": 27,
+      "mistakes": 13,
+      "quiz": 20,
+      "sections": 32
     }
   },
   "gaps_by_lang": {
@@ -321,29 +310,12 @@
       "failing_checks": {}
     },
     "ru": {
-      "pages": 300,
-      "scored": 300,
-      "meets": 262,
-      "fails": 38,
-      "missing_sections": {
-        "ccq": 18,
-        "checklist": 12,
-        "connects": 2,
-        "examples": 2,
-        "mistakes": 17,
-        "observe": 35,
-        "quiz": 3,
-        "rule": 4,
-        "theme": 3,
-        "think-like": 26
-      },
-      "failing_checks": {
-        "ccq": 2,
-        "checklist": 16,
-        "mistakes": 13,
-        "quiz": 18,
-        "sections": 38
-      }
+      "pages": 296,
+      "scored": 296,
+      "meets": 296,
+      "fails": 0,
+      "missing_sections": {},
+      "failing_checks": {}
     },
     "tt": {
       "pages": 26,
@@ -369,10 +341,10 @@
       "ge9": 0
     },
     "grammar": {
-      "n": 2110,
+      "n": 2106,
       "median": 11.0,
-      "full11": 1799,
-      "ge9": 1801
+      "full11": 1819,
+      "ge9": 1819
     },
     "vocabulary": {
       "n": 604,
@@ -467,11 +439,11 @@
       "thin": 0
     },
     "ru": {
-      "n": 300,
+      "n": 296,
       "median": 11.0,
-      "full11": 225,
-      "ge9": 227,
-      "thin": 17
+      "full11": 245,
+      "ge9": 245,
+      "thin": 0
     },
     "tt": {
       "n": 26,
@@ -648,9 +620,9 @@
       "full11": 0
     },
     "ru/a1": {
-      "n": 114,
-      "median": 8.0,
-      "full11": 48
+      "n": 110,
+      "median": 11.0,
+      "full11": 68
     },
     "ru/a2": {
       "n": 55,

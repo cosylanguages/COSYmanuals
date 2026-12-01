@@ -12528,12 +12528,12 @@
     },
     {
       "path": "manuals/ru/grammar/a1/topics/budushchee-vremya.html",
-      "panel": 1,
-      "questions": 1
+      "panel": 2,
+      "questions": 2
     },
     {
       "path": "manuals/ru/grammar/a1/topics/budushchee-vremya.html",
-      "panel": 2,
+      "panel": 3,
       "questions": 1
     },
     {
@@ -12649,7 +12649,7 @@
     {
       "path": "manuals/ru/grammar/a1/topics/koren-pristavka-suffiks.html",
       "panel": 1,
-      "questions": 1
+      "questions": 2
     },
     {
       "path": "manuals/ru/grammar/a1/topics/kotoryy-chas.html",
@@ -12674,17 +12674,17 @@
     {
       "path": "manuals/ru/grammar/a1/topics/lichnye-mestoimeniya-padezhi.html",
       "panel": 1,
-      "questions": 1
+      "questions": 2
     },
     {
       "path": "manuals/ru/grammar/a1/topics/lyubit-nravitsya.html",
       "panel": 1,
-      "questions": 1
+      "questions": 2
     },
     {
       "path": "manuals/ru/grammar/a1/topics/mnogo-malo-skolko.html",
       "panel": 1,
-      "questions": 1
+      "questions": 2
     },
     {
       "path": "manuals/ru/grammar/a1/topics/mnozhestvennoe-chislo-sushchestvitelnykh.html",
@@ -12694,7 +12694,7 @@
     {
       "path": "manuals/ru/grammar/a1/topics/mnozhestvennoe-chislo.html",
       "panel": 1,
-      "questions": 1
+      "questions": 2
     },
     {
       "path": "manuals/ru/grammar/a1/topics/moch-i-umet.html",
@@ -12714,7 +12714,7 @@
     {
       "path": "manuals/ru/grammar/a1/topics/narechiya-chastoty.html",
       "panel": 1,
-      "questions": 1
+      "questions": 2
     },
     {
       "path": "manuals/ru/grammar/a1/topics/narechiya-mesta-i-napravleniya.html",
@@ -12745,6 +12745,11 @@
       "path": "manuals/ru/grammar/a1/topics/nastoyashchee-vremya.html",
       "panel": 2,
       "questions": 1
+    },
+    {
+      "path": "manuals/ru/grammar/a1/topics/noun-gender.html",
+      "panel": 1,
+      "questions": 2
     },
     {
       "path": "manuals/ru/grammar/a1/topics/osobye-glagoly-zhit-pisat-pit.html",
@@ -12794,12 +12799,12 @@
     {
       "path": "manuals/ru/grammar/a1/topics/povelitelnoe-naklonenie.html",
       "panel": 1,
-      "questions": 1
+      "questions": 2
     },
     {
       "path": "manuals/ru/grammar/a1/topics/predlogi-mesta.html",
       "panel": 1,
-      "questions": 1
+      "questions": 2
     },
     {
       "path": "manuals/ru/grammar/a1/topics/predlogi-vremeni.html",
@@ -12819,7 +12824,7 @@
     {
       "path": "manuals/ru/grammar/a1/topics/predlozhnyy-padezh.html",
       "panel": 1,
-      "questions": 1
+      "questions": 2
     },
     {
       "path": "manuals/ru/grammar/a1/topics/prevoskhodnaya-stepen-samyy.html",
@@ -12834,12 +12839,12 @@
     {
       "path": "manuals/ru/grammar/a1/topics/prilagatelnye.html",
       "panel": 1,
-      "questions": 1
+      "questions": 2
     },
     {
       "path": "manuals/ru/grammar/a1/topics/prityazhatelnye-mestoimeniya.html",
       "panel": 1,
-      "questions": 1
+      "questions": 2
     },
     {
       "path": "manuals/ru/grammar/a1/topics/proshedshee-vremya-glagola-byt.html",
@@ -12959,7 +12964,7 @@
     {
       "path": "manuals/ru/grammar/a1/topics/tverdye-i-myagkie-soglasnye.html",
       "panel": 1,
-      "questions": 1
+      "questions": 2
     },
     {
       "path": "manuals/ru/grammar/a1/topics/tvoritelnyy-padezh-professii.html",
@@ -12989,7 +12994,7 @@
     {
       "path": "manuals/ru/grammar/a1/topics/udarenie-i-reduktsiya-glasnykh.html",
       "panel": 1,
-      "questions": 1
+      "questions": 2
     },
     {
       "path": "manuals/ru/grammar/a1/topics/ukazatelnye-mestoimeniya-etot-eta-eto-eti.html",
@@ -13034,7 +13039,7 @@
     {
       "path": "manuals/ru/grammar/a1/topics/voprositelnye-slova.html",
       "panel": 1,
-      "questions": 1
+      "questions": 2
     },
     {
       "path": "manuals/ru/grammar/a1/topics/vremya-i-chasy.html",
@@ -13049,12 +13054,12 @@
     {
       "path": "manuals/ru/grammar/a1/topics/ya-khotel-by-khotite.html",
       "panel": 1,
-      "questions": 1
+      "questions": 2
     },
     {
       "path": "manuals/ru/grammar/a1/topics/zvonkie-i-glukhie-soglasnye.html",
       "panel": 1,
-      "questions": 1
+      "questions": 2
     },
     {
       "path": "manuals/ru/grammar/a2/topics/bezlichnye-glagoly-mne-ne-seditsya.html",

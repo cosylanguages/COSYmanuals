@@ -265,3 +265,5 @@ main.container h2 { font-weight:800; }
 }
 
 h1, h2, h3 { overflow-wrap: break-word; }
+
+.topbar-inner > a { color: inherit; text-decoration: none; }

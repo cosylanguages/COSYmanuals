@@ -39,7 +39,7 @@ and the browser smoke suite.
 | Catalogued pages | 4,725 |
 | Topic pages | 3,012 (2,998 real, 14 redirect) |
 | Languages | 14 |
-| Grammar pages meeting the full profile | 1,969 of 2,138 at audit start; 2,026 of 2,110 lesson pages after remediation |
+| Grammar pages meeting the full profile | 1,969 of 2,138 at audit start; 2,060 of 2,106 lesson pages after remediation |
 | Grammar profile failures | 169 |
 | Pages flagged by the catalog language check | 36 |
 | Pages with English template leaks | 50 |
@@ -165,23 +165,23 @@ presenting the directory as a finished product. The same rule applies to the one
 
 ## 4. Content quality and classification
 
-### 4.1 The 84 profile failures are concentrated and fixable
+### 4.1 The 46 profile failures are concentrated and fixable
 
 | Language | Fails | What is missing |
 |---|---:|---|
-| Russian | 38 | `observe`, `think-like`, quiz length, CCQ, mistakes |
 | Breton | 22 | almost every section; 20 pages have no rule table |
 | Bashkir, Armenian, Georgian, Chuvash, Tatar | 4–6 each | checklist, mistakes, observe |
-| German, English, Spanish, Portuguese, Italian, French, Greek | 0 | complete |
+| Russian, German, English, Spanish, Portuguese, Italian, French, Greek | 0 | complete |
 
-Breton is not a backlog; it is an unfinished library. Russian is the largest genuine gap.
-Treat them differently: Breton needs a writing campaign, Russian needs whole-page completion.
+Breton is not a backlog; it is an unfinished library. The remaining tail is section insertion.
+Russian is closed: its eleven A2 compact pages, five A1 compact pages and eighteen A1 full pages were
+completed in the same pass.
 
 ### 4.2 Non-lesson pages are excluded, not scored
 
-Twenty-eight pages under `topics/` are navigation, redirect or overview pages: the level hubs
-(`de.html`, `en.html`, `es.html`, `pt.html`, `ru.html`), eleven English redirect stubs, eleven
-English chapter overviews and the English A2 study guide. They stay catalogued and on the site,
+Thirty-two pages under `topics/` are navigation, redirect or overview pages: the level hubs
+(`de.html`, `en.html`, `es.html`, `pt.html`, `ru.html`), English and Russian redirect stubs, English
+and Russian chapter overviews and the English A2 study guide. They stay catalogued and on the site,
 but `config/nonlesson_topics.json` removes them from the lesson audit. The audit reports the
 count and paths as `profile_scoring.excluded_nonlessons` / `excluded_paths`.
 
