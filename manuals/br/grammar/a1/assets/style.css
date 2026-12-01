@@ -388,3 +388,10 @@ html[data-theme="dark"], body.theme-dark {
 html[data-theme="dark"] thead th, body.theme-dark thead th {
   background: var(--thead-fill) !important; color: var(--ink) !important;
 }
+
+/* Keep white role text on the coloured formula tiles; manual-look.css sets a role colour for card tiles. */
+.gblock .k, .gblock .v { color: #fff !important; }
+
+/* Darker role fills keep white formula text at WCAG AA. */
+:root { --role-verb: #14663c; --role-noun: #8a4b00; }
+.gblock .k { opacity: 1 !important; }

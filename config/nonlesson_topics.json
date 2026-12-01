@@ -40,6 +40,10 @@
     {
       "glob": "manuals/ru/grammar/a1/topics/part-*.html",
       "reason": "chapter overview"
+    },
+    {
+      "glob": "manuals/br/grammar/a2/topics/amzer-dremen-kevrennek.html",
+      "reason": "duplicate slug redirect"
     }
   ]
 }

@@ -39,7 +39,7 @@ and the browser smoke suite.
 | Catalogued pages | 4,725 |
 | Topic pages | 3,012 (2,998 real, 14 redirect) |
 | Languages | 14 |
-| Grammar pages meeting the full profile | 1,969 of 2,138 at audit start; 2,084 of 2,106 lesson pages after remediation |
+| Grammar pages meeting the full profile | 1,969 of 2,138 at audit start; 2,105 of 2,105 lesson pages after remediation |
 | Grammar profile failures | 169 |
 | Pages flagged by the catalog language check | 36 |
 | Pages with English template leaks | 50 |
@@ -165,21 +165,18 @@ presenting the directory as a finished product. The same rule applies to the one
 
 ## 4. Content quality and classification
 
-### 4.1 The remaining 22 profile failures are all Breton
+### 4.1 No profile failures remain
 
-| Language | Fails | What is missing |
-|---|---:|---|
-| Breton | 22 | almost every section; 20 pages have no rule table |
-| Russian, German, English, Spanish, Portuguese, French, Italian, Greek, Bashkir, Armenian, Georgian, Chuvash, Tatar | 0 | complete |
-
-Breton is not a backlog; it is an unfinished library. The other tail languages are closed: their
-remaining pages only needed a checklist item, or an observation box, two mistake cards and a checklist.
+All 2,105 scored lesson pages now meet their density profile. Breton was the last library: its 19 A1
+pages gained a rule table, an observation box and a readable quiz attribute; its two A2 pages gained an
+observation box, two mistake cards and a checklist. The near-empty `amzer-dremen-kevrennek` duplicate is
+now a redirect to `amzer-dremen-gevrennek` and is excluded from scoring.
 
 ### 4.2 Non-lesson pages are excluded, not scored
 
-Thirty-two pages under `topics/` are navigation, redirect or overview pages: the level hubs
-(`de.html`, `en.html`, `es.html`, `pt.html`, `ru.html`), English and Russian redirect stubs, English
-and Russian chapter overviews and the English A2 study guide. They stay catalogued and on the site,
+Thirty-three pages under `topics/` are navigation, redirect or overview pages: the level hubs
+(`de.html`, `en.html`, `es.html`, `pt.html`, `ru.html`), English, Russian and Breton redirect stubs,
+English and Russian chapter overviews and the English A2 study guide. They stay catalogued and on the site,
 but `config/nonlesson_topics.json` removes them from the lesson audit. The audit reports the
 count and paths as `profile_scoring.excluded_nonlessons` / `excluded_paths`.
 
@@ -393,7 +390,7 @@ use them, archive the legacy publishing scripts, and reconcile the security revi
 
 ### Next month
 
-1. Finish German, Spanish, Portuguese and Italian profile gaps; start Breton with a writer.
+1. Keep the profile audit green as new pages are added; the content backlog is now empty.
 2. Bring every full-profile quiz panel to three questions and add one "why" line per distractor.
 3. Pilot audio on 20 A1 pages and images on 20 concrete A1 vocabulary pages.
 4. Build the smallest teacher kit: one page per level.

@@ -110,11 +110,10 @@ Seven such links were repaired during the A1 completion; check new pages for the
 - French paths are `manuals/fr/<module>/<level>/topics/`, where module is `grammar`, `vocabulary` or `communication` — not `manuals/fr/<level>/`.; all 131 grammar pages linked from the 65 B1 lessons are written, and the 123 remaining topics are the unlinked extension pages.
 - The old boilerplate counts are stale: the documented `Voici un exemple clair` detector matches 0 of 3,011 topic pages (verified 2026-11-29).
 - German, Spanish, Italian, Portuguese, Russian, Greek, Bashkir, Chuvash, Armenian, Georgian and Tatar A1 and A2: all written.
-- **Remaining profile failures: 22 of 2,106 lesson pages** — all Breton. Russian, German, English,
-  Spanish, Portuguese, French, Italian, Greek and the ba/cv/hy/ka/tt tail are clean. The
-  audit excludes 32 non-lesson pages through `config/nonlesson_topics.json`: level hubs, English and
-  Russian redirect stubs, English and Russian chapter overviews and the English A2 study guide. They stay
-  catalogued and on the site.
+- **No profile failures remain: 2,105 of 2,105 lesson pages meet.** Every language library is complete.
+  The audit excludes 33 non-lesson pages through `config/nonlesson_topics.json`: level hubs, English,
+  Russian and Breton redirect stubs, English and Russian chapter overviews and the English A2 study guide.
+  They stay catalogued and on the site.
 - **The audit decodes HTML entities before matching sections**, so `&#128064;` counts as 👀. But note
   `&#128065;` is 👁 (one eye), not 👀 — a tip box headed "Обрати внимание" is *not* the observation section.
 - English A1 to C2: all written; it is the reference for tone and page shape.

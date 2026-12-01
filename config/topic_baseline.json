@@ -1,29 +1,28 @@
 {
-  "topics": 2980,
+  "topics": 2979,
   "boilerplate": 0,
   "coverage": {
     "theme": 2979,
     "examples": 2026,
-    "observe": 2261,
+    "observe": 2282,
     "ccq": 1835,
-    "rule": 2289,
+    "rule": 2308,
     "think-like": 2318,
-    "mistakes": 2302,
+    "mistakes": 2304,
     "memory-trick": 2127,
     "connects": 1897,
-    "checklist": 2901,
+    "checklist": 2903,
     "quiz": 2909
   },
   "score_hist": {
-    "0": 1,
     "1": 22,
     "2": 54,
     "3": 277,
     "4": 130,
-    "5": 262,
-    "6": 118,
+    "5": 260,
+    "6": 99,
     "7": 40,
-    "8": 257,
+    "8": 278,
     "11": 1819
   },
   "extras": {
@@ -39,15 +38,15 @@
     "1": 2,
     "2": 1817,
     "3": 16,
-    "None": 1145
+    "None": 1144
   },
   "quiz_hist": {
-    "1": 570,
+    "1": 589,
     "2": 402,
     "3": 1174,
     "4": 715,
     "5": 2,
-    "None": 117
+    "None": 97
   },
   "scoring": "profile-aware: each page is scored against the closest contract density; vocabulary/communication are counted but not scored",
   "profile_minima": {
@@ -90,25 +89,12 @@
       "missing_sections": {}
     },
     "grammar-compact": {
-      "n": 287,
-      "scored": 287,
-      "meets": 265,
-      "fails": 22,
-      "failure_breakdown": {
-        "checklist": 3,
-        "mistakes": 3,
-        "quiz": 20,
-        "sections": 22
-      },
-      "missing_sections": {
-        "checklist": 3,
-        "mistakes": 3,
-        "observe": 22,
-        "quiz": 1,
-        "rule": 20,
-        "theme": 1,
-        "think-like": 1
-      }
+      "n": 286,
+      "scored": 286,
+      "meets": 286,
+      "fails": 0,
+      "failure_breakdown": {},
+      "missing_sections": {}
     },
     "grammar-full": {
       "n": 1819,
@@ -128,11 +114,12 @@
     }
   },
   "profile_scoring": {
-    "scored": 2106,
-    "meets": 2084,
-    "fails": 22,
-    "excluded_nonlessons": 32,
+    "scored": 2105,
+    "meets": 2105,
+    "fails": 0,
+    "excluded_nonlessons": 33,
     "excluded_paths": [
+      "manuals/br/grammar/a2/topics/amzer-dremen-kevrennek.html",
       "manuals/de/grammar/a1/topics/de.html",
       "manuals/en/grammar/a1/topics/en-articles.html",
       "manuals/en/grammar/a1/topics/en-be.html",
@@ -166,12 +153,7 @@
       "manuals/ru/grammar/a1/topics/ru-pronouns.html",
       "manuals/ru/grammar/a1/topics/ru.html"
     ],
-    "breakdown": {
-      "checklist": 3,
-      "mistakes": 3,
-      "quiz": 20,
-      "sections": 22
-    }
+    "breakdown": {}
   },
   "gaps_by_lang": {
     "ba": {
@@ -183,23 +165,12 @@
       "failing_checks": {}
     },
     "br": {
-      "pages": 22,
-      "scored": 22,
-      "meets": 0,
-      "fails": 22,
-      "missing_sections": {
-        "checklist": 3,
-        "mistakes": 3,
-        "observe": 22,
-        "quiz": 1,
-        "rule": 20,
-        "theme": 1,
-        "think-like": 1
-      },
-      "failing_checks": {
-        "quiz": 19,
-        "sections": 22
-      }
+      "pages": 21,
+      "scored": 21,
+      "meets": 21,
+      "fails": 0,
+      "missing_sections": {},
+      "failing_checks": {}
     },
     "cv": {
       "pages": 28,
@@ -306,8 +277,8 @@
       "ge9": 0
     },
     "grammar": {
-      "n": 2106,
-      "median": 11.0,
+      "n": 2105,
+      "median": 11,
       "full11": 1819,
       "ge9": 1819
     },
@@ -327,11 +298,11 @@
       "thin": 0
     },
     "br": {
-      "n": 22,
-      "median": 6.0,
+      "n": 21,
+      "median": 8,
       "full11": 0,
       "ge9": 0,
-      "thin": 3
+      "thin": 0
     },
     "cv": {
       "n": 28,
@@ -431,12 +402,12 @@
     },
     "br/a1": {
       "n": 19,
-      "median": 6,
+      "median": 8,
       "full11": 0
     },
     "br/a2": {
-      "n": 3,
-      "median": 5,
+      "n": 2,
+      "median": 8.0,
       "full11": 0
     },
     "cv/a1": {

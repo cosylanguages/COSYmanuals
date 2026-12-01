@@ -18,6 +18,8 @@ const PAGES = [
   '/manuals/ru/grammar/a2/topics/soslagatelnoe-naklonenie-by.html',
   '/manuals/ba/grammar/a2/topics/fagyl-formalary-hem-qushymchalar.html',
   '/manuals/hy/grammar/a1/topics/ka-chka.html',
+  '/manuals/br/grammar/a1/topics/an-artiklou.html',
+  '/manuals/br/grammar/a2/topics/amzer-dremen-gevrennek.html',
   '/manuals/pt/grammar/a1/topics/pt-ser-estar.html',
   '/manuals/it/grammar/b1/topics/connettivi-testuali.html',
   '/manuals/fr/index.html',
