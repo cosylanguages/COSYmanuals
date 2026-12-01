@@ -74,4 +74,40 @@ test('every shipped data-quiz attribute parses', function () {
   assert.ok(total > 4000, 'expected thousands of data-quiz attributes, saw ' + total);
 });
 
+test('every module with interactive panels wires the panel types it ships', function () {
+  const root = path.join(__dirname, '..', 'manuals');
+  const modules = [];
+  (function findAssets(dir) {
+    for (const name of fs.readdirSync(dir)) {
+      const full = path.join(dir, name);
+      const stat = fs.statSync(full);
+      if (stat.isDirectory()) findAssets(full);
+      else if (name === 'app.js' && path.basename(dir) === 'assets') modules.push(path.dirname(dir));
+    }
+  })(root);
+
+  const failures = [];
+  for (const moduleDir of modules) {
+    const pages = [];
+    (function walk(dir) {
+      for (const name of fs.readdirSync(dir)) {
+        const full = path.join(dir, name);
+        const stat = fs.statSync(full);
+        if (stat.isDirectory()) {
+          if (name !== 'print') walk(full);
+        } else if (name.endsWith('.html')) pages.push(full);
+      }
+    })(moduleDir);
+    const source = pages.map(function (page) { return fs.readFileSync(page, 'utf8'); }).join('\n');
+    const engine = fs.readFileSync(path.join(moduleDir, 'assets', 'app.js'), 'utf8');
+    if (source.includes('data-quiz') && !engine.includes('data-quiz') && !engine.includes('dataset.quiz')) {
+      failures.push(path.relative(root, moduleDir) + ': pages ship data-quiz, app.js ignores it');
+    }
+    if (source.includes('ccq-panel') && !engine.includes('ccq-panel')) {
+      failures.push(path.relative(root, moduleDir) + ': pages ship ccq-panel, app.js ignores it');
+    }
+  }
+  assert.strictEqual(failures.length, 0, failures.slice(0, 8).join('\n'));
+});
+
 console.log('\n' + passed + ' tests passed');

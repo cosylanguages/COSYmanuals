@@ -2,6 +2,12 @@
 
 > **Document Status**: Canonical Prioritized Punch-List
 > **Last Updated**: September 2026
+> **Status update 2026-12-01**: P0 #1 is complete inside this repository; only the external
+> `COSYlanguages` duplicate cleanup remains. P1 #5 (print CSS and offline booklets) is complete:
+> all 14 languages have `manuals/<lang>/print/{index.html,full.html,print.css,full.pdf}`.
+> P2 #8 (German) is complete: 62 A1/A2 topic pages. The content-filler backlog is zero.
+> P0 #2 remains the largest content task: only 10 pages carry a `platform-link` banner and
+> 3 pages still have a platform TODO comment.
 > **Context & Privacy Note (updated 2026-11-16)**: COSYmanuals is a public repository and its manuals are open to everyone for now (nothing is paid yet). Earlier notes calling it private or link-only no longer apply.
 
 ---

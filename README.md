@@ -33,7 +33,7 @@ Counts are topic pages that are written and in git (not placeholders). They come
 | Georgian (`ka`) | A1–A2 | 39 | A1 and A2. |
 | Tatar (`tt`) | A1–A2 | 53 | A1 and A2. |
 
-Pages still being written are marked in the page itself with a **content-under-review** banner and `noindex`; they are not counted above. Native-speaker review is tracked per language in `docs/audits/`.
+Pages that are not part of the public lesson surface (print booklets, teacher-access and admin pages) carry `noindex`; the catalog records their status. There is no unfinished lesson left behind a banner: the `Voici un exemple clair` boilerplate detector returns zero across all manuals.
 
 ## Open content and privacy
 
@@ -47,9 +47,12 @@ Pages still being written are marked in the page itself with a **content-under-r
 
 ## Local workflow
 
-Requirements: Python 3.11+ and Node.js 22+. Playwright/Chromium is only needed to rebuild PDFs.
+Requirements: Python 3.11+ and Node.js 22+. Install the pinned Node tooling with `npm ci`; Playwright/Chromium is only needed for browser and PDF checks (`npx playwright install chromium`).
 
 ```bash
+# 0. Install pinned Node dependencies
+npm ci
+
 # 1. Regenerate the catalog after adding or moving pages
 python3 scripts/build_catalog.py
 

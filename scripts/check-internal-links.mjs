@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const SKIP_SCHEMES = /^(?:https?:|mailto:|tel:|javascript:|data:|blob:|#)/i;
+const SKIP_SCHEMES = /^(?:https?:|mailto:|tel:|javascript:|data:|blob:)/i;
 
 function walk(dir, results = []) {
   if (!fs.existsSync(dir)) return results;
@@ -27,21 +27,45 @@ function extractLocalTargets(html) {
   return targets;
 }
 
-function targetExists(sourceFile, rawTarget, rootDir = process.cwd()) {
-  let pathname = rawTarget.split('#', 1)[0].split('?', 1)[0];
-  if (!pathname) return true;
-  try { pathname = decodeURIComponent(pathname); } catch { return false; }
-  const candidate = pathname.startsWith('/')
-    ? path.resolve(rootDir, `.${pathname}`)
-    : path.resolve(path.dirname(sourceFile), pathname);
-  if (!candidate.startsWith(path.resolve(rootDir) + path.sep) &&
-      candidate !== path.resolve(rootDir)) return false;
-  try {
-    const stat = fs.statSync(candidate);
-    return stat.isFile() || (stat.isDirectory() && fs.existsSync(path.join(candidate, 'index.html')));
-  } catch {
-    return false;
+const idCache = new Map();
+
+function htmlIds(file) {
+  if (!idCache.has(file)) {
+    const html = fs.readFileSync(file, 'utf8');
+    idCache.set(file, new Set([...html.matchAll(/\sid\s*=\s*(?:"([^"]*)"|'([^']*)')/gi)].map(m => m[1] ?? m[2])));
   }
+  return idCache.get(file);
+}
+
+function targetExists(sourceFile, rawTarget, rootDir = process.cwd()) {
+  const [rawPath, rawFragment = ''] = rawTarget.split('#', 1).concat(rawTarget.split('#').slice(1));
+  let pathname = rawPath.split('?', 1)[0];
+  const fragment = rawFragment.split('?', 1)[0];
+  let file;
+  if (!pathname) {
+    file = sourceFile;
+  } else {
+    try { pathname = decodeURIComponent(pathname); } catch { return false; }
+    const candidate = pathname.startsWith('/')
+      ? path.resolve(rootDir, `.${pathname}`)
+      : path.resolve(path.dirname(sourceFile), pathname);
+    if (!candidate.startsWith(path.resolve(rootDir) + path.sep) &&
+        candidate !== path.resolve(rootDir)) return false;
+    try {
+      const stat = fs.statSync(candidate);
+      if (stat.isFile()) file = candidate;
+      else if (stat.isDirectory() && fs.existsSync(path.join(candidate, 'index.html'))) file = path.join(candidate, 'index.html');
+      else return false;
+    } catch {
+      return false;
+    }
+  }
+  if (fragment && /\.html?$/i.test(file)) {
+    let id;
+    try { id = decodeURIComponent(fragment); } catch { id = fragment; }
+    if (id !== 'top' && !htmlIds(file).has(id)) return false;
+  }
+  return true;
 }
 
 export function findBrokenLinks(rootDir, boundaryDir = rootDir) {

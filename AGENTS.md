@@ -1,5 +1,14 @@
 # COSYmanuals — repository notes
 
+## Current review
+- `docs/SITE_IMPROVEMENT_AUDIT_2026-12-01.md` is the current whole-site/product review. It
+  records the fixed quiz-engine bugs, the remaining 169 profile failures, the 33 quarantined
+  track pages, the 3,824 empty nav containers, and the product decisions still open.
+- `package.json` + `package-lock.json` pin Playwright; CI uses `npm ci`. Run
+  `node tests/test_quiz_data.js` after touching an `app.js`; it fails if a module ships a
+  panel type its engine does not bind.
+- `scripts/check-internal-links.mjs` now validates `#fragment` targets, not just file paths.
+
 ## Layout
 - `manuals/<lang>/grammar/<level>/topics/*.html` — one grammar topic per file, 202 topics per level.
 - `scripts/build_catalog.py` — regenerates `catalog/pages.json` (columns + rows). Run after any file change.
