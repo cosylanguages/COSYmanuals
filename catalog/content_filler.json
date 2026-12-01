@@ -1,25 +1,21 @@
 {
   "generated_by": "scripts/audit_content_filler.py",
   "totals": {
-    "pages": 53,
-    "hits": 144,
+    "pages": 45,
+    "hits": 128,
     "by_lang": {
-      "en": 144
+      "en": 128
     },
     "by_level": {
       "a1": 29,
       "b1": 7,
       "c1": 58,
-      "c2": 50
+      "c2": 34
     },
     "top_patterns": [
       [
         "Review foundational rules or connect this topic to related structures in the",
-        38
-      ],
-      [
-        "This demonstrates proper grammatical form and function for this structure.",
-        27
+        30
       ],
       [
         "This structure provides explicit grammatical function and clarity.",
@@ -32,6 +28,10 @@
       [
         "matching subject, verb, and modifier agreements",
         22
+      ],
+      [
+        "This demonstrates proper grammatical form and function for this structure.",
+        19
       ],
       [
         "Focus on natural sentence rhythm: emphasize the main content words when expressing",
@@ -407,26 +407,6 @@
       }
     },
     {
-      "path": "manuals/en/grammar/c2/topics/advanced-hedging-modality-in-high-stakes-negotiations.html",
-      "lang": "en",
-      "level": "c2",
-      "hits": 2,
-      "patterns": {
-        "This demonstrates proper grammatical form and function for this structure.": 1,
-        "Review foundational rules or connect this topic to related structures in the": 1
-      }
-    },
-    {
-      "path": "manuals/en/grammar/c2/topics/complex-conditionality-in-statutory-drafting.html",
-      "lang": "en",
-      "level": "c2",
-      "hits": 2,
-      "patterns": {
-        "This demonstrates proper grammatical form and function for this structure.": 1,
-        "Review foundational rules or connect this topic to related structures in the": 1
-      }
-    },
-    {
       "path": "manuals/en/grammar/c2/topics/ellipsis-and-substitution-for-native-like-economy.html",
       "lang": "en",
       "level": "c2",
@@ -436,66 +416,6 @@
         "Accurate form and agreement choices prevent misunderstandings.": 1,
         "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
         "matching subject, verb, and modifier agreements": 1
-      }
-    },
-    {
-      "path": "manuals/en/grammar/c2/topics/end-weight-principle-and-heavy-np-shift.html",
-      "lang": "en",
-      "level": "c2",
-      "hits": 2,
-      "patterns": {
-        "This demonstrates proper grammatical form and function for this structure.": 1,
-        "Review foundational rules or connect this topic to related structures in the": 1
-      }
-    },
-    {
-      "path": "manuals/en/grammar/c2/topics/exact-scope-control-with-focus-adverbs.html",
-      "lang": "en",
-      "level": "c2",
-      "hits": 2,
-      "patterns": {
-        "This demonstrates proper grammatical form and function for this structure.": 1,
-        "Review foundational rules or connect this topic to related structures in the": 1
-      }
-    },
-    {
-      "path": "manuals/en/grammar/c2/topics/extraposition-of-clausal-subjects.html",
-      "lang": "en",
-      "level": "c2",
-      "hits": 2,
-      "patterns": {
-        "This demonstrates proper grammatical form and function for this structure.": 1,
-        "Review foundational rules or connect this topic to related structures in the": 1
-      }
-    },
-    {
-      "path": "manuals/en/grammar/c2/topics/infinitive-and-gerund-reduced-clauses.html",
-      "lang": "en",
-      "level": "c2",
-      "hits": 2,
-      "patterns": {
-        "This demonstrates proper grammatical form and function for this structure.": 1,
-        "Review foundational rules or connect this topic to related structures in the": 1
-      }
-    },
-    {
-      "path": "manuals/en/grammar/c2/topics/inverted-third-conditionals-and-mixed-hypotheticals.html",
-      "lang": "en",
-      "level": "c2",
-      "hits": 2,
-      "patterns": {
-        "This demonstrates proper grammatical form and function for this structure.": 1,
-        "Review foundational rules or connect this topic to related structures in the": 1
-      }
-    },
-    {
-      "path": "manuals/en/grammar/c2/topics/legal-syntax-mechanics-and-archaic-adverbs.html",
-      "lang": "en",
-      "level": "c2",
-      "hits": 2,
-      "patterns": {
-        "This demonstrates proper grammatical form and function for this structure.": 1,
-        "Review foundational rules or connect this topic to related structures in the": 1
       }
     },
     {
