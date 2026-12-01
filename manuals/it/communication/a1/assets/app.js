@@ -43,6 +43,56 @@
   });
 })();
 
+
+/* Quiz engine: bind both quick-check and CCQ panels from their data-quiz key. */
+(function () {
+  "use strict";
+  function init() {
+    document.querySelectorAll('.quiz-panel[data-quiz], .ccq-panel[data-quiz]').forEach(function (panel) {
+      var data;
+      try { data = JSON.parse(panel.getAttribute('data-quiz')); } catch (e) { return; }
+      var scoreEl = panel.querySelector('.quiz-score');
+      var prefix = scoreEl ? scoreEl.textContent.replace(/0\s*\/.*$/, '') : '';
+      var score = 0;
+      function refresh() {
+        if (scoreEl) scoreEl.textContent = prefix + score + ' / ' + data.length;
+      }
+      panel.querySelectorAll('.qitem').forEach(function (qEl, qi) {
+        var opts = qEl.querySelectorAll('.qopt');
+        var explain = qEl.querySelector('.qexplain');
+        var locked = false;
+        opts.forEach(function (optEl, oi) {
+          optEl.addEventListener('click', function () {
+            if (locked) return;
+            locked = true;
+            var correct = data[qi] && typeof data[qi].correct === 'number' ? data[qi].correct : 0;
+            opts.forEach(function (o, idx) {
+              o.disabled = true;
+              if (idx === correct) o.classList.add('correct');
+              else if (idx === oi) o.classList.add('wrong');
+            });
+            if (oi === correct) score++;
+            refresh();
+            if (explain) explain.classList.add('show');
+          });
+        });
+      });
+      var reset = panel.querySelector('.quiz-reset');
+      if (reset) reset.addEventListener('click', function () {
+        score = 0;
+        panel.querySelectorAll('.qopt').forEach(function (o) {
+          o.disabled = false;
+          o.classList.remove('correct', 'wrong');
+        });
+        panel.querySelectorAll('.qexplain').forEach(function (e) { e.classList.remove('show'); });
+        refresh();
+      });
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();
+
 /* Quiz completion: keep the celebration hidden until a full set is answered. */
 (function () {
   'use strict';

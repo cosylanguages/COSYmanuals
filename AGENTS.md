@@ -170,6 +170,10 @@ Seven such links were repaired during the A1 completion; check new pages for the
   `.quiz-panel[data-quiz], .ccq-panel[data-quiz]`. Some engines reveal explanations with
   `classList.add('show')`; `shared/styles/components.css` now defines `.qexplain.show` so the
   explanation actually becomes visible (Greek and Italian were silently not showing it).
+- **Three communication A1 modules had no quiz logic at all.** `el/communication/a1`,
+  `en/communication/a1` and `it/communication/a1` loaded checklist/search code only, so every
+  `quiz-panel` was inert. They now carry the data-quiz engine. When adding a module, grep its
+  `app.js` for `data-quiz`; a checklist script does not imply a quiz script.
 - **Content-filler backlog is zero.** 116 pages / 371 hits → 0 / 0. A2 and C2 closed first,
   then C1, then the ten A1 `part-*` chapter overviews. The overview pages now carry chapter-level
   review checks instead of rule-level lesson copy. Keep the audit in CI; a generator change can
