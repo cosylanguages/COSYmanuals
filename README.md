@@ -63,6 +63,7 @@ python3 tests/test_quiz_balance.py
 python3 scripts/add_page_metadata.py --check
 python3 scripts/add_sri.py --check
 python3 scripts/vendor_ecosystem_strip.py --check
+python3 scripts/build_language_hubs.py --check
 node --test
 node scripts/validate-catalog.mjs
 node scripts/check-internal-links.mjs --strict manuals
@@ -77,7 +78,7 @@ python3 scripts/add_sri.py --apply
 python3 scripts/vendor_ecosystem_strip.py --apply
 ```
 
-`python3 scripts/shuffle_quiz_keys.py --check` verifies that every quiz key is in range and that answer positions are shuffled; `--report` refreshes `catalog/quiz_shortages.json`, the queue of panels with fewer than three questions.
+Language home pages (`manuals/<lang>/index.html`) are generated from the catalog by `scripts/build_language_hubs.py`; edit the script, not the page. `python3 scripts/shuffle_quiz_keys.py --check` verifies that every quiz key is in range and that answer positions are shuffled; `--report` refreshes `catalog/quiz_shortages.json`, the queue of panels with fewer than three questions.
 
 ## Directory map
 
@@ -88,6 +89,7 @@ python3 scripts/vendor_ecosystem_strip.py --apply
 /data/                     # Shared grammar/vocabulary reference data
 /docs/                     # Architecture, audits, migration notes and decisions
 /library/                  # One-shell library browser over the manuals
+/manuals/<lang>/index.html # Generated language home: tracks, levels and start link
 /manuals/                  # Language-first manuals: <lang>/<module>/<level>/topics/*.html
 /marathons/                # Speaking-club and 30-day marathon material
 /scripts/                  # Builders, auditors, generators and checkers

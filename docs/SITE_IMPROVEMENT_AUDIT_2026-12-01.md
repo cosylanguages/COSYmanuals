@@ -88,6 +88,10 @@ Recommendation: generate one language-hub template from `catalog/pages.json`, sh
 The template should use shared tokens, not per-language inline CSS. It should be generated,
 so a new level appears without hand-editing fourteen pages.
 
+**Implemented in this pass:** `scripts/build_language_hubs.py` now generates all fourteen hubs
+from `catalog/pages.json`, with track cards, A1–C2 counts, a start link, print and teacher links.
+The generated page uses `shared/styles/language-hub.css`; CI checks that it is current.
+
 ### 3.2 The front door is better but still not a journey
 
 The root page now links the library and six bootcamps/marathons. It still does not answer

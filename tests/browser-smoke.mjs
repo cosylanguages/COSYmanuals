@@ -9,7 +9,9 @@ import AxeBuilder from '@axe-core/playwright';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const PAGES = [
   '/manuals/en/grammar/a1/topics/part-1-building-blocks.html',
-  '/manuals/fr/grammar/a1/topics/genre-des-noms-1.html'
+  '/manuals/fr/grammar/a1/topics/genre-des-noms-1.html',
+  '/manuals/fr/index.html',
+  '/manuals/br/index.html'
 ];
 const MIME = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp' };
 
@@ -87,7 +89,7 @@ try {
     for (const error of errors) console.error('- ' + error);
     process.exitCode = 1;
   } else {
-    console.log('Browser smoke checks passed: keyboard focus, mobile/tablet/desktop overflow, axe WCAG 2.1 A/AA, and A4 PDF generation for English and French sample pages.');
+    console.log('Browser smoke checks passed: keyboard focus, mobile/tablet/desktop overflow, axe WCAG 2.1 A/AA, and A4 PDF generation for sample topic and language-hub pages.');
   }
 } finally {
   if (browser) await browser.close();

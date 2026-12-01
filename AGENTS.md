@@ -8,6 +8,8 @@
   `node tests/test_quiz_data.js` after touching an `app.js`; it fails if a module ships a
   panel type its engine does not bind.
 - `scripts/check-internal-links.mjs` now validates `#fragment` targets, not just file paths.
+- `scripts/build_language_hubs.py` generates all 14 `manuals/<lang>/index.html` pages from the
+  catalog. CI runs `--check`; do not hand-edit those hubs.
 
 ## Layout
 - `manuals/<lang>/grammar/<level>/topics/*.html` — one grammar topic per file, 202 topics per level.
