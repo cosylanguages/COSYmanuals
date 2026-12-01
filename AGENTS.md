@@ -117,7 +117,7 @@ Seven such links were repaired during the A1 completion; check new pages for the
 - **The audit decodes HTML entities before matching sections**, so `&#128064;` counts as 👀. But note
   `&#128065;` is 👁 (one eye), not 👀 — a tip box headed "Обрати внимание" is *not* the observation section.
 - English A1 to C2: all written; it is the reference for tone and page shape.
-- German quiz-depth pilot: all 11 short `grammar-full` quiz panels now carry three questions; CCQ panels stay at two. `shuffle_quiz_keys.py` recognises only `<div class="qitem">` without extra attributes, so keep new qitems attribute-free.
+- German, Spanish and Portuguese quiz-depth pilot: all 59 short `grammar-full` quiz panels now carry three questions (108 added); CCQ panels stay at two. Eight duplicate A2 quiz panels were removed. `shuffle_quiz_keys.py` recognises only `<div class="qitem">` without extra attributes, so keep new qitems attribute-free; `audit_renderer.py` only detects single-quoted `data-quiz`, so normalise rewritten panels to single quotes.
 - Renderer/template audit: three densities (full grammar, compact grammar, vocab/communication); `manual-core.js` is a studio-only preview, not the page renderer. See `docs/RENDERER_AUDIT.md`.
 - Renderer contract: `config/topic_sections.json` → generated `shared/studio/topic-contract.js` (drift-guarded); baseline `config/topic_baseline.json`; CI runs `scripts/audit_renderer.py --check-baseline` report-only.
 - Audit scoring is profile-aware: closest contract density by Jaccard; vocabulary/communication counted but unscored. CCQ floor is 2 (standard allows 2–4).

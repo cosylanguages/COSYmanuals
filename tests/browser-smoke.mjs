@@ -11,6 +11,7 @@ const PAGES = [
   '/manuals/en/grammar/a1/topics/part-1-building-blocks.html',
   '/manuals/fr/grammar/a1/topics/genre-des-noms-1.html',
   '/manuals/es/grammar/a1/topics/demostrativos.html',
+  '/manuals/es/grammar/a1/topics/presente-indicativo.html',
   '/manuals/es/grammar/a1/topics/es-estar.html',
   '/manuals/de/grammar/a1/topics/de-artikel.html',
   '/manuals/de/grammar/a1/topics/komparativ-und-superlativ.html',
@@ -22,6 +23,7 @@ const PAGES = [
   '/manuals/br/grammar/a1/topics/an-artiklou.html',
   '/manuals/br/grammar/a2/topics/amzer-dremen-gevrennek.html',
   '/manuals/pt/grammar/a1/topics/pt-ser-estar.html',
+  '/manuals/pt/grammar/a1/topics/presente-do-indicativo.html',
   '/manuals/it/grammar/b1/topics/connettivi-testuali.html',
   '/manuals/fr/index.html',
   '/manuals/br/index.html'
