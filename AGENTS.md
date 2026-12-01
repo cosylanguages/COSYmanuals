@@ -10,6 +10,8 @@
 - `scripts/check-internal-links.mjs` now validates `#fragment` targets, not just file paths.
 - `scripts/add_breadcrumbs.py` replaces every empty `<nav id="cosy-nav">` with a static
   Home → language → module → level → page breadcrumb; CI runs `--check`.
+- `scripts/add_topic_pagers.py` adds previous/next links from the level-index order; it leaves
+  hand-written pagers alone and CI runs `--check`.
 - `scripts/build_language_hubs.py` generates all 14 `manuals/<lang>/index.html` pages from the
   catalog. CI runs `--check`; do not hand-edit those hubs.
 

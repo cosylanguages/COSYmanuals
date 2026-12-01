@@ -397,7 +397,7 @@ use them, archive the legacy publishing scripts, and reconcile the security revi
 
 1. Add `overview` classification and exclude non-lessons from the profile audit.
 2. Generate one language-hub template for all 14 languages.
-3. ~~Add a static navigation fallback~~ (done 1 Dec: static breadcrumbs on every page) and previous/next links on topic pages.
+3. ~~Add a static navigation fallback and previous/next links on topic pages~~ (done 1 Dec: breadcrumbs on every page; 1,230 ordered topics got previous/next links).
 4. Add the reviewer badge and the prefilled correction link.
 5. Decide the fate of the 33 quarantined `general/` pages.
 6. Delete the unused template directories and committed `__pycache__`.
