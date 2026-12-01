@@ -165,8 +165,8 @@ Seven such links were repaired during the A1 completion; check new pages for the
   A second engine in the eight C1/C2 scripts (EN vocabulary and EN/FR/RU grammar) ignored
   `data-quiz` entirely and treated option 0 as correct, so its Quick check could also score the
   wrong answer. All now use the `data-quiz` engine. Test both panels after touching a level script.
-- **Content-filler pass cleared 82 pages.** 116 pages / 371 hits → 34 pages / 94 hits
-  (A1 172 → 29, A2 74 → 0, C1 68 → 58, C2 50 → 0). A2 and C2 are clean; the A1 remainder
+- **Content-filler pass cleared 88 pages.** 116 pages / 371 hits → 28 pages / 82 hits
+  (A1 172 → 29, A2 74 → 0, C1 68 → 46, C2 50 → 0). A2 and C2 are clean; the A1 remainder
   is the ten `part-*` chapter overviews. Rewrites keep the existing correct-option indices,
   then `shuffle_quiz_keys.py --apply` rebalances and updates the print keys.
 - **The `word-order` A1 page is structurally unusual:** its CCQ panel sits *before* `<main>`, so a
