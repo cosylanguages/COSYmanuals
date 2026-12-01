@@ -165,7 +165,7 @@ presenting the directory as a finished product. The same rule applies to the one
 
 ## 4. Content quality and classification
 
-### 4.1 The 142 profile failures are concentrated and fixable
+### 4.1 The 134 profile failures are concentrated and fixable
 
 | Language | Fails | What is missing |
 |---|---:|---|
@@ -173,8 +173,8 @@ presenting the directory as a finished product. The same rule applies to the one
 | German | 24 | CCQ, connects, quiz length, checklist, mistakes |
 | Breton | 22 | almost every section; 20 pages have no rule table |
 | English | 23 | non-lesson overview/redirect pages, not real failures |
-| Spanish | 6 | six legacy `g-card` pages need a full rewrite |
-| Portuguese | 4 | four legacy `g-card` pages need a full rewrite |
+| Spanish | 1 | `es.html` is a level hub, not a lesson |
+| Portuguese | 1 | `pt.html` is a level hub, not a lesson |
 | Italian | 0 | complete |
 | Bashkir, Armenian, Georgian, Chuvash, Tatar | 4–6 each | checklist, mistakes, observe |
 | French | 0 | complete |
@@ -184,10 +184,11 @@ Breton is not a backlog; it is an unfinished library. German is the largest genu
 proportion. Russian is the largest absolute gap. Treat them differently: Breton needs a
 writing campaign, German needs section insertion, Russian needs whole-page completion.
 
-### 4.2 English "failures" are a classification bug
+### 4.2 English, Spanish and Portuguese "failures" are a classification bug
 
 The 23 English failures are eleven redirect stubs, eleven chapter-overview pages and the A1
-hub. French and Italian are now clean. These are catalogued as
+hub. Spanish and Portuguese now have one failure each, their A1 hubs. French and Italian are
+clean. These pages are catalogued as
 `topic`, so the audit scores them as lessons. They are not lessons.
 
 Add an `overview` kind (or a `lesson: false` flag) to the catalog and exclude it from the

@@ -4297,7 +4297,32 @@
       "questions": 2
     },
     {
+      "path": "manuals/es/grammar/a1/topics/es-articulos.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/es/grammar/a1/topics/es-estar.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
       "path": "manuals/es/grammar/a1/topics/es-presente-reg.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/es/grammar/a1/topics/es-presente-reg.html",
+      "panel": 2,
+      "questions": 2
+    },
+    {
+      "path": "manuals/es/grammar/a1/topics/es-pronombres.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/es/grammar/a1/topics/es-ser.html",
       "panel": 1,
       "questions": 2
     },
@@ -11905,6 +11930,21 @@
       "path": "manuals/pt/grammar/a1/topics/pronomes-pessoais.html",
       "panel": 1,
       "questions": 1
+    },
+    {
+      "path": "manuals/pt/grammar/a1/topics/pt-artigos.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/pt/grammar/a1/topics/pt-ser-estar.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/pt/grammar/a1/topics/pt-verbos.html",
+      "panel": 1,
+      "questions": 2
     },
     {
       "path": "manuals/pt/grammar/a1/topics/ser-vs-estar.html",
