@@ -654,12 +654,12 @@
     {
       "path": "manuals/de/grammar/a1/topics/adverbien-frequenz-art.html",
       "panel": 1,
-      "questions": 1
+      "questions": 2
     },
     {
       "path": "manuals/de/grammar/a1/topics/artikel-und-genus.html",
       "panel": 1,
-      "questions": 1
+      "questions": 2
     },
     {
       "path": "manuals/de/grammar/a1/topics/bestimmter-unbestimmter-artikel.html",
@@ -669,22 +669,22 @@
     {
       "path": "manuals/de/grammar/a1/topics/dativ-kasus.html",
       "panel": 1,
-      "questions": 1
+      "questions": 2
     },
     {
       "path": "manuals/de/grammar/a1/topics/demonstrativpronomen.html",
       "panel": 1,
-      "questions": 1
+      "questions": 2
     },
     {
       "path": "manuals/de/grammar/a1/topics/es-gibt.html",
       "panel": 1,
-      "questions": 1
+      "questions": 2
     },
     {
       "path": "manuals/de/grammar/a1/topics/imperativ.html",
       "panel": 1,
-      "questions": 1
+      "questions": 2
     },
     {
       "path": "manuals/de/grammar/a1/topics/komparativ-und-superlativ.html",
@@ -699,7 +699,7 @@
     {
       "path": "manuals/de/grammar/a1/topics/modalverben.html",
       "panel": 1,
-      "questions": 1
+      "questions": 2
     },
     {
       "path": "manuals/de/grammar/a1/topics/negation-nicht-kein.html",
@@ -709,7 +709,7 @@
     {
       "path": "manuals/de/grammar/a1/topics/nominativ-und-akkusativ.html",
       "panel": 1,
-      "questions": 1
+      "questions": 2
     },
     {
       "path": "manuals/de/grammar/a1/topics/perfekt.html",
@@ -719,7 +719,7 @@
     {
       "path": "manuals/de/grammar/a1/topics/perfekt.html",
       "panel": 2,
-      "questions": 1
+      "questions": 2
     },
     {
       "path": "manuals/de/grammar/a1/topics/personalpronomen.html",
@@ -729,7 +729,7 @@
     {
       "path": "manuals/de/grammar/a1/topics/possessivartikel.html",
       "panel": 1,
-      "questions": 1
+      "questions": 2
     },
     {
       "path": "manuals/de/grammar/a1/topics/praepositionen-ort.html",
@@ -749,7 +749,7 @@
     {
       "path": "manuals/de/grammar/a1/topics/praesens-regelmaessig.html",
       "panel": 2,
-      "questions": 1
+      "questions": 2
     },
     {
       "path": "manuals/de/grammar/a1/topics/sein-und-haben.html",
@@ -759,12 +759,12 @@
     {
       "path": "manuals/de/grammar/a1/topics/w-fragen-und-ja-nein-fragen.html",
       "panel": 1,
-      "questions": 1
+      "questions": 2
     },
     {
       "path": "manuals/de/grammar/a1/topics/wortstellung-v2.html",
       "panel": 1,
-      "questions": 1
+      "questions": 2
     },
     {
       "path": "manuals/de/grammar/a1/topics/zahlen-uhrzeit-datum.html",

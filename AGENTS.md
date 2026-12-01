@@ -102,10 +102,12 @@ Seven such links were repaired during the A1 completion; check new pages for the
 - French paths are `manuals/fr/<module>/<level>/topics/`, where module is `grammar`, `vocabulary` or `communication` — not `manuals/fr/<level>/`.; all 131 grammar pages linked from the 65 B1 lessons are written, and the 123 remaining topics are the unlinked extension pages.
 - The old boilerplate counts are stale: the documented `Voici un exemple clair` detector matches 0 of 3,011 topic pages (verified 2026-11-29).
 - German, Spanish, Italian, Portuguese, Russian, Greek A1 and A2: all written.
-- **Remaining profile failures: 134 of 2,138** — Russian 39, German 24, English 23 (redirect stubs and
-  chapter overviews, not lessons), Breton 22, one hub each in Spanish and Portuguese (`es.html`, `pt.html`),
-  and a tail of 4–6 each in ba/cv/hy/ka/tt. Greek, French and Italian are clean. All Spanish and Portuguese
-  lesson pages now meet; the two remaining failures are level hubs, the same classification bug as English.
+- **Remaining profile failures: 121 of 2,138** — Russian 39, English 23 (redirect stubs and chapter
+  overviews, not lessons), Breton 22, German 11 (ten lessons plus `de.html`), one hub each in Spanish and
+  Portuguese (`es.html`, `pt.html`), and a tail of 4–6 each in ba/cv/hy/ka/tt. Greek, French and Italian are
+  clean. All Spanish and Portuguese lesson pages meet; the remaining Spanish/Portuguese failures are hubs.
+  German A1 full pages are closed; the eleven remaining are four legacy pages, five A2 compact pages, one
+  A1 compact page and the `de.html` hub.
 - **The audit decodes HTML entities before matching sections**, so `&#128064;` counts as 👀. But note
   `&#128065;` is 👁 (one eye), not 👀 — a tip box headed "Обрати внимание" is *not* the observation section.
 - English A1 to C2: all written; it is the reference for tone and page shape.
