@@ -48,7 +48,7 @@
    });
  }
  function initQuizzes(){
-   document.querySelectorAll('.quiz-panel[data-quiz]').forEach(function(panel){
+   document.querySelectorAll('.quiz-panel[data-quiz], .ccq-panel[data-quiz]').forEach(function(panel){
      var data;
      try{ data = JSON.parse(panel.getAttribute('data-quiz')); }catch(e){ return; }
      var scoreEl = panel.querySelector('.quiz-score');
@@ -61,7 +61,7 @@
          optEl.addEventListener('click', function(){
            if(qLocked) return;
            qLocked = true;
-           var correctIdx = data[qi].correct;
+           var correctIdx = data[qi] ? data[qi].correct : 0;
            opts.forEach(function(o, idx){
              o.disabled = true;
              if(idx === correctIdx) o.classList.add('correct');

@@ -73,13 +73,13 @@
  }
 
  function initQuizzes(){
-   document.querySelectorAll('.quiz-panel[data-quiz]').forEach(function(panel){
+   document.querySelectorAll('.quiz-panel[data-quiz], .ccq-panel[data-quiz]').forEach(function(panel){
      var data;
      try{ data = JSON.parse(panel.getAttribute('data-quiz')); }catch(e){ return; }
      var scoreEl = panel.querySelector('.quiz-score');
      var score = 0, answered = 0;
      function refreshScore(){
-       scoreEl.textContent = 'Score: ' + score + ' / ' + data.length;
+       if(scoreEl) scoreEl.textContent = 'Score: ' + score + ' / ' + data.length;
      }
      panel.querySelectorAll('.qitem').forEach(function(qEl, qi){
        var opts = qEl.querySelectorAll('.qopt');
@@ -90,7 +90,7 @@
            if(qLocked) return;
            qLocked = true;
            answered++;
-           var correctIdx = data[qi].correct;
+           var correctIdx = data[qi] ? data[qi].correct : 0;
            opts.forEach(function(o, idx){
              o.disabled = true;
              if(idx === correctIdx) o.classList.add('correct');
