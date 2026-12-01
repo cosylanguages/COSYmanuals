@@ -1,25 +1,20 @@
 {
   "generated_by": "scripts/audit_content_filler.py",
   "totals": {
-    "pages": 39,
-    "hits": 104,
+    "pages": 34,
+    "hits": 94,
     "by_lang": {
-      "en": 104
+      "en": 94
     },
     "by_level": {
       "a1": 29,
       "b1": 7,
-      "c1": 58,
-      "c2": 10
+      "c1": 58
     },
     "top_patterns": [
       [
         "Review foundational rules or connect this topic to related structures in the",
-        30
-      ],
-      [
-        "This demonstrates proper grammatical form and function for this structure.",
-        19
+        25
       ],
       [
         "This structure provides explicit grammatical function and clarity.",
@@ -32,6 +27,10 @@
       [
         "matching subject, verb, and modifier agreements",
         16
+      ],
+      [
+        "This demonstrates proper grammatical form and function for this structure.",
+        14
       ],
       [
         "Focus on natural sentence rhythm: emphasize the main content words when expressing",
@@ -404,56 +403,6 @@
         "Review foundational rules or connect this topic to related structures in the": 1,
         "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
         "matching subject, verb, and modifier agreements": 1
-      }
-    },
-    {
-      "path": "manuals/en/grammar/c2/topics/litotes-double-negatives-and-philosophical-stance.html",
-      "lang": "en",
-      "level": "c2",
-      "hits": 2,
-      "patterns": {
-        "This demonstrates proper grammatical form and function for this structure.": 1,
-        "Review foundational rules or connect this topic to related structures in the": 1
-      }
-    },
-    {
-      "path": "manuals/en/grammar/c2/topics/near-native-information-packaging-and-focal-adjustments.html",
-      "lang": "en",
-      "level": "c2",
-      "hits": 2,
-      "patterns": {
-        "This demonstrates proper grammatical form and function for this structure.": 1,
-        "Review foundational rules or connect this topic to related structures in the": 1
-      }
-    },
-    {
-      "path": "manuals/en/grammar/c2/topics/parenthetical-qualification-mechanics.html",
-      "lang": "en",
-      "level": "c2",
-      "hits": 2,
-      "patterns": {
-        "This demonstrates proper grammatical form and function for this structure.": 1,
-        "Review foundational rules or connect this topic to related structures in the": 1
-      }
-    },
-    {
-      "path": "manuals/en/grammar/c2/topics/polyphonic-sentence-rhythm-and-stylistic-cadence.html",
-      "lang": "en",
-      "level": "c2",
-      "hits": 2,
-      "patterns": {
-        "This demonstrates proper grammatical form and function for this structure.": 1,
-        "Review foundational rules or connect this topic to related structures in the": 1
-      }
-    },
-    {
-      "path": "manuals/en/grammar/c2/topics/subtle-scope-shifts-in-modifier-placement.html",
-      "lang": "en",
-      "level": "c2",
-      "hits": 2,
-      "patterns": {
-        "This demonstrates proper grammatical form and function for this structure.": 1,
-        "Review foundational rules or connect this topic to related structures in the": 1
       }
     }
   ]
