@@ -162,10 +162,11 @@ Seven such links were repaired during the A1 completion; check new pages for the
   deterministic and CI can check it.
 - **The CCQ panels were dead on most levels.** Their buttons only worked on the seven scripts that
   selected `.ccq-panel[data-quiz]`; the other 41 `assets/app.js` files initialised `.quiz-panel` only.
-  Batch forty-three added the CCQ selector and a missing-key guard to all of them. Test a CCQ click,
-  not just the Quick check panel, after touching a level script.
-- **Content-filler pass cleared 71 pages.** 116 pages / 371 hits → 45 pages / 128 hits
-  (A1 172 → 29, A2 74 → 0, C1 68 → 58, C2 50 → 34). A2 is clean; the A1 remainder is
+  A second engine in the eight C1/C2 scripts (EN vocabulary and EN/FR/RU grammar) ignored
+  `data-quiz` entirely and treated option 0 as correct, so its Quick check could also score the
+  wrong answer. All now use the `data-quiz` engine. Test both panels after touching a level script.
+- **Content-filler pass cleared 77 pages.** 116 pages / 371 hits → 39 pages / 104 hits
+  (A1 172 → 29, A2 74 → 0, C1 68 → 58, C2 50 → 10). A2 is clean; the A1 remainder is
   the ten `part-*` chapter overviews. Rewrites keep the existing correct-option indices,
   then `shuffle_quiz_keys.py --apply` rebalances and updates the print keys.
 - **The `word-order` A1 page is structurally unusual:** its CCQ panel sits *before* `<main>`, so a

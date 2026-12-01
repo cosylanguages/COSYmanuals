@@ -39,7 +39,11 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   // Diagnostic Quizzes
-  document.querySelectorAll('.quiz-panel').forEach(quiz => {
+  // Diagnostic Quizzes
+  document.querySelectorAll('.quiz-panel[data-quiz], .ccq-panel[data-quiz]').forEach(quiz => {
+    let data;
+    try { data = JSON.parse(quiz.getAttribute('data-quiz')); } catch (e) { return; }
+
     const qitems = quiz.querySelectorAll('.qitem');
     const scoreEl = quiz.querySelector('.quiz-score');
     const resetBtn = quiz.querySelector('.quiz-reset');
@@ -48,20 +52,19 @@ document.addEventListener('DOMContentLoaded', () => {
     qitems.forEach((item, qidx) => {
       const opts = item.querySelectorAll('.qopt');
       const explain = item.querySelector('.qexplain');
+      const correctIdx = data[qidx] ? data[qidx].correct : 0;
+      let answered = false;
+
       opts.forEach((opt, oidx) => {
         opt.addEventListener('click', () => {
-          if (item.dataset.answered) return;
-          item.dataset.answered = 'true';
-          const isCorrect = (oidx === 0 && !opt.classList.contains('incorrect-target')) || opt.dataset.correct === 'true';
-          if (isCorrect) {
-            opt.classList.add('correct');
-            score++;
-          } else {
-            opt.classList.add('wrong');
-            opts.forEach(o => {
-              if (o.dataset.correct === 'true' || o === opts[0]) o.classList.add('correct');
-            });
-          }
+          if (answered) return;
+          answered = true;
+          opts.forEach((o, idx) => {
+            o.disabled = true;
+            if (idx === correctIdx) o.classList.add('correct');
+            else if (idx === oidx) o.classList.add('wrong');
+          });
+          if (oidx === correctIdx) score++;
           if (explain) explain.style.display = 'block';
           if (scoreEl) scoreEl.textContent = `Score: ${score} / ${qitems.length}`;
         });
@@ -73,8 +76,8 @@ document.addEventListener('DOMContentLoaded', () => {
         score = 0;
         if (scoreEl) scoreEl.textContent = `Score: 0 / ${qitems.length}`;
         qitems.forEach(item => {
-          delete item.dataset.answered;
           item.querySelectorAll('.qopt').forEach(o => {
+            o.disabled = false;
             o.classList.remove('correct', 'wrong');
           });
           const explain = item.querySelector('.qexplain');

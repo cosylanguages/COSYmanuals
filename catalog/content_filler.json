@@ -1,16 +1,16 @@
 {
   "generated_by": "scripts/audit_content_filler.py",
   "totals": {
-    "pages": 45,
-    "hits": 128,
+    "pages": 39,
+    "hits": 104,
     "by_lang": {
-      "en": 128
+      "en": 104
     },
     "by_level": {
       "a1": 29,
       "b1": 7,
       "c1": 58,
-      "c2": 34
+      "c2": 10
     },
     "top_patterns": [
       [
@@ -18,24 +18,24 @@
         30
       ],
       [
-        "This structure provides explicit grammatical function and clarity.",
-        22
-      ],
-      [
-        "Accurate form and agreement choices prevent misunderstandings.",
-        22
-      ],
-      [
-        "matching subject, verb, and modifier agreements",
-        22
-      ],
-      [
         "This demonstrates proper grammatical form and function for this structure.",
         19
       ],
       [
+        "This structure provides explicit grammatical function and clarity.",
+        16
+      ],
+      [
+        "Accurate form and agreement choices prevent misunderstandings.",
+        16
+      ],
+      [
+        "matching subject, verb, and modifier agreements",
+        16
+      ],
+      [
         "Focus on natural sentence rhythm: emphasize the main content words when expressing",
-        13
+        7
       ]
     ]
   },
@@ -407,30 +407,6 @@
       }
     },
     {
-      "path": "manuals/en/grammar/c2/topics/ellipsis-and-substitution-for-native-like-economy.html",
-      "lang": "en",
-      "level": "c2",
-      "hits": 4,
-      "patterns": {
-        "This structure provides explicit grammatical function and clarity.": 1,
-        "Accurate form and agreement choices prevent misunderstandings.": 1,
-        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
-        "matching subject, verb, and modifier agreements": 1
-      }
-    },
-    {
-      "path": "manuals/en/grammar/c2/topics/literary-and-formal-sentence-patterns.html",
-      "lang": "en",
-      "level": "c2",
-      "hits": 4,
-      "patterns": {
-        "This structure provides explicit grammatical function and clarity.": 1,
-        "Accurate form and agreement choices prevent misunderstandings.": 1,
-        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
-        "matching subject, verb, and modifier agreements": 1
-      }
-    },
-    {
       "path": "manuals/en/grammar/c2/topics/litotes-double-negatives-and-philosophical-stance.html",
       "lang": "en",
       "level": "c2",
@@ -451,18 +427,6 @@
       }
     },
     {
-      "path": "manuals/en/grammar/c2/topics/nominalisation-for-academic-and-executive-density.html",
-      "lang": "en",
-      "level": "c2",
-      "hits": 4,
-      "patterns": {
-        "This structure provides explicit grammatical function and clarity.": 1,
-        "Accurate form and agreement choices prevent misunderstandings.": 1,
-        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
-        "matching subject, verb, and modifier agreements": 1
-      }
-    },
-    {
       "path": "manuals/en/grammar/c2/topics/parenthetical-qualification-mechanics.html",
       "lang": "en",
       "level": "c2",
@@ -480,42 +444,6 @@
       "patterns": {
         "This demonstrates proper grammatical form and function for this structure.": 1,
         "Review foundational rules or connect this topic to related structures in the": 1
-      }
-    },
-    {
-      "path": "manuals/en/grammar/c2/topics/rhetorical-fronting-and-inversion-for-effect.html",
-      "lang": "en",
-      "level": "c2",
-      "hits": 4,
-      "patterns": {
-        "This structure provides explicit grammatical function and clarity.": 1,
-        "Accurate form and agreement choices prevent misunderstandings.": 1,
-        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
-        "matching subject, verb, and modifier agreements": 1
-      }
-    },
-    {
-      "path": "manuals/en/grammar/c2/topics/self-correction-and-real-time-hedging-structures.html",
-      "lang": "en",
-      "level": "c2",
-      "hits": 4,
-      "patterns": {
-        "This structure provides explicit grammatical function and clarity.": 1,
-        "Accurate form and agreement choices prevent misunderstandings.": 1,
-        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
-        "matching subject, verb, and modifier agreements": 1
-      }
-    },
-    {
-      "path": "manuals/en/grammar/c2/topics/stylistic-register-switching-and-tonal-control.html",
-      "lang": "en",
-      "level": "c2",
-      "hits": 4,
-      "patterns": {
-        "This structure provides explicit grammatical function and clarity.": 1,
-        "Accurate form and agreement choices prevent misunderstandings.": 1,
-        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
-        "matching subject, verb, and modifier agreements": 1
       }
     },
     {
