@@ -940,3 +940,62 @@ html[data-theme="dark"], body.theme-dark {
   body.teacher-edition .print-key { display: flex !important; }
   .print-key .pk-ans { transform: rotate(180deg); color: #555; letter-spacing: .04em; }
 }
+
+/* Static breadcrumb fallback for the nav that used to be empty. */
+#cosy-nav[aria-label="Breadcrumb"] {
+  max-width: var(--cosy-content-max, 72rem);
+  margin: 0 auto;
+  padding: 0.55rem 1.25rem;
+  font-size: 0.88rem;
+}
+
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.breadcrumb li {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  min-width: 0;
+}
+
+.breadcrumb li + li::before {
+  content: "/";
+  color: var(--cosy-color-ink-faint, #8a8580);
+}
+
+.breadcrumb a {
+  color: var(--cosy-manuals-accent, #6b202b);
+  text-decoration: none;
+}
+
+.breadcrumb a:hover,
+.breadcrumb a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.breadcrumb [aria-current="page"] {
+  color: var(--cosy-color-ink-soft, #5c5957);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 42ch;
+}
+
+@media (max-width: 560px) {
+  #cosy-nav[aria-label="Breadcrumb"] {
+    padding-inline: 0.9rem;
+  }
+
+  .breadcrumb [aria-current="page"] {
+    max-width: 22ch;
+  }
+}

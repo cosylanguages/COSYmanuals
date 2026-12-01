@@ -68,6 +68,8 @@ jobs:
           python3 scripts/check_language_leaks.py --check
           python3 scripts/check_language_leaks.py --report
           test -z "$(git status --porcelain -- catalog/language_leaks.json)"
+      - name: Require a breadcrumb on every page
+        run: python3 scripts/add_breadcrumbs.py --check
       - name: Check generic-copy baseline
         run: python3 scripts/audit_content_filler.py --check
       - name: Renderer audit (report only)

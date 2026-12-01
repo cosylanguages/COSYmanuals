@@ -981,6 +981,8 @@ A simple rule: **if a file is not run by CI or by a documented command, it belon
 |---|---|---|---|
 | P1-1 | Rebuild the homepage and 14 language homes around the journey. | Design + Content | Each language home has a start-here block, level cards, counts, and a human intro. |
 | P1-2 | Add navigation: breadcrumbs, previous/next, level hub link, “improve this page”. | Engineering | 0 pages with an empty nav; every topic has prev/next. |
+
+**Implemented 1 Dec:** every empty `<nav id="cosy-nav">` is now a static breadcrumb (Home → language → module → level → page); CI fails on a new empty nav. Previous/next remains open where a page has no pager.
 | P1-3 | Close the Breton gap (22 pages) and German gap (24 pages). | Content | Both languages meet the full profile. |
 | P1-4 | Close Russian (39), Spanish (15) and Portuguese (15) gaps. | Content | 0 genuine profile failures outside English non-lessons. |
 | P1-5 | Fix the 35 wrong `lang` attributes and the 50 English leaks. | Content | `wrong_lang` = 0; leak scan = 0. |
