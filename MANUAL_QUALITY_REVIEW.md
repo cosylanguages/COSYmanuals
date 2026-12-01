@@ -1,5 +1,7 @@
 # Representative manual quality review
 
+> Historical note: this review was written on 2026-10-22, when some French pages were still gated shells. The repository is now open and the gated-shell findings below no longer describe the live pages. Keep the pedagogical findings, but use `docs/CONTENT_QUALITY.md` for the current generic-copy backlog and `docs/audits/` for the latest full audit.
+
 Review date: 2026-10-22
 
 Scope: representative public HTML pages in the English A0–A1 grammar tree and French A0–A1 grammar tree. This is a focused sample, not a complete language or curriculum audit.

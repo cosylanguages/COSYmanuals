@@ -142,3 +142,21 @@ Seven such links were repaired during the A1 completion; check new pages for the
   reclassification artefact: 35 pages gained a ninth section, so `closest_profile()` moved them from
   compact to full. Section coverage only rose. `audit_renderer.py --check-baseline` now reports
   `0 change(s), 0 regression(s)`; use `--gaps` for the real backlog.
+
+## Stability pass (2026-12-01, later)
+- **The ecosystem strip is vendored** at `shared/vendor/ecosystem-strip/`. Do not point live pages
+  back at `https://cosylanguages.github.io/COSYlanguages/...`; that cross-repo script is unversioned.
+  `python3 scripts/vendor_ecosystem_strip.py --check` enforces this, and `--update` refreshes the copy.
+- **SRI on a moving cross-repo file is a trap.** The first pass pinned `ecosystem-strip.js`; the
+  upstream file changed during the audit and every page would have blocked the script. SRI now covers
+  only the version-pinned Supabase SDK. Verify hashes against the live URL before trusting them.
+- Print booklets hide `.print-key` by default, including in print media. `?answers=1` or the
+  “Teacher answer key” checkbox adds `body.teacher-edition`; PDFs are built without that class.
+- `.celebration-msg` is hidden until every question in a panel of **three or more** is answered.
+  Short practice panels deliberately do not celebrate.
+- `scripts/shuffle_quiz_keys.py --check` keeps answer positions balanced;
+  `catalog/quiz_shortages.json` is the queue of 2,885 panels with fewer than three questions.
+- `scripts/audit_content_filler.py --check` is a ratchet over `catalog/content_filler.json`
+  (371 generic sentences on 116 English pages). Rewrite with a teacher; do not raise the baseline.
+- `scripts/build_library.py` uses a fixed `GENERATED_AT` date, so the generated library is
+  deterministic and CI can check it.

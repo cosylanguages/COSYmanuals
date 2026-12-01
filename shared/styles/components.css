@@ -892,6 +892,11 @@ html[data-theme="dark"], body.theme-dark {
    scripts/add_print_key.py.
    ========================================================================== */
 .print-key { display: none; }
+.celebration-msg { display: none; }
+.celebration-msg.is-visible { display: block; }
+.booklet-answer-toggle { display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.9rem; color: var(--cosy-color-muted, #5b5b5b); }
+.booklet-note { font-size: 0.9rem; color: var(--cosy-color-muted, #5b5b5b); }
+@media print { .booklet-answer-toggle { display: none !important; } }
 @media print {
   /* a single page printed on its own does not load print.css: drop the web chrome here */
   html, body { background: #fff !important; color: #111 !important; }
@@ -927,6 +932,7 @@ html[data-theme="dark"], body.theme-dark {
   .tree .branch:nth-child(4) .box2 { border-style: double !important; border-width: 3pt !important; }
   .tree .branch { break-inside: avoid; margin-bottom: 4pt; }
 
-  .print-key { order: 99; display: flex; justify-content: space-between; align-items: flex-end; gap: 12pt; margin-top: 4pt; font-size: 9pt; }
+  .print-key { order: 99; display: none !important; justify-content: space-between; align-items: flex-end; gap: 12pt; margin-top: 4pt; font-size: 9pt; }
+  body.teacher-edition .print-key { display: flex !important; }
   .print-key .pk-ans { transform: rotate(180deg); color: #555; letter-spacing: .04em; }
 }

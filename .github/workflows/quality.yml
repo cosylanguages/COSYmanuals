@@ -47,6 +47,26 @@ jobs:
         run: |
           python3 scripts/build_topic_contract_js.py
           test -z "$(git status --porcelain -- shared/studio/topic-contract.js)"
+      - name: Verify quiz keys are shuffled and queue is current
+        run: |
+          python3 scripts/shuffle_quiz_keys.py --check
+          python3 scripts/shuffle_quiz_keys.py --report
+          test -z "$(git status --porcelain -- catalog/quiz_shortages.json)"
+      - name: Run quiz balance tests
+        run: python3 tests/test_quiz_balance.py
+      - name: Verify page metadata and canonical URLs
+        run: python3 scripts/add_page_metadata.py --check
+      - name: Verify Subresource Integrity on shared assets
+        run: python3 scripts/add_sri.py --check
+      - name: Verify the ecosystem strip is vendored
+        run: python3 scripts/vendor_ecosystem_strip.py --check
+      - name: Enforce the source-language quarantine
+        run: |
+          python3 scripts/check_language_leaks.py --check
+          python3 scripts/check_language_leaks.py --report
+          test -z "$(git status --porcelain -- catalog/language_leaks.json)"
+      - name: Check generic-copy baseline
+        run: python3 scripts/audit_content_filler.py --check
       - name: Renderer audit (report only)
         run: python3 scripts/audit_renderer.py --check-baseline
       - name: Validate public catalog

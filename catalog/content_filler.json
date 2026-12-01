@@ -1,0 +1,1344 @@
+{
+  "generated_by": "scripts/audit_content_filler.py",
+  "totals": {
+    "pages": 116,
+    "hits": 371,
+    "by_lang": {
+      "en": 371
+    },
+    "by_level": {
+      "a1": 172,
+      "a2": 74,
+      "b1": 7,
+      "c1": 68,
+      "c2": 50
+    },
+    "top_patterns": [
+      [
+        "Review foundational rules or connect this topic to related structures in the",
+        78
+      ],
+      [
+        "This structure provides explicit grammatical function and clarity.",
+        70
+      ],
+      [
+        "Accurate form and agreement choices prevent misunderstandings.",
+        70
+      ],
+      [
+        "matching subject, verb, and modifier agreements",
+        70
+      ],
+      [
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing",
+        51
+      ],
+      [
+        "This demonstrates proper grammatical form and function for this structure.",
+        32
+      ]
+    ]
+  },
+  "pages": [
+    {
+      "path": "manuals/en/grammar/a1/topics/adjectives.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 5,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/adverbs-frequency.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 4,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/adverbs-manner.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 4,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/all-both-none.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 4,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/articles.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 5,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/can-cant.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 5,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/comparative-adjectives.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 4,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/could-couldnt.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 4,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/countable-uncountable.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 4,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/demonstratives.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 4,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/english-around-world.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 4,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/going-to.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 3,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/have-got.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 4,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/id-like.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 5,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/imperatives.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 4,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/intensifiers.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 2,
+      "patterns": {
+        "Review foundational rules or connect this topic to related structures in the": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/irregular-verbs.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 3,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/like-love-hate.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 5,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/much-many.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 4,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/numbers-dates.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 4,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/part-1-building-blocks.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 2,
+      "patterns": {
+        "Review foundational rules or connect this topic to related structures in the": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/part-10-tense-system.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 3,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/part-11-questions-negation.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 3,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/part-2-nouns-possession.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 3,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/part-3-articles-determiners.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 3,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/part-4-pronouns.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 3,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/part-5-adjectives-comparisons.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 3,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/part-6-adverbs.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 3,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/part-8-prepositions.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 3,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/part-9-verbs-modals.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 3,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/plurals-irregular.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 4,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/plurals-regular.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 3,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/possessive-s.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 4,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/prepositions-place.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 5,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/prepositions-time.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 4,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/present-simple.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 1,
+      "patterns": {
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/pronouns.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 4,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/question-words.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 5,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/simple-vs-continuous.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 4,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/some-vs-any.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 4,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/superlative-adjectives.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 4,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/telling-time.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 4,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/there-is-are.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 4,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/there-was-were.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 3,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/to-be.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 1,
+      "patterns": {
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/will.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 3,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a1/topics/word-order.html",
+      "lang": "en",
+      "level": "a1",
+      "hits": 5,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a2/topics/could.html",
+      "lang": "en",
+      "level": "a2",
+      "hits": 4,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a2/topics/do-vs-make.html",
+      "lang": "en",
+      "level": "a2",
+      "hits": 5,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a2/topics/expressing-purpose-to-for.html",
+      "lang": "en",
+      "level": "a2",
+      "hits": 5,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a2/topics/future-time-clauses.html",
+      "lang": "en",
+      "level": "a2",
+      "hits": 4,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a2/topics/have-to-must-mustnt.html",
+      "lang": "en",
+      "level": "a2",
+      "hits": 5,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a2/topics/may-might.html",
+      "lang": "en",
+      "level": "a2",
+      "hits": 5,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a2/topics/no-longer-any-longer-anymore.html",
+      "lang": "en",
+      "level": "a2",
+      "hits": 5,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a2/topics/past-continuous.html",
+      "lang": "en",
+      "level": "a2",
+      "hits": 4,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a2/topics/past-perfect.html",
+      "lang": "en",
+      "level": "a2",
+      "hits": 4,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a2/topics/past-simple-review.html",
+      "lang": "en",
+      "level": "a2",
+      "hits": 1,
+      "patterns": {
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a2/topics/present-continuous-for-future.html",
+      "lang": "en",
+      "level": "a2",
+      "hits": 1,
+      "patterns": {
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a2/topics/present-perfect-ever-never-for-since.html",
+      "lang": "en",
+      "level": "a2",
+      "hits": 2,
+      "patterns": {
+        "Review foundational rules or connect this topic to related structures in the": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a2/topics/present-perfect-form-use.html",
+      "lang": "en",
+      "level": "a2",
+      "hits": 2,
+      "patterns": {
+        "Review foundational rules or connect this topic to related structures in the": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a2/topics/present-perfect-just-already-yet.html",
+      "lang": "en",
+      "level": "a2",
+      "hits": 2,
+      "patterns": {
+        "Review foundational rules or connect this topic to related structures in the": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a2/topics/present-perfect-vs-past-simple.html",
+      "lang": "en",
+      "level": "a2",
+      "hits": 1,
+      "patterns": {
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a2/topics/present-simple-vs-present-continuous.html",
+      "lang": "en",
+      "level": "a2",
+      "hits": 1,
+      "patterns": {
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a2/topics/pronouns-review.html",
+      "lang": "en",
+      "level": "a2",
+      "hits": 5,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a2/topics/review-of-verb-tenses.html",
+      "lang": "en",
+      "level": "a2",
+      "hits": 5,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a2/topics/should-shouldnt.html",
+      "lang": "en",
+      "level": "a2",
+      "hits": 5,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a2/topics/used-to.html",
+      "lang": "en",
+      "level": "a2",
+      "hits": 4,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/a2/topics/will-vs-going-to.html",
+      "lang": "en",
+      "level": "a2",
+      "hits": 4,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/b1/topics/modals-of-deduction-present.html",
+      "lang": "en",
+      "level": "b1",
+      "hits": 4,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/b1/topics/narrative-tenses.html",
+      "lang": "en",
+      "level": "b1",
+      "hits": 1,
+      "patterns": {
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/b1/topics/past-simple-vs-present-perfect.html",
+      "lang": "en",
+      "level": "b1",
+      "hits": 1,
+      "patterns": {
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/b1/topics/present-simple-vs-present-continuous.html",
+      "lang": "en",
+      "level": "b1",
+      "hits": 1,
+      "patterns": {
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c1/topics/advanced-discourse-connectors-and-subordinators.html",
+      "lang": "en",
+      "level": "c1",
+      "hits": 2,
+      "patterns": {
+        "This demonstrates proper grammatical form and function for this structure.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c1/topics/advanced-hedging-and-academic-stance-devices.html",
+      "lang": "en",
+      "level": "c1",
+      "hits": 5,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c1/topics/advanced-passive-and-causative-constructions.html",
+      "lang": "en",
+      "level": "c1",
+      "hits": 2,
+      "patterns": {
+        "This demonstrates proper grammatical form and function for this structure.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c1/topics/advanced-punctuation-mechanics.html",
+      "lang": "en",
+      "level": "c1",
+      "hits": 5,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c1/topics/adverbial-clauses-of-concession-and-proportion.html",
+      "lang": "en",
+      "level": "c1",
+      "hits": 2,
+      "patterns": {
+        "This demonstrates proper grammatical form and function for this structure.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c1/topics/adverbial-modifier-placement.html",
+      "lang": "en",
+      "level": "c1",
+      "hits": 2,
+      "patterns": {
+        "This demonstrates proper grammatical form and function for this structure.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c1/topics/cleft-sentences-for-emphasis.html",
+      "lang": "en",
+      "level": "c1",
+      "hits": 2,
+      "patterns": {
+        "This demonstrates proper grammatical form and function for this structure.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c1/topics/cohesion-ellipsis-and-lexical-substitution.html",
+      "lang": "en",
+      "level": "c1",
+      "hits": 5,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c1/topics/concessive-conditional-clauses.html",
+      "lang": "en",
+      "level": "c1",
+      "hits": 2,
+      "patterns": {
+        "This demonstrates proper grammatical form and function for this structure.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c1/topics/conditional-inversion-in-economic-forecasting.html",
+      "lang": "en",
+      "level": "c1",
+      "hits": 2,
+      "patterns": {
+        "This demonstrates proper grammatical form and function for this structure.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c1/topics/conditionals-of-concession-and-hypothesis.html",
+      "lang": "en",
+      "level": "c1",
+      "hits": 2,
+      "patterns": {
+        "This demonstrates proper grammatical form and function for this structure.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c1/topics/counter-argumentation-and-concessive-rebuttal-clauses.html",
+      "lang": "en",
+      "level": "c1",
+      "hits": 2,
+      "patterns": {
+        "This demonstrates proper grammatical form and function for this structure.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c1/topics/distancing-passives-and-reporting-structures.html",
+      "lang": "en",
+      "level": "c1",
+      "hits": 2,
+      "patterns": {
+        "This demonstrates proper grammatical form and function for this structure.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c1/topics/formulaic-subjunctive-and-formal-hedging-structures.html",
+      "lang": "en",
+      "level": "c1",
+      "hits": 2,
+      "patterns": {
+        "This demonstrates proper grammatical form and function for this structure.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c1/topics/fronting-and-end-weight-principle-in-market-analysis.html",
+      "lang": "en",
+      "level": "c1",
+      "hits": 2,
+      "patterns": {
+        "This demonstrates proper grammatical form and function for this structure.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c1/topics/inversion-after-negative-and-limiting-adverbials.html",
+      "lang": "en",
+      "level": "c1",
+      "hits": 2,
+      "patterns": {
+        "This demonstrates proper grammatical form and function for this structure.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c1/topics/inverted-conditionals-for-formal-argumentation.html",
+      "lang": "en",
+      "level": "c1",
+      "hits": 2,
+      "patterns": {
+        "This demonstrates proper grammatical form and function for this structure.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c1/topics/inverted-conditionals-with-should-were-had.html",
+      "lang": "en",
+      "level": "c1",
+      "hits": 2,
+      "patterns": {
+        "This demonstrates proper grammatical form and function for this structure.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c1/topics/mandative-subjunctive-in-formal-legislation-and-mandates.html",
+      "lang": "en",
+      "level": "c1",
+      "hits": 2,
+      "patterns": {
+        "This demonstrates proper grammatical form and function for this structure.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c1/topics/mixed-conditionals-for-past-present-hypothesizing.html",
+      "lang": "en",
+      "level": "c1",
+      "hits": 2,
+      "patterns": {
+        "This demonstrates proper grammatical form and function for this structure.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c1/topics/modality-for-speculation-deduction-and-certainty.html",
+      "lang": "en",
+      "level": "c1",
+      "hits": 5,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c1/topics/participle-clauses-for-background-information.html",
+      "lang": "en",
+      "level": "c1",
+      "hits": 2,
+      "patterns": {
+        "This demonstrates proper grammatical form and function for this structure.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c1/topics/sentence-variety-periodic-loose-and-balanced.html",
+      "lang": "en",
+      "level": "c1",
+      "hits": 5,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c1/topics/syntactic-fronting-and-passive-reporting.html",
+      "lang": "en",
+      "level": "c1",
+      "hits": 2,
+      "patterns": {
+        "This demonstrates proper grammatical form and function for this structure.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c1/topics/theme-rheme-and-information-packaging.html",
+      "lang": "en",
+      "level": "c1",
+      "hits": 5,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c2/topics/advanced-hedging-modality-in-high-stakes-negotiations.html",
+      "lang": "en",
+      "level": "c2",
+      "hits": 2,
+      "patterns": {
+        "This demonstrates proper grammatical form and function for this structure.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c2/topics/complex-conditionality-in-statutory-drafting.html",
+      "lang": "en",
+      "level": "c2",
+      "hits": 2,
+      "patterns": {
+        "This demonstrates proper grammatical form and function for this structure.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c2/topics/ellipsis-and-substitution-for-native-like-economy.html",
+      "lang": "en",
+      "level": "c2",
+      "hits": 4,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c2/topics/end-weight-principle-and-heavy-np-shift.html",
+      "lang": "en",
+      "level": "c2",
+      "hits": 2,
+      "patterns": {
+        "This demonstrates proper grammatical form and function for this structure.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c2/topics/exact-scope-control-with-focus-adverbs.html",
+      "lang": "en",
+      "level": "c2",
+      "hits": 2,
+      "patterns": {
+        "This demonstrates proper grammatical form and function for this structure.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c2/topics/extraposition-of-clausal-subjects.html",
+      "lang": "en",
+      "level": "c2",
+      "hits": 2,
+      "patterns": {
+        "This demonstrates proper grammatical form and function for this structure.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c2/topics/infinitive-and-gerund-reduced-clauses.html",
+      "lang": "en",
+      "level": "c2",
+      "hits": 2,
+      "patterns": {
+        "This demonstrates proper grammatical form and function for this structure.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c2/topics/inverted-third-conditionals-and-mixed-hypotheticals.html",
+      "lang": "en",
+      "level": "c2",
+      "hits": 2,
+      "patterns": {
+        "This demonstrates proper grammatical form and function for this structure.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c2/topics/legal-syntax-mechanics-and-archaic-adverbs.html",
+      "lang": "en",
+      "level": "c2",
+      "hits": 2,
+      "patterns": {
+        "This demonstrates proper grammatical form and function for this structure.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c2/topics/literary-and-formal-sentence-patterns.html",
+      "lang": "en",
+      "level": "c2",
+      "hits": 4,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c2/topics/litotes-double-negatives-and-philosophical-stance.html",
+      "lang": "en",
+      "level": "c2",
+      "hits": 2,
+      "patterns": {
+        "This demonstrates proper grammatical form and function for this structure.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c2/topics/near-native-information-packaging-and-focal-adjustments.html",
+      "lang": "en",
+      "level": "c2",
+      "hits": 2,
+      "patterns": {
+        "This demonstrates proper grammatical form and function for this structure.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c2/topics/nominalisation-for-academic-and-executive-density.html",
+      "lang": "en",
+      "level": "c2",
+      "hits": 4,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c2/topics/parenthetical-qualification-mechanics.html",
+      "lang": "en",
+      "level": "c2",
+      "hits": 2,
+      "patterns": {
+        "This demonstrates proper grammatical form and function for this structure.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c2/topics/polyphonic-sentence-rhythm-and-stylistic-cadence.html",
+      "lang": "en",
+      "level": "c2",
+      "hits": 2,
+      "patterns": {
+        "This demonstrates proper grammatical form and function for this structure.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c2/topics/rhetorical-fronting-and-inversion-for-effect.html",
+      "lang": "en",
+      "level": "c2",
+      "hits": 4,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c2/topics/self-correction-and-real-time-hedging-structures.html",
+      "lang": "en",
+      "level": "c2",
+      "hits": 4,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c2/topics/stylistic-register-switching-and-tonal-control.html",
+      "lang": "en",
+      "level": "c2",
+      "hits": 4,
+      "patterns": {
+        "This structure provides explicit grammatical function and clarity.": 1,
+        "Accurate form and agreement choices prevent misunderstandings.": 1,
+        "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
+        "matching subject, verb, and modifier agreements": 1
+      }
+    },
+    {
+      "path": "manuals/en/grammar/c2/topics/subtle-scope-shifts-in-modifier-placement.html",
+      "lang": "en",
+      "level": "c2",
+      "hits": 2,
+      "patterns": {
+        "This demonstrates proper grammatical form and function for this structure.": 1,
+        "Review foundational rules or connect this topic to related structures in the": 1
+      }
+    }
+  ]
+}

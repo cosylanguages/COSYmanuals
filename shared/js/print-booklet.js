@@ -58,6 +58,17 @@
       dl.textContent = '⬇️ Download PDF';
       bar.append(dl);
     }
+
+    const toggle = document.createElement('label');
+    toggle.className = 'booklet-answer-toggle no-print';
+    const box = document.createElement('input');
+    box.type = 'checkbox';
+    box.checked = new URLSearchParams(window.location.search).get('answers') === '1';
+    box.addEventListener('change', function () {
+      document.body.classList.toggle('teacher-edition', box.checked);
+    });
+    toggle.append(box, document.createTextNode(' Teacher answer key'));
+    bar.append(toggle);
     return bar;
   }
 
@@ -68,6 +79,9 @@
       return { id: s.id, title: t ? t.textContent.replace(/^\s*\d+\s*/, '').trim() : s.id };
     });
     if (!units.length) return;
+    if (new URLSearchParams(window.location.search).get('answers') === '1') {
+      document.body.classList.add('teacher-edition');
+    }
 
     const host = scope.querySelector('main.container') || scope.body || scope;
     const head = host.querySelector('.page-head');

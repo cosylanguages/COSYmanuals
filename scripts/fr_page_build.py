@@ -22,7 +22,7 @@ def page(level, slug, s):
 <link rel="stylesheet" href="{up}shared/styles/layout.css">
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="stylesheet" href="{up}shared/styles/manual-look.css">
-<link rel="stylesheet" href="https://cosylanguages.github.io/COSYlanguages/css/ecosystem-strip.css">
+<link rel="stylesheet" href="/COSYmanuals/shared/vendor/ecosystem-strip/ecosystem-strip.css">
 </head>
 <body>
 <div data-ecosystem-strip data-self="manuals"></div>
@@ -185,7 +185,7 @@ def page(level, slug, s):
   </div>
 </footer>
 <script src="../assets/app.js"></script>
-<script src="https://cosylanguages.github.io/COSYlanguages/js/ecosystem-strip.js" defer></script>
+<script src="/COSYmanuals/shared/vendor/ecosystem-strip/ecosystem-strip.js" defer></script>
 </body>
 </html>
 """

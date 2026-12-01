@@ -32,7 +32,7 @@ SHELL = """<!doctype html>
   a {{ color:#416b49; font-weight:700; text-decoration:underline; }}
 </style>
 <link rel="stylesheet" href="../../../../../shared/styles/lang-accents.css">
-<link rel="stylesheet" href="https://cosylanguages.github.io/COSYlanguages/css/ecosystem-strip.css">
+<link rel="stylesheet" href="/COSYmanuals/shared/vendor/ecosystem-strip/ecosystem-strip.css">
 </head>
 <body>
 <div data-ecosystem-strip data-self="manuals"></div>
@@ -43,7 +43,7 @@ SHELL = """<!doctype html>
   <p><a href="{to}">{label}</a></p>
 </div>
 </main>
-<script src="https://cosylanguages.github.io/COSYlanguages/js/ecosystem-strip.js" defer></script>
+<script src="/COSYmanuals/shared/vendor/ecosystem-strip/ecosystem-strip.js" defer></script>
 </body>
 </html>
 """

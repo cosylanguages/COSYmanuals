@@ -5,7 +5,7 @@
 
 Columns (catalog/pages.json): path lang track module level kind status title bytes visuals tables quiz
 lang_ok leaks access
-  kind    topic | unit | track-manual | hub | print | teacher-access
+  kind    topic | unit | track-manual | hub | print | teacher-access | retired | admin
   status  real | locked-stub | redirect
           locked-stub = body is the 'Protected Ecosystem Content' placeholder (the lesson text is stored outside git)
           redirect    = tiny page that only forwards to another page
@@ -30,7 +30,9 @@ def classify(parts):
         elif x in MODS: module = x
         elif x in LEVELS: level = x
     if dirs and dirs[0] == "print": return None, None, None, "print"
+    if dirs and dirs[0] in ("hybrid", "rosetta-wall"): return None, None, None, "retired"
     if name == "teacher-access.html": return None, None, None, "teacher-access"
+    if name == "founder-portal.html": return None, None, None, "admin"
     if name == "index.html" or name.startswith("index-"): return track, module, level, "hub"
     if track and level: return track, name[:-5] if name[:-5] in MODS else None, level, "track-manual"
     if module and level and "topics" in dirs: return None, module, level, "topic"
@@ -111,7 +113,7 @@ def main():
         print(f"catalog up to date ({len(rows)} pages)"); return
     os.makedirs(OUT, exist_ok=True)
     for n, c in files.items(): open(f"{OUT}/{n}", "w", encoding="utf-8").write(c)
-    unk = [r[0] for r in rows if r[1] is None and r[5] not in ("hub", "teacher-access", "print")]
+    unk = [r[0] for r in rows if r[1] is None and r[5] not in ("hub", "teacher-access", "print", "retired", "admin")]
     print(f"{len(rows)} pages -> {OUT}/pages.json ({len(pages) // 1024} KB), summary.json, COVERAGE.md")
     print("kinds:", dict(collections.Counter(r[5] for r in rows).most_common()), "| status:", dict(collections.Counter(r[6] for r in rows)))
     if unk: print("unclassified without language:", unk[:5])

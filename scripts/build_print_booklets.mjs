@@ -99,7 +99,7 @@ ${body}
 <link rel="stylesheet" href="../../../shared/styles/layout.css">
 <link rel="stylesheet" href="../../../shared/styles/print.css">
 <link rel="stylesheet" href="print.css">
-<link rel="stylesheet" href="https://cosylanguages.github.io/COSYlanguages/css/ecosystem-strip.css">
+<link rel="stylesheet" href="../../../shared/vendor/ecosystem-strip/ecosystem-strip.css">
 <style>
 .booklet-unit{page-break-before:always;break-before:page;}
 .booklet-unit:first-of-type{page-break-before:avoid;break-before:avoid;}
@@ -115,12 +115,13 @@ ${body}
     <span class="eyebrow">COSYmanuals · ${esc(name)} · ${points.length} grammar points</span>
     <h1>${esc(name)} Grammar Manual (full booklet)</h1>
     <p class="subtitle">Complete reference for offline lessons — print or save as PDF.</p>
+    <p class="booklet-note no-print">Answer keys are hidden by default. Tick “Teacher answer key” before printing.</p>
     <hr class="rule">
   </div>
 ${sections}
 </main>
 <script src="../../../shared/js/print-booklet.js" defer></script>
-<script src="https://cosylanguages.github.io/COSYlanguages/js/ecosystem-strip.js" defer></script>
+<script src="../../../shared/vendor/ecosystem-strip/ecosystem-strip.js" defer></script>
 </body>
 </html>
 `;

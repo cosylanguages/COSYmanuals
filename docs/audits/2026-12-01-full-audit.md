@@ -1213,12 +1213,43 @@ This section records what changed after the audit. It is not a re-audit.
 ### Still open
 - The 50 quarantined pages need native translations. `shared/i18n/ui-strings.json` has no ba/cv/hy/ka/tt
   entries, so `scripts/localize_ui.py --apply` cannot fix them.
-- Quiz answers are still position-coded in many pages. A deterministic shuffle with an explicit
-  “keep order” flag is the next high-value content fix.
+- **2,885 quiz panels still have fewer than three questions.** The answer *positions* are now balanced
+  by `scripts/shuffle_quiz_keys.py --check`, but a short panel still gives a learner a thin check.
+  A short panel no longer shows the “completed this topic” celebration, so it reads as practice rather
+  than a finished quiz.
+- **116 English pages still carry generic template copy**: 371 tracked sentences, concentrated in A1
+  (172) and A2 (74). `scripts/audit_content_filler.py --check` now blocks new copy, and
+  `docs/CONTENT_QUALITY.md` holds the rewrite queue. This needs a teacher, not a regex.
 - Audio, speaking-club pages, the magazine, and teacher community pages are still product proposals,
   not repo pages.
 - Cross-repo links to `COSYlanguages` (`ecosystem-strip`, practice, magazine) remain external; they
   cannot be fixed from this repo alone.
+
+### Final remediation pass — metadata, SRI, print and quiz UX
+
+- **Cross-repo runtime dependency removed:** `ecosystem-strip.css/js` are now vendored under
+  `shared/vendor/ecosystem-strip/`; all 4,610 pages and the generators point at the local copy.
+  The earlier SRI pin broke because the upstream file changed during the audit, which proved the
+  point. `scripts/vendor_ecosystem_strip.py --check` fails if a page points back at the cross-repo
+  URL. SRI remains on the pinned Supabase SDK, whose hash matches the CDN file.
+- **Metadata and canonical URLs:** `scripts/add_page_metadata.py` now injects a canonical URL where
+  one was missing. Idempotent; `--check` is clean.
+- **Catalog taxonomy:** `build_catalog.py` classifies the two holding pages as `retired` and the
+  founder page as `admin` instead of failing the “unknown kind” check. Catalog is current at 4,725
+  rows (4,699 real, 26 redirect).
+- **Print booklets and PDFs:** rebuilt all 14 booklets and PDFs. The new teacher-answer-key toggle
+  is off by default, so the student PDF no longer ships answer keys; a teacher can tick the box
+  before printing. The booklet header now says so.
+- **Quiz completion:** the celebration message was visible before a learner answered anything. It is
+  now hidden until every question in a panel of at least three is answered, and does not fire on
+  short practice sets.
+- **Library freshness:** `library/index.html` is regenerated from the current catalog, with its
+  canonical and SRI tags; the footer date is no longer frozen at 2026-11-29.
+- **Generic-copy audit:** `scripts/audit_content_filler.py` writes `catalog/content_filler.json` and
+  fails CI if the count rises. This is a ratchet, not a rewrite.
+- **CI:** `quality.yml` now checks canonical metadata, SRI, quiz balance, quiz-key shuffle, the
+  source-language quarantine, the generic-copy baseline, the renderer baseline, catalog freshness,
+  and strict internal links.
 
 ### Renderer baseline refresh
 `config/topic_baseline.json` was refreshed after the content pass. The old baseline reported two
