@@ -1,6 +1,6 @@
 // Interactive Quiz & Checklists
 document.addEventListener('DOMContentLoaded', () => {
-  document.querySelectorAll('.quiz-panel').forEach(panel => {
+  document.querySelectorAll('.quiz-panel[data-quiz], .ccq-panel[data-quiz]').forEach(panel => {
     const data = JSON.parse(panel.dataset.quiz || '[]');
     const items = panel.querySelectorAll('.qitem');
     const scoreLabel = panel.dataset.scoreLabel || 'Score:';

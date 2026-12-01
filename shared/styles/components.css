@@ -312,6 +312,10 @@ header.manual-header {
   color: var(--cosy-color-ink-faint, #5c5957);
 }
 
+.qexplain.show {
+  display: block;
+}
+
 .pager {
   display: flex;
   justify-content: space-between;

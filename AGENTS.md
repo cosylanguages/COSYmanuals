@@ -165,6 +165,11 @@ Seven such links were repaired during the A1 completion; check new pages for the
   A second engine in the eight C1/C2 scripts (EN vocabulary and EN/FR/RU grammar) ignored
   `data-quiz` entirely and treated option 0 as correct, so its Quick check could also score the
   wrong answer. All now use the `data-quiz` engine. Test both panels after touching a level script.
+- **Every quiz engine must bind both panels.** 38 language scripts still initialised only
+  `.quiz-panel`, so their CCQ panels were dead. All engines now use
+  `.quiz-panel[data-quiz], .ccq-panel[data-quiz]`. Some engines reveal explanations with
+  `classList.add('show')`; `shared/styles/components.css` now defines `.qexplain.show` so the
+  explanation actually becomes visible (Greek and Italian were silently not showing it).
 - **Content-filler backlog is zero.** 116 pages / 371 hits → 0 / 0. A2 and C2 closed first,
   then C1, then the ten A1 `part-*` chapter overviews. The overview pages now carry chapter-level
   review checks instead of rule-level lesson copy. Keep the audit in CI; a generator change can

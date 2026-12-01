@@ -29,7 +29,7 @@
  }
 
  function initQuizzes(){
-   document.querySelectorAll('.quiz-panel').forEach(function(panel){
+   document.querySelectorAll('.quiz-panel[data-quiz], .ccq-panel[data-quiz]').forEach(function(panel){
      var data = [];
      try { data = JSON.parse(panel.getAttribute('data-quiz') || '[]'); } catch(e){}
      var items = panel.querySelectorAll('.qitem');

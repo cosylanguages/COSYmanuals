@@ -4,7 +4,7 @@ document.addEventListener('DOMContentLoaded', () => {
     card.addEventListener('click', () => card.classList.toggle('revealed'));
   });
 
-  document.querySelectorAll('.quiz-panel').forEach(panel => {
+  document.querySelectorAll('.quiz-panel[data-quiz], .ccq-panel[data-quiz]').forEach(panel => {
     let quizData = [];
     try { quizData = JSON.parse(panel.dataset.quiz || '[]'); } catch (e) { return; }
     const scoreEl = panel.querySelector('.quiz-score');
