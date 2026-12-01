@@ -13,17 +13,17 @@ The manuals are structurally consistent. The remaining quality risk is not a mis
 
 ## Current baseline
 
-68 pages, 170 hits, all in English:
+58 pages, 154 hits, all in English:
 
 | Level | Hits |
 |---|---:|
-| A1 | 39 |
-| A2 | 6 |
+| A1 | 29 |
+| A2 | 0 |
 | B1 | 7 |
 | C1 | 68 |
 | C2 | 50 |
 
-The concentration is now C1 and C2, where the same generic copy is more visibly wrong, plus a smaller A1 tail. The first rewrite pass cleared 48 pages and 201 hits, starting with the highest-frequency A1 and A2 lessons; the remaining pages are tracked here rather than being bulk-replaced.
+A2 is clean. The remaining A1 hits are the ten chapter-overview `part-*` pages, not lessons; they need a chapter-level summary rather than a rule-level quiz. The main queue is C1 and C2, where the same generic copy is most visibly wrong. The rewrite pass has cleared 58 pages and 217 hits, starting with the highest-frequency A1 and A2 lessons.
 
 ## How to rewrite a page
 
