@@ -58,7 +58,8 @@ def main():
             rows.append([p, lang, track, module, level, kind, "locked-stub" if stub else "redirect" if redirect else "real", title, len(s.encode("utf-8", "replace")),
                          len(re.findall(r'class="[^"]*\bgv-(?:timeline|paradigm|tree|contrast|formula)\b', s)),
                          s.count("<table"), int("quiz" in s.lower()),
-                         int(bool(lang) and bool(hl) and hl.group(1) == lang),
+                         int(bool(lang) and bool(hl) and hl.group(1) == lang)
+                         or (kind in ("hub", "teacher-access") and not lang),
                          len(lu.remaining_english(s, lang)) if lang and lang != "en" else 0,
                          access.get(p)])
     rows.sort(key=lambda r: r[0])

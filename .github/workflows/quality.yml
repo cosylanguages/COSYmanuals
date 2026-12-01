@@ -27,12 +27,22 @@ jobs:
         run: npm install --no-save playwright@1.64.1 @axe-core/playwright@4.14.0
       - name: Install Chromium
         run: npx playwright install --with-deps chromium
+      - name: Verify generated catalog is current
+        run: |
+          python3 scripts/build_catalog.py
+          test -z "$(git status --porcelain -- catalog)"
+      - name: Verify generated sitemap is current
+        run: |
+          python3 scripts/build_sitemap.py
+          test -z "$(git status --porcelain -- sitemap.xml)"
       - name: Verify generated library is current
         run: |
           python3 scripts/build_library.py
           test -z "$(git status --porcelain -- library)"
       - name: Check library links
         run: node scripts/check-internal-links.mjs --strict library
+      - name: Check manual links
+        run: node scripts/check-internal-links.mjs --strict manuals
       - name: Verify generated topic contract is current
         run: |
           python3 scripts/build_topic_contract_js.py

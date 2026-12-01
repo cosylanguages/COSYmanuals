@@ -298,7 +298,7 @@
         {
           "label": "Grammar",
           "level": "A2",
-          "meta": "202 topics",
+          "meta": "203 topics",
           "path": "manuals/fr/grammar/a2/index.html"
         },
         {
@@ -942,6 +942,12 @@
           "level": "A2",
           "meta": "4 topics",
           "path": "manuals/it/vocabulary/a2/index.html"
+        },
+        {
+          "label": "Vocabulary",
+          "level": "B1",
+          "meta": "23 units",
+          "path": "manuals/it/vocabulary/b1/index.html"
         },
         {
           "label": "Communication",

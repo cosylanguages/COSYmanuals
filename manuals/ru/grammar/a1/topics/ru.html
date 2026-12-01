@@ -4,7 +4,6 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Russian Grammar Reference — COSYlanguages</title>
-<link rel="icon" href="../../images/logos/cosylanguages.png">
 <link rel="stylesheet" href="../../../../../shared/styles/lang-accents.css">
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&family=Lora:wght@600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../../../../shared/styles/tokens.css">
@@ -20,7 +19,7 @@
 
 <div class="grammar-header-new">
   <div>
-    <div class="breadcrumb">Learner Area 🔐</div>
+    <div class="breadcrumb">Grammar reference</div>
     <h1>Русская Грамматика 🇷🇺</h1>
   </div>
   <div class="lang-tabs" id="roadmap-lang-tabs">
@@ -85,60 +84,7 @@
 </main>
 </div>
 
-<script>
-const items = document.querySelectorAll('.gs-item');
-const sections = document.querySelectorAll('.level-section');
-const observer = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      items.forEach(i => i.classList.remove('active'));
-      const link = document.querySelector(".gs-item[href=\"#" + entry.target.id + "\"]");
-      if (link) link.classList.add('active');
-    }
-  });
-}, { threshold: 0.3 });
-sections.forEach(s => observer.observe(s));
-</script>
 
-<script src="../../../../../js/data/curriculum_data.js"></script>
-<script>
-(function() {
-  const code = localStorage.getItem("student_course_code");
-  if (code && typeof COURSES !== "undefined" && COURSES[code]) {
-    const restrictedLevel = COURSES[code].level.toUpperCase();
-    const lt = document.getElementById("roadmap-lang-tabs");
-    if (lt) lt.style.display = "none";
-    const arl = document.getElementById("all-roadmaps-link");
-    if (arl) arl.style.display = "none";
-    const nl = document.getElementById("nav-label");
-    if (nl) nl.style.display = "none";
-
-    document.querySelectorAll(".level-section").forEach(sec => {
-      const badge = sec.querySelector(".level-badge");
-      if (badge && !badge.textContent.includes(restrictedLevel)) {
-        sec.style.display = "none";
-        const id = sec.id;
-        document.querySelectorAll(`.gs-item[href="#${id}"]`).forEach(item => item.style.display = "none");
-      }
-    });
-    document.querySelectorAll(".grammar-sidebar").forEach(sb => {
-        sb.querySelectorAll(".gs-label").forEach(label => {
-            let next = label.nextElementSibling;
-            let hasVisible = false;
-            while(next && next.classList.contains("gs-item")) {
-                if (next.style.display !== "none") { hasVisible = true; break; }
-                next = next.nextElementSibling;
-            }
-            if (!hasVisible) label.style.display = "none";
-        });
-    });
-  }
-})();
-</script>
-<script src="../../js/data/languages.js"></script>
-<script src="../../js/core/engine.js"></script>
-<script src="../../js/core/i18n.js"></script>
-<script src="../../js/core/ui.js"></script>
 <script src="https://cosylanguages.github.io/COSYlanguages/js/ecosystem-strip.js" defer></script>
 </body>
 </html>

@@ -1,51 +1,52 @@
 {
-  "topics": 3011,
+  "topics": 3012,
   "boilerplate": 0,
   "coverage": {
-    "theme": 2979,
-    "examples": 1975,
-    "observe": 2195,
-    "ccq": 1781,
-    "rule": 2291,
-    "think-like": 2272,
-    "mistakes": 2263,
-    "memory-trick": 2114,
-    "connects": 1848,
-    "checklist": 2866,
-    "quiz": 2897
+    "theme": 2980,
+    "examples": 2024,
+    "observe": 2208,
+    "ccq": 1784,
+    "rule": 2292,
+    "think-like": 2275,
+    "mistakes": 2264,
+    "memory-trick": 2117,
+    "connects": 1851,
+    "checklist": 2867,
+    "quiz": 2898
   },
   "score_hist": {
     "0": 19,
-    "1": 34,
-    "2": 68,
-    "3": 279,
-    "4": 132,
-    "5": 293,
-    "6": 119,
+    "1": 25,
+    "2": 67,
+    "3": 288,
+    "4": 133,
+    "5": 290,
+    "6": 120,
     "7": 29,
-    "8": 284,
+    "8": 249,
+    "9": 35,
     "10": 2,
-    "11": 1752
+    "11": 1755
   },
   "extras": {
-    "page-head": 2979,
-    "outcome-banner": 2208,
-    "gv-open": 628,
-    "rule-box": 1772,
-    "pron": 1686,
-    "second-examples": 1592,
+    "page-head": 2980,
+    "outcome-banner": 2209,
+    "gv-open": 630,
+    "rule-box": 1818,
+    "pron": 1689,
+    "second-examples": 1597,
     "pager": 1755
   },
   "ccq_hist": {
     "1": 2,
-    "2": 1761,
+    "2": 1764,
     "3": 16,
-    "None": 1232
+    "None": 1230
   },
   "quiz_hist": {
-    "1": 601,
+    "1": 599,
     "2": 394,
-    "3": 1118,
+    "3": 1121,
     "4": 703,
     "5": 2,
     "None": 193
@@ -91,49 +92,50 @@
       "missing_sections": {}
     },
     "grammar-compact": {
-      "n": 355,
-      "scored": 355,
-      "meets": 249,
-      "fails": 106,
+      "n": 309,
+      "scored": 309,
+      "meets": 214,
+      "fails": 95,
       "failure_breakdown": {
-        "checklist": 78,
-        "mistakes": 62,
-        "quiz": 56,
-        "sections": 92
+        "checklist": 69,
+        "mistakes": 53,
+        "quiz": 47,
+        "sections": 81
       },
       "missing_sections": {
-        "checklist": 59,
-        "mistakes": 62,
-        "observe": 91,
-        "quiz": 34,
+        "checklist": 50,
+        "mistakes": 53,
+        "observe": 79,
+        "quiz": 25,
         "rule": 39,
-        "theme": 32,
-        "think-like": 50
+        "theme": 23,
+        "think-like": 39
       }
     },
     "grammar-full": {
-      "n": 1782,
-      "scored": 1782,
-      "meets": 1752,
-      "fails": 30,
+      "n": 1829,
+      "scored": 1829,
+      "meets": 1755,
+      "fails": 74,
       "failure_breakdown": {
-        "ccq": 20,
-        "checklist": 21,
-        "mistakes": 24,
-        "quiz": 28,
-        "sections": 30
+        "ccq": 63,
+        "checklist": 30,
+        "mistakes": 54,
+        "quiz": 70,
+        "sections": 74
       },
       "missing_sections": {
-        "ccq": 18,
-        "checklist": 10,
-        "connects": 12,
+        "ccq": 61,
+        "checklist": 19,
+        "connects": 56,
         "examples": 12,
-        "memory-trick": 10,
-        "mistakes": 11,
+        "memory-trick": 20,
+        "mistakes": 20,
         "observe": 28,
-        "quiz": 10,
+        "quiz": 19,
         "rule": 10,
-        "think-like": 28
+        "theme": 9,
+        "think-like": 37
       }
     },
     "vocabulary": {
@@ -146,15 +148,15 @@
     }
   },
   "profile_scoring": {
-    "scored": 2137,
-    "meets": 2001,
-    "fails": 136,
+    "scored": 2138,
+    "meets": 1969,
+    "fails": 169,
     "breakdown": {
-      "ccq": 20,
+      "ccq": 63,
       "checklist": 99,
-      "mistakes": 86,
-      "quiz": 84,
-      "sections": 122
+      "mistakes": 107,
+      "quiz": 117,
+      "sections": 155
     }
   },
   "gaps_by_lang": {
@@ -210,20 +212,24 @@
     "de": {
       "pages": 32,
       "scored": 32,
-      "meets": 21,
-      "fails": 11,
+      "meets": 8,
+      "fails": 24,
       "missing_sections": {
+        "ccq": 16,
         "checklist": 11,
+        "connects": 16,
+        "memory-trick": 3,
         "mistakes": 10,
-        "observe": 11,
+        "observe": 8,
         "quiz": 8,
         "rule": 1,
         "theme": 5,
         "think-like": 10
       },
       "failing_checks": {
-        "quiz": 2,
-        "sections": 11
+        "mistakes": 8,
+        "quiz": 15,
+        "sections": 24
       }
     },
     "el": {
@@ -237,13 +243,13 @@
     "en": {
       "pages": 269,
       "scored": 269,
-      "meets": 247,
-      "fails": 22,
+      "meets": 246,
+      "fails": 23,
       "missing_sections": {
         "checklist": 22,
-        "connects": 10,
+        "connects": 11,
         "examples": 10,
-        "memory-trick": 10,
+        "memory-trick": 11,
         "mistakes": 22,
         "observe": 22,
         "quiz": 22,
@@ -252,34 +258,43 @@
         "think-like": 22
       },
       "failing_checks": {
-        "sections": 22
+        "sections": 23
       }
     },
     "es": {
       "pages": 37,
       "scored": 37,
-      "meets": 31,
-      "fails": 6,
+      "meets": 22,
+      "fails": 15,
       "missing_sections": {
+        "ccq": 12,
         "checklist": 6,
+        "connects": 12,
+        "memory-trick": 3,
         "mistakes": 6,
-        "observe": 6,
+        "observe": 2,
         "quiz": 5,
         "theme": 6,
         "think-like": 6
       },
       "failing_checks": {
-        "quiz": 1,
-        "sections": 6
+        "mistakes": 6,
+        "quiz": 10,
+        "sections": 15
       }
     },
     "fr": {
-      "pages": 1101,
-      "scored": 1101,
+      "pages": 1102,
+      "scored": 1102,
       "meets": 1101,
-      "fails": 0,
-      "missing_sections": {},
-      "failing_checks": {}
+      "fails": 1,
+      "missing_sections": {
+        "ccq": 1,
+        "connects": 1
+      },
+      "failing_checks": {
+        "sections": 1
+      }
     },
     "hy": {
       "pages": 27,
@@ -299,14 +314,14 @@
     "it": {
       "pages": 106,
       "scored": 106,
-      "meets": 98,
-      "fails": 8,
+      "meets": 100,
+      "fails": 6,
       "missing_sections": {
-        "observe": 8,
-        "think-like": 8
+        "observe": 6,
+        "think-like": 6
       },
       "failing_checks": {
-        "sections": 8
+        "sections": 6
       }
     },
     "ka": {
@@ -327,19 +342,24 @@
     "pt": {
       "pages": 35,
       "scored": 35,
-      "meets": 31,
-      "fails": 4,
+      "meets": 20,
+      "fails": 15,
       "missing_sections": {
+        "ccq": 14,
         "checklist": 4,
+        "connects": 14,
+        "memory-trick": 3,
         "mistakes": 4,
-        "observe": 4,
+        "observe": 1,
         "quiz": 4,
         "rule": 1,
         "theme": 4,
         "think-like": 4
       },
       "failing_checks": {
-        "sections": 4
+        "mistakes": 7,
+        "quiz": 11,
+        "sections": 15
       }
     },
     "ru": {
@@ -391,10 +411,10 @@
       "ge9": 0
     },
     "grammar": {
-      "n": 2137,
-      "median": 11,
-      "full11": 1752,
-      "ge9": 1754
+      "n": 2138,
+      "median": 11.0,
+      "full11": 1755,
+      "ge9": 1792
     },
     "vocabulary": {
       "n": 604,
@@ -429,8 +449,8 @@
       "n": 32,
       "median": 8.0,
       "full11": 0,
-      "ge9": 0,
-      "thin": 11
+      "ge9": 13,
+      "thin": 10
     },
     "el": {
       "n": 101,
@@ -443,21 +463,21 @@
       "n": 269,
       "median": 11,
       "full11": 238,
-      "ge9": 238,
+      "ge9": 239,
       "thin": 22
     },
     "es": {
       "n": 37,
       "median": 8,
       "full11": 0,
-      "ge9": 0,
+      "ge9": 9,
       "thin": 6
     },
     "fr": {
-      "n": 1101,
-      "median": 11,
-      "full11": 1090,
-      "ge9": 1090,
+      "n": 1102,
+      "median": 11.0,
+      "full11": 1091,
+      "ge9": 1092,
       "thin": 0
     },
     "hy": {
@@ -470,9 +490,9 @@
     "it": {
       "n": 106,
       "median": 11.0,
-      "full11": 98,
-      "ge9": 98,
-      "thin": 8
+      "full11": 100,
+      "ge9": 100,
+      "thin": 6
     },
     "ka": {
       "n": 26,
@@ -485,7 +505,7 @@
       "n": 35,
       "median": 8,
       "full11": 0,
-      "ge9": 0,
+      "ge9": 11,
       "thin": 4
     },
     "ru": {
@@ -600,9 +620,9 @@
       "full11": 183
     },
     "fr/a2": {
-      "n": 202,
-      "median": 11.0,
-      "full11": 202
+      "n": 203,
+      "median": 11,
+      "full11": 203
     },
     "fr/b1": {
       "n": 246,
@@ -647,7 +667,7 @@
     "it/b1": {
       "n": 41,
       "median": 11,
-      "full11": 33
+      "full11": 35
     },
     "ka/a1": {
       "n": 24,

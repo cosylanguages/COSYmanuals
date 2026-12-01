@@ -116,3 +116,29 @@ Seven such links were repaired during the A1 completion; check new pages for the
 - Page profiles: topic `density` selects a contract profile (`grammar-full` 11 sections; `grammar-compact` 7 with 1 quiz/1 mistake/2 checklist); readiness and rendering follow it.
 - Page copy: `Contract.labels` (en default + all 13 other studio languages) → `labelsFor(topic)`; topic-level `labels` overrides any string; escape all labels.
 - `data-quiz` is entity-escaped by `quizData()`; read it with `manual-core.parseQuizData`, not raw `JSON.parse`.
+
+## Public-surface cleanup (2026-12-01)
+- `catalog/pages.json` is now **4,725 pages** (3,012 topics, 4,699 real, 26 redirects). Regenerate
+  `catalog/`, `sitemap.xml` and `library/` after any page add/remove.
+- `scripts/build_sitemap.py` writes `sitemap.xml`; `robots.txt` points at it. CI checks catalog,
+  sitemap and library are current, and runs the link checker in `--strict` mode for `manuals` and
+  `library`.
+- Local link checker is clean (was 254 broken refs). All `practice` links now go to the working
+  `https://cosylanguages.github.io/COSYpractice/`; `rosetta-wall` and `hybrid` links go to local
+  holding pages because their old repos 404.
+- 50 pages carry `<meta name="robots" content="noindex">`; the 35 learner-facing ones also carry a
+  visible `data-review-banner`: the 33 `manuals/{ba,hy,ka,tt}/general/...` English-template track
+  pages plus the `tt/index.html` and `tt/grammar/a1/index.html` hubs. Teacher, print and redirect
+  pages are noindexed but do not show the lesson banner. `scripts/localize_ui.py` has **no translations** for ba/cv/hy/ka/tt,
+  so these need native speakers, not more regex. Do not remove the banner until `leaks == 0`.
+- `manuals/{lang}/teacher-access.html` is now a public **Teacher Manual Directory**; the old
+  "Private Teacher Access Portal" and lock icon are gone. `manuals/founder-portal.html` is no longer
+  linked from the homepage.
+- The old `student_course_code` / `COURSES` gating scripts and their dead `js/data|core` imports were
+  removed from the 18 legacy A1 shell pages. There is no client-side access control left.
+- `scripts/__pycache__` used to be tracked. It is now untracked and ignored via `.gitignore`; do not
+  add `.pyc` files back. Set `PYTHONDONTWRITEBYTECODE=1` if you want a clean status while testing.
+- `config/topic_baseline.json` was refreshed on 2026-12-01. The two "regressions" were a
+  reclassification artefact: 35 pages gained a ninth section, so `closest_profile()` moved them from
+  compact to full. Section coverage only rose. `audit_renderer.py --check-baseline` now reports
+  `0 change(s), 0 regression(s)`; use `--gaps` for the real backlog.

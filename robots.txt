@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /COSYmanuals/
+Disallow: /COSYmanuals/manuals/founder-portal.html
+
+Sitemap: https://cosylanguages.github.io/COSYmanuals/sitemap.xml

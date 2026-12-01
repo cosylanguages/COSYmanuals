@@ -1176,3 +1176,54 @@ Fix the trust breaks first. Then build the audio, the clubs, the magazine, and t
 ---
 
 *End of audit.*
+
+---
+
+## Remediation status — 2026-12-01
+
+This section records what changed after the audit. It is not a re-audit.
+
+### Closed
+- **Local link integrity:** `node scripts/check-internal-links.mjs --strict manuals` is clean. The
+  first pass found 254 broken local references; the fixes were:
+  - old `COSYlanguages/practice` references repointed to the working
+    `https://cosylanguages.github.io/COSYpractice/` app;
+  - all `rosetta-wall` / `hybrid` references repointed to local holding pages because the old repos
+    return 404;
+  - 142 QR codes regenerated to the new practice URL;
+  - dead `js/data|core` imports, a missing logo, and malformed `href="\"` links removed from the 18
+    legacy A1 shell pages.
+- **CI regression:** `library/` is regenerated and `scripts/build_library.py` now skips duplicate
+  generated dictionary hubs (14 languages, 199 books, 2,998 topics).
+- **Generated-file drift:** CI now runs `build_catalog.py`, `build_sitemap.py` and
+  `build_library.py` and fails if the committed output differs. Manual and library link checks are
+  now strict.
+- **SEO baseline:** `sitemap.xml` (4,653 indexable pages) and `robots.txt` added; `favicon.svg` linked
+  from the homepage, library and language hubs. `build_library.py` now emits the library favicon too.
+- **False privacy:** the `student_course_code` / `COURSES` client-side gating was removed from the
+  18 legacy A1 shell pages. `teacher-access.html` is now a public **Teacher Manual Directory** with
+  no lock icon or “private” wording. The homepage no longer links to `founder-portal.html`.
+  The Bashkir, Breton and Tatar directories had a “C1 Student Manual” button pointing at
+  `general/b2/`; the label now matches the target, and Breton lists its A2 and B1 levels as well.
+- **Trust quarantine:** 50 pages carry `noindex`; the 35 learner-facing ones also show a visible “Content under review”
+  banner. These are the 33 `manuals/{ba,hy,ka,tt}/general/...` English-template track pages plus
+  the `tt/index.html` and `tt/grammar/a1/index.html` hubs. Teacher, print and redirect pages are
+  noindexed without the lesson banner. They are not deleted; native speakers still need to translate them.
+
+### Still open
+- The 50 quarantined pages need native translations. `shared/i18n/ui-strings.json` has no ba/cv/hy/ka/tt
+  entries, so `scripts/localize_ui.py --apply` cannot fix them.
+- Quiz answers are still position-coded in many pages. A deterministic shuffle with an explicit
+  “keep order” flag is the next high-value content fix.
+- Audio, speaking-club pages, the magazine, and teacher community pages are still product proposals,
+  not repo pages.
+- Cross-repo links to `COSYlanguages` (`ecosystem-strip`, practice, magazine) remain external; they
+  cannot be fixed from this repo alone.
+
+### Renderer baseline refresh
+`config/topic_baseline.json` was refreshed after the content pass. The old baseline reported two
+“regressions” even though section coverage only rose. The cause was a score shift: 35 pages moved
+from 8 to 9 detected sections, so `closest_profile()` reclassified them from compact to full. They
+now fail the full profile on sections they never claimed to have. No section was lost. The refreshed
+baseline makes `audit_renderer.py --check-baseline` report `0 change(s), 0 regression(s)`; the real
+backlog is still visible in `--gaps`.
