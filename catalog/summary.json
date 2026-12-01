@@ -50,26 +50,26 @@
   },
   "el": {
    "english_leak_pages": 0,
-   "hub": 12,
+   "hub": 14,
    "lang_wrong": 0,
    "other_stub": 0,
-   "pages": 203,
+   "pages": 247,
    "topic_real": 145,
    "topic_stub": 0,
    "track_manual": 6,
-   "unit": 37,
+   "unit": 79,
    "visual_pages": 102
   },
   "en": {
    "english_leak_pages": 0,
-   "hub": 55,
+   "hub": 61,
    "lang_wrong": 0,
    "other_stub": 0,
-   "pages": 915,
+   "pages": 1118,
    "topic_real": 557,
    "topic_stub": 0,
    "track_manual": 81,
-   "unit": 208,
+   "unit": 405,
    "visual_pages": 189
   },
   "es": {
@@ -86,14 +86,14 @@
   },
   "fr": {
    "english_leak_pages": 0,
-   "hub": 48,
+   "hub": 54,
    "lang_wrong": 0,
    "other_stub": 0,
-   "pages": 1457,
-   "topic_real": 1267,
+   "pages": 1577,
+   "topic_real": 1268,
    "topic_stub": 0,
    "track_manual": 57,
-   "unit": 82,
+   "unit": 195,
    "visual_pages": 24
   },
   "hy": {
@@ -110,15 +110,15 @@
   },
   "it": {
    "english_leak_pages": 0,
-   "hub": 12,
+   "hub": 16,
    "lang_wrong": 0,
    "other_stub": 0,
-   "pages": 210,
+   "pages": 294,
    "topic_real": 152,
    "topic_stub": 0,
    "track_manual": 3,
-   "unit": 40,
-   "visual_pages": 99
+   "unit": 120,
+   "visual_pages": 101
   },
   "ka": {
    "english_leak_pages": 11,
@@ -146,14 +146,14 @@
   },
   "ru": {
    "english_leak_pages": 0,
-   "hub": 43,
+   "hub": 49,
    "lang_wrong": 0,
    "other_stub": 0,
-   "pages": 613,
+   "pages": 719,
    "topic_real": 427,
    "topic_stub": 0,
    "track_manual": 57,
-   "unit": 80,
+   "unit": 180,
    "visual_pages": 247
   },
   "tt": {
@@ -371,7 +371,7 @@
    0
   ],
   "fr/grammar/a2": [
-   202,
+   203,
    0
   ],
   "fr/grammar/b1": [
@@ -575,5 +575,5 @@
    0
   ]
  },
- "total_pages": 4166
+ "total_pages": 4723
 }
