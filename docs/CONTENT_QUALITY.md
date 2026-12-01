@@ -13,17 +13,17 @@ The manuals are structurally consistent. The remaining quality risk is not a mis
 
 ## Current baseline
 
-84 pages, 227 hits, all in English:
+76 pages, 198 hits, all in English:
 
 | Level | Hits |
 |---|---:|
-| A1 | 68 |
+| A1 | 39 |
 | A2 | 34 |
 | B1 | 7 |
 | C1 | 68 |
 | C2 | 50 |
 
-The concentration is A1 and A2, where a generic agreement question is least useful. C1 and C2 carry the same copy on advanced topics, where it is more visibly wrong. The first rewrite pass cleared 32 pages and 144 hits, starting with the highest-frequency A1 and A2 lessons; the remaining pages are tracked here rather than being bulk-replaced.
+The concentration is A1 and A2, where a generic agreement question is least useful. C1 and C2 carry the same copy on advanced topics, where it is more visibly wrong. The first rewrite pass cleared 40 pages and 173 hits, starting with the highest-frequency A1 and A2 lessons; the remaining pages are tracked here rather than being bulk-replaced.
 
 ## How to rewrite a page
 
