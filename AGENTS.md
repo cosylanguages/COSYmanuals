@@ -164,9 +164,9 @@ Seven such links were repaired during the A1 completion; check new pages for the
   selected `.ccq-panel[data-quiz]`; the other 41 `assets/app.js` files initialised `.quiz-panel` only.
   Batch forty-three added the CCQ selector and a missing-key guard to all of them. Test a CCQ click,
   not just the Quick check panel, after touching a level script.
-- **Content-filler pass cleared 58 pages.** 116 pages / 371 hits → 58 pages / 154 hits
-  (A1 172 → 29, A2 74 → 0). A2 is clean; the A1 remainder is the ten `part-*` chapter
-  overviews. Rewrites keep the existing correct-option indices, then
+- **Content-filler pass cleared 63 pages.** 116 pages / 371 hits → 53 pages / 144 hits
+  (A1 172 → 29, A2 74 → 0, C1 68 → 58). A2 is clean; the A1 remainder is the ten
+  `part-*` chapter overviews. Rewrites keep the existing correct-option indices, then
   `shuffle_quiz_keys.py --apply` rebalances and updates the print keys.
 - **The `word-order` A1 page is structurally unusual:** its CCQ panel sits *before* `<main>`, so a
   next-section slice removes the page head and every following section. Slice at `</div>\n\n<main`.

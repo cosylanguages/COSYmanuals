@@ -1,25 +1,25 @@
 {
   "generated_by": "scripts/audit_content_filler.py",
   "totals": {
-    "pages": 58,
-    "hits": 154,
+    "pages": 53,
+    "hits": 144,
     "by_lang": {
-      "en": 154
+      "en": 144
     },
     "by_level": {
       "a1": 29,
       "b1": 7,
-      "c1": 68,
+      "c1": 58,
       "c2": 50
     },
     "top_patterns": [
       [
         "Review foundational rules or connect this topic to related structures in the",
-        43
+        38
       ],
       [
         "This demonstrates proper grammatical form and function for this structure.",
-        32
+        27
       ],
       [
         "This structure provides explicit grammatical function and clarity.",
@@ -189,16 +189,6 @@
       }
     },
     {
-      "path": "manuals/en/grammar/c1/topics/advanced-discourse-connectors-and-subordinators.html",
-      "lang": "en",
-      "level": "c1",
-      "hits": 2,
-      "patterns": {
-        "This demonstrates proper grammatical form and function for this structure.": 1,
-        "Review foundational rules or connect this topic to related structures in the": 1
-      }
-    },
-    {
       "path": "manuals/en/grammar/c1/topics/advanced-hedging-and-academic-stance-devices.html",
       "lang": "en",
       "level": "c1",
@@ -212,16 +202,6 @@
       }
     },
     {
-      "path": "manuals/en/grammar/c1/topics/advanced-passive-and-causative-constructions.html",
-      "lang": "en",
-      "level": "c1",
-      "hits": 2,
-      "patterns": {
-        "This demonstrates proper grammatical form and function for this structure.": 1,
-        "Review foundational rules or connect this topic to related structures in the": 1
-      }
-    },
-    {
       "path": "manuals/en/grammar/c1/topics/advanced-punctuation-mechanics.html",
       "lang": "en",
       "level": "c1",
@@ -232,36 +212,6 @@
         "Review foundational rules or connect this topic to related structures in the": 1,
         "Focus on natural sentence rhythm: emphasize the main content words when expressing": 1,
         "matching subject, verb, and modifier agreements": 1
-      }
-    },
-    {
-      "path": "manuals/en/grammar/c1/topics/adverbial-clauses-of-concession-and-proportion.html",
-      "lang": "en",
-      "level": "c1",
-      "hits": 2,
-      "patterns": {
-        "This demonstrates proper grammatical form and function for this structure.": 1,
-        "Review foundational rules or connect this topic to related structures in the": 1
-      }
-    },
-    {
-      "path": "manuals/en/grammar/c1/topics/adverbial-modifier-placement.html",
-      "lang": "en",
-      "level": "c1",
-      "hits": 2,
-      "patterns": {
-        "This demonstrates proper grammatical form and function for this structure.": 1,
-        "Review foundational rules or connect this topic to related structures in the": 1
-      }
-    },
-    {
-      "path": "manuals/en/grammar/c1/topics/cleft-sentences-for-emphasis.html",
-      "lang": "en",
-      "level": "c1",
-      "hits": 2,
-      "patterns": {
-        "This demonstrates proper grammatical form and function for this structure.": 1,
-        "Review foundational rules or connect this topic to related structures in the": 1
       }
     },
     {
