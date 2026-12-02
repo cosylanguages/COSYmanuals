@@ -121,9 +121,6 @@ footer.site, footer.main-footer {
 }
 footer.site a, footer.main-footer a { color: #bcd6ee !important; text-decoration: underline; }
 main.container footer { color: #4a5568 !important; }
-.cosy-ecosystem-footer-note, .cosy-ecosystem-footer-note a,
-.cosy-ecosystem-footer-note div, .cosy-ecosystem-footer-note p,
-.cosy-ecosystem-footer-note span { color: #a8c7b0 !important; }
 .mistakes .mflip .hint, .mflip .hint { color: #9c4a4a !important; }
 
 

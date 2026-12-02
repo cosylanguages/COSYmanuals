@@ -175,7 +175,7 @@ def render(lang: str, rows: list[dict]) -> str:
 <link rel="stylesheet" href="../../shared/styles/components.css">
 <link rel="stylesheet" href="../../shared/styles/manual-look.css">
 <link rel="stylesheet" href="../../shared/styles/language-hub.css">
-<link rel="stylesheet" href="../../shared/vendor/ecosystem-strip/ecosystem-strip.css">
+<link rel="stylesheet" href="../../shared/vendor/ecosystem-strip/ecosystem-strip.css?v=20261202-3">
 <link rel="canonical" href="https://cosylanguages.github.io/COSYmanuals/manuals/{lang}/">
 </head>
 <body>
@@ -222,7 +222,7 @@ def render(lang: str, rows: list[dict]) -> str:
     <a href="../../index.html">COSYmanuals home</a>
   </nav>
 </main>
-<script src="../../shared/vendor/ecosystem-strip/ecosystem-strip.js" defer></script>
+<script src="../../shared/vendor/ecosystem-strip/ecosystem-strip.js?v=20261202-3" defer></script>
 </body>
 </html>
 '''

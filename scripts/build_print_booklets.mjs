@@ -99,7 +99,7 @@ ${body}
 <link rel="stylesheet" href="../../../shared/styles/layout.css">
 <link rel="stylesheet" href="../../../shared/styles/print.css">
 <link rel="stylesheet" href="print.css">
-<link rel="stylesheet" href="../../../shared/vendor/ecosystem-strip/ecosystem-strip.css">
+<link rel="stylesheet" href="../../../shared/vendor/ecosystem-strip/ecosystem-strip.css?v=20261202-3">
 <style>
 .booklet-unit{page-break-before:always;break-before:page;}
 .booklet-unit:first-of-type{page-break-before:avoid;break-before:avoid;}
@@ -121,7 +121,7 @@ ${body}
 ${sections}
 </main>
 <script src="../../../shared/js/print-booklet.js" defer></script>
-<script src="../../../shared/vendor/ecosystem-strip/ecosystem-strip.js" defer></script>
+<script src="../../../shared/vendor/ecosystem-strip/ecosystem-strip.js?v=20261202-3" defer></script>
 </body>
 </html>
 `;

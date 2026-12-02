@@ -17,8 +17,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 VENDOR = ROOT / "shared" / "vendor" / "ecosystem-strip"
-CSS_URL = "https://cosylanguages.github.io/COSYlanguages/css/ecosystem-strip.css"
-JS_URL = "https://cosylanguages.github.io/COSYlanguages/js/ecosystem-strip.js"
+VERSION = "20261202-3"
+CSS_URL = f"https://cosylanguages.github.io/COSYlanguages/css/ecosystem-strip.css?v={VERSION}"
+JS_URL = f"https://cosylanguages.github.io/COSYlanguages/js/ecosystem-strip.js?v={VERSION}"
 FILES = {
     "ecosystem-strip.css": CSS_URL,
     "ecosystem-strip.js": JS_URL,
@@ -53,11 +54,13 @@ def apply() -> int:
         source = html.read_text(encoding="utf-8", errors="replace")
         if "ecosystem-strip." not in source:
             continue
-        css_target, js_target = target(html, "ecosystem-strip.css"), target(html, "ecosystem-strip.js")
+        css_target = target(html, "ecosystem-strip.css") + f"?v={VERSION}"
+        js_target = target(html, "ecosystem-strip.js") + f"?v={VERSION}"
 
         def rewrite(match: re.Match[str]) -> str:
             tag = match.group(0)
-            tag = tag.replace(CSS_URL, css_target).replace(JS_URL, js_target)
+            tag = re.sub(r'https://cosylanguages\.github\.io/COSYlanguages/css/ecosystem-strip\.css(?:\?v=[^"\']*)?', css_target, tag)
+            tag = re.sub(r'https://cosylanguages\.github\.io/COSYlanguages/js/ecosystem-strip\.js(?:\?v=[^"\']*)?', js_target, tag)
             tag = re.sub(r'\s+integrity="[^"]*"', "", tag)
             tag = re.sub(r'\s+crossorigin="[^"]*"', "", tag)
             return tag

@@ -452,7 +452,7 @@ for d, data in b1_b2_data.items():
   .task-box {{ background: #fff8e1; border-left: 4px solid #f57f17; padding: 1rem 1.25rem; border-radius: 6px; margin-top: 1rem; font-weight: 600; }}
   .frame-list li {{ margin-bottom: 0.5rem; }}
 </style>
-<link rel="stylesheet" href="/COSYmanuals/shared/vendor/ecosystem-strip/ecosystem-strip.css">
+<link rel="stylesheet" href="/COSYmanuals/shared/vendor/ecosystem-strip/ecosystem-strip.css?v=20261202-3">
 </head>
 <body data-lang-theme="el">
 <div data-ecosystem-strip data-self="manuals"></div>
@@ -516,7 +516,7 @@ for d, data in b1_b2_data.items():
 
 </main>
 
-<script src="/COSYmanuals/shared/vendor/ecosystem-strip/ecosystem-strip.js" defer></script>
+<script src="/COSYmanuals/shared/vendor/ecosystem-strip/ecosystem-strip.js?v=20261202-3" defer></script>
 </body>
 </html>"""
 

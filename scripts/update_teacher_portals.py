@@ -37,12 +37,7 @@ for filepath in teacher_files:
 
     # 5. Replace footer tag
     old_footer_pattern = r'<footer style="text-align:center; color:#94a3b8; font-size:0\.85rem; border-top:1px solid #e2e8f0; padding-top:16px; margin-top:24px;">\s*&copy; COSYmanuals\. Private Teacher Access Resource\.\s*</footer>'
-    new_footer = '''<footer class="cosy-ecosystem-footer-note" role="contentinfo" aria-label="COSY Ecosystem Membership">
-  <div class="cosy-footer-note-inner">
-    <span class="cosy-footer-note-brand">🌐 Part of the COSY Family</span>
-    <span class="cosy-footer-note-desc">COSYmanuals · Private Teacher Access Portal for Online & Offline Lessons</span>
-  </div>
-</footer>'''
+    new_footer = ''
 
     content = re.sub(old_footer_pattern, new_footer, content)
 
