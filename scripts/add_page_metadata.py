@@ -15,6 +15,7 @@ from __future__ import annotations
 import argparse
 import html
 import json
+import os
 import re
 from pathlib import Path
 from urllib.parse import quote
@@ -29,6 +30,9 @@ DESC_CONTENT = re.compile(r'\bcontent=["\']([^"\']*)["\']', re.I)
 CANONICAL = re.compile(r'<link\b[^>]*\brel=["\']canonical["\'][^>]*>', re.I)
 CANONICAL_HREF = re.compile(r'\bhref=["\']([^"\']*)["\']', re.I)
 HEAD_CLOSE = re.compile(r"</head\s*>", re.I)
+FAVICON = re.compile(r'<link\b[^>]*\brel=["\'](?:shortcut\s+)?icon["\'][^>]*>', re.I)
+FAVICON_HREF = re.compile(r'\bhref=["\']([^"\']*)["\']', re.I)
+FAVICON_FILE = ROOT / "favicon.svg"
 TITLE_CLOSE = re.compile(r"</title\s*>", re.I)
 MAIN = re.compile(r"<main\b[^>]*>(.*?)</main>", re.I | re.S)
 PARAGRAPH = re.compile(r"<p\b([^>]*)>(.*?)</p>", re.I | re.S)
@@ -101,6 +105,10 @@ def has_value(pattern: re.Pattern, source: str, value: re.Pattern) -> bool:
     return False
 
 
+def favicon_for(path: Path) -> str:
+    return os.path.relpath(FAVICON_FILE, path.parent).replace(os.sep, "/")
+
+
 def process(path: Path, apply: bool) -> str | None:
     source = path.read_text(encoding="utf-8", errors="replace")
     if "</head>" not in source.lower():
@@ -132,6 +140,19 @@ def process(path: Path, apply: bool) -> str | None:
         else:
             head = HEAD_CLOSE.search(source)
             source = source[: head.start()] + tag + "\n" + source[head.start() :]
+        changed = True
+
+    favicon = favicon_for(path)
+    tag = f'<link rel="icon" href="{html.escape(favicon, quote=True)}" type="image/svg+xml">'
+    existing = FAVICON.search(source)
+    if existing:
+        href = FAVICON_HREF.search(existing.group(0))
+        if not href or href.group(1).strip() != favicon:
+            source = source[: existing.start()] + tag + source[existing.end() :]
+            changed = True
+    else:
+        head = HEAD_CLOSE.search(source)
+        source = source[: head.start()] + tag + "\n" + source[head.start() :]
         changed = True
 
     if changed and apply:
