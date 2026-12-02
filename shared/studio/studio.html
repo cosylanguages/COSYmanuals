@@ -4,98 +4,214 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Manuals Studio · COSYmanuals</title>
-<meta name="description" content="Write a question, then - option lines. Mark the right one - *option . Add ? explanation . Blank line between questions.">
+<title>Manuals Atelier · COSYmanuals</title>
+<meta name="description" content="The COSYmanuals atelier: shape a grammar page, add visual explanations, and preview the finished manual.">
 <link rel="stylesheet" href="../styles/tokens.css">
 <link rel="stylesheet" href="../styles/base.css">
-<link rel="stylesheet" href="manual-studio.css">
+<link rel="stylesheet" href="manual-studio.css?v=20261202b">
 <link rel="stylesheet" href="../vendor/ecosystem-strip/ecosystem-strip.css">
 <link rel="canonical" href="https://cosylanguages.github.io/COSYmanuals/shared/studio/studio.html">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
 </head>
-<body>
+<body class="ms-atelier">
 <div data-ecosystem-strip data-self="manuals"></div>
 
 <header class="ms-bar">
-  <strong>📖 Manuals Studio</strong>
-  <span id="ms-who" class="ms-muted">Working locally. Nothing is published from here.</span>
-  <span id="ms-saved" class="ms-muted" aria-live="polite"></span>
+  <div class="ms-brand">
+    <span class="ms-brand-mark" aria-hidden="true">M</span>
+    <div class="ms-brand-copy">
+      <strong>Manuals Atelier</strong>
+      <span>Grammar pages, made visual</span>
+    </div>
+  </div>
+  <div class="ms-bar-status">
+    <span id="ms-who" class="ms-muted">Working locally. Nothing is published from here.</span>
+    <span id="ms-saved" class="ms-muted" aria-live="polite"></span>
+  </div>
+  <span class="ms-bar-chip">Founder workspace</span>
 </header>
 
 <div class="ms-layout">
-  <form id="ms-form" class="ms-form" autocomplete="off">
-    <fieldset><legend>Where it lives</legend>
-      <div class="ms-row">
-        <label>Language <select name="iso"></select></label>
-        <label>Module <select name="module"></select></label>
-        <label>Page profile <select name="density"></select></label>
-        <label>Level <select name="level"></select></label>
+
+  <aside class="ms-outline" aria-label="Page contents and visual grammar kit">
+    <div class="ms-outline-head">
+      <span class="ms-eyebrow">The page</span>
+      <strong>Grammar atelier</strong>
+    </div>
+    <nav class="ms-outline-nav" aria-label="Page sections">
+      <a href="#sheet-identity"><span>01</span>Identity</a>
+      <a href="#sheet-formula"><span>02</span>Formula</a>
+      <a href="#sheet-observation"><span>03</span>Observation</a>
+      <a href="#sheet-rule"><span>04</span>The rule</a>
+      <a href="#sheet-native"><span>05</span>Native logic</a>
+      <a href="#sheet-mistakes"><span>06</span>Mistakes</a>
+      <a href="#sheet-quiz"><span>07</span>Quiz</a>
+    </nav>
+
+    <section class="ms-kit" aria-labelledby="ms-kit-title">
+      <span class="ms-eyebrow">Visual grammar kit</span>
+      <h2 id="ms-kit-title">Explain it at a glance</h2>
+      <p class="ms-kit-lead">Click a structure to drop it into the right field. Edit the words, keep the shape.</p>
+      <div class="ms-kit-grid">
+        <button type="button" class="ms-kit-card" data-kit="timeline">
+          <span class="ms-kit-icon ms-kit-icon-timeline" aria-hidden="true"><i></i><i></i><i></i></span>
+          <strong>Timeline</strong>
+          <small>Past · now · future</small>
+        </button>
+        <button type="button" class="ms-kit-card" data-kit="contrast">
+          <span class="ms-kit-icon ms-kit-icon-table" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <strong>Contrast table</strong>
+          <small>Form, use, example</small>
+        </button>
+        <button type="button" class="ms-kit-card" data-kit="decision">
+          <span class="ms-kit-icon ms-kit-icon-tree" aria-hidden="true"><i></i><i></i><i></i></span>
+          <strong>Decision tree</strong>
+          <small>Ask, then choose</small>
+        </button>
+        <button type="button" class="ms-kit-card" data-kit="ccq">
+          <span class="ms-kit-icon ms-kit-icon-ccq" aria-hidden="true">?</span>
+          <strong>CCQ frame</strong>
+          <small>Check understanding</small>
+        </button>
       </div>
-      <label>Slug <input name="slug" placeholder="to-be"></label>
-      <label>Title <input name="title"></label>
-      <label>Subtitle <input name="subtitle"></label>
-      <label>Eyebrow <input name="eyebrow" placeholder="A1 · Grammar"></label>
-    </fieldset>
+    </section>
 
-    <fieldset><legend>1 · Formula</legend>
-      <label>Formula <input name="formula"></label>
-      <label>Key examples (one per line) <textarea name="formulaExamples" rows="3"></textarea></label>
-      <label>What you can communicate after this page <input name="outcome"></label>
-    </fieldset>
+    <section class="ms-outline-tip">
+      <strong>Atelier rule</strong>
+      <p>One page, one visible idea. If a learner cannot see the pattern, the page is not finished.</p>
+    </section>
+  </aside>
 
-    <fieldset><legend>3 · Guided observation</legend>
-      <label>"What do you notice?" <textarea name="notice" rows="2"></textarea></label>
-      <label>Check questions (CCQs) <textarea name="ccqs" rows="9" class="ms-mono"></textarea></label>
-      <p class="ms-help">Write a question, then <code>- option</code> lines. Mark the right one <code>- *option</code>. Add <code>? explanation</code>. Blank line between questions.</p>
-    </fieldset>
-
-    <fieldset><legend>5 · Rule</legend>
-      <label>Rule paragraphs (blank line between) <textarea name="paragraphs" rows="4"></textarea></label>
-      <label>Table (optional: headers on line 1, cells split by <code>|</code>) <textarea name="table" rows="4" class="ms-mono"></textarea></label>
-    </fieldset>
-
-    <fieldset><legend>6 · Think like a native</legend>
-      <label>Why this matters <textarea name="why" rows="2"></textarea></label>
-      <label>Think like a native speaker <textarea name="native" rows="3"></textarea></label>
-      <label>Pronunciation note <textarea name="pronunciation" rows="2"></textarea></label>
-      <label>More examples (one per line) <textarea name="examples" rows="3"></textarea></label>
-    </fieldset>
-
-    <fieldset><legend>7–10 · Mistakes, connections, checklist</legend>
-      <label>Common mistakes (<code>wrong =&gt; right</code>, one per line) <textarea name="mistakes" rows="4"></textarea></label>
-      <label>Memory trick <textarea name="memoryTrick" rows="2"></textarea></label>
-      <label>Connects to what you already know <textarea name="connects" rows="2"></textarea></label>
-      <label>Self-assessment checklist (one per line) <textarea name="checklist" rows="3"></textarea></label>
-    </fieldset>
-
-    <fieldset><legend>Quiz</legend>
-      <label>Quick check questions <textarea name="quiz" rows="9" class="ms-mono"></textarea></label>
-      <div class="ms-row">
-        <label>Previous topic slug <input name="prevSlug"></label>
-        <label>Next topic slug <input name="nextSlug"></label>
+  <main class="ms-canvas">
+    <div class="ms-canvas-head">
+      <div>
+        <span class="ms-eyebrow">Manuscript</span>
+        <h1>Shape a grammar page</h1>
+        <p>Write the teaching sequence, then use the kit to turn the pattern into something a learner can see.</p>
       </div>
-    </fieldset>
-  </form>
+      <div class="ms-canvas-meta">
+        <span class="ms-canvas-dot" aria-hidden="true"></span>
+        Draft saved locally
+      </div>
+    </div>
 
-  <aside class="ms-side">
-    <section>
-      <h2>Readiness</h2>
+    <form id="ms-form" class="ms-form" autocomplete="off">
+
+      <section class="ms-sheet" id="sheet-identity">
+        <div class="ms-sheet-head">
+          <span class="ms-sheet-num">01</span>
+          <div><h2>Where it lives</h2><p>The address and first impression of the page.</p></div>
+        </div>
+        <div class="ms-row ms-row-4">
+          <label>Language <select name="iso"></select></label>
+          <label>Module <select name="module"></select></label>
+          <label>Page profile <select name="density"></select></label>
+          <label>Level <select name="level"></select></label>
+        </div>
+        <div class="ms-row ms-row-2">
+          <label>Slug <input name="slug" placeholder="to-be"></label>
+          <label>Eyebrow <input name="eyebrow" placeholder="A1 · Grammar"></label>
+        </div>
+        <label>Title <input name="title" placeholder="To be, or not to be"></label>
+        <label>Subtitle <input name="subtitle" placeholder="The small verb that holds a sentence together."></label>
+      </section>
+
+      <section class="ms-sheet" id="sheet-formula">
+        <div class="ms-sheet-head">
+          <span class="ms-sheet-num">02</span>
+          <div><h2>The formula</h2><p>The pattern in one line, with examples that make it concrete.</p></div>
+        </div>
+        <label>Formula <input name="formula" placeholder="subject + am / is / are + complement"></label>
+        <label>Key examples (one per line) <textarea name="formulaExamples" rows="3" placeholder="I am ready.&#10;She is here.&#10;They are late."></textarea></label>
+        <label>What you can communicate after this page <input name="outcome" placeholder="Introduce yourself and describe people."></label>
+      </section>
+
+      <section class="ms-sheet" id="sheet-observation">
+        <div class="ms-sheet-head">
+          <span class="ms-sheet-num">03</span>
+          <div><h2>Guided observation</h2><p>Let the learner notice the pattern before you name it.</p></div>
+        </div>
+        <label>"What do you notice?" <textarea name="notice" rows="2" placeholder="Look at the endings. What changes with I, she and they?"></textarea></label>
+        <label>Check questions (CCQs) <textarea name="ccqs" rows="9" class="ms-mono" placeholder="Does this talk about now?&#10;- yes&#10;- *no&#10;? The time marker tells us."></textarea></label>
+        <p class="ms-help">Write a question, then <code>- option</code> lines. Mark the right one <code>- *option</code>. Add <code>? explanation</code>. Blank line between questions.</p>
+      </section>
+
+      <section class="ms-sheet" id="sheet-rule">
+        <div class="ms-sheet-head">
+          <span class="ms-sheet-num">04</span>
+          <div><h2>The rule</h2><p>Short prose, then a table or diagram that carries the explanation.</p></div>
+        </div>
+        <label>Rule paragraphs (blank line between) <textarea name="paragraphs" rows="4" placeholder="Use am with I, is with he / she / it, and are with you / we / they."></textarea></label>
+        <label>Table (optional: headers on line 1, cells split by <code>|</code>) <textarea name="table" rows="4" class="ms-mono" placeholder="Subject | Form | Example&#10;I | am | I am ready.&#10;She | is | She is here."></textarea></label>
+      </section>
+
+      <section class="ms-sheet" id="sheet-native">
+        <div class="ms-sheet-head">
+          <span class="ms-sheet-num">05</span>
+          <div><h2>Think like a native</h2><p>The intuition behind the rule, not another rule.</p></div>
+        </div>
+        <label>Why this matters <textarea name="why" rows="2" placeholder="This is the verb that lets you say who you are."></textarea></label>
+        <label>Think like a native speaker <textarea name="native" rows="3" placeholder="Think of am / is / are as an equals sign between the subject and the description."></textarea></label>
+        <label>Pronunciation note <textarea name="pronunciation" rows="2" placeholder="I'm = /aɪm/; they're = /ðeə/"></textarea></label>
+        <label>More examples (one per line) <textarea name="examples" rows="3" placeholder="I am a teacher.&#10;You are early."></textarea></label>
+      </section>
+
+      <section class="ms-sheet" id="sheet-mistakes">
+        <div class="ms-sheet-head">
+          <span class="ms-sheet-num">06</span>
+          <div><h2>Mistakes, memory, connections</h2><p>What learners get wrong, and the hook that makes it stick.</p></div>
+        </div>
+        <label>Common mistakes (<code>wrong =&gt; right</code>, one per line) <textarea name="mistakes" rows="4" class="ms-mono" placeholder="I is ready => I am ready&#10;She are here => She is here"></textarea></label>
+        <label>Memory trick <textarea name="memoryTrick" rows="2" placeholder="I am the only one who takes am."></textarea></label>
+        <label>Connects to what you already know <textarea name="connects" rows="2" placeholder="Builds on greetings and personal pronouns."></textarea></label>
+        <label>Self-assessment checklist (one per line) <textarea name="checklist" rows="3" placeholder="I can introduce myself.&#10;I can describe another person."></textarea></label>
+      </section>
+
+      <section class="ms-sheet" id="sheet-quiz">
+        <div class="ms-sheet-head">
+          <span class="ms-sheet-num">07</span>
+          <div><h2>Quick check</h2><p>A short diagnostic that proves the page worked.</p></div>
+        </div>
+        <label>Quick check questions <textarea name="quiz" rows="9" class="ms-mono" placeholder="Choose the correct form.&#10;- I am&#10;- *I is&#10;? Use am with I.&#10;&#10;They ___ ready.&#10;- *are&#10;- is&#10;? They takes are."></textarea></label>
+        <div class="ms-row ms-row-2">
+          <label>Previous topic slug <input name="prevSlug" placeholder="alphabet"></label>
+          <label>Next topic slug <input name="nextSlug" placeholder="articles"></label>
+        </div>
+      </section>
+
+    </form>
+  </main>
+
+  <aside class="ms-side" aria-label="Readiness, export and preview">
+    <section class="ms-panel ms-panel-preview">
+      <div class="ms-panel-head">
+        <h2>Live preview</h2>
+        <span class="ms-live"><span aria-hidden="true"></span>Page</span>
+      </div>
+      <iframe id="ms-preview" title="Topic preview" sandbox=""></iframe>
+    </section>
+
+    <section class="ms-panel ms-panel-checks">
+      <div class="ms-panel-head">
+        <h2>Readiness</h2>
+        <span class="ms-panel-badge">Live</span>
+      </div>
       <ul id="ms-checks" class="ms-checks"></ul>
     </section>
-    <section>
-      <h2>Export</h2>
+
+    <section class="ms-panel">
+      <div class="ms-panel-head"><h2>Export</h2></div>
       <button type="button" id="ms-page" disabled>Download full page (.html)</button>
       <button type="button" id="ms-record" disabled>Download protected record (.json)</button>
       <button type="button" id="ms-stub" disabled>Download public stub (.html)</button>
       <p class="ms-help"><b>Public repo warning:</b> the full page is readable by anyone once committed. Commit the stub, and keep the record for the protected store.</p>
       <p id="ms-path" class="ms-help ms-mono"></p>
     </section>
-    <section>
-      <h2>Preview</h2>
-      <iframe id="ms-preview" title="Topic preview" sandbox=""></iframe>
-    </section>
-    <section><button type="button" id="ms-new">New topic</button></section>
+
+
+    <button type="button" id="ms-new" class="ms-new">＋ New topic</button>
   </aside>
+
 </div>
 
 <script src="studio-core.js"></script>
@@ -103,5 +219,43 @@
 <script src="manual-core.js"></script>
 <script src="manual-studio.js"></script>
 <script src="../vendor/ecosystem-strip/ecosystem-strip.js" defer></script>
+<script>
+  // Visual grammar kit: drop an editable structure into the matching field.
+  (function () {
+    var form = document.getElementById('ms-form');
+    if (!form) return;
+    var kits = {
+      timeline: {
+        target: 'table', mode: 'replace',
+        text: 'Time | Form | Meaning\nPast | was / were | finished before now\nNow | am / is / are | true at this moment\nFuture | will be | true later'
+      },
+      contrast: {
+        target: 'table', mode: 'replace',
+        text: 'Form | When to use | Example\nI am | about me | I am ready.\nShe is | about one person | She is here.\nThey are | about a group | They are late.'
+      },
+      decision: {
+        target: 'paragraphs', mode: 'append',
+        text: 'Ask: is the action finished?\n→ Yes: use the simple form.\n→ No: use the continuous form.'
+      },
+      ccq: {
+        target: 'ccqs', mode: 'append',
+        text: 'Does this talk about now?\n- yes\n- *no\n? The time marker tells us it is present.'
+      }
+    };
+    document.querySelectorAll('[data-kit]').forEach(function (button) {
+      button.addEventListener('click', function () {
+        var kit = kits[button.dataset.kit];
+        if (!kit) return;
+        var field = form.elements[kit.target];
+        if (!field) return;
+        if (kit.mode === 'replace' || !field.value.trim()) field.value = kit.text;
+        else field.value = field.value.replace(/\s+$/, '') + '\n\n' + kit.text;
+        field.dispatchEvent(new Event('input', { bubbles: true }));
+        field.focus();
+        field.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      });
+    });
+  })();
+</script>
 </body>
 </html>
