@@ -322,7 +322,7 @@ meaning is only implied by a conjugation table.
 | pages with no lesson link (platform, practice or internal topic) | 0 |
 | pages with the CCQ before the explanation | 0 |
 | pages with no `<h1>` | 0 |
-| pages with an explicit vocabulary-theme line | 2,071 of 2,105 |
+| pages with an explicit vocabulary-theme line | 2,080 of 2,105 |
 | duplicate title groups in one level | 10 |
 
 `--check` fails only on a CCQ before the explanation or a missing `<h1>`. The other rows are a
@@ -335,17 +335,21 @@ partitives, passé composé avec être, prépositions de lieu, prépositions de 
 French pages carry different tables and are cross-linked with `Voir aussi`. Do not redirect a
 complementary page without a content merge.
 
-The German A1 theme pass added `Wörter zum Thema` to 22 manual pages; German coverage is 28 of
-32 grammar pages. The three reference-layout pages (`de-haben`, `de-sein`, `de-verben`) and the
-hub still lack a theme.
+The German A1 theme pass added `Wörter zum Thema` to 25 manual pages; German coverage is 31 of
+31 lesson pages. The three reference-layout pages (`de-haben`, `de-sein`, `de-verben`) now carry
+a theme; the `de.html` hub is not a lesson.
 
-The Spanish A1/A2 theme pass added `Palabras del tema` to 31 manual pages; Spanish coverage is
-32 of 36 grammar pages. The four reference-layout pages (`es-articulos`, `es-estar`,
-`es-presente-reg`, `es-pronombres`) still lack a theme.
+The Spanish A1/A2 theme pass added `Palabras del tema` to 35 manual pages; Spanish coverage is
+35 of 35 lesson pages. The four reference-layout pages (`es-articulos`, `es-estar`,
+`es-presente-reg`, `es-pronombres`) now carry a theme; the `es.html` hub is not a lesson.
 
-The Portuguese A1/A2 theme pass added `Palavras do tema` to 30 manual pages; Portuguese
-coverage is 31 of 33 grammar pages. The two reference-layout pages (`pt-artigos`, `pt-ser-estar`)
-still lack a theme.
+The Portuguese A1/A2 theme pass added `Palavras do tema` to 32 manual pages; Portuguese
+coverage is 32 of 32 lesson pages. The two reference-layout pages (`pt-artigos`, `pt-ser-estar`)
+now carry a theme; the `pt.html` hub is not a lesson.
+
+The theme pass is complete across all 14 languages: 2,080 of 2,105 grammar pages. The 25 without
+a theme are 5 language hubs, the Greek guide, 12 English chapter overviews/study guide and 7
+redirects — none is a lesson.
 
 The Italian A1/A2/B1 theme pass added `Parole del tema` to 106 manual pages; Italian coverage is
 106 of 106.
@@ -375,10 +379,9 @@ repo: the platform resolves lessons through Supabase IDs and the curriculum JSON
 platform repo. The 11 existing links point at the parked `cosyplatform.com` domain. Until the
 destination is fixed, the safe link is the internal related-topic block, not a new CTA.
 
-The vocabulary theme is the other content gap: 2,071 of 2,105 grammar pages name one. French
-A1–C2, Russian A1–C2, English, Italian, Greek, German, Spanish and Portuguese are complete or
-near-complete; the regional languages now carry a bilingual theme pill (154 of 154 lesson pages)
-and need native review of the labels.
+The vocabulary theme is no longer a content gap: 2,080 of 2,105 grammar pages name one, and the
+25 without a theme are all non-lessons (hubs, the Greek guide, English chapter overviews and
+redirects). The regional-language pills still need native review of the labels.
 
 ### 6.6 Cross-level progression: the same point at A1, A2, B1
 

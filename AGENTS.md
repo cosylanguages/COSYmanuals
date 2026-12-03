@@ -279,15 +279,16 @@ Seven such links were repaired during the A1 completion; check new pages for the
   `verbes-irreguliers-1/2/3`) and 7 French complementary pairs. The Russian/Portuguese stubs were
   consolidated and redirected; the French pages carry different tables and are cross-linked with
   `Voir aussi`. Do not redirect a French page without a content merge.
-- **German A1 theme pass:** 22 manual pages now carry `Wörter zum Thema` (Alltag, Familie, Stadt,
-  Termine…); German coverage is 28 of 32 grammar pages. The three reference-layout pages
-  (`de-haben`, `de-sein`, `de-verben`) and the hub still lack a theme.
-- **Spanish A1/A2 theme pass:** 31 manual pages now carry `Palabras del tema` (rutina, ciudad,
-  viajes, planes…); Spanish coverage is 32 of 36 grammar pages. The four reference-layout pages
-  (`es-articulos`, `es-estar`, `es-presente-reg`, `es-pronombres`) still lack a theme.
-- **Portuguese A1/A2 theme pass:** 30 manual pages now carry `Palavras do tema` (rotina, cidade,
-  viagens, planos…); Portuguese coverage is 31 of 33 grammar pages. The two reference-layout pages
-  (`pt-artigos`, `pt-ser-estar`) still lack a theme.
+- **German A1 theme pass:** 25 manual pages now carry `Wörter zum Thema` (Alltag, Familie, Stadt,
+  Termine…); German coverage is 31 of 31 lesson pages. The three reference-layout pages
+  (`de-haben`, `de-sein`, `de-verben`) now carry a theme; the `de.html` hub is not a lesson.
+- **Spanish A1/A2 theme pass:** 35 manual pages now carry `Palabras del tema` (rutina, ciudad,
+  viajes, planes…); Spanish coverage is 35 of 35 lesson pages. The four reference-layout pages
+  (`es-articulos`, `es-estar`, `es-presente-reg`, `es-pronombres`) now carry a theme; the
+  `es.html` hub is not a lesson.
+- **Portuguese A1/A2 theme pass:** 32 manual pages now carry `Palavras do tema` (rotina, cidade,
+  viagens, planos…); Portuguese coverage is 32 of 32 lesson pages. The two reference-layout pages
+  (`pt-artigos`, `pt-ser-estar`) now carry a theme; the `pt.html` hub is not a lesson.
 - **Italian A1/A2/B1 theme pass:** 106 manual pages now carry `Parole del tema` (descrizioni,
   routine, viaggi, lavoro…); Italian coverage is 106 of 106.
 - **Greek A1/A2 theme pass:** 100 manual pages now carry `Λέξεις του θέματος` (σχολείο, οικογένεια,
@@ -303,6 +304,9 @@ Seven such links were repaired during the A1 completion; check new pages for the
   theme pill — Russian for ba/cv/hy/ka/tt, French for br. The label and theme words are
   second-language glosses and still need native review; where the h1 has no English gloss the
   theme falls back to “daily life”. Do not treat the pill text as vetted native copy.
+- **Theme pass complete across all 14 languages:** 2,080 of 2,105 grammar pages name a theme; the
+  25 without one are 5 language hubs, the Greek guide, 12 English chapter overviews/study guide
+  and 7 redirects — none is a lesson.
 - **Grammar vs vocabulary/communication boundary (2026-12-03):** the grammar tree is
   self-contained — 20,880 internal links point to grammar, 38 to vocabulary (19 Breton pages with
   the intentional `Levr Gerioù` companion link), and no grammar topic is linked only from a
