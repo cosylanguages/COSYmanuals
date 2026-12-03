@@ -414,3 +414,45 @@ python3 scripts/check_grammar_progression.py --check   # fails if a higher level
 `--check` is a narrow ratchet: it fails only when a higher-level page has no new example and is
 at least 10% shorter than the lower-level page. It does not fail on the duplicate worklist.
 
+### 6.7 Grammar vs vocabulary/communication: where the boundary actually is
+
+The grammar manual was checked for pages that belong to the vocabulary or communication manual.
+The link graph says the grammar tree is self-contained:
+
+| signal | result |
+|---|---:|
+| internal topic links from grammar pages | 20,880 to grammar |
+| internal topic links from grammar pages | 38 to vocabulary |
+| grammar topics linked only from a vocabulary/communication hub | 0 |
+| grammar topics not linked from any hub | 0 |
+| cross-module links from a grammar hub | 1 (Breton A1 → vocabulary A1) |
+
+The 38 vocabulary links come from 19 Breton grammar pages. Each carries a `Levr Gerioù →`
+companion link to the Breton vocabulary book; that is an intentional cross-reference, not a
+misplaced page.
+
+The real boundary problem is the opposite direction: **738 vocabulary/communication topic pages
+are not linked from any hub** — 513 vocabulary and 225 communication. They exist in the catalog
+and on disk, but no module or level index reaches them. This is the navigation gap to fix next;
+it is larger than the grammar question and needs a generated "all topics" index per module.
+
+A smaller set of grammar pages teaches a vocabulary or communication theme. They are genuine
+grammar lessons framed in a situation (numbers, time, collocations, the doctor, media, sport,
+days and months, politeness), not misplaced files. The clearest 23 now carry a one-line
+cross-link to the matching manual page, so a learner who lands there can reach the word list:
+
+- English: `numbers-dates` → `vocabulary/a1/bigger-numbers`, `telling-time` →
+  `vocabulary/a1/extra-time-expressions`, `work-collocations` → `vocabulary/a1/at-work`.
+- Italian: `dal-medico`, `media-e-tecnologia`, `sport-e-tempo-libero`, `in-albergo`,
+  `curriculum-e-colloquio`, `parlare-del-proprio-lavoro`, `studi-e-formazione`.
+- Russian: `dni-nedeli-i-mesyatsy`, `chisla-dni-mesyatsy`, `vezhlivye-prosby-i-poveleniya`,
+  `ya-khotel-by-khotite`.
+- French: `jouer-a-sport`, `faire-du-de-la-des-activite`, `appelez-une-ambulance-la-police`,
+  `jai-besoin-dun-medicament-pour`, `jai-une-reservation-au-nom-de`,
+  `formules-de-politesse-sociales`, `sur-place-ou-a-emporter`,
+  `ou-puis-je-changer-de-largent`, `quel-train-quel-bus`.
+
+Russian `dni-nedeli-i-mesyatsy` exists in both trees. The grammar page teaches dates and
+prepositions; the vocabulary page is the word list. They are now cross-linked rather than
+redirected, because the grammar page carries content the vocabulary page does not.
+

@@ -297,6 +297,13 @@ Seven such links were repaired during the A1 completion; check new pages for the
 - **French A1 theme pass: complete.** All 194 A1 pages carry `Thème lexical` (heure, famille,
   nourriture, directions, transports, politesse, passé composé, verbes…); French coverage is
   194 of 1,102. The A2/B1/B2/C1/C2 pages still need themes.
+- **Grammar vs vocabulary/communication boundary (2026-12-03):** the grammar tree is
+  self-contained — 20,880 internal links point to grammar, 38 to vocabulary (19 Breton pages with
+  the intentional `Levr Gerioù` companion link), and no grammar topic is linked only from a
+  vocabulary/communication hub. The real gap is 738 orphan vocabulary/communication topic pages
+  (513 vocabulary + 225 communication) that no hub reaches. The clearest 23 grammar pages that
+  teach a vocabulary/communication theme now cross-link to the matching manual page; Russian
+  `dni-nedeli-i-mesyatsy` exists in both trees and is cross-linked, not redirected.
 - **The COSYplatform lesson link is still the blocker.** The app resolves lessons through Supabase
   IDs and the curriculum JSON lives in the platform repo; `cosyplatform.com` is parked. The safe
   link today is the internal related-topic block, not a new CTA.
