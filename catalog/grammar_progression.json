@@ -498,8 +498,8 @@
      "higher": "manuals/fr/grammar/c2/topics/nominalisation-administrative-et-juridique-dense.html",
      "new_examples": 8,
      "added_sections": 0,
-     "word_overlap": 0.48,
-     "content_overlap": 0.459,
+     "word_overlap": 0.474,
+     "content_overlap": 0.452,
      "example_overlap": 0.059,
      "verdict": "progression"
     }
@@ -534,8 +534,8 @@
      "higher": "manuals/fr/grammar/c1/topics/passif-de-distanciation-dans-les-rapports-officiels.html",
      "new_examples": 9,
      "added_sections": 0,
-     "word_overlap": 0.327,
-     "content_overlap": 0.291,
+     "word_overlap": 0.332,
+     "content_overlap": 0.298,
      "example_overlap": 0.0,
      "verdict": "progression"
     }
