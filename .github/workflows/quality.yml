@@ -74,6 +74,10 @@ jobs:
         run: python3 scripts/add_topic_pagers.py --check
       - name: Check grammar page HTML structure
         run: python3 scripts/check_grammar_structure.py --check
+      - name: Require the comprehension check after the explanation
+        run: python3 scripts/reorder_ccq.py --check
+      - name: Check grammar page pedagogy
+        run: python3 scripts/check_grammar_pedagogy.py --check
       - name: Check generic-copy baseline
         run: python3 scripts/audit_content_filler.py --check
       - name: Renderer audit (report only)

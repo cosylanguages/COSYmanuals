@@ -243,3 +243,112 @@ are no longer defects.
 Do not mass-generate the missing questions. The repo's own rule applies: a page can have every
 section and still be filler. The structural fixes above are safe to apply mechanically; the
 content upgrades are not.
+
+---
+
+## 6. Pedagogical pass: can a learner understand the page alone?
+
+The manuals are monolingual. A learner cannot fall back on a translation, so a page has to say
+what the grammar *means* before it shows the form. This pass measured that, not just whether the
+sections exist.
+
+### 6.1 The quizzes were dead on 18 pages
+
+Fifteen grammar pages carried a `data-quiz` CCQ and quiz panel but no `../assets/app.js` script
+tag. The page rendered the buttons and the score stayed at `0 / 2`; clicking an option did
+nothing. The Spanish A1, Portuguese A1, German A1/A2 and three English/Russian hub pages were
+affected. The fix is one script tag per page:
+
+```html
+<script src="../assets/app.js"></script>
+```
+
+All 15 lesson pages now load the engine. The five hubs (`de.html`, `en.html`, `es.html`,
+`pt.html`, `ru.html`) carry no quiz and need no script. Verified in the browser: the Spanish
+`es-ser` page scores `2 / 2` and `3 / 3` after the fix.
+
+This is the same class of defect the earlier audit found in the communication modules: a page
+that looks interactive but has no engine behind it. The structure checker does not catch it
+because the HTML is well formed.
+
+### 6.2 The quiz came before the explanation on 100 pages
+
+On 100 pages the CCQ panel (and on two pages the graded quiz as well) sat before the table,
+rule or examples. A beginner met five questions before seeing one explanation. The two worst
+shapes were:
+
+```
+ccq > table > examples > mistakes > quiz        (compact A1 pages)
+ccq > quiz > table > examples > mistakes        (es-presente-reg, passe-compose-etre-2)
+```
+
+`scripts/reorder_ccq.py` moves the panels to:
+
+```
+table > examples > ccq > mistakes > quiz
+```
+
+It preserves every word: the word multiset is identical before and after on 99 pages; the
+hundredth (`word-order`) moved its CCQ from before `<main>` into `<main>`, so the full-document
+word count is unchanged (650 words before and after).
+
+Run `python3 scripts/reorder_ccq.py --check` in CI. The script is idempotent.
+
+### 6.3 The meaning-first block (pilot)
+
+Three compact pages now carry an explicit meaning-to-form block before the table:
+
+- `es-ser`: *¿Para qué sirve?* — identity/origin/profession → SER; temporary state → ESTAR.
+- `de-artikel`: *Wofür brauchst du das?* — known → der/die/das; new → ein/eine.
+- `pt-verbos`: *Para que serve?* — habit/routine → present + ending; the `-ar` endings.
+
+Each block also names the vocabulary theme (`Palabras del tema`, `Wörter zum Thema`,
+`Palavras do tema`) and links the related topic pages. This is the shape to copy: the meaning
+comes first, the form second, and the words come from the page's own examples.
+
+Do not mass-generate these blocks. The three pilots are hand-written; a generator would produce
+generic filler and trip `audit_content_filler.py`. The backlog is the 38 remaining
+platform-language pages whose table comes before any meaning signal, plus the pages whose
+meaning is only implied by a conjugation table.
+
+### 6.4 The new report
+
+`scripts/check_grammar_pedagogy.py --report` measures, per language:
+
+| signal | result (2026-12-03) |
+|---|---:|
+| pages with no meaning signal | 0 |
+| pages with no `gv-formula` (meaning → form pair) | 1,475 |
+| pages with no lesson link (platform, practice or internal topic) | 0 |
+| pages with the CCQ before the explanation | 0 |
+| pages with no `<h1>` | 0 |
+| pages with an explicit vocabulary-theme line | 256 of 2,123 |
+| duplicate title groups in one level | 14 |
+
+`--check` fails only on a CCQ before the explanation or a missing `<h1>`. The other rows are a
+worklist.
+
+The 14 duplicate groups include intentional splits (`(1/2)`/`(2/2)`) and genuine duplicates.
+The genuine ones are:
+
+- French A1: `adjectifs-possessifs`, `adverbes-de-frequence`, `articles-partitifs`,
+  `prepositions-de-temps`.
+- French B1: `si-imparfait-conditionnel-present`.
+- Portuguese A1: `pt-ser-estar` vs `ser-vs-estar`.
+- Russian A1: `mnozhestvennoe-chislo`, `povelitelnoe-naklonenie`, `voprositelnye-slova`.
+- German A1: three article pages (`artikel-und-genus`, `bestimmter-unbestimmter-artikel`,
+  `de-artikel`).
+
+Pick one canonical page per point, redirect the others, and keep the registry entry so the
+platform deep link does not break. This is a product decision, not a mechanical edit.
+
+### 6.5 What is still blocked
+
+The lesson link the user asked for is the COSYplatform deck. It cannot be generated from this
+repo: the platform resolves lessons through Supabase IDs and the curriculum JSON lives in the
+platform repo. The 11 existing links point at the parked `cosyplatform.com` domain. Until the
+destination is fixed, the safe link is the internal related-topic block, not a new CTA.
+
+The vocabulary theme is the other content gap: 256 of 2,123 pages name one. The Russian library
+is the model (`Словарная тема для практики` on 60 pages); English has 179. The German, Spanish
+and Portuguese libraries have one each (the three pilots).

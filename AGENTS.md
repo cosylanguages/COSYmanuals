@@ -240,3 +240,26 @@ Seven such links were repaired during the A1 completion; check new pages for the
   reintroduce the templates.
 - **The `word-order` A1 page is structurally unusual:** its CCQ panel sits *before* `<main>`, so a
   next-section slice removes the page head and every following section. Slice at `</div>\n\n<main`.
+
+## Pedagogical pass (2026-12-03, later)
+- **18 grammar pages had a `data-quiz` panel but no `../assets/app.js`.** The buttons rendered and
+  the score stayed at `0 / 2`. Fifteen lesson pages were fixed with one script tag; the five hubs
+  (`de.html`, `en.html`, `es.html`, `pt.html`, `ru.html`) carry no quiz. Verified in the browser:
+  `es-ser` scores `2 / 2` and `3 / 3`. Grep every new topic for `app.js` before trusting a quiz.
+- **`scripts/reorder_ccq.py`** moves a CCQ (and a quiz that also came early) after the explanation.
+  It fixed 100 pages where a beginner met the quiz before the table. It preserves every word;
+  `--check` is wired into CI. The two worst shapes were `ccq > table` and `ccq > quiz > table`.
+- **Meaning-first pilot** on `es-ser`, `de-artikel`, `pt-verbos`: a `box meaning` block before the
+  table with a meaning → form pair, a vocabulary-theme line and related-topic links. Copy this
+  shape by hand; a generator would trip `audit_content_filler.py`.
+- **`scripts/check_grammar_pedagogy.py --report`** is the worklist. Current: 0 pages without a
+  meaning signal, 1,475 without a `gv-formula`, 0 without an internal lesson link, 0 with the CCQ
+  first, 256 of 2,123 with an explicit vocabulary theme, 14 duplicate title groups.
+- **Genuine duplicate topics** (one level): FR A1 `adjectifs-possessifs`, `adverbes-de-frequence`,
+  `articles-partitifs`, `prepositions-de-temps`; FR B1 `si-imparfait-conditionnel-present`; PT A1
+  `pt-ser-estar` vs `ser-vs-estar`; RU A1 `mnozhestvennoe-chislo`, `povelitelnoe-naklonenie`,
+  `voprositelnye-slova`; DE A1 three article pages. Pick a canonical page, redirect the rest, keep
+  the registry entry so the platform link survives. This is a product decision.
+- **The COSYplatform lesson link is still the blocker.** The app resolves lessons through Supabase
+  IDs and the curriculum JSON lives in the platform repo; `cosyplatform.com` is parked. The safe
+  link today is the internal related-topic block, not a new CTA.
