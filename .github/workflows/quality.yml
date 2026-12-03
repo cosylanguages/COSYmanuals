@@ -82,6 +82,8 @@ jobs:
         run: python3 scripts/audit_content_filler.py --check
       - name: Renderer audit (report only)
         run: python3 scripts/audit_renderer.py --check-baseline
+      - name: Require the full grammar profile
+        run: python3 scripts/audit_renderer.py --require-full
       - name: Validate public catalog
         run: node scripts/validate-catalog.mjs
       - name: Run automated tests

@@ -300,6 +300,8 @@ def main():
     for lvl, pages in LEVELS:
         for slug, d in pages.items():
             p = Path("manuals/en/grammar/%s/topics/%s.html" % (lvl, slug)); t = p.read_text(encoding="utf8")
+            if 'http-equiv="refresh"' in t:
+                continue
             if "gv-open" in t:
                 if "--rebuild" not in sys.argv: continue
                 t = re.sub(r'<section class="gv gv-open".*?</section>\n\n?', "", t, count=1, flags=re.S)

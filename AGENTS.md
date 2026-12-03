@@ -100,11 +100,13 @@ EOF
 - The platform parser's observation labels cover FR/EN/IT plus RU/DE/ES/PT explanation labels,
   but **not Greek**. All 101 Greek pages reach a deck with `observe` and `extra` empty; the fix
   belongs in `manual_page.py` (add `Τι παρατηρείς;`, `Παρατήρηση`, `Προσοχή`), not in the pages.
-- `grammar-compact` (de/es/pt/tt/ba/cv/hy/ka/br A1) allows no CCQ, so 57 platform-language A1
-  pages give the platform's comprehension slide nothing. Upgrading them is content authoring,
-  not a regex pass, and the profile must be re-measured after inserting sections.
-- Full audit: `docs/GRAMMAR_PLATFORM_AUDIT_2026-12-03.md`. It records 1,775 of 2,105 pages
-  core-ready, 278 with `ccq < 2`, 211 with `practice < 3`, and 859 with no extra example bank.
+- **`grammar-compact` is retired for live content (2026-12-03).** All 2,075 grammar lesson pages
+  now meet `grammar-full`; the audit reports `grammar-compact 0`. The profile stays in the contract
+  for the studio/tests, but no page may ship with it. The regional pages' generated questions and
+  theme pills still need native review.
+- Full audit: `docs/GRAMMAR_PLATFORM_AUDIT_2026-12-03.md`. It records 2,075 of 2,075 grammar
+  lesson pages meeting `grammar-full`, 0 with `ccq < 2`, 211 with `practice < 3`, and 859 with no
+  extra example bank.
 - **Print booklets are generated, and they go stale.** `node scripts/build_print_booklets.mjs <lang>`
   copies each topic page's `<main>` into `manuals/<lang>/print/full.html`. After a content batch,
   regenerate the affected languages and run `python3 scripts/add_page_metadata.py --apply` (the
@@ -164,7 +166,7 @@ Seven such links were repaired during the A1 completion; check new pages for the
 - French paths are `manuals/fr/<module>/<level>/topics/`, where module is `grammar`, `vocabulary` or `communication` — not `manuals/fr/<level>/`.; all 131 grammar pages linked from the 65 B1 lessons are written, and the 123 remaining topics are the unlinked extension pages.
 - The old boilerplate counts are stale: the documented `Voici un exemple clair` detector matches 0 of 3,011 topic pages (verified 2026-11-29).
 - German, Spanish, Italian, Portuguese, Russian, Greek, Bashkir, Chuvash, Armenian, Georgian and Tatar A1 and A2: all written.
-- **No profile failures remain: 2,105 of 2,105 lesson pages meet.** Every language library is complete.
+- **No profile failures remain: 2,075 of 2,075 grammar lesson pages meet the full profile.**
   The audit excludes 33 non-lesson pages through `config/nonlesson_topics.json`: level hubs, English,
   Russian and Breton redirect stubs, English and Russian chapter overviews and the English A2 study guide.
   They stay catalogued and on the site.
@@ -172,13 +174,13 @@ Seven such links were repaired during the A1 completion; check new pages for the
   `&#128065;` is 👁 (one eye), not 👀 — a tip box headed "Обрати внимание" is *not* the observation section.
 - English A1 to C2: all written; it is the reference for tone and page shape.
 - Full-profile quiz-depth pilot complete: all 65 short `grammar-full` quiz panels across every language now carry three questions (115 added); CCQ panels stay at two. Eight duplicate A2 quiz panels were removed. `shuffle_quiz_keys.py` recognises only `<div class="qitem">` without extra attributes, so keep new qitems attribute-free; `audit_renderer.py` only detects single-quoted `data-quiz`, so normalise rewritten panels to single quotes.
-- Renderer/template audit: three densities (full grammar, compact grammar, vocab/communication); `manual-core.js` is a studio-only preview, not the page renderer. See `docs/RENDERER_AUDIT.md`.
+- Renderer/template audit: two live densities (full grammar, vocab/communication); `grammar-compact` is retired for live content. `manual-core.js` is a studio-only preview, not the page renderer. See `docs/RENDERER_AUDIT.md`.
 - Renderer contract: `config/topic_sections.json` → generated `shared/studio/topic-contract.js` (drift-guarded); baseline `config/topic_baseline.json`; CI runs `scripts/audit_renderer.py --check-baseline` report-only.
 - Audit scoring is profile-aware: closest contract density by Jaccard; vocabulary/communication counted but unscored. CCQ floor is 2 (standard allows 2–4).
 - `python3 scripts/audit_renderer.py --gaps` prints per-language backlog (`missing:` vs `below:`); baseline stores `gaps_by_lang`.
 - Memory trick is section 8: model `memoryTrick`, rendered as `box memory`, label `memoryTitle`; detector uses heading ancestry (💡 outside CCQ/quiz panels). Required in `grammar-full` only.
 - Greek memory-trick pilot: complete; 101/101 pages carry `box memory`, 0 gaps.
-- Italian is complete: 106 of 106 meet. Six B1 compact pages got topic-specific observe and native-speaker blocks in the December content pass; the other pages already met.
+- Italian is complete: 99 of 99 grammar lesson pages meet `grammar-full` (the six B1 pages were upgraded from compact in the December full-profile pass).
 - English memory-trick pass: 185 of 215 `grammar-full` pages done — A1 content, A2, B1, B2 and C1 all complete. Only C2 (19) and the eleven A1 overview pages remain. C1 hints added **zero** meets: every C1 page also lacks `think-like`, `observe` and a quiz panel, and C2 pages lack `think-like` (19), `observe` (13) and `connects` (6). Hints alone cannot close C1/C2.
 - **Measure before choosing the next section.** Ask the audit which pages fail on *one* section only; those convert 1:1. Batch ten found 21 A1 pages failing on `think-like` alone and converted all 21. Outside those, **no English page fails on `think-like` alone**, so the remaining 95 cannot be closed one section at a time. Gap counts (`think-like 95`, `observe 83`) are not yield counts.
 - English think-like gaps by level: a1 25, a2 22, b1 4, b2 0, c1 25, c2 19.
@@ -192,8 +194,8 @@ Seven such links were repaired during the A1 completion; check new pages for the
 - **C1/C2 quiz panels exist but are invisible to the audit**: they use `<div class="quiz-panel">` with per-option `data-correct="true"` and only two questions. The audit needs `data-quiz='[{"correct":0},...]'` on the panel and ≥3 entries. Add the attribute, a third question and keep the two in sync (derive the JSON from the options, do not hand-type it). The 11 A1 `part-1`…`part-11` chapter-overview pages are held back: they need a chapter-level summary, not a rule-level hint. English had two
   competing shapes for this block (`box mint` ×5, plain `box` ×5, both `💡 Memory trick`); the pass
   standardises on `box mint` after the mistakes block, before the connect box.
-- Russian memory-trick pilot: 240/301 pages done — complete. Every Russian page that requires a memory trick has one; uses the existing Russian `box mint` + `💡 Как запомнить` shape, and the 15 A1 pages that already carried an "👁️ Обрати внимание" mint note now have a second mint block after it. 61 Russian pages still lack the hint but their compact profile does not require it.
-- Page profiles: topic `density` selects a contract profile (`grammar-full` 11 sections; `grammar-compact` 7 with 1 quiz/1 mistake/2 checklist); readiness and rendering follow it.
+- Russian is complete: 288 of 288 grammar lesson pages meet `grammar-full`; the 48 former compact pages gained a CCQ, a second mistake, a memory trick and generated table questions in the December full-profile pass.
+- Page profiles: every grammar lesson uses `grammar-full` (11 sections); `grammar-compact` remains in the contract only for the studio/tests. Vocabulary/communication use their own densities.
 - Page copy: `Contract.labels` (en default + all 13 other studio languages) → `labelsFor(topic)`; topic-level `labels` overrides any string; escape all labels.
 - `data-quiz` is entity-escaped by `quizData()`; read it with `manual-core.parseQuizData`, not raw `JSON.parse`.
 
@@ -304,9 +306,8 @@ Seven such links were repaired during the A1 completion; check new pages for the
   theme pill — Russian for ba/cv/hy/ka/tt, French for br. The label and theme words are
   second-language glosses and still need native review; where the h1 has no English gloss the
   theme falls back to “daily life”. Do not treat the pill text as vetted native copy.
-- **Theme pass complete across all 14 languages:** 2,080 of 2,105 grammar pages name a theme; the
-  25 without one are 5 language hubs, the Greek guide, 12 English chapter overviews/study guide
-  and 7 redirects — none is a lesson.
+- **Theme pass complete across all 14 languages:** 2,075 of 2,075 grammar lesson pages name a
+  theme. Level hubs, chapter overviews and redirect stubs are excluded as non-lessons.
 - **Grammar vs vocabulary/communication boundary (2026-12-03):** the grammar tree is
   self-contained — 20,880 internal links point to grammar, 38 to vocabulary (19 Breton pages with
   the intentional `Levr Gerioù` companion link), and no grammar topic is linked only from a

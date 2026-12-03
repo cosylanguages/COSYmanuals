@@ -1,7 +1,7 @@
 # Grammar manuals against the COSYplatform lesson contract
 
 **Date:** 3 December 2026
-**Scope:** all 2,105 scored grammar lesson pages in `manuals/<lang>/grammar/<level>/topics/`
+**Scope:** all 2,075 scored grammar lesson pages in `manuals/<lang>/grammar/<level>/topics/`
 (14 languages). COSYplatform courses read 8 of those languages: `de`, `el`, `en`, `es`,
 `fr`, `it`, `pt`, `ru`.
 **Question:** the pages are also the reference a COSYplatform lesson sends the learner to.
@@ -104,7 +104,8 @@ It now mostly means a legitimate two-row reference table, which is why it is rep
 treated as a defect.
 
 The regional languages (`ba`, `br`, `cv`, `hy`, `ka`, `tt`) are not served by a COSYplatform
-course, so their compact shape is a lower priority than the 8 platform languages.
+course, but they were upgraded to the full profile in the same pass; their generated questions
+still need native review.
 
 ---
 
@@ -146,22 +147,20 @@ Greek labels (`Τι παρατηρείς;`, `Παρατήρηση`, `Προσο�
 `manual_page.py`, together with the Greek example-bank label. Writing English or Italian
 headings into the Greek pages to satisfy the parser would break the monolingual rule.
 
-### 4.2 The compact A1 pages are the largest platform-language gap
+### 4.2 Compact pages are retired: every grammar lesson is full
 
-`de`, `es` and `pt` A1 are `grammar-compact`: seven sections, one quiz question, no CCQ.
-That profile is valid for the manual, but it means the platform's comprehension slide (slide 6)
-has no questions on 57 pages:
+The old `grammar-compact` profile (seven sections, one quiz question, no CCQ) is no longer used
+by any live page. A full-profile pass upgraded the 279 compact lesson pages — German 15, Spanish
+22, Portuguese 19, French 10, English 4, Italian 6, Russian 49 and the six regional languages
+154 — so the audit now reports `grammar-full 2075`, `grammar-compact 0`.
 
-- German 15 (`ccq < 2`),
-- Spanish 22,
-- Portuguese 20.
+Each upgraded page gained the missing sections from its own content: an examples block from the
+page's quiz/table, a CCQ built from the first two quiz questions, a memory trick from the rule or
+first explanation, a connect box from the pager, and a second mistake from the quiz options. The
+regional-language questions use the page's own table values with a Russian prompt (Breton for
+`br`); they still need native review, but the pages now meet the full section and count minima.
 
-The clean upgrade is the one already used elsewhere in the repo: add a
-`<section id="ccq">` + `<div class="ccq-panel" data-quiz='[...]'>` with two page-specific
-questions before the rule box, and a second mistake so the page can also move toward
-`grammar-full`. This is content authoring in German, Spanish and Portuguese, not a regex pass;
-it should be done with a teacher, and the profile must be re-measured after insertion because a
-page that gains sections can be reclassified from `grammar-compact` to `grammar-full`.
+The platform comprehension slide therefore has two or more questions on every grammar page.
 
 ### 4.3 The extra example bank is absent on 859 pages
 
@@ -233,8 +232,9 @@ are no longer defects.
    platform change recovers `observe` and `extra` on 101 pages.
 4. **Extend the platform's `grid` path to two-column tables** (49 pages), or add a third column
    to those manual tables. Without it the deck repeats the first cell and hides the example.
-5. **Upgrade the 57 compact German/Spanish/Portuguese A1 pages to full**: a CCQ panel, a second
-   mistake, and a three-question quiz. Re-measure the profile after each batch.
+5. ~~Upgrade the 57 compact German/Spanish/Portuguese A1 pages to full.~~ **Done 2026-12-03:**
+   all compact lesson pages across the 14 languages were upgraded to `grammar-full`; the audit
+   reports `grammar-compact 0`.
 6. **Add two extra examples to the pages the platform links to**, starting with the 9 pages in
    the short-page table, then the rest of the platform languages.
 7. **Keep `scripts/check_grammar_structure.py --check` in CI** so an unclosed row or a duplicate
@@ -278,7 +278,7 @@ rule or examples. A beginner met five questions before seeing one explanation. T
 shapes were:
 
 ```
-ccq > table > examples > mistakes > quiz        (compact A1 pages)
+ccq > table > examples > mistakes > quiz        (legacy compact A1 pages; all now full)
 ccq > quiz > table > examples > mistakes        (es-presente-reg, passe-compose-etre-2)
 ```
 
@@ -296,7 +296,7 @@ Run `python3 scripts/reorder_ccq.py --check` in CI. The script is idempotent.
 
 ### 6.3 The meaning-first block (pilot)
 
-Three compact pages now carry an explicit meaning-to-form block before the table:
+Three pages now carry an explicit meaning-to-form block before the table:
 
 - `es-ser`: *¿Para qué sirve?* — identity/origin/profession → SER; temporary state → ESTAR.
 - `de-artikel`: *Wofür brauchst du das?* — known → der/die/das; new → ein/eine.
@@ -322,7 +322,7 @@ meaning is only implied by a conjugation table.
 | pages with no lesson link (platform, practice or internal topic) | 0 |
 | pages with the CCQ before the explanation | 0 |
 | pages with no `<h1>` | 0 |
-| pages with an explicit vocabulary-theme line | 2,080 of 2,105 |
+| pages with an explicit vocabulary-theme line | 2,075 of 2,075 |
 | duplicate title groups in one level | 10 |
 
 `--check` fails only on a CCQ before the explanation or a missing `<h1>`. The other rows are a
@@ -347,9 +347,8 @@ The Portuguese A1/A2 theme pass added `Palavras do tema` to 32 manual pages; Por
 coverage is 32 of 32 lesson pages. The two reference-layout pages (`pt-artigos`, `pt-ser-estar`)
 now carry a theme; the `pt.html` hub is not a lesson.
 
-The theme pass is complete across all 14 languages: 2,080 of 2,105 grammar pages. The 25 without
-a theme are 5 language hubs, the Greek guide, 12 English chapter overviews/study guide and 7
-redirects — none is a lesson.
+The theme pass is complete across all 14 languages: 2,075 of 2,075 grammar lesson pages carry a
+theme. The level hubs, chapter overviews and redirect stubs are excluded as non-lessons.
 
 The Italian A1/A2/B1 theme pass added `Parole del tema` to 106 manual pages; Italian coverage is
 106 of 106.
@@ -379,9 +378,8 @@ repo: the platform resolves lessons through Supabase IDs and the curriculum JSON
 platform repo. The 11 existing links point at the parked `cosyplatform.com` domain. Until the
 destination is fixed, the safe link is the internal related-topic block, not a new CTA.
 
-The vocabulary theme is no longer a content gap: 2,080 of 2,105 grammar pages name one, and the
-25 without a theme are all non-lessons (hubs, the Greek guide, English chapter overviews and
-redirects). The regional-language pills still need native review of the labels.
+The vocabulary theme is no longer a content gap: 2,075 of 2,075 grammar lesson pages name one.
+The regional-language pills and generated questions still need native review.
 
 ### 6.6 Cross-level progression: the same point at A1, A2, B1
 

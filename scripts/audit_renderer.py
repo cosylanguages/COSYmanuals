@@ -470,6 +470,22 @@ def main():
             sys.exit(1)
         return
 
+    if "--require-full" in sys.argv:
+        full = metrics["profiles"].get("grammar-full", {})
+        compact = metrics["profiles"].get("grammar-compact", {})
+        problems = []
+        if compact.get("n"):
+            problems.append(f"grammar-compact still has {compact['n']} page(s)")
+        if full.get("fails"):
+            problems.append(f"grammar-full has {full['fails']} failure(s)")
+        if problems:
+            print("full-profile policy violated:")
+            for problem in problems:
+                print(f"  - {problem}")
+            sys.exit(1)
+        print(f"full-profile policy: {full.get('meets', 0)}/{full.get('n', 0)} grammar pages meet; 0 compact")
+        return
+
     print_report(metrics, contract)
 
 

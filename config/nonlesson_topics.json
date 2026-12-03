@@ -30,7 +30,7 @@
       "reason": "chapter overview"
     },
     {
-      "glob": "manuals/en/grammar/a2/topics/confusing-grammar-guide.html",
+      "glob": "manuals/en/grammar/*/topics/confusing-grammar-guide.html",
       "reason": "cross-topic study guide"
     },
     {
@@ -44,6 +44,106 @@
     {
       "glob": "manuals/br/grammar/a2/topics/amzer-dremen-kevrennek.html",
       "reason": "duplicate slug redirect"
+    },
+    {
+      "glob": "manuals/en/grammar/a1/topics/numbers-dates.html",
+      "reason": "redirect stub"
+    },
+    {
+      "glob": "manuals/en/grammar/a1/topics/telling-time.html",
+      "reason": "redirect stub"
+    },
+    {
+      "glob": "manuals/en/grammar/a1/topics/work-collocations.html",
+      "reason": "redirect stub"
+    },
+    {
+      "glob": "manuals/fr/grammar/a1/topics/appelez-une-ambulance-la-police.html",
+      "reason": "redirect stub"
+    },
+    {
+      "glob": "manuals/fr/grammar/a1/topics/formules-de-politesse-sociales.html",
+      "reason": "redirect stub"
+    },
+    {
+      "glob": "manuals/fr/grammar/a1/topics/jai-besoin-dun-medicament-pour.html",
+      "reason": "redirect stub"
+    },
+    {
+      "glob": "manuals/fr/grammar/a1/topics/jai-une-reservation-au-nom-de.html",
+      "reason": "redirect stub"
+    },
+    {
+      "glob": "manuals/fr/grammar/a1/topics/ou-puis-je-changer-de-largent.html",
+      "reason": "redirect stub"
+    },
+    {
+      "glob": "manuals/fr/grammar/a1/topics/sur-place-ou-a-emporter.html",
+      "reason": "redirect stub"
+    },
+    {
+      "glob": "manuals/it/grammar/a2/topics/curriculum-e-colloquio.html",
+      "reason": "redirect stub"
+    },
+    {
+      "glob": "manuals/it/grammar/a2/topics/dal-medico.html",
+      "reason": "redirect stub"
+    },
+    {
+      "glob": "manuals/it/grammar/a2/topics/in-albergo.html",
+      "reason": "redirect stub"
+    },
+    {
+      "glob": "manuals/it/grammar/a2/topics/media-e-tecnologia.html",
+      "reason": "redirect stub"
+    },
+    {
+      "glob": "manuals/it/grammar/a2/topics/parlare-del-proprio-lavoro.html",
+      "reason": "redirect stub"
+    },
+    {
+      "glob": "manuals/it/grammar/a2/topics/sport-e-tempo-libero.html",
+      "reason": "redirect stub"
+    },
+    {
+      "glob": "manuals/it/grammar/a2/topics/studi-e-formazione.html",
+      "reason": "redirect stub"
+    },
+    {
+      "glob": "manuals/pt/grammar/a1/topics/ser-vs-estar.html",
+      "reason": "redirect stub"
+    },
+    {
+      "glob": "manuals/ru/grammar/a1/topics/chisla-dni-mesyatsy.html",
+      "reason": "redirect stub"
+    },
+    {
+      "glob": "manuals/ru/grammar/a1/topics/mnozhestvennoe-chislo.html",
+      "reason": "redirect stub"
+    },
+    {
+      "glob": "manuals/ru/grammar/a1/topics/osobyy-glagol-khotet.html",
+      "reason": "redirect stub"
+    },
+    {
+      "glob": "manuals/ru/grammar/a1/topics/poryadkovye-chislitelnye.html",
+      "reason": "redirect stub"
+    },
+    {
+      "glob": "manuals/ru/grammar/a1/topics/povelitelnoe-naklonenie.html",
+      "reason": "redirect stub"
+    },
+    {
+      "glob": "manuals/ru/grammar/a1/topics/vezhlivye-prosby-i-poveleniya.html",
+      "reason": "redirect stub"
+    },
+    {
+      "glob": "manuals/ru/grammar/a1/topics/voprositelnye-slova.html",
+      "reason": "redirect stub"
+    },
+    {
+      "glob": "manuals/ru/grammar/a1/topics/ya-khotel-by-khotite.html",
+      "reason": "redirect stub"
     }
   ]
 }

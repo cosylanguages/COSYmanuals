@@ -1,6 +1,6 @@
 {
- "pages": 2080,
- "families": 2040,
+ "pages": 2075,
+ "families": 2035,
  "same_level_groups": 15,
  "cross_level_families": 20,
  "verdicts": {
@@ -300,8 +300,8 @@
      "higher": "manuals/de/grammar/a2/topics/komparativ-und-superlativ.html",
      "new_examples": 9,
      "added_sections": 1,
-     "word_overlap": 0.262,
-     "content_overlap": 0.205,
+     "word_overlap": 0.297,
+     "content_overlap": 0.246,
      "example_overlap": 0.0,
      "verdict": "progression"
     }
@@ -317,9 +317,9 @@
      "lower": "manuals/de/grammar/a1/topics/perfekt.html",
      "higher": "manuals/de/grammar/a2/topics/perfekt-mit-haben-und-sein.html",
      "new_examples": 9,
-     "added_sections": 0,
-     "word_overlap": 0.346,
-     "content_overlap": 0.3,
+     "added_sections": 1,
+     "word_overlap": 0.366,
+     "content_overlap": 0.319,
      "example_overlap": 0.0,
      "verdict": "progression"
     }
@@ -641,9 +641,9 @@
      "lower": "manuals/ru/grammar/a1/topics/kratkie-prilagatelnye.html",
      "higher": "manuals/ru/grammar/a2/topics/kratkie-prilagatelnye.html",
      "new_examples": 9,
-     "added_sections": 5,
-     "word_overlap": 0.186,
-     "content_overlap": 0.153,
+     "added_sections": 2,
+     "word_overlap": 0.196,
+     "content_overlap": 0.163,
      "example_overlap": 0.0,
      "verdict": "progression"
     }
