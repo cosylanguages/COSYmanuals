@@ -72,6 +72,8 @@ jobs:
         run: python3 scripts/add_breadcrumbs.py --check
       - name: Require previous/next links on ordered topics
         run: python3 scripts/add_topic_pagers.py --check
+      - name: Check grammar page HTML structure
+        run: python3 scripts/check_grammar_structure.py --check
       - name: Check generic-copy baseline
         run: python3 scripts/audit_content_filler.py --check
       - name: Renderer audit (report only)

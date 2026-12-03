@@ -36,6 +36,11 @@ This document synthesizes and prioritizes the active open items across `manuals/
   </div>
   ```
 - **Tracking**: Add `<!-- TODO: Verify COSYplatform lesson availability for ... -->` comments for units with pending platform lesson renderers.
+- **Blocked (2026-12-03)**: `https://cosyplatform.com` is a parked Polar55 hosting placeholder
+  and `/courses/...` returns 404. The live app is
+  `https://cosylanguages.github.io/COSYplatform/` and uses `index.html?lang=&level=&course=&lesson=`.
+  Do not add this CTA to more pages until the 11 existing links are re-pointed from the platform
+  curriculum JSON. See `docs/GRAMMAR_PLATFORM_AUDIT_2026-12-03.md` §4.0.
 
 ### 3. Single-Sourcing Curriculum & Marathon Engines
 - **Status**: Reconciliation Defined (`docs/PLATFORM_CONTENT_OVERLAP.md`).

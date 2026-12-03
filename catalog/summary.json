@@ -1,7 +1,7 @@
 {
  "by_language": {
   "ba": {
-   "english_leak_pages": 11,
+   "english_leak_pages": 10,
    "hub": 11,
    "lang_wrong": 8,
    "other_stub": 0,
@@ -25,7 +25,7 @@
    "visual_pages": 5
   },
   "cv": {
-   "english_leak_pages": 3,
+   "english_leak_pages": 2,
    "hub": 9,
    "lang_wrong": 0,
    "other_stub": 0,
@@ -97,7 +97,7 @@
    "visual_pages": 24
   },
   "hy": {
-   "english_leak_pages": 11,
+   "english_leak_pages": 10,
    "hub": 11,
    "lang_wrong": 8,
    "other_stub": 0,
@@ -121,7 +121,7 @@
    "visual_pages": 101
   },
   "ka": {
-   "english_leak_pages": 11,
+   "english_leak_pages": 10,
    "hub": 11,
    "lang_wrong": 8,
    "other_stub": 0,
@@ -157,7 +157,7 @@
    "visual_pages": 247
   },
   "tt": {
-   "english_leak_pages": 13,
+   "english_leak_pages": 12,
    "hub": 11,
    "lang_wrong": 9,
    "other_stub": 0,

@@ -58,6 +58,40 @@ EOF
 - A grammar page needs **quiz >= 3, CCQ >= 2, mistakes >= 2, checklist >= 2** to meet the profile.
   A page can have every section and still fail on counts alone.
 
+## COSYplatform lesson contract
+- Grammar pages are also the reference COSYplatform lessons send learners to. The platform
+  parses them with `COSYplatform/scripts/lesson-build/manual_page.py`; a page that renders
+  perfectly can still lose a slide element if the parser cannot find the block.
+- **`cosyplatform.com` is parked.** On 2026-12-03 the root served a 936-byte Polar55 reseller
+  placeholder and every `/courses/...` URL returned 404. The live app is
+  `https://cosylanguages.github.io/COSYplatform/`, which routes with
+  `index.html?lang=&level=&course=&lesson=` and sends anonymous visitors to `login.html`.
+  Do not roll out the P0 #2 lesson CTA to more pages until the 11 existing dead links are
+  re-pointed; generate each CTA from `curriculums/<lang>/general/<LEVEL>.json`, never from the
+  manual slug (`bestimmter-unbestimmter-artikel` → lesson `artikel`).
+- **An unclosed `</tr>` breaks the platform, not the browser.** 424 pages (`el` 101, `it` 98,
+  `ru` 225) shipped rows without `</tr>`; the parser's regex then found no formation table, so
+  the grammar slide had a rule and no table. `scripts/check_grammar_structure.py --fix-tr`
+  closed them and `--check` now guards CI. Only `<tr>` was unbalanced; `<td>`/`<th>` were fine.
+- `check_grammar_structure.py --check` also fails on duplicate `id`s. Ten French A2 pages had
+  two `<section id="pratique">`; the graded quiz section is now `id="quiz"`.
+- Two Spanish A1 CCQ panels carried `data-quiz` with two entries but no `.qitem`, so the panel
+  rendered a heading and no questions. When adding `data-quiz`, add the matching `.qitem` blocks.
+- The platform parser's observation labels cover FR/EN/IT plus RU/DE/ES/PT explanation labels,
+  but **not Greek**. All 101 Greek pages reach a deck with `observe` and `extra` empty; the fix
+  belongs in `manual_page.py` (add `Τι παρατηρείς;`, `Παρατήρηση`, `Προσοχή`), not in the pages.
+- `grammar-compact` (de/es/pt/tt/ba/cv/hy/ka/br A1) allows no CCQ, so 57 platform-language A1
+  pages give the platform's comprehension slide nothing. Upgrading them is content authoring,
+  not a regex pass, and the profile must be re-measured after inserting sections.
+- Full audit: `docs/GRAMMAR_PLATFORM_AUDIT_2026-12-03.md`. It records 1,775 of 2,105 pages
+  core-ready, 278 with `ccq < 2`, 211 with `practice < 3`, and 859 with no extra example bank.
+- **Print booklets are generated, and they go stale.** `node scripts/build_print_booklets.mjs <lang>`
+  copies each topic page's `<main>` into `manuals/<lang>/print/full.html`. After a content batch,
+  regenerate the affected languages and run `python3 scripts/add_page_metadata.py --apply` (the
+  generator does not add the canonical or favicon tags). `check_grammar_structure.py` now checks
+  their table-row balance as well; the `el`, `it` and `ru` booklets were stale and had inherited
+  the unclosed rows before this pass.
+
 ## Cross-level links
 A link from an A1 page to an A2 page must be written `../../a2/topics/<slug>.html`, not bare `<slug>.html`.
 Seven such links were repaired during the A1 completion; check new pages for the same mistake.
