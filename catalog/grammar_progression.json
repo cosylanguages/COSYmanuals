@@ -1,7 +1,7 @@
 {
- "pages": 2123,
+ "pages": 2117,
  "families": 2076,
- "same_level_groups": 22,
+ "same_level_groups": 16,
  "cross_level_families": 20,
  "verdicts": {
   "progression": 20
@@ -288,57 +288,6 @@
    ]
   },
   {
-   "lang": "pt",
-   "key": "ser vs estar",
-   "series": false,
-   "pages": [
-    {
-     "level": "a1",
-     "path": "manuals/pt/grammar/a1/topics/pt-ser-estar.html",
-     "title": "Ser vs Estar"
-    },
-    {
-     "level": "a1",
-     "path": "manuals/pt/grammar/a1/topics/ser-vs-estar.html",
-     "title": "Ser vs Estar"
-    }
-   ]
-  },
-  {
-   "lang": "ru",
-   "key": "вопросительные слова",
-   "series": false,
-   "pages": [
-    {
-     "level": "a1",
-     "path": "manuals/ru/grammar/a1/topics/voprositelnye-slova-kto-chto-gde-kuda.html",
-     "title": "Вопросительные слова"
-    },
-    {
-     "level": "a1",
-     "path": "manuals/ru/grammar/a1/topics/voprositelnye-slova.html",
-     "title": "Вопросительные слова"
-    }
-   ]
-  },
-  {
-   "lang": "ru",
-   "key": "множественное число существительных",
-   "series": false,
-   "pages": [
-    {
-     "level": "a1",
-     "path": "manuals/ru/grammar/a1/topics/mnozhestvennoe-chislo-sushchestvitelnykh.html",
-     "title": "Множественное число существительных"
-    },
-    {
-     "level": "a1",
-     "path": "manuals/ru/grammar/a1/topics/mnozhestvennoe-chislo.html",
-     "title": "Множественное число существительных"
-    }
-   ]
-  },
-  {
    "lang": "ru",
    "key": "настоящее время е спряжение",
    "series": true,
@@ -352,57 +301,6 @@
      "level": "a1",
      "path": "manuals/ru/grammar/a1/topics/nastoyashchee-vremya-spryazhenie-2.html",
      "title": "Настоящее время: 2-е спряжение"
-    }
-   ]
-  },
-  {
-   "lang": "ru",
-   "key": "особыи глагол хотеть",
-   "series": false,
-   "pages": [
-    {
-     "level": "a1",
-     "path": "manuals/ru/grammar/a1/topics/glagol-khotet.html",
-     "title": "Особый глагол «хотеть»"
-    },
-    {
-     "level": "a1",
-     "path": "manuals/ru/grammar/a1/topics/osobyy-glagol-khotet.html",
-     "title": "Особый глагол: хотеть"
-    }
-   ]
-  },
-  {
-   "lang": "ru",
-   "key": "повелительное наклонение",
-   "series": false,
-   "pages": [
-    {
-     "level": "a1",
-     "path": "manuals/ru/grammar/a1/topics/povelitelnoe-naklonenie-imperativ.html",
-     "title": "Повелительное наклонение"
-    },
-    {
-     "level": "a1",
-     "path": "manuals/ru/grammar/a1/topics/povelitelnoe-naklonenie.html",
-     "title": "Повелительное наклонение"
-    }
-   ]
-  },
-  {
-   "lang": "ru",
-   "key": "порядковые числительные",
-   "series": false,
-   "pages": [
-    {
-     "level": "a1",
-     "path": "manuals/ru/grammar/a1/topics/poryadkovye-chislitelnye-1-10.html",
-     "title": "Порядковые числительные (1–10)"
-    },
-    {
-     "level": "a1",
-     "path": "manuals/ru/grammar/a1/topics/poryadkovye-chislitelnye.html",
-     "title": "Порядковые числительные"
     }
    ]
   }

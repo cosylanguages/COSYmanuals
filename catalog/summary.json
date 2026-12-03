@@ -133,28 +133,28 @@
    "visual_pages": 2
   },
   "pt": {
-   "english_leak_pages": 0,
+   "english_leak_pages": 1,
    "hub": 14,
    "lang_wrong": 0,
    "other_stub": 0,
    "pages": 112,
-   "topic_real": 64,
+   "topic_real": 63,
    "topic_stub": 0,
    "track_manual": 15,
    "unit": 16,
-   "visual_pages": 10
+   "visual_pages": 9
   },
   "ru": {
-   "english_leak_pages": 0,
+   "english_leak_pages": 5,
    "hub": 49,
    "lang_wrong": 0,
    "other_stub": 0,
    "pages": 719,
-   "topic_real": 427,
+   "topic_real": 422,
    "topic_stub": 0,
    "track_manual": 57,
    "unit": 180,
-   "visual_pages": 247
+   "visual_pages": 245
   },
   "tt": {
    "english_leak_pages": 12,
@@ -471,8 +471,8 @@
    0
   ],
   "pt/grammar/a1": [
-   25,
-   0
+   24,
+   1
   ],
   "pt/grammar/a2": [
    10,
@@ -511,8 +511,8 @@
    0
   ],
   "ru/grammar/a1": [
-   112,
-   3
+   107,
+   8
   ],
   "ru/grammar/a2": [
    55,
