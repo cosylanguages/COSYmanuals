@@ -361,7 +361,7 @@ a review, not a level. `scripts/check_grammar_progression.py` groups pages by th
 `<h1>` within one language, then compares the lower and higher page on example sentences,
 section count, word overlap and content-word overlap.
 
-Current result (`--report`, 2,117 pages after six duplicate redirects):
+Current result (`--report`, 2,099 pages after excluding non-lesson pages and six duplicate redirects):
 
 - 20 cross-level families. All 20 add examples; 3 were thin and were expanded in this pass:
   - `de/grammar/a2/komparativ-und-superlativ` — added `gut/besser/am besten`,
@@ -372,16 +372,19 @@ Current result (`--report`, 2,117 pages after six duplicate redirects):
     timetables and `always` + continuous, 3 examples and 2 quiz items.
 - The lower and higher pages now link to each other (`Nächste Stufe` / `Review A2`), so the
   progression is visible from both ends.
-- 16 same-level groups remain: 7 are intentional multi-part series (`(1/2)` or `-1/-2/-3`),
-  9 are genuine duplicates. Six stubs were consolidated in this pass by merging their
-  vocabulary theme and table detail into the canonical page and redirecting the old URL:
-  Russian A1 `voprositelnye-slova` → `...-kto-chto-gde-kuda`, `mnozhestvennoe-chislo` →
-  `...-sushchestvitelnykh`, `povelitelnoe-naklonenie` → `...-imperativ`, `osobyy-glagol-khotet`
-  → `glagol-khotet`, `poryadkovye-chislitelnye` → `...-1-10`, and Portuguese `ser-vs-estar` →
-  `pt-ser-estar` (the canonical page also gained the SER/ESTAR present-tense paradigms and lost
-  its English glosses). The remaining 9 are French A1 possessives, frequency adverbs,
-  partitives, prepositions, passé composé (avoir/être), French B1 `si + imparfait`, and English
-  `part-4-pronouns` (a chapter overview, not a lesson duplicate).
+- 15 same-level groups remain: 7 are intentional multi-part series (`(1/2)` or `-1/-2/-3`),
+  8 are French complementary variants. Six Russian/Portuguese stubs were consolidated in this
+  pass by merging their vocabulary theme and table detail into the canonical page and
+  redirecting the old URL: Russian A1 `voprositelnye-slova` → `...-kto-chto-gde-kuda`,
+  `mnozhestvennoe-chislo` → `...-sushchestvitelnykh`, `povelitelnoe-naklonenie` →
+  `...-imperativ`, `osobyy-glagol-khotet` → `glagol-khotet`, `poryadkovye-chislitelnye` →
+  `...-1-10`, and Portuguese `ser-vs-estar` → `pt-ser-estar` (the canonical page also gained
+  the SER/ESTAR present-tense paradigms and lost its English glosses). The 8 French groups are
+  not duplicates: each page carries a different table or angle (possessive tables by person vs
+  the full paradigm, frequency scale vs adverb list, partitive forms vs usage, participle
+  formation vs conjugation, movement verbs vs the 14-verb list, simple prepositions vs the
+  `(1/2)`/`(2/2)` series, time prepositions, and `si + imparfait` structure vs examples). They
+  now carry a `Voir aussi` link to the complementary page instead of being redirected.
 
 `catalog/grammar_progression.json` is the machine-readable queue. Run:
 

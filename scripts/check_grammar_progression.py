@@ -13,6 +13,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import fnmatch
 import glob
 import html
 import json
@@ -136,9 +137,22 @@ def jaccard(left: set[str], right: set[str]) -> float:
     return len(left & right) / len(left | right)
 
 
+def load_nonlesson_globs() -> list[str]:
+    path = os.path.join(ROOT, "config", "nonlesson_topics.json")
+    try:
+        data = json.load(open(path, encoding="utf-8"))
+    except FileNotFoundError:
+        return []
+    return [item["glob"] for item in data.get("exclude", [])]
+
+
 def load_pages() -> list[dict]:
+    nonlesson = load_nonlesson_globs()
     rows = []
     for path in sorted(glob.glob(os.path.join(ROOT, "manuals", "*", "grammar", "*", "topics", "*.html"))):
+        rel = os.path.relpath(path, ROOT).replace(os.sep, "/")
+        if any(fnmatch.fnmatch(rel, pattern) for pattern in nonlesson):
+            continue
         page = open(path, encoding="utf-8", errors="replace").read()
         if 'http-equiv="refresh"' in page:
             continue
@@ -148,7 +162,7 @@ def load_pages() -> list[dict]:
         examples = examples_of(page)
         rows.append(
             {
-                "path": os.path.relpath(path, ROOT).replace(os.sep, "/"),
+                "path": rel,
                 "lang": lang,
                 "level": level,
                 "title": title_of(page),

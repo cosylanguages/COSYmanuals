@@ -1,7 +1,7 @@
 {
- "pages": 2117,
- "families": 2076,
- "same_level_groups": 16,
+ "pages": 2099,
+ "families": 2059,
+ "same_level_groups": 15,
  "cross_level_families": 20,
  "verdicts": {
   "progression": 20
@@ -55,23 +55,6 @@
      "level": "a2",
      "path": "manuals/en/grammar/a2/topics/past-participles-2.html",
      "title": "Past Participles 2"
-    }
-   ]
-  },
-  {
-   "lang": "en",
-   "key": "pronouns",
-   "series": false,
-   "pages": [
-    {
-     "level": "a1",
-     "path": "manuals/en/grammar/a1/topics/part-4-pronouns.html",
-     "title": "Pronouns"
-    },
-    {
-     "level": "a1",
-     "path": "manuals/en/grammar/a1/topics/pronouns.html",
-     "title": "Pronouns"
     }
    ]
   },

@@ -26,13 +26,14 @@
   `-ieren`, `bleiben/passieren`) and English B1 `present-simple-vs-present-continuous`
   (arrangements, timetables, `always` + continuous). Each got new examples and two quiz items;
   lower and higher pages now link to each other.
-- 16 same-level groups remain: 7 are intentional multi-part series (`(1/2)` or `-1/-2/-3`),
-  9 are genuine duplicates. Six Russian/Portuguese stubs were consolidated by merging their
-  vocabulary theme and table detail into the canonical page and redirecting the old URL:
+- 15 same-level groups remain: 7 are intentional multi-part series (`(1/2)` or `-1/-2/-3`),
+  8 are French complementary variants. Six Russian/Portuguese stubs were consolidated by merging
+  their vocabulary theme and table detail into the canonical page and redirecting the old URL:
   `voprositelnye-slova`, `mnozhestvennoe-chislo`, `povelitelnoe-naklonenie`,
-  `osobyy-glagol-khotet`, `poryadkovye-chislitelnye`, `ser-vs-estar`. The remaining 9 are
-  French A1/B1 full-page duplicates and the English `part-4-pronouns` chapter overview. Do not
-  delete a full duplicate without choosing the canonical page and keeping a redirect.
+  `osobyy-glagol-khotet`, `poryadkovye-chislitelnye`, `ser-vs-estar`. The 8 French groups are
+  not duplicates: each page carries a different table or angle, so they now link to each other
+  with `Voir aussi` instead of being redirected. Do not redirect them without a content merge.
+  The English `part-4-pronouns` chapter overview is excluded as a non-lesson page.
 
 ## Layout
 - `manuals/<lang>/grammar/<level>/topics/*.html` — one grammar topic per file, 202 topics per level.
