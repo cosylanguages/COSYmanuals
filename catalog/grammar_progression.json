@@ -426,8 +426,8 @@
      "higher": "manuals/fr/grammar/b1/topics/conditionnel-de-politesse-je-souhaiterais-pourriez-vous.html",
      "new_examples": 9,
      "added_sections": 0,
-     "word_overlap": 0.438,
-     "content_overlap": 0.39,
+     "word_overlap": 0.449,
+     "content_overlap": 0.404,
      "example_overlap": 0.0,
      "verdict": "progression"
     }
@@ -462,8 +462,8 @@
      "higher": "manuals/fr/grammar/b2/topics/futur-anterieur-et-futur-simple-pour-fixer-le-calendrier-dentreprise-ou-detudes.html",
      "new_examples": 9,
      "added_sections": 0,
-     "word_overlap": 0.377,
-     "content_overlap": 0.338,
+     "word_overlap": 0.372,
+     "content_overlap": 0.332,
      "example_overlap": 0.0,
      "verdict": "progression"
     }
