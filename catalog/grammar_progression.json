@@ -642,8 +642,8 @@
      "higher": "manuals/ru/grammar/a2/topics/kratkie-prilagatelnye.html",
      "new_examples": 9,
      "added_sections": 5,
-     "word_overlap": 0.176,
-     "content_overlap": 0.141,
+     "word_overlap": 0.186,
+     "content_overlap": 0.153,
      "example_overlap": 0.0,
      "verdict": "progression"
     }

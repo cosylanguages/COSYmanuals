@@ -297,6 +297,8 @@ Seven such links were repaired during the A1 completion; check new pages for the
 - **French A1–C2 theme pass: complete.** All 1,096 French grammar pages carry a theme
   (A1 188, A2 203, B1 246, B2 209, C1 129, C2 121); French is the first language with a theme on
   every grammar page.
+- **Russian A1–C2 theme pass: complete.** 289 of 289 Russian lesson pages carry
+  `Словарная тема для практики`; the 12 redirects and the level hub are not lessons.
 - **Grammar vs vocabulary/communication boundary (2026-12-03):** the grammar tree is
   self-contained — 20,880 internal links point to grammar, 38 to vocabulary (19 Breton pages with
   the intentional `Levr Gerioù` companion link), and no grammar topic is linked only from a

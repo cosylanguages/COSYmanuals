@@ -322,7 +322,7 @@ meaning is only implied by a conjugation table.
 | pages with no lesson link (platform, practice or internal topic) | 0 |
 | pages with the CCQ before the explanation | 0 |
 | pages with no `<h1>` | 0 |
-| pages with an explicit vocabulary-theme line | 1,686 of 2,105 |
+| pages with an explicit vocabulary-theme line | 1,917 of 2,105 |
 | duplicate title groups in one level | 10 |
 
 `--check` fails only on a CCQ before the explanation or a missing `<h1>`. The other rows are a
@@ -360,6 +360,9 @@ The French A1–C2 theme pass is complete: all 1,096 French grammar pages carry 
 (A1 188, A2 203, B1 246, B2 209, C1 129, C2 121). French is the first language with a theme on
 every grammar page.
 
+The Russian A1–C2 theme pass is complete: 289 of 289 lesson pages carry
+`Словарная тема для практики`; the 12 redirects and the level hub are not lessons.
+
 ### 6.5 What is still blocked
 
 The lesson link the user asked for is the COSYplatform deck. It cannot be generated from this
@@ -367,10 +370,9 @@ repo: the platform resolves lessons through Supabase IDs and the curriculum JSON
 platform repo. The 11 existing links point at the parked `cosyplatform.com` domain. Until the
 destination is fixed, the safe link is the internal related-topic block, not a new CTA.
 
-The vocabulary theme is the other content gap: 1,686 of 2,105 grammar pages name one. French
-A1–C2, English, Italian, Greek, German, Spanish and Portuguese are complete or near-complete.
-The Russian library is next (58 of 288), and the regional languages (ba, br, cv, hy, ka, tt) have
-no themes yet.
+The vocabulary theme is the other content gap: 1,917 of 2,105 grammar pages name one. French
+A1–C2, Russian A1–C2, English, Italian, Greek, German, Spanish and Portuguese are complete or
+near-complete. The regional languages (ba, br, cv, hy, ka, tt) have no themes yet.
 
 ### 6.6 Cross-level progression: the same point at A1, A2, B1
 
