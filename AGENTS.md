@@ -294,10 +294,9 @@ Seven such links were repaired during the A1 completion; check new pages for the
   καιρός, ταξίδια…); Greek coverage is 100 of 101 (the manual guide page is not a lesson).
 - **English A1–C2 theme pass:** 66 manual pages now carry `Vocabulary theme` (routines, work,
   argument, register…); English coverage is 245 of 245.
-- **French A1, A2, B1, B2 and C1 theme passes: complete.** All 188 A1, 203 A2, 246 B1, 209 B2
-  and 129 C1 pages carry a theme (heure, famille, voyages, santé, achats, travail, logement,
-  récit, description, argumentation…); French coverage is 975 of 1,096. The C2 pages still need
-  themes.
+- **French A1–C2 theme pass: complete.** All 1,096 French grammar pages carry a theme
+  (A1 188, A2 203, B1 246, B2 209, C1 129, C2 121); French is the first language with a theme on
+  every grammar page.
 - **Grammar vs vocabulary/communication boundary (2026-12-03):** the grammar tree is
   self-contained — 20,880 internal links point to grammar, 38 to vocabulary (19 Breton pages with
   the intentional `Levr Gerioù` companion link), and no grammar topic is linked only from a
