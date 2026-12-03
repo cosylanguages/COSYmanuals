@@ -274,7 +274,7 @@ Seven such links were repaired during the A1 completion; check new pages for the
   shape by hand; a generator would trip `audit_content_filler.py`.
 - **`scripts/check_grammar_pedagogy.py --report`** is the worklist. Current: 0 pages without a
   meaning signal, 1,471 without a `gv-formula`, 0 without an internal lesson link, 0 with the CCQ
-  first, 656 of 2,099 with an explicit vocabulary theme, 10 duplicate title groups.
+  first, 681 of 2,099 with an explicit vocabulary theme, 10 duplicate title groups.
 - **Same-level duplicate state:** 3 intentional series (`francais-monde-1/2`, `genre-des-noms-1/2`,
   `verbes-irreguliers-1/2/3`) and 7 French complementary pairs. The Russian/Portuguese stubs were
   consolidated and redirected; the French pages carry different tables and are cross-linked with
@@ -294,6 +294,9 @@ Seven such links were repaired during the A1 completion; check new pages for the
   καιρός, ταξίδια…); Greek coverage is 100 of 101 (the manual guide page is not a lesson).
 - **English A1–C2 theme pass:** 66 manual pages now carry `Vocabulary theme` (routines, work,
   argument, register…); English coverage is 245 of 245.
+- **French A1 theme pass (first 36):** 36 manual pages now carry `Thème lexical` (heure, famille,
+  nourriture, directions…); French coverage is 84 of 1,102. The remaining A1/A2/B1/B2/C1/C2 pages
+  still need themes.
 - **The COSYplatform lesson link is still the blocker.** The app resolves lessons through Supabase
   IDs and the curriculum JSON lives in the platform repo; `cosyplatform.com` is parked. The safe
   link today is the internal related-topic block, not a new CTA.
