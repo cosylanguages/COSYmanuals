@@ -552,8 +552,8 @@
      "higher": "manuals/fr/grammar/a2/topics/superlatifs-le-plus-la-moins.html",
      "new_examples": 7,
      "added_sections": 0,
-     "word_overlap": 0.265,
-     "content_overlap": 0.208,
+     "word_overlap": 0.263,
+     "content_overlap": 0.206,
      "example_overlap": 0.091,
      "verdict": "progression"
     }
@@ -570,8 +570,8 @@
      "higher": "manuals/fr/grammar/a2/topics/verbes-dopinion-a-laffirmatif-indicatif-je-pense-que-je-trouve-que-selon-moi.html",
      "new_examples": 6,
      "added_sections": 0,
-     "word_overlap": 0.551,
-     "content_overlap": 0.54,
+     "word_overlap": 0.546,
+     "content_overlap": 0.534,
      "example_overlap": 0.143,
      "verdict": "progression"
     }

@@ -322,7 +322,7 @@ meaning is only implied by a conjugation table.
 | pages with no lesson link (platform, practice or internal topic) | 0 |
 | pages with the CCQ before the explanation | 0 |
 | pages with no `<h1>` | 0 |
-| pages with an explicit vocabulary-theme line | 745 of 2,099 |
+| pages with an explicit vocabulary-theme line | 791 of 2,099 |
 | duplicate title groups in one level | 10 |
 
 `--check` fails only on a CCQ before the explanation or a missing `<h1>`. The other rows are a
@@ -356,8 +356,8 @@ The Greek A1/A2 theme pass added `Λέξεις του θέματος` to 100 man
 The English A1–C2 theme pass added `Vocabulary theme` to 66 manual pages; English coverage is
 245 of 245.
 
-The French A1 theme pass added `Thème lexical` to 116 manual pages; French coverage is 148 of
-1,102. The remaining A1, A2, B1, B2, C1 and C2 pages still need themes.
+The French A1 theme pass is complete: all 194 A1 pages carry `Thème lexical`; French coverage is
+194 of 1,102. The A2, B1, B2, C1 and C2 pages still need themes.
 
 ### 6.5 What is still blocked
 
