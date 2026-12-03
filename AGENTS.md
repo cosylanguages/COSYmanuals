@@ -274,7 +274,7 @@ Seven such links were repaired during the A1 completion; check new pages for the
   shape by hand; a generator would trip `audit_content_filler.py`.
 - **`scripts/check_grammar_pedagogy.py --report`** is the worklist. Current: 0 pages without a
   meaning signal, 1,471 without a `gv-formula`, 0 without an internal lesson link, 0 with the CCQ
-  first, 513 of 2,099 with an explicit vocabulary theme, 10 duplicate title groups.
+  first, 549 of 2,099 with an explicit vocabulary theme, 10 duplicate title groups.
 - **Same-level duplicate state:** 3 intentional series (`francais-monde-1/2`, `genre-des-noms-1/2`,
   `verbes-irreguliers-1/2/3`) and 7 French complementary pairs. The Russian/Portuguese stubs were
   consolidated and redirected; the French pages carry different tables and are cross-linked with
@@ -288,8 +288,8 @@ Seven such links were repaired during the A1 completion; check new pages for the
 - **Portuguese A1/A2 theme pass:** 30 manual pages now carry `Palavras do tema` (rotina, cidade,
   viagens, planos…); Portuguese coverage is 31 of 33 grammar pages. The two reference-layout pages
   (`pt-artigos`, `pt-ser-estar`) still lack a theme.
-- **Italian A1 theme pass:** 29 manual pages now carry `Parole del tema` (descrizioni, routine,
-  viaggi, lavoro…); Italian A1 coverage is 29 of 29. The A2 and B1 pages remain.
+- **Italian A1/A2 theme pass:** 65 manual pages now carry `Parole del tema` (descrizioni, routine,
+  viaggi, lavoro…); Italian coverage is 65 of 106. The 41 B1 pages remain.
 - **Greek A1/A2 theme pass:** 100 manual pages now carry `Λέξεις του θέματος` (σχολείο, οικογένεια,
   καιρός, ταξίδια…); Greek coverage is 100 of 101 (the manual guide page is not a lesson).
 - **The COSYplatform lesson link is still the blocker.** The app resolves lessons through Supabase
