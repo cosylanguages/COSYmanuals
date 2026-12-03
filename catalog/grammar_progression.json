@@ -300,8 +300,8 @@
      "higher": "manuals/de/grammar/a2/topics/komparativ-und-superlativ.html",
      "new_examples": 9,
      "added_sections": 1,
-     "word_overlap": 0.255,
-     "content_overlap": 0.202,
+     "word_overlap": 0.262,
+     "content_overlap": 0.205,
      "example_overlap": 0.0,
      "verdict": "progression"
     }
@@ -318,8 +318,8 @@
      "higher": "manuals/de/grammar/a2/topics/perfekt-mit-haben-und-sein.html",
      "new_examples": 9,
      "added_sections": 0,
-     "word_overlap": 0.343,
-     "content_overlap": 0.293,
+     "word_overlap": 0.346,
+     "content_overlap": 0.3,
      "example_overlap": 0.0,
      "verdict": "progression"
     }

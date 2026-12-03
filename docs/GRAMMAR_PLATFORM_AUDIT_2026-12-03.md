@@ -318,29 +318,26 @@ meaning is only implied by a conjugation table.
 | signal | result (2026-12-03) |
 |---|---:|
 | pages with no meaning signal | 0 |
-| pages with no `gv-formula` (meaning → form pair) | 1,475 |
+| pages with no `gv-formula` (meaning → form pair) | 1,471 |
 | pages with no lesson link (platform, practice or internal topic) | 0 |
 | pages with the CCQ before the explanation | 0 |
 | pages with no `<h1>` | 0 |
-| pages with an explicit vocabulary-theme line | 256 of 2,123 |
-| duplicate title groups in one level | 14 |
+| pages with an explicit vocabulary-theme line | 321 of 2,099 |
+| duplicate title groups in one level | 10 |
 
 `--check` fails only on a CCQ before the explanation or a missing `<h1>`. The other rows are a
 worklist.
 
-The 14 duplicate groups include intentional splits (`(1/2)`/`(2/2)`) and genuine duplicates.
-The genuine ones are:
+The 10 duplicate groups are 3 intentional series (`francais-monde-1/2`, `genre-des-noms-1/2`,
+`verbes-irreguliers-1/2/3`) and 7 French complementary pairs (possessives, frequency adverbs,
+partitives, passé composé avec être, prépositions de lieu, prépositions de temps,
+`si + imparfait`). The Russian/Portuguese duplicates were consolidated and redirected; the
+French pages carry different tables and are cross-linked with `Voir aussi`. Do not redirect a
+complementary page without a content merge.
 
-- French A1: `adjectifs-possessifs`, `adverbes-de-frequence`, `articles-partitifs`,
-  `prepositions-de-temps`.
-- French B1: `si-imparfait-conditionnel-present`.
-- Portuguese A1: `pt-ser-estar` vs `ser-vs-estar`.
-- Russian A1: `mnozhestvennoe-chislo`, `povelitelnoe-naklonenie`, `voprositelnye-slova`.
-- German A1: three article pages (`artikel-und-genus`, `bestimmter-unbestimmter-artikel`,
-  `de-artikel`).
-
-Pick one canonical page per point, redirect the others, and keep the registry entry so the
-platform deep link does not break. This is a product decision, not a mechanical edit.
+The German A1 theme pass added `Wörter zum Thema` to 22 manual pages; German coverage is 28 of
+32 grammar pages. The three reference-layout pages (`de-haben`, `de-sein`, `de-verben`) and the
+hub still lack a theme.
 
 ### 6.5 What is still blocked
 

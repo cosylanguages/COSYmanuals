@@ -273,13 +273,15 @@ Seven such links were repaired during the A1 completion; check new pages for the
   table with a meaning → form pair, a vocabulary-theme line and related-topic links. Copy this
   shape by hand; a generator would trip `audit_content_filler.py`.
 - **`scripts/check_grammar_pedagogy.py --report`** is the worklist. Current: 0 pages without a
-  meaning signal, 1,475 without a `gv-formula`, 0 without an internal lesson link, 0 with the CCQ
-  first, 256 of 2,123 with an explicit vocabulary theme, 14 duplicate title groups.
-- **Genuine duplicate topics** (one level): FR A1 `adjectifs-possessifs`, `adverbes-de-frequence`,
-  `articles-partitifs`, `prepositions-de-temps`; FR B1 `si-imparfait-conditionnel-present`; PT A1
-  `pt-ser-estar` vs `ser-vs-estar`; RU A1 `mnozhestvennoe-chislo`, `povelitelnoe-naklonenie`,
-  `voprositelnye-slova`; DE A1 three article pages. Pick a canonical page, redirect the rest, keep
-  the registry entry so the platform link survives. This is a product decision.
+  meaning signal, 1,471 without a `gv-formula`, 0 without an internal lesson link, 0 with the CCQ
+  first, 321 of 2,099 with an explicit vocabulary theme, 10 duplicate title groups.
+- **Same-level duplicate state:** 3 intentional series (`francais-monde-1/2`, `genre-des-noms-1/2`,
+  `verbes-irreguliers-1/2/3`) and 7 French complementary pairs. The Russian/Portuguese stubs were
+  consolidated and redirected; the French pages carry different tables and are cross-linked with
+  `Voir aussi`. Do not redirect a French page without a content merge.
+- **German A1 theme pass:** 22 manual pages now carry `Wörter zum Thema` (Alltag, Familie, Stadt,
+  Termine…); German coverage is 28 of 32 grammar pages. The three reference-layout pages
+  (`de-haben`, `de-sein`, `de-verben`) and the hub still lack a theme.
 - **The COSYplatform lesson link is still the blocker.** The app resolves lessons through Supabase
   IDs and the curriculum JSON lives in the platform repo; `cosyplatform.com` is parked. The safe
   link today is the internal related-topic block, not a new CTA.
