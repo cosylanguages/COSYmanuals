@@ -299,6 +299,10 @@ Seven such links were repaired during the A1 completion; check new pages for the
   every grammar page.
 - **Russian A1–C2 theme pass: complete.** 289 of 289 Russian lesson pages carry
   `Словарная тема для практики`; the 12 redirects and the level hub are not lessons.
+- **Regional theme pills:** 154 of 154 regional grammar lesson pages carry a bilingual
+  theme pill — Russian for ba/cv/hy/ka/tt, French for br. The label and theme words are
+  second-language glosses and still need native review; where the h1 has no English gloss the
+  theme falls back to “daily life”. Do not treat the pill text as vetted native copy.
 - **Grammar vs vocabulary/communication boundary (2026-12-03):** the grammar tree is
   self-contained — 20,880 internal links point to grammar, 38 to vocabulary (19 Breton pages with
   the intentional `Levr Gerioù` companion link), and no grammar topic is linked only from a
