@@ -322,7 +322,7 @@ meaning is only implied by a conjugation table.
 | pages with no lesson link (platform, practice or internal topic) | 0 |
 | pages with the CCQ before the explanation | 0 |
 | pages with no `<h1>` | 0 |
-| pages with an explicit vocabulary-theme line | 1,227 of 2,105 |
+| pages with an explicit vocabulary-theme line | 1,436 of 2,105 |
 | duplicate title groups in one level | 10 |
 
 `--check` fails only on a CCQ before the explanation or a missing `<h1>`. The other rows are a
@@ -356,8 +356,8 @@ The Greek A1/A2 theme pass added `Λέξεις του θέματος` to 100 man
 The English A1–C2 theme pass added `Vocabulary theme` to 66 manual pages; English coverage is
 245 of 245.
 
-The French A1, A2 and B1 theme passes are complete: all 188 A1, 203 A2 and 246 B1 pages carry a
-theme; French coverage is 637 of 1,096. The B2, C1 and C2 pages still need themes.
+The French A1, A2, B1 and B2 theme passes are complete: all 188 A1, 203 A2, 246 B1 and 209 B2
+pages carry a theme; French coverage is 846 of 1,096. The C1 and C2 pages still need themes.
 
 ### 6.5 What is still blocked
 
@@ -366,8 +366,9 @@ repo: the platform resolves lessons through Supabase IDs and the curriculum JSON
 platform repo. The 11 existing links point at the parked `cosyplatform.com` domain. Until the
 destination is fixed, the safe link is the internal related-topic block, not a new CTA.
 
-The vocabulary theme is the other content gap: 1,227 of 2,105 grammar pages name one. French A1,
-A2 and B1, English, Italian, Greek, German, Spanish and Portuguese are complete or near-complete.
+The vocabulary theme is the other content gap: 1,436 of 2,105 grammar pages name one. French A1,
+A2, B1 and B2, English, Italian, Greek, German, Spanish and Portuguese are complete or
+near-complete.
 The Russian library is next (58 of 288), and the regional languages (ba, br, cv, hy, ka, tt) have
 no themes yet.
 

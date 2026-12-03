@@ -462,8 +462,8 @@
      "higher": "manuals/fr/grammar/b2/topics/futur-anterieur-et-futur-simple-pour-fixer-le-calendrier-dentreprise-ou-detudes.html",
      "new_examples": 9,
      "added_sections": 0,
-     "word_overlap": 0.372,
-     "content_overlap": 0.332,
+     "word_overlap": 0.376,
+     "content_overlap": 0.337,
      "example_overlap": 0.0,
      "verdict": "progression"
     }
@@ -516,8 +516,8 @@
      "higher": "manuals/fr/grammar/b2/topics/nuancer-les-comparatifs-de-resultats-nettement-superieur-sensiblement-egal.html",
      "new_examples": 9,
      "added_sections": 0,
-     "word_overlap": 0.344,
-     "content_overlap": 0.309,
+     "word_overlap": 0.355,
+     "content_overlap": 0.323,
      "example_overlap": 0.0,
      "verdict": "progression"
     }
@@ -535,7 +535,7 @@
      "new_examples": 9,
      "added_sections": 0,
      "word_overlap": 0.327,
-     "content_overlap": 0.29,
+     "content_overlap": 0.291,
      "example_overlap": 0.0,
      "verdict": "progression"
     }
