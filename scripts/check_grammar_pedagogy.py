@@ -43,7 +43,8 @@ OBSERVE = re.compile(r'👀|Что вы замечаете|What do you observe|Q
 MEANING_HEADER = re.compile(r'<th[^>]*>\s*(?:значение|meaning|significado|bedeutung|sens|significato|'
                             r'значення|मतलब)\s*</th>', re.I)
 THEME = re.compile(r'gv-theme|Словарная тема|Vocabulary theme|Thème lexical|Tema de vocabulario|'
-                   r'Tema lexicale|Thema|Vocabulário', re.I)
+                   r'Tema lexicale|Thema|Vocabulário|Palabras del tema|Wörter zum Thema|'
+                   r'Parole del tema|Λέξεις του θέματος', re.I)
 CONNECT = re.compile(r'Связь тем|Connects to|Enlaza con|Lien avec|Collegamenti|'
                      r'href="[^"]*topics/[^"]+\.html"', re.I)
 
