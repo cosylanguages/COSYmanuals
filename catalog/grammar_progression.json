@@ -444,8 +444,8 @@
      "higher": "manuals/fr/grammar/a2/topics/le-conditionnel-present.html",
      "new_examples": 6,
      "added_sections": 0,
-     "word_overlap": 0.343,
-     "content_overlap": 0.276,
+     "word_overlap": 0.341,
+     "content_overlap": 0.273,
      "example_overlap": 0.0,
      "verdict": "progression"
     }
@@ -480,8 +480,8 @@
      "higher": "manuals/fr/grammar/a2/topics/le-futur-simple.html",
      "new_examples": 6,
      "added_sections": 0,
-     "word_overlap": 0.3,
-     "content_overlap": 0.225,
+     "word_overlap": 0.302,
+     "content_overlap": 0.228,
      "example_overlap": 0.0,
      "verdict": "progression"
     }
