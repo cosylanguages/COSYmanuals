@@ -352,3 +352,42 @@ destination is fixed, the safe link is the internal related-topic block, not a n
 The vocabulary theme is the other content gap: 256 of 2,123 pages name one. The Russian library
 is the model (`Словарная тема для практики` on 60 pages); English has 179. The German, Spanish
 and Portuguese libraries have one each (the three pilots).
+
+### 6.6 Cross-level progression: the same point at A1, A2, B1
+
+A grammar point may legitimately appear at several levels. The higher level must add a new
+sub-rule, exception, usage or vocabulary; a second page with the same rule and new examples is
+a review, not a level. `scripts/check_grammar_progression.py` groups pages by their normalised
+`<h1>` within one language, then compares the lower and higher page on example sentences,
+section count, word overlap and content-word overlap.
+
+Current result (`--report`, 2,123 pages):
+
+- 20 cross-level families. All 20 add examples; 3 were thin and were expanded in this pass:
+  - `de/grammar/a2/komparativ-und-superlativ` — added `gut/besser/am besten`,
+    `viel/mehr/am meisten`, `gern/lieber/am liebsten`, `so … wie`, 3 examples and 2 quiz items.
+  - `de/grammar/a2/perfekt-mit-haben-und-sein` — added reflexive verbs, `-ieren` participles,
+    `bleiben/passieren`, 4 examples and 2 quiz items; the A2 page is no longer shorter than A1.
+  - `en/grammar/b1/present-simple-vs-present-continuous` — added fixed arrangements,
+    timetables and `always` + continuous, 3 examples and 2 quiz items.
+- The lower and higher pages now link to each other (`Nächste Stufe` / `Review A2`), so the
+  progression is visible from both ends.
+- 22 same-level groups: 7 are intentional multi-part series (`(1/2)` or `-1/-2/-3`), 15 are
+  genuine duplicates. Of those, the clearest stubs are Russian A1
+  `voprositelnye-slova` (244 words vs 472), `mnozhestvennoe-chislo` (282 vs 477),
+  `povelitelnoe-naklonenie` (256 vs 381), `osobyy-glagol-khotet` (160 vs 437),
+  `poryadkovye-chislitelnye` (135 vs 425), and Portuguese `ser-vs-estar` (235 vs 250,
+  5 sections vs 9). The rest are two full pages for one point (French A1 possessives,
+  frequency adverbs, partitives, prepositions; French B1 `si + imparfait`).
+
+`catalog/grammar_progression.json` is the machine-readable queue. Run:
+
+```bash
+python3 scripts/check_grammar_progression.py --report
+python3 scripts/check_grammar_progression.py --json > catalog/grammar_progression.json
+python3 scripts/check_grammar_progression.py --check   # fails if a higher level is shorter
+```
+
+`--check` is a narrow ratchet: it fails only when a higher-level page has no new example and is
+at least 10% shorter than the lower-level page. It does not fail on the duplicate worklist.
+

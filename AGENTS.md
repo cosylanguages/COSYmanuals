@@ -15,6 +15,23 @@
 - `scripts/build_language_hubs.py` generates all 14 `manuals/<lang>/index.html` pages from the
   catalog. CI runs `--check`; do not hand-edit those hubs.
 
+## Cross-level grammar progression
+- `scripts/check_grammar_progression.py` groups grammar pages by normalised `<h1>` within one
+  language and compares the lower and higher page on examples, sections and content overlap.
+  20 cross-level families; all 20 add examples. `catalog/grammar_progression.json` is the
+  machine-readable queue. `--check` fails only when a higher-level page has no new example and
+  is at least 10% shorter than the lower-level page; it does not fail on the duplicate list.
+- Three A2/B1 pages were thin and were expanded: German A2 `komparativ-und-superlativ`
+  (irregular forms, `so … wie`), German A2 `perfekt-mit-haben-und-sein` (reflexive verbs,
+  `-ieren`, `bleiben/passieren`) and English B1 `present-simple-vs-present-continuous`
+  (arrangements, timetables, `always` + continuous). Each got new examples and two quiz items;
+  lower and higher pages now link to each other.
+- 22 same-level groups: 7 are intentional multi-part series (`(1/2)` or `-1/-2/-3`), 15 are
+  genuine duplicates. The clearest stubs are Russian A1 `voprositelnye-slova`,
+  `mnozhestvennoe-chislo`, `povelitelnoe-naklonenie`, `osobyy-glagol-khotet`,
+  `poryadkovye-chislitelnye`, and Portuguese `ser-vs-estar`. Do not delete a full duplicate
+  without choosing the canonical page and keeping a redirect.
+
 ## Layout
 - `manuals/<lang>/grammar/<level>/topics/*.html` — one grammar topic per file, 202 topics per level.
 - `scripts/build_catalog.py` — regenerates `catalog/pages.json` (columns + rows). Run after any file change.

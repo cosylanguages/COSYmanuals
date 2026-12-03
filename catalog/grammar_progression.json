@@ -1,0 +1,772 @@
+{
+ "pages": 2123,
+ "families": 2076,
+ "same_level_groups": 22,
+ "cross_level_families": 20,
+ "verdicts": {
+  "progression": 20
+ },
+ "same_level": [
+  {
+   "lang": "el",
+   "key": "ανωμαλα ρηματα",
+   "series": true,
+   "pages": [
+    {
+     "level": "a1",
+     "path": "manuals/el/grammar/a1/topics/anomala-rimata-1.html",
+     "title": "Ανώμαλα Ρήματα 1"
+    },
+    {
+     "level": "a1",
+     "path": "manuals/el/grammar/a1/topics/anomala-rimata-2.html",
+     "title": "Ανώμαλα Ρήματα 2"
+    }
+   ]
+  },
+  {
+   "lang": "el",
+   "key": "ελληνικη στον κοσμο",
+   "series": true,
+   "pages": [
+    {
+     "level": "a1",
+     "path": "manuals/el/grammar/a1/topics/i-elliniki-ston-kosmo-1.html",
+     "title": "Η Ελληνική στον Κόσμο 1"
+    },
+    {
+     "level": "a1",
+     "path": "manuals/el/grammar/a1/topics/i-elliniki-ston-kosmo-2.html",
+     "title": "Η Ελληνική στον Κόσμο 2"
+    }
+   ]
+  },
+  {
+   "lang": "en",
+   "key": "past participles",
+   "series": true,
+   "pages": [
+    {
+     "level": "a2",
+     "path": "manuals/en/grammar/a2/topics/past-participles-1.html",
+     "title": "Past Participles 1"
+    },
+    {
+     "level": "a2",
+     "path": "manuals/en/grammar/a2/topics/past-participles-2.html",
+     "title": "Past Participles 2"
+    }
+   ]
+  },
+  {
+   "lang": "en",
+   "key": "pronouns",
+   "series": false,
+   "pages": [
+    {
+     "level": "a1",
+     "path": "manuals/en/grammar/a1/topics/part-4-pronouns.html",
+     "title": "Pronouns"
+    },
+    {
+     "level": "a1",
+     "path": "manuals/en/grammar/a1/topics/pronouns.html",
+     "title": "Pronouns"
+    }
+   ]
+  },
+  {
+   "lang": "fr",
+   "key": "adjectifs possessifs",
+   "series": false,
+   "pages": [
+    {
+     "level": "a1",
+     "path": "manuals/fr/grammar/a1/topics/adjectifs-possessifs-mon-ma-mes-ton-ta-tes-son-sa-ses.html",
+     "title": "Les adjectifs possessifs"
+    },
+    {
+     "level": "a1",
+     "path": "manuals/fr/grammar/a1/topics/adjectifs-possessifs-mon-ma-mes.html",
+     "title": "Les adjectifs possessifs (mon, ma, mes)"
+    },
+    {
+     "level": "a1",
+     "path": "manuals/fr/grammar/a1/topics/adjectifs-possessifs.html",
+     "title": "Les adjectifs possessifs"
+    }
+   ]
+  },
+  {
+   "lang": "fr",
+   "key": "adverbes de frequence",
+   "series": false,
+   "pages": [
+    {
+     "level": "a1",
+     "path": "manuals/fr/grammar/a1/topics/adverbes-de-frequence-toujours-dhabitude-parfois-jamais.html",
+     "title": "Les adverbes de fréquence"
+    },
+    {
+     "level": "a1",
+     "path": "manuals/fr/grammar/a1/topics/adverbes-frequence.html",
+     "title": "Les adverbes de fréquence"
+    }
+   ]
+  },
+  {
+   "lang": "fr",
+   "key": "articles partitifs",
+   "series": false,
+   "pages": [
+    {
+     "level": "a1",
+     "path": "manuals/fr/grammar/a1/topics/articles-partitifs-du-de-la-des.html",
+     "title": "Les articles partitifs"
+    },
+    {
+     "level": "a1",
+     "path": "manuals/fr/grammar/a1/topics/articles-partitifs.html",
+     "title": "Les articles partitifs"
+    }
+   ]
+  },
+  {
+   "lang": "fr",
+   "key": "francais dans le monde",
+   "series": true,
+   "pages": [
+    {
+     "level": "a1",
+     "path": "manuals/fr/grammar/a1/topics/francais-monde-1.html",
+     "title": "Le français dans le monde (1/2)"
+    },
+    {
+     "level": "a1",
+     "path": "manuals/fr/grammar/a1/topics/francais-monde-2.html",
+     "title": "Le français dans le monde (2/2)"
+    }
+   ]
+  },
+  {
+   "lang": "fr",
+   "key": "genre des noms",
+   "series": true,
+   "pages": [
+    {
+     "level": "a1",
+     "path": "manuals/fr/grammar/a1/topics/genre-des-noms-1.html",
+     "title": "Le genre des noms (1/2)"
+    },
+    {
+     "level": "a1",
+     "path": "manuals/fr/grammar/a1/topics/genre-des-noms-2.html",
+     "title": "Le genre des noms (2/2)"
+    }
+   ]
+  },
+  {
+   "lang": "fr",
+   "key": "passe compose avec avoir",
+   "series": false,
+   "pages": [
+    {
+     "level": "a1",
+     "path": "manuals/fr/grammar/a1/topics/passe-compose-avec-avoir-verbes-reguliers.html",
+     "title": "Le passé composé avec avoir"
+    },
+    {
+     "level": "a1",
+     "path": "manuals/fr/grammar/a1/topics/passe-compose-avoir.html",
+     "title": "Passé composé avec avoir"
+    }
+   ]
+  },
+  {
+   "lang": "fr",
+   "key": "passe compose avec etre",
+   "series": false,
+   "pages": [
+    {
+     "level": "a1",
+     "path": "manuals/fr/grammar/a1/topics/passe-compose-avec-etre-mouvement.html",
+     "title": "Le passé composé avec être"
+    },
+    {
+     "level": "a1",
+     "path": "manuals/fr/grammar/a1/topics/passe-compose-avec-lauxiliaire-etre-verbes-de-mouvement-aller-venir-partir.html",
+     "title": "Passé composé avec être"
+    },
+    {
+     "level": "a1",
+     "path": "manuals/fr/grammar/a1/topics/passe-compose-etre-1.html",
+     "title": "Le passé composé avec être (1/2)"
+    },
+    {
+     "level": "a1",
+     "path": "manuals/fr/grammar/a1/topics/passe-compose-etre-2.html",
+     "title": "Le passé composé avec être (2/2)"
+    }
+   ]
+  },
+  {
+   "lang": "fr",
+   "key": "prepositions de lieu",
+   "series": false,
+   "pages": [
+    {
+     "level": "a1",
+     "path": "manuals/fr/grammar/a1/topics/prepositions-de-lieu-a-cote-de-en-face-de-dans.html",
+     "title": "Les prépositions de lieu"
+    },
+    {
+     "level": "a1",
+     "path": "manuals/fr/grammar/a1/topics/prepositions-lieu-1.html",
+     "title": "Les prépositions de lieu (1/2)"
+    },
+    {
+     "level": "a1",
+     "path": "manuals/fr/grammar/a1/topics/prepositions-lieu-2.html",
+     "title": "Les prépositions de lieu (2/2)"
+    }
+   ]
+  },
+  {
+   "lang": "fr",
+   "key": "prepositions de temps",
+   "series": false,
+   "pages": [
+    {
+     "level": "a1",
+     "path": "manuals/fr/grammar/a1/topics/prepositions-de-temps-a-9-heures-dans-10-minutes.html",
+     "title": "Les prépositions de temps"
+    },
+    {
+     "level": "a1",
+     "path": "manuals/fr/grammar/a1/topics/prepositions-temps.html",
+     "title": "Les prépositions de temps"
+    }
+   ]
+  },
+  {
+   "lang": "fr",
+   "key": "si imparfait conditionnel present",
+   "series": false,
+   "pages": [
+    {
+     "level": "b1",
+     "path": "manuals/fr/grammar/b1/topics/si-imparfait-conditionnel-present.html",
+     "title": "Si + imparfait → conditionnel présent"
+    },
+    {
+     "level": "b1",
+     "path": "manuals/fr/grammar/b1/topics/systeme-conditionnel-si-imparfait-conditionnel-present.html",
+     "title": "Si + imparfait → conditionnel présent"
+    }
+   ]
+  },
+  {
+   "lang": "fr",
+   "key": "verbes irreguliers",
+   "series": true,
+   "pages": [
+    {
+     "level": "a1",
+     "path": "manuals/fr/grammar/a1/topics/verbes-irreguliers-1.html",
+     "title": "Verbes irréguliers (1/3)"
+    },
+    {
+     "level": "a1",
+     "path": "manuals/fr/grammar/a1/topics/verbes-irreguliers-2.html",
+     "title": "Verbes irréguliers (2/3)"
+    },
+    {
+     "level": "a1",
+     "path": "manuals/fr/grammar/a1/topics/verbes-irreguliers-3.html",
+     "title": "Verbes irréguliers (3/3)"
+    }
+   ]
+  },
+  {
+   "lang": "pt",
+   "key": "ser vs estar",
+   "series": false,
+   "pages": [
+    {
+     "level": "a1",
+     "path": "manuals/pt/grammar/a1/topics/pt-ser-estar.html",
+     "title": "Ser vs Estar"
+    },
+    {
+     "level": "a1",
+     "path": "manuals/pt/grammar/a1/topics/ser-vs-estar.html",
+     "title": "Ser vs Estar"
+    }
+   ]
+  },
+  {
+   "lang": "ru",
+   "key": "вопросительные слова",
+   "series": false,
+   "pages": [
+    {
+     "level": "a1",
+     "path": "manuals/ru/grammar/a1/topics/voprositelnye-slova-kto-chto-gde-kuda.html",
+     "title": "Вопросительные слова"
+    },
+    {
+     "level": "a1",
+     "path": "manuals/ru/grammar/a1/topics/voprositelnye-slova.html",
+     "title": "Вопросительные слова"
+    }
+   ]
+  },
+  {
+   "lang": "ru",
+   "key": "множественное число существительных",
+   "series": false,
+   "pages": [
+    {
+     "level": "a1",
+     "path": "manuals/ru/grammar/a1/topics/mnozhestvennoe-chislo-sushchestvitelnykh.html",
+     "title": "Множественное число существительных"
+    },
+    {
+     "level": "a1",
+     "path": "manuals/ru/grammar/a1/topics/mnozhestvennoe-chislo.html",
+     "title": "Множественное число существительных"
+    }
+   ]
+  },
+  {
+   "lang": "ru",
+   "key": "настоящее время е спряжение",
+   "series": true,
+   "pages": [
+    {
+     "level": "a1",
+     "path": "manuals/ru/grammar/a1/topics/nastoyashchee-vremya-spryazhenie-1.html",
+     "title": "Настоящее время: 1-е спряжение"
+    },
+    {
+     "level": "a1",
+     "path": "manuals/ru/grammar/a1/topics/nastoyashchee-vremya-spryazhenie-2.html",
+     "title": "Настоящее время: 2-е спряжение"
+    }
+   ]
+  },
+  {
+   "lang": "ru",
+   "key": "особыи глагол хотеть",
+   "series": false,
+   "pages": [
+    {
+     "level": "a1",
+     "path": "manuals/ru/grammar/a1/topics/glagol-khotet.html",
+     "title": "Особый глагол «хотеть»"
+    },
+    {
+     "level": "a1",
+     "path": "manuals/ru/grammar/a1/topics/osobyy-glagol-khotet.html",
+     "title": "Особый глагол: хотеть"
+    }
+   ]
+  },
+  {
+   "lang": "ru",
+   "key": "повелительное наклонение",
+   "series": false,
+   "pages": [
+    {
+     "level": "a1",
+     "path": "manuals/ru/grammar/a1/topics/povelitelnoe-naklonenie-imperativ.html",
+     "title": "Повелительное наклонение"
+    },
+    {
+     "level": "a1",
+     "path": "manuals/ru/grammar/a1/topics/povelitelnoe-naklonenie.html",
+     "title": "Повелительное наклонение"
+    }
+   ]
+  },
+  {
+   "lang": "ru",
+   "key": "порядковые числительные",
+   "series": false,
+   "pages": [
+    {
+     "level": "a1",
+     "path": "manuals/ru/grammar/a1/topics/poryadkovye-chislitelnye-1-10.html",
+     "title": "Порядковые числительные (1–10)"
+    },
+    {
+     "level": "a1",
+     "path": "manuals/ru/grammar/a1/topics/poryadkovye-chislitelnye.html",
+     "title": "Порядковые числительные"
+    }
+   ]
+  }
+ ],
+ "cross_level": [
+  {
+   "lang": "de",
+   "key": "komparativ und superlativ",
+   "pairs": [
+    {
+     "from": "a1",
+     "to": "a2",
+     "lower": "manuals/de/grammar/a1/topics/komparativ-und-superlativ.html",
+     "higher": "manuals/de/grammar/a2/topics/komparativ-und-superlativ.html",
+     "new_examples": 9,
+     "added_sections": 1,
+     "word_overlap": 0.255,
+     "content_overlap": 0.202,
+     "example_overlap": 0.0,
+     "verdict": "progression"
+    }
+   ]
+  },
+  {
+   "lang": "de",
+   "key": "perfekt mit haben und sein",
+   "pairs": [
+    {
+     "from": "a1",
+     "to": "a2",
+     "lower": "manuals/de/grammar/a1/topics/perfekt.html",
+     "higher": "manuals/de/grammar/a2/topics/perfekt-mit-haben-und-sein.html",
+     "new_examples": 9,
+     "added_sections": 0,
+     "word_overlap": 0.343,
+     "content_overlap": 0.293,
+     "example_overlap": 0.0,
+     "verdict": "progression"
+    }
+   ]
+  },
+  {
+   "lang": "en",
+   "key": "all both either neither none",
+   "pairs": [
+    {
+     "from": "a1",
+     "to": "b1",
+     "lower": "manuals/en/grammar/a1/topics/all-both-none.html",
+     "higher": "manuals/en/grammar/b1/topics/all-both-either-neither-none.html",
+     "new_examples": 9,
+     "added_sections": 1,
+     "word_overlap": 0.342,
+     "content_overlap": 0.302,
+     "example_overlap": 0.0,
+     "verdict": "progression"
+    }
+   ]
+  },
+  {
+   "lang": "en",
+   "key": "mixed conditionals",
+   "pairs": [
+    {
+     "from": "b1",
+     "to": "b2",
+     "lower": "manuals/en/grammar/b1/topics/mixed-conditionals.html",
+     "higher": "manuals/en/grammar/b2/topics/mixed-conditionals.html",
+     "new_examples": 3,
+     "added_sections": 0,
+     "word_overlap": 0.691,
+     "content_overlap": 0.658,
+     "example_overlap": 0.5,
+     "verdict": "progression"
+    }
+   ]
+  },
+  {
+   "lang": "en",
+   "key": "past perfect had past participle",
+   "pairs": [
+    {
+     "from": "a2",
+     "to": "b1",
+     "lower": "manuals/en/grammar/a2/topics/past-perfect.html",
+     "higher": "manuals/en/grammar/b1/topics/past-perfect.html",
+     "new_examples": 9,
+     "added_sections": 0,
+     "word_overlap": 0.338,
+     "content_overlap": 0.285,
+     "example_overlap": 0.0,
+     "verdict": "progression"
+    }
+   ]
+  },
+  {
+   "lang": "en",
+   "key": "present simple vs present continuous",
+   "pairs": [
+    {
+     "from": "a2",
+     "to": "b1",
+     "lower": "manuals/en/grammar/a2/topics/present-simple-vs-present-continuous.html",
+     "higher": "manuals/en/grammar/b1/topics/present-simple-vs-present-continuous.html",
+     "new_examples": 10,
+     "added_sections": 0,
+     "word_overlap": 0.622,
+     "content_overlap": 0.584,
+     "example_overlap": 0.0,
+     "verdict": "progression"
+    }
+   ]
+  },
+  {
+   "lang": "en",
+   "key": "second conditional",
+   "pairs": [
+    {
+     "from": "a2",
+     "to": "b1",
+     "lower": "manuals/en/grammar/a2/topics/second-conditional.html",
+     "higher": "manuals/en/grammar/b1/topics/second-conditional.html",
+     "new_examples": 7,
+     "added_sections": 0,
+     "word_overlap": 0.469,
+     "content_overlap": 0.423,
+     "example_overlap": 0.125,
+     "verdict": "progression"
+    }
+   ]
+  },
+  {
+   "lang": "fr",
+   "key": "conditionnel de politesse",
+   "pairs": [
+    {
+     "from": "a2",
+     "to": "b1",
+     "lower": "manuals/fr/grammar/a2/topics/conditionnel-de-politesse-pourrions-nous-serait-il-possible-de.html",
+     "higher": "manuals/fr/grammar/b1/topics/conditionnel-de-politesse-je-souhaiterais-pourriez-vous.html",
+     "new_examples": 9,
+     "added_sections": 0,
+     "word_overlap": 0.439,
+     "content_overlap": 0.395,
+     "example_overlap": 0.0,
+     "verdict": "progression"
+    }
+   ]
+  },
+  {
+   "lang": "fr",
+   "key": "conditionnel present",
+   "pairs": [
+    {
+     "from": "a1",
+     "to": "a2",
+     "lower": "manuals/fr/grammar/a1/topics/conditionnel.html",
+     "higher": "manuals/fr/grammar/a2/topics/le-conditionnel-present.html",
+     "new_examples": 6,
+     "added_sections": 0,
+     "word_overlap": 0.343,
+     "content_overlap": 0.276,
+     "example_overlap": 0.0,
+     "verdict": "progression"
+    }
+   ]
+  },
+  {
+   "lang": "fr",
+   "key": "futur anterieur",
+   "pairs": [
+    {
+     "from": "b1",
+     "to": "b2",
+     "lower": "manuals/fr/grammar/b1/topics/dici-10-ans-jaurai-participe-passe.html",
+     "higher": "manuals/fr/grammar/b2/topics/futur-anterieur-et-futur-simple-pour-fixer-le-calendrier-dentreprise-ou-detudes.html",
+     "new_examples": 9,
+     "added_sections": 0,
+     "word_overlap": 0.377,
+     "content_overlap": 0.338,
+     "example_overlap": 0.0,
+     "verdict": "progression"
+    }
+   ]
+  },
+  {
+   "lang": "fr",
+   "key": "futur simple",
+   "pairs": [
+    {
+     "from": "a1",
+     "to": "a2",
+     "lower": "manuals/fr/grammar/a1/topics/futur-simple.html",
+     "higher": "manuals/fr/grammar/a2/topics/le-futur-simple.html",
+     "new_examples": 6,
+     "added_sections": 0,
+     "word_overlap": 0.3,
+     "content_overlap": 0.225,
+     "example_overlap": 0.0,
+     "verdict": "progression"
+    }
+   ]
+  },
+  {
+   "lang": "fr",
+   "key": "nominalisation dense",
+   "pairs": [
+    {
+     "from": "c1",
+     "to": "c2",
+     "lower": "manuals/fr/grammar/c1/topics/nominalisation-dense-et-style-administratif-academique.html",
+     "higher": "manuals/fr/grammar/c2/topics/nominalisation-administrative-et-juridique-dense.html",
+     "new_examples": 8,
+     "added_sections": 0,
+     "word_overlap": 0.48,
+     "content_overlap": 0.459,
+     "example_overlap": 0.059,
+     "verdict": "progression"
+    }
+   ]
+  },
+  {
+   "lang": "fr",
+   "key": "nuancer une comparaison",
+   "pairs": [
+    {
+     "from": "a2",
+     "to": "b2",
+     "lower": "manuals/fr/grammar/a2/topics/structures-de-comparaison-beaucoup-plus-facile-que-nettement-plus.html",
+     "higher": "manuals/fr/grammar/b2/topics/nuancer-les-comparatifs-de-resultats-nettement-superieur-sensiblement-egal.html",
+     "new_examples": 9,
+     "added_sections": 0,
+     "word_overlap": 0.349,
+     "content_overlap": 0.313,
+     "example_overlap": 0.0,
+     "verdict": "progression"
+    }
+   ]
+  },
+  {
+   "lang": "fr",
+   "key": "passif de distanciation",
+   "pairs": [
+    {
+     "from": "b2",
+     "to": "c1",
+     "lower": "manuals/fr/grammar/b2/topics/passif-de-distanciation-il-est-affirme-que-selon-toute-vraisemblance.html",
+     "higher": "manuals/fr/grammar/c1/topics/passif-de-distanciation-dans-les-rapports-officiels.html",
+     "new_examples": 9,
+     "added_sections": 0,
+     "word_overlap": 0.327,
+     "content_overlap": 0.29,
+     "example_overlap": 0.0,
+     "verdict": "progression"
+    }
+   ]
+  },
+  {
+   "lang": "fr",
+   "key": "superlatif",
+   "pairs": [
+    {
+     "from": "a1",
+     "to": "a2",
+     "lower": "manuals/fr/grammar/a1/topics/superlatif.html",
+     "higher": "manuals/fr/grammar/a2/topics/superlatifs-le-plus-la-moins.html",
+     "new_examples": 7,
+     "added_sections": 0,
+     "word_overlap": 0.265,
+     "content_overlap": 0.208,
+     "example_overlap": 0.091,
+     "verdict": "progression"
+    }
+   ]
+  },
+  {
+   "lang": "fr",
+   "key": "verbes d opinion",
+   "pairs": [
+    {
+     "from": "a1",
+     "to": "a2",
+     "lower": "manuals/fr/grammar/a1/topics/verbes-dopinion.html",
+     "higher": "manuals/fr/grammar/a2/topics/verbes-dopinion-a-laffirmatif-indicatif-je-pense-que-je-trouve-que-selon-moi.html",
+     "new_examples": 6,
+     "added_sections": 0,
+     "word_overlap": 0.551,
+     "content_overlap": 0.54,
+     "example_overlap": 0.143,
+     "verdict": "progression"
+    }
+   ]
+  },
+  {
+   "lang": "it",
+   "key": "comparativo e il superlativo",
+   "pairs": [
+    {
+     "from": "a1",
+     "to": "a2",
+     "lower": "manuals/it/grammar/a1/topics/comparativo-superlativo.html",
+     "higher": "manuals/it/grammar/a2/topics/il-comparativo-e-il-superlativo.html",
+     "new_examples": 8,
+     "added_sections": 0,
+     "word_overlap": 0.507,
+     "content_overlap": 0.489,
+     "example_overlap": 0.059,
+     "verdict": "progression"
+    }
+   ]
+  },
+  {
+   "lang": "it",
+   "key": "passato prossimo o imperfetto",
+   "pairs": [
+    {
+     "from": "a1",
+     "to": "a2",
+     "lower": "manuals/it/grammar/a1/topics/passato-prossimo-vs-imperfetto.html",
+     "higher": "manuals/it/grammar/a2/topics/passato-prossimo-vs-imperfetto.html",
+     "new_examples": 9,
+     "added_sections": 0,
+     "word_overlap": 0.455,
+     "content_overlap": 0.401,
+     "example_overlap": 0.0,
+     "verdict": "progression"
+    }
+   ]
+  },
+  {
+   "lang": "it",
+   "key": "pronomi combinati",
+   "pairs": [
+    {
+     "from": "a2",
+     "to": "b1",
+     "lower": "manuals/it/grammar/a2/topics/pronomi-combinati.html",
+     "higher": "manuals/it/grammar/b1/topics/pronomi-combinati.html",
+     "new_examples": 3,
+     "added_sections": 0,
+     "word_overlap": 0.705,
+     "content_overlap": 0.675,
+     "example_overlap": 0.5,
+     "verdict": "progression"
+    }
+   ]
+  },
+  {
+   "lang": "ru",
+   "key": "краткие прилагательные",
+   "pairs": [
+    {
+     "from": "a1",
+     "to": "a2",
+     "lower": "manuals/ru/grammar/a1/topics/kratkie-prilagatelnye.html",
+     "higher": "manuals/ru/grammar/a2/topics/kratkie-prilagatelnye.html",
+     "new_examples": 9,
+     "added_sections": 5,
+     "word_overlap": 0.176,
+     "content_overlap": 0.141,
+     "example_overlap": 0.0,
+     "verdict": "progression"
+    }
+   ]
+  }
+ ]
+}
