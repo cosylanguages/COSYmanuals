@@ -322,7 +322,7 @@ meaning is only implied by a conjugation table.
 | pages with no lesson link (platform, practice or internal topic) | 0 |
 | pages with the CCQ before the explanation | 0 |
 | pages with no `<h1>` | 0 |
-| pages with an explicit vocabulary-theme line | 353 of 2,099 |
+| pages with an explicit vocabulary-theme line | 384 of 2,099 |
 | duplicate title groups in one level | 10 |
 
 `--check` fails only on a CCQ before the explanation or a missing `<h1>`. The other rows are a
@@ -342,6 +342,10 @@ hub still lack a theme.
 The Spanish A1/A2 theme pass added `Palabras del tema` to 31 manual pages; Spanish coverage is
 32 of 36 grammar pages. The four reference-layout pages (`es-articulos`, `es-estar`,
 `es-presente-reg`, `es-pronombres`) still lack a theme.
+
+The Portuguese A1/A2 theme pass added `Palavras do tema` to 30 manual pages; Portuguese
+coverage is 31 of 33 grammar pages. The two reference-layout pages (`pt-artigos`, `pt-ser-estar`)
+still lack a theme.
 
 ### 6.5 What is still blocked
 
