@@ -322,7 +322,7 @@ meaning is only implied by a conjugation table.
 | pages with no lesson link (platform, practice or internal topic) | 0 |
 | pages with the CCQ before the explanation | 0 |
 | pages with no `<h1>` | 0 |
-| pages with an explicit vocabulary-theme line | 549 of 2,099 |
+| pages with an explicit vocabulary-theme line | 590 of 2,099 |
 | duplicate title groups in one level | 10 |
 
 `--check` fails only on a CCQ before the explanation or a missing `<h1>`. The other rows are a
@@ -347,8 +347,8 @@ The Portuguese A1/A2 theme pass added `Palavras do tema` to 30 manual pages; Por
 coverage is 31 of 33 grammar pages. The two reference-layout pages (`pt-artigos`, `pt-ser-estar`)
 still lack a theme.
 
-The Italian A1/A2 theme pass added `Parole del tema` to 65 manual pages; Italian coverage is
-65 of 106. The 41 B1 pages remain.
+The Italian A1/A2/B1 theme pass added `Parole del tema` to 106 manual pages; Italian coverage is
+106 of 106.
 
 The Greek A1/A2 theme pass added `Λέξεις του θέματος` to 100 manual pages; Greek coverage is
 100 of 101 (the manual guide page is not a lesson).

@@ -624,8 +624,8 @@
      "higher": "manuals/it/grammar/b1/topics/pronomi-combinati.html",
      "new_examples": 3,
      "added_sections": 0,
-     "word_overlap": 0.699,
-     "content_overlap": 0.667,
+     "word_overlap": 0.707,
+     "content_overlap": 0.679,
      "example_overlap": 0.5,
      "verdict": "progression"
     }
