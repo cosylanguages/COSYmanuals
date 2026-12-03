@@ -372,8 +372,8 @@
      "higher": "manuals/en/grammar/b1/topics/past-perfect.html",
      "new_examples": 9,
      "added_sections": 0,
-     "word_overlap": 0.338,
-     "content_overlap": 0.285,
+     "word_overlap": 0.337,
+     "content_overlap": 0.283,
      "example_overlap": 0.0,
      "verdict": "progression"
     }
@@ -390,8 +390,8 @@
      "higher": "manuals/en/grammar/b1/topics/present-simple-vs-present-continuous.html",
      "new_examples": 10,
      "added_sections": 0,
-     "word_overlap": 0.622,
-     "content_overlap": 0.584,
+     "word_overlap": 0.623,
+     "content_overlap": 0.585,
      "example_overlap": 0.0,
      "verdict": "progression"
     }

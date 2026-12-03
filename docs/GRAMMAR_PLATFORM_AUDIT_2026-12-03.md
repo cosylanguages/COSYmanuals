@@ -322,7 +322,7 @@ meaning is only implied by a conjugation table.
 | pages with no lesson link (platform, practice or internal topic) | 0 |
 | pages with the CCQ before the explanation | 0 |
 | pages with no `<h1>` | 0 |
-| pages with an explicit vocabulary-theme line | 590 of 2,099 |
+| pages with an explicit vocabulary-theme line | 656 of 2,099 |
 | duplicate title groups in one level | 10 |
 
 `--check` fails only on a CCQ before the explanation or a missing `<h1>`. The other rows are a
@@ -352,6 +352,9 @@ The Italian A1/A2/B1 theme pass added `Parole del tema` to 106 manual pages; Ita
 
 The Greek A1/A2 theme pass added `Λέξεις του θέματος` to 100 manual pages; Greek coverage is
 100 of 101 (the manual guide page is not a lesson).
+
+The English A1–C2 theme pass added `Vocabulary theme` to 66 manual pages; English coverage is
+245 of 245.
 
 ### 6.5 What is still blocked
 
