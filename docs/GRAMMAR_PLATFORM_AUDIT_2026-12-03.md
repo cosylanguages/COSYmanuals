@@ -431,10 +431,11 @@ The 38 vocabulary links come from 19 Breton grammar pages. Each carries a `Levr 
 companion link to the Breton vocabulary book; that is an intentional cross-reference, not a
 misplaced page.
 
-The real boundary problem is the opposite direction: **738 vocabulary/communication topic pages
-are not linked from any hub** — 513 vocabulary and 225 communication. They exist in the catalog
-and on disk, but no module or level index reaches them. This is the navigation gap to fix next;
-it is larger than the grammar question and needs a generated "all topics" index per module.
+The real boundary problem is the opposite direction. A first pass that counted only
+`index.html` as a hub reported 738 unlinked vocabulary/communication pages. Counting unit and
+part pages as hubs gives the true figure: **127 topic pages** (108 vocabulary + 19 communication)
+were not linked from any hub. A "More topics at this level" section on the nine affected level
+indexes now links every one of them; the corrected orphan count is **0**.
 
 A smaller set of grammar pages taught a vocabulary or communication theme. They were moved into
 the matching manual in this pass — 19 pages in total. The old grammar URLs are now redirects, so
