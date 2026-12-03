@@ -301,9 +301,10 @@ Seven such links were repaired during the A1 completion; check new pages for the
   self-contained — 20,880 internal links point to grammar, 38 to vocabulary (19 Breton pages with
   the intentional `Levr Gerioù` companion link), and no grammar topic is linked only from a
   vocabulary/communication hub. The real gap is 738 orphan vocabulary/communication topic pages
-  (513 vocabulary + 225 communication) that no hub reaches. The clearest 23 grammar pages that
-  teach a vocabulary/communication theme now cross-link to the matching manual page; Russian
-  `dni-nedeli-i-mesyatsy` exists in both trees and is cross-linked, not redirected.
+  (513 vocabulary + 225 communication) that no hub reaches. Nineteen grammar pages that taught a
+  vocabulary/communication theme were physically moved into the matching manual (old URLs
+  redirect; a new `it/communication/a2` level was created). Russian `dni-nedeli-i-mesyatsy` stays
+  in grammar with a cross-link because the vocabulary page already owns the slug.
 - **The COSYplatform lesson link is still the blocker.** The app resolves lessons through Supabase
   IDs and the curriculum JSON lives in the platform repo; `cosyplatform.com` is parked. The safe
   link today is the internal related-topic block, not a new CTA.

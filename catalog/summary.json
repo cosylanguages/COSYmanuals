@@ -65,7 +65,7 @@
    "hub": 61,
    "lang_wrong": 0,
    "other_stub": 0,
-   "pages": 1118,
+   "pages": 1121,
    "topic_real": 557,
    "topic_stub": 0,
    "track_manual": 81,
@@ -89,7 +89,7 @@
    "hub": 54,
    "lang_wrong": 0,
    "other_stub": 0,
-   "pages": 1577,
+   "pages": 1583,
    "topic_real": 1268,
    "topic_stub": 0,
    "track_manual": 57,
@@ -110,10 +110,10 @@
   },
   "it": {
    "english_leak_pages": 0,
-   "hub": 16,
+   "hub": 17,
    "lang_wrong": 0,
    "other_stub": 0,
-   "pages": 294,
+   "pages": 302,
    "topic_real": 152,
    "topic_stub": 0,
    "track_manual": 3,
@@ -149,7 +149,7 @@
    "hub": 49,
    "lang_wrong": 0,
    "other_stub": 0,
-   "pages": 719,
+   "pages": 722,
    "topic_real": 422,
    "topic_stub": 0,
    "track_manual": 57,
@@ -279,8 +279,8 @@
    0
   ],
   "en/grammar/a1": [
-   70,
-   11
+   67,
+   14
   ],
   "en/grammar/a2": [
    47,
@@ -303,7 +303,7 @@
    0
   ],
   "en/vocabulary/a1": [
-   81,
+   84,
    0
   ],
   "en/vocabulary/a2": [
@@ -343,7 +343,7 @@
    0
   ],
   "fr/communication/a1": [
-   10,
+   16,
    0
   ],
   "fr/communication/a2": [
@@ -367,8 +367,8 @@
    0
   ],
   "fr/grammar/a1": [
-   194,
-   0
+   188,
+   6
   ],
   "fr/grammar/a2": [
    203,
@@ -434,13 +434,17 @@
    17,
    0
   ],
+  "it/communication/a2": [
+   5,
+   0
+  ],
   "it/grammar/a1": [
    29,
    0
   ],
   "it/grammar/a2": [
-   36,
-   0
+   29,
+   7
   ],
   "it/grammar/b1": [
    41,
@@ -451,7 +455,7 @@
    0
   ],
   "it/vocabulary/a2": [
-   4,
+   6,
    0
   ],
   "ka/grammar/a1": [
@@ -487,7 +491,7 @@
    0
   ],
   "ru/communication/a1": [
-   10,
+   12,
    0
   ],
   "ru/communication/a2": [
@@ -511,8 +515,8 @@
    0
   ],
   "ru/grammar/a1": [
-   107,
-   8
+   104,
+   11
   ],
   "ru/grammar/a2": [
    55,
@@ -535,7 +539,7 @@
    0
   ],
   "ru/vocabulary/a1": [
-   37,
+   38,
    0
   ],
   "ru/vocabulary/a2": [
@@ -575,5 +579,5 @@
    0
   ]
  },
- "total_pages": 4725
+ "total_pages": 4745
 }

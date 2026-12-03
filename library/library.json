@@ -10,7 +10,7 @@
         {
           "label": "Grammar",
           "level": "A1",
-          "meta": "70 topics",
+          "meta": "67 topics",
           "path": "manuals/en/grammar/a1/index.html"
         },
         {
@@ -46,7 +46,7 @@
         {
           "label": "Vocabulary",
           "level": "A1",
-          "meta": "81 topics",
+          "meta": "84 topics",
           "path": "manuals/en/vocabulary/a1/index.html"
         },
         {
@@ -292,7 +292,7 @@
         {
           "label": "Grammar",
           "level": "A1",
-          "meta": "194 topics",
+          "meta": "188 topics",
           "path": "manuals/fr/grammar/a1/index.html"
         },
         {
@@ -364,7 +364,7 @@
         {
           "label": "Communication",
           "level": "A1",
-          "meta": "10 topics",
+          "meta": "16 topics",
           "path": "manuals/fr/communication/a1/index.html"
         },
         {
@@ -550,7 +550,7 @@
         {
           "label": "Grammar",
           "level": "A1",
-          "meta": "107 topics",
+          "meta": "104 topics",
           "path": "manuals/ru/grammar/a1/index.html"
         },
         {
@@ -586,7 +586,7 @@
         {
           "label": "Vocabulary",
           "level": "A1",
-          "meta": "37 topics",
+          "meta": "38 topics",
           "path": "manuals/ru/vocabulary/a1/index.html"
         },
         {
@@ -622,7 +622,7 @@
         {
           "label": "Communication",
           "level": "A1",
-          "meta": "10 topics",
+          "meta": "12 topics",
           "path": "manuals/ru/communication/a1/index.html"
         },
         {
@@ -922,7 +922,7 @@
         {
           "label": "Grammar",
           "level": "A2",
-          "meta": "36 topics",
+          "meta": "29 topics",
           "path": "manuals/it/grammar/a2/index.html"
         },
         {
@@ -940,7 +940,7 @@
         {
           "label": "Vocabulary",
           "level": "A2",
-          "meta": "4 topics",
+          "meta": "6 topics",
           "path": "manuals/it/vocabulary/a2/index.html"
         },
         {
@@ -954,6 +954,12 @@
           "level": "A1",
           "meta": "17 topics",
           "path": "manuals/it/communication/a1/index.html"
+        },
+        {
+          "label": "Communication",
+          "level": "A2",
+          "meta": "5 topics",
+          "path": "manuals/it/communication/a2/index.html"
         }
       ],
       "name": "Italian",

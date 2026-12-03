@@ -436,23 +436,22 @@ are not linked from any hub** — 513 vocabulary and 225 communication. They exi
 and on disk, but no module or level index reaches them. This is the navigation gap to fix next;
 it is larger than the grammar question and needs a generated "all topics" index per module.
 
-A smaller set of grammar pages teaches a vocabulary or communication theme. They are genuine
-grammar lessons framed in a situation (numbers, time, collocations, the doctor, media, sport,
-days and months, politeness), not misplaced files. The clearest 23 now carry a one-line
-cross-link to the matching manual page, so a learner who lands there can reach the word list:
+A smaller set of grammar pages taught a vocabulary or communication theme. They were moved into
+the matching manual in this pass — 19 pages in total. The old grammar URLs are now redirects, so
+existing deep links still resolve, and the target module level indexes carry a "Related topics
+from the grammar manual" section:
 
-- English: `numbers-dates` → `vocabulary/a1/bigger-numbers`, `telling-time` →
-  `vocabulary/a1/extra-time-expressions`, `work-collocations` → `vocabulary/a1/at-work`.
-- Italian: `dal-medico`, `media-e-tecnologia`, `sport-e-tempo-libero`, `in-albergo`,
-  `curriculum-e-colloquio`, `parlare-del-proprio-lavoro`, `studi-e-formazione`.
-- Russian: `dni-nedeli-i-mesyatsy`, `chisla-dni-mesyatsy`, `vezhlivye-prosby-i-poveleniya`,
-  `ya-khotel-by-khotite`.
-- French: `jouer-a-sport`, `faire-du-de-la-des-activite`, `appelez-une-ambulance-la-police`,
-  `jai-besoin-dun-medicament-pour`, `jai-une-reservation-au-nom-de`,
-  `formules-de-politesse-sociales`, `sur-place-ou-a-emporter`,
-  `ou-puis-je-changer-de-largent`, `quel-train-quel-bus`.
+- English: `numbers-dates`, `telling-time`, `work-collocations` → `vocabulary/a1`.
+- Italian: `dal-medico`, `in-albergo`, `curriculum-e-colloquio`, `parlare-del-proprio-lavoro`,
+  `studi-e-formazione` → a new `communication/a2` level; `media-e-tecnologia`,
+  `sport-e-tempo-libero` → `vocabulary/a2`.
+- Russian: `chisla-dni-mesyatsy` → `vocabulary/a1`; `vezhlivye-prosby-i-poveleniya`,
+  `ya-khotel-by-khotite` → `communication/a1`.
+- French: `appelez-une-ambulance-la-police`, `jai-besoin-dun-medicament-pour`,
+  `jai-une-reservation-au-nom-de`, `formules-de-politesse-sociales`,
+  `sur-place-ou-a-emporter`, `ou-puis-je-changer-de-largent` → `communication/a1`.
 
-Russian `dni-nedeli-i-mesyatsy` exists in both trees. The grammar page teaches dates and
-prepositions; the vocabulary page is the word list. They are now cross-linked rather than
-redirected, because the grammar page carries content the vocabulary page does not.
+Russian `dni-nedeli-i-mesyatsy` exists in both trees. The vocabulary page already owns that
+slug, so the grammar page stays as a grammar lesson (dates and prepositions) and carries a
+cross-link to the vocabulary page; it was not redirected.
 

@@ -811,7 +811,6 @@
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/grammar/a1/topics/irregular-verbs.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/grammar/a1/topics/like-love-hate.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/grammar/a1/topics/much-many.html</loc></url>
-  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/grammar/a1/topics/numbers-dates.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/grammar/a1/topics/part-1-building-blocks.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/grammar/a1/topics/part-10-tense-system.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/grammar/a1/topics/part-11-questions-negation.html</loc></url>
@@ -842,7 +841,6 @@
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/grammar/a1/topics/simple-vs-continuous.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/grammar/a1/topics/some-vs-any.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/grammar/a1/topics/superlative-adjectives.html</loc></url>
-  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/grammar/a1/topics/telling-time.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/grammar/a1/topics/there-is-are.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/grammar/a1/topics/there-was-were.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/grammar/a1/topics/to-be.html</loc></url>
@@ -852,7 +850,6 @@
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/grammar/a1/topics/who-subject-vs-object.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/grammar/a1/topics/will.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/grammar/a1/topics/word-order.html</loc></url>
-  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/grammar/a1/topics/work-collocations.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/grammar/a2/appendix.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/grammar/a2/index.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/grammar/a2/part-0.html</loc></url>
@@ -1262,6 +1259,7 @@
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/vocabulary/a1/topics/means-of-transport.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/vocabulary/a1/topics/more-everyday-verbs.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/vocabulary/a1/topics/nature-and-outdoors.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/vocabulary/a1/topics/numbers-dates.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/vocabulary/a1/topics/obligation-and-advice.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/vocabulary/a1/topics/on-the-phone.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/vocabulary/a1/topics/other-common-prepositions.html</loc></url>
@@ -1292,9 +1290,11 @@
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/vocabulary/a1/topics/shopping-and-money.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/vocabulary/a1/topics/signs-and-notices.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/vocabulary/a1/topics/technology-and-communication.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/vocabulary/a1/topics/telling-time.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/vocabulary/a1/topics/the-alphabet.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/vocabulary/a1/topics/travel-phrases.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/vocabulary/a1/topics/weather.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/vocabulary/a1/topics/work-collocations.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/vocabulary/a2/generated/actions.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/vocabulary/a2/generated/activities.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/en/vocabulary/a2/generated/animals.html</loc></url>
@@ -1780,14 +1780,20 @@
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/communication/a1/part-8.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/communication/a1/part-9.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/communication/a1/topics/achats-et-commerces-de-proximite.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/communication/a1/topics/appelez-une-ambulance-la-police.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/communication/a1/topics/clarification-et-reparation.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/communication/a1/topics/commander-au-restaurant-et-au-cafe.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/communication/a1/topics/demander-et-donner-son-chemin.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/communication/a1/topics/exprimer-ses-gouts-et-preferences.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/communication/a1/topics/formules-de-politesse-sociales.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/communication/a1/topics/grand-recapitulatif-des-echanges-quotidiens.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/communication/a1/topics/jai-besoin-dun-medicament-pour.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/communication/a1/topics/jai-une-reservation-au-nom-de.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/communication/a1/topics/maintenir-la-conversation-vivante.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/communication/a1/topics/ou-puis-je-changer-de-largent.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/communication/a1/topics/poser-des-questions-simples.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/communication/a1/topics/salutations-et-presentations.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/communication/a1/topics/sur-place-ou-a-emporter.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/communication/a1/topics/telephone-et-messages-courts.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/communication/a2/index.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/communication/a2/part-1.html</loc></url>
@@ -1956,7 +1962,6 @@
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/aller-au-present-infinitif-futur-proche.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/aller.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/allez-tout-droit.html</loc></url>
-  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/appelez-une-ambulance-la-police.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/articles-definis-le-la-l-les.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/articles-partitifs-du-de-la-des.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/articles-partitifs.html</loc></url>
@@ -1997,7 +2002,6 @@
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/etre.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/faire-du-de-la-des-activite.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/formules-daide-spontanee.html</loc></url>
-  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/formules-de-politesse-sociales.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/francais-monde-1.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/francais-monde-2.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/futur-proche.html</loc></url>
@@ -2023,11 +2027,9 @@
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/intensificateurs.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/intentions.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/interrogation-au-futur.html</loc></url>
-  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/jai-besoin-dun-medicament-pour.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/jai-je-nai-pas-de.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/jai-mal-a-la-tete-au-ventre.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/jai-perdu-mon-ma.html</loc></url>
-  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/jai-une-reservation-au-nom-de.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/je-ne-mange-pas-de.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/je-pense-que-a-mon-avis.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/je-vais-prendre.html</loc></url>
@@ -2053,7 +2055,6 @@
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/nombres-jours-mois.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/ordre-des-mots.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/ou-est-ou-sont.html</loc></url>
-  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/ou-puis-je-changer-de-largent.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/ou-se-trouve-le-distributeur-le-plus-proche.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/ou-se-trouve-le-la-plus-proche.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/ou-se-trouve.html</loc></url>
@@ -2102,7 +2103,6 @@
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/subjonctif-present.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/superlatif.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/superlatifs.html</loc></url>
-  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/sur-place-ou-a-emporter.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/sur-quel-quai.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/synthese-de-etre-venir-de-mots-interrogatifs-et-politesse.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/synthese-de-la-presentation-des-activites-avis-et-invitations.html</loc></url>
@@ -3439,6 +3439,12 @@
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/communication/a1/topics/riepilogo-degli-scambi-quotidiani.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/communication/a1/topics/saluti-e-presentazioni.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/communication/a1/topics/telefonate-e-messaggi-brevi.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/communication/a2/index.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/communication/a2/topics/curriculum-e-colloquio.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/communication/a2/topics/dal-medico.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/communication/a2/topics/in-albergo.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/communication/a2/topics/parlare-del-proprio-lavoro.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/communication/a2/topics/studi-e-formazione.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/general/a1/communication.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/general/a1/grammar.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/general/a1/index.html</loc></url>
@@ -3484,8 +3490,6 @@
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/part-2.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/part-3.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/part-4.html</loc></url>
-  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/topics/curriculum-e-colloquio.html</loc></url>
-  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/topics/dal-medico.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/topics/dare-consigli.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/topics/emozioni-al-passato.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/topics/esprimere-desideri-e-speranze.html</loc></url>
@@ -3499,13 +3503,10 @@
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/topics/il-futuro-semplice.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/topics/il-tempo-atmosferico.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/topics/imperativo-con-pronomi.html</loc></url>
-  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/topics/in-albergo.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/topics/l-articolo-partitivo.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/topics/limperfetto-indicativo.html</loc></url>
-  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/topics/media-e-tecnologia.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/topics/molto-poco-troppo.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/topics/obbligo-dovere-bisogna.html</loc></url>
-  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/topics/parlare-del-proprio-lavoro.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/topics/passato-prossimo-essere-avere.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/topics/passato-prossimo-vs-imperfetto.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/topics/periodo-ipotetico-2.html</loc></url>
@@ -3516,9 +3517,7 @@
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/topics/scrivere-un-email-formale.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/topics/se-presente-futuro.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/topics/servizi-pubblici-e-moduli.html</loc></url>
-  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/topics/sport-e-tempo-libero.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/topics/stare-per-e-intenzioni.html</loc></url>
-  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/topics/studi-e-formazione.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/topics/trapassato-prossimo.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/b1/index.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/b1/part-1.html</loc></url>
@@ -3671,6 +3670,8 @@
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/vocabulary/a2/topics/il-lavoro-e-le-professioni.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/vocabulary/a2/topics/la-routine-e-i-ricordi.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/vocabulary/a2/topics/la-salute-e-gli-acquisti.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/vocabulary/a2/topics/media-e-tecnologia.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/vocabulary/a2/topics/sport-e-tempo-libero.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/vocabulary/b1/generated/actions.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/vocabulary/b1/generated/body.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/it/vocabulary/b1/generated/business.html</loc></url>
@@ -3883,7 +3884,9 @@
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ru/communication/a1/topics/privetstviya-i-znakomstvo.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ru/communication/a1/topics/prostye-voprosy-i-otvety.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ru/communication/a1/topics/telefonnye-zvonki-i-soobshcheniya.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ru/communication/a1/topics/vezhlivye-prosby-i-poveleniya.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ru/communication/a1/topics/vyrazhenie-vkusov-i-predpochtenij.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ru/communication/a1/topics/ya-khotel-by-khotite.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ru/communication/a1/topics/zakaz-v-kafe-i-restorane.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ru/communication/a2/index.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ru/communication/a2/part-1.html</loc></url>
@@ -4034,7 +4037,6 @@
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/budushchee-vremya-slozhashchee.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/budushchee-vremya-spryazhenie.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/budushchee-vremya.html</loc></url>
-  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/chisla-dni-mesyatsy.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/chislitelnye-i-padezh.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/chto-takoe-padezh.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/datelnyy-padezh-vozrast-i-adresat.html</loc></url>
@@ -4124,7 +4126,6 @@
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/ukazatelnye-mestoimeniya-etot-eta-eto-eti.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/usiliteli.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/ves-kazhdyy-nikto-nishto.html</loc></url>
-  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/vezhlivye-prosby-i-poveleniya.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/vinitelnyy-padezh-napravlenie.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/vinitelnyy-padezh-neodushevlennye.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/vinitelnyy-padezh-odushevlennye.html</loc></url>
@@ -4132,7 +4133,6 @@
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/voprositelnye-slova-kto-chto-gde-kuda.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/vremya-i-chasy.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/vvodnye-slova-kazhetsya-po-moemu.html</loc></url>
-  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/ya-khotel-by-khotite.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/zvonkie-i-glukhie-soglasnye.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a2/index.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a2/part-1.html</loc></url>
@@ -4423,6 +4423,7 @@
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ru/vocabulary/a1/razdel-5.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ru/vocabulary/a1/razdel-6.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ru/vocabulary/a1/topics/adjectives.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ru/vocabulary/a1/topics/chisla-dni-mesyatsy.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ru/vocabulary/a1/topics/colours.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ru/vocabulary/a1/topics/dishes.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ru/vocabulary/a1/topics/dni-nedeli-i-mesyatsy.html</loc></url>
