@@ -588,8 +588,8 @@
      "higher": "manuals/it/grammar/a2/topics/il-comparativo-e-il-superlativo.html",
      "new_examples": 8,
      "added_sections": 0,
-     "word_overlap": 0.507,
-     "content_overlap": 0.489,
+     "word_overlap": 0.502,
+     "content_overlap": 0.484,
      "example_overlap": 0.059,
      "verdict": "progression"
     }
@@ -606,8 +606,8 @@
      "higher": "manuals/it/grammar/a2/topics/passato-prossimo-vs-imperfetto.html",
      "new_examples": 9,
      "added_sections": 0,
-     "word_overlap": 0.455,
-     "content_overlap": 0.401,
+     "word_overlap": 0.45,
+     "content_overlap": 0.396,
      "example_overlap": 0.0,
      "verdict": "progression"
     }
