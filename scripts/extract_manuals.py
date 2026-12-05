@@ -949,12 +949,17 @@ def process_curriculum_file(filepath):
     print(f"Successfully generated manuals in: {out_dir}")
 
 
-def main():
-    curriculum_base = Path("curriculums")
-    json_files = list(curriculum_base.glob("**/*.json"))
+def iter_curriculum_files(curriculum_base=Path("curriculums")):
+    """Live curricula only: parked/archive directories start with an underscore."""
+    base = Path(curriculum_base)
+    return sorted(
+        f for f in base.glob("**/*.json")
+        if not any(part.startswith("_") for part in f.relative_to(base).parts)
+    )
 
-    # Filter out schema or archive files
-    valid_files = [f for f in json_files if "_schema" not in str(f) and "_archive" not in str(f)]
+
+def main():
+    valid_files = iter_curriculum_files()
 
     print(f"Found {len(valid_files)} curriculum JSON files to extract.")
     for file in valid_files:
