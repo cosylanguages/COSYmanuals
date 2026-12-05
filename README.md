@@ -22,7 +22,7 @@ Counts are topic pages that are written and in git (not placeholders). They come
 | French (`fr`) | A1–C2 | 1,268 | Complete six-level library. |
 | Russian (`ru`) | A1–C2 | 427 | Complete six-level library. |
 | Italian (`it`) | A1–B1 | 152 | A1, A2 and part of B1. |
-| Greek (`el`) | A1–B1 | 176 | A1, A2 and B1. |
+| Greek (`el`) | A1–B1 | 186 | A1, A2 and B1 grammar, vocabulary and communication. |
 | German (`de`) | A1–A2 | 62 | A1 and A2. |
 | Spanish (`es`) | A1–A2 | 66 | A1 and A2. |
 | Portuguese (`pt`) | A1–A2 | 64 | A1 and A2. |

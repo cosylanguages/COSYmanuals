@@ -50,15 +50,15 @@
   },
   "el": {
    "english_leak_pages": 0,
-   "hub": 18,
+   "hub": 21,
    "lang_wrong": 0,
    "other_stub": 0,
-   "pages": 288,
-   "topic_real": 176,
+   "pages": 325,
+   "topic_real": 186,
    "topic_stub": 0,
    "track_manual": 12,
-   "unit": 79,
-   "visual_pages": 133
+   "unit": 103,
+   "visual_pages": 138
   },
   "en": {
    "english_leak_pages": 0,
@@ -242,6 +242,10 @@
    5,
    0
   ],
+  "el/communication/b1": [
+   5,
+   0
+  ],
   "el/grammar/a1": [
    56,
    0
@@ -260,6 +264,10 @@
   ],
   "el/vocabulary/a2": [
    4,
+   0
+  ],
+  "el/vocabulary/b1": [
+   5,
    0
   ],
   "en/communication/a1": [
@@ -591,5 +599,5 @@
    0
   ]
  },
- "total_pages": 4801
+ "total_pages": 4838
 }
