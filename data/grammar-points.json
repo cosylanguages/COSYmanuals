@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "generated": "2026-11-30T01:17:21Z",
-  "count": 2138,
+  "generated": "2026-12-05T15:43:05Z",
+  "count": 2145,
   "id_format": "<lang>-<level>-<slug>",
   "points": [
     {
@@ -469,7 +469,7 @@
       "lang": "br",
       "level": "a2",
       "slug": "amzer-dremen-kevrennek",
-      "title": "An amzer-dremen gevrennek",
+      "title": "Ar bajenn a zo bet dilec'hiet",
       "subtitle": "",
       "path": "manuals/br/grammar/a2/topics/amzer-dremen-kevrennek.html",
       "url": "https://cosylanguages.github.io/COSYmanuals/manuals/br/grammar/a2/topics/amzer-dremen-kevrennek.html"
@@ -2095,6 +2095,266 @@
       "url": "https://cosylanguages.github.io/COSYmanuals/manuals/el/grammar/a2/topics/ypothetikoi-logoi.html"
     },
     {
+      "id": "el-b1-anaforikes-protaseis",
+      "lang": "el",
+      "level": "b1",
+      "slug": "anaforikes-protaseis",
+      "title": "Αναφορικές Προτάσεις",
+      "subtitle": "Που, ο οποίος, ό,τι, όποιος.",
+      "path": "manuals/el/grammar/b1/topics/anaforikes-protaseis.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/el/grammar/b1/topics/anaforikes-protaseis.html"
+    },
+    {
+      "id": "el-b1-dexiotites-kai-parousiasi",
+      "lang": "el",
+      "level": "b1",
+      "slug": "dexiotites-kai-parousiasi",
+      "title": "Δεξιότητες και Παρουσίαση",
+      "subtitle": "Κριτική σκέψη, δομή, κοινό.",
+      "path": "manuals/el/grammar/b1/topics/dexiotites-kai-parousiasi.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/el/grammar/b1/topics/dexiotites-kai-parousiasi.html"
+    },
+    {
+      "id": "el-b1-ekpaidefsi-kai-methodoi",
+      "lang": "el",
+      "level": "b1",
+      "slug": "ekpaidefsi-kai-methodoi",
+      "title": "Εκπαίδευση και Μέθοδοι Μάθησης",
+      "subtitle": "Πώς μαθαίνουμε καλύτερα.",
+      "path": "manuals/el/grammar/b1/topics/ekpaidefsi-kai-methodoi.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/el/grammar/b1/topics/ekpaidefsi-kai-methodoi.html"
+    },
+    {
+      "id": "el-b1-epanaliptiki-grammatiki",
+      "lang": "el",
+      "level": "b1",
+      "slug": "epanaliptiki-grammatiki",
+      "title": "Επανάληψη Γραμματικής",
+      "subtitle": "Χρόνοι, εγκλίσεις, φωνές, αναφορικές.",
+      "path": "manuals/el/grammar/b1/topics/epanaliptiki-grammatiki.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/el/grammar/b1/topics/epanaliptiki-grammatiki.html"
+    },
+    {
+      "id": "el-b1-ergasia-kai-viografiko",
+      "lang": "el",
+      "level": "b1",
+      "slug": "ergasia-kai-viografiko",
+      "title": "Εργασία και Βιογραφικό",
+      "subtitle": "Αγγελία, βιογραφικό, επιστολή.",
+      "path": "manuals/el/grammar/b1/topics/ergasia-kai-viografiko.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/el/grammar/b1/topics/ergasia-kai-viografiko.html"
+    },
+    {
+      "id": "el-b1-gnomi-kai-epicheirimata",
+      "lang": "el",
+      "level": "b1",
+      "slug": "gnomi-kai-epicheirimata",
+      "title": "Γνώμη και Επιχειρηματολογία",
+      "subtitle": "Πώς λέμε τι πιστεύουμε και γιατί.",
+      "path": "manuals/el/grammar/b1/topics/gnomi-kai-epicheirimata.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/el/grammar/b1/topics/gnomi-kai-epicheirimata.html"
+    },
+    {
+      "id": "el-b1-koinonia-kai-politismos",
+      "lang": "el",
+      "level": "b1",
+      "slug": "koinonia-kai-politismos",
+      "title": "Κοινωνία και Πολιτισμός",
+      "subtitle": "Αλλαγές, κληρονομιά, τέχνη.",
+      "path": "manuals/el/grammar/b1/topics/koinonia-kai-politismos.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/el/grammar/b1/topics/koinonia-kai-politismos.html"
+    },
+    {
+      "id": "el-b1-mesa-kai-symmetochi",
+      "lang": "el",
+      "level": "b1",
+      "slug": "mesa-kai-symmetochi",
+      "title": "Μέσα και Κοινωνική Συμμετοχή",
+      "subtitle": "Είδηση, πηγή, δράση.",
+      "path": "manuals/el/grammar/b1/topics/mesa-kai-symmetochi.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/el/grammar/b1/topics/mesa-kai-symmetochi.html"
+    },
+    {
+      "id": "el-b1-metoches",
+      "lang": "el",
+      "level": "b1",
+      "slug": "metoches",
+      "title": "Μετοχές",
+      "subtitle": "Διαβάζοντας, έχοντας τελειώσει.",
+      "path": "manuals/el/grammar/b1/topics/metoches.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/el/grammar/b1/topics/metoches.html"
+    },
+    {
+      "id": "el-b1-paragogi-logou",
+      "lang": "el",
+      "level": "b1",
+      "slug": "paragogi-logou",
+      "title": "Παραγωγή Λόγου",
+      "subtitle": "Δομή έκθεσης, επιχειρήματα, συνοχή.",
+      "path": "manuals/el/grammar/b1/topics/paragogi-logou.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/el/grammar/b1/topics/paragogi-logou.html"
+    },
+    {
+      "id": "el-b1-pathitiki-aoristos",
+      "lang": "el",
+      "level": "b1",
+      "slug": "pathitiki-aoristos",
+      "title": "Παθητική Αορίστου",
+      "subtitle": "Χτίστηκε, δημοσιεύθηκε, άλλαξε.",
+      "path": "manuals/el/grammar/b1/topics/pathitiki-aoristos.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/el/grammar/b1/topics/pathitiki-aoristos.html"
+    },
+    {
+      "id": "el-b1-pathitiki-enestota",
+      "lang": "el",
+      "level": "b1",
+      "slug": "pathitiki-enestota",
+      "title": "Παθητική Ενεστώτα",
+      "subtitle": "Το βιβλίο διαβάζεται, η απόφαση λαμβάνεται.",
+      "path": "manuals/el/grammar/b1/topics/pathitiki-enestota.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/el/grammar/b1/topics/pathitiki-enestota.html"
+    },
+    {
+      "id": "el-b1-perivallon-kai-technologia",
+      "lang": "el",
+      "level": "b1",
+      "slug": "perivallon-kai-technologia",
+      "title": "Περιβάλλον και Τεχνολογία",
+      "subtitle": "Κλίμα, βιωσιμότητα, καθημερινή τεχνολογία.",
+      "path": "manuals/el/grammar/b1/topics/perivallon-kai-technologia.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/el/grammar/b1/topics/perivallon-kai-technologia.html"
+    },
+    {
+      "id": "el-b1-plagiakos-logos",
+      "lang": "el",
+      "level": "b1",
+      "slug": "plagiakos-logos",
+      "title": "Πλάγιος Λόγος",
+      "subtitle": "Μεταφέρω τι είπε κάποιος.",
+      "path": "manuals/el/grammar/b1/topics/plagiakos-logos.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/el/grammar/b1/topics/plagiakos-logos.html"
+    },
+    {
+      "id": "el-b1-psifiaki-asfaleia",
+      "lang": "el",
+      "level": "b1",
+      "slug": "psifiaki-asfaleia",
+      "title": "Ψηφιακή Ασφάλεια και Τεχνητή Νοημοσύνη",
+      "subtitle": "Κωδικοί, δεδομένα, ηθική.",
+      "path": "manuals/el/grammar/b1/topics/psifiaki-asfaleia.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/el/grammar/b1/topics/psifiaki-asfaleia.html"
+    },
+    {
+      "id": "el-b1-rimatika-epitheta",
+      "lang": "el",
+      "level": "b1",
+      "slug": "rimatika-epitheta",
+      "title": "Ρηματικά Επίθετα",
+      "subtitle": "Γραμμένο, κλειστή, οργανωμένος.",
+      "path": "manuals/el/grammar/b1/topics/rimatika-epitheta.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/el/grammar/b1/topics/rimatika-epitheta.html"
+    },
+    {
+      "id": "el-b1-syndesmoi-aitias",
+      "lang": "el",
+      "level": "b1",
+      "slug": "syndesmoi-aitias",
+      "title": "Σύνδεσμοι Αιτίας, Αποτελέσματος και Προσθήκης",
+      "subtitle": "Επειδή, επομένως, επιπλέον.",
+      "path": "manuals/el/grammar/b1/topics/syndesmoi-aitias.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/el/grammar/b1/topics/syndesmoi-aitias.html"
+    },
+    {
+      "id": "el-b1-syndesmoi-antithesis",
+      "lang": "el",
+      "level": "b1",
+      "slug": "syndesmoi-antithesis",
+      "title": "Σύνδεσμοι Αντίθεσης",
+      "subtitle": "Αλλά, ωστόσο, ενώ, παρόλο που.",
+      "path": "manuals/el/grammar/b1/topics/syndesmoi-antithesis.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/el/grammar/b1/topics/syndesmoi-antithesis.html"
+    },
+    {
+      "id": "el-b1-synentefxi-kai-exelixi",
+      "lang": "el",
+      "level": "b1",
+      "slug": "synentefxi-kai-exelixi",
+      "title": "Συνέντευξη και Επαγγελματική Εξέλιξη",
+      "subtitle": "Δυνατά σημεία, στόχοι, μέλλον.",
+      "path": "manuals/el/grammar/b1/topics/synentefxi-kai-exelixi.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/el/grammar/b1/topics/synentefxi-kai-exelixi.html"
+    },
+    {
+      "id": "el-b1-syztisi-kai-epicheirimata",
+      "lang": "el",
+      "level": "b1",
+      "slug": "syztisi-kai-epicheirimata",
+      "title": "Συζήτηση και Δομημένος Λόγος",
+      "subtitle": "Από την άποψη στη δομημένη παρέμβαση.",
+      "path": "manuals/el/grammar/b1/topics/syztisi-kai-epicheirimata.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/el/grammar/b1/topics/syztisi-kai-epicheirimata.html"
+    },
+    {
+      "id": "el-b1-ygeia-kai-euexia",
+      "lang": "el",
+      "level": "b1",
+      "slug": "ygeia-kai-euexia",
+      "title": "Υγεία και Ευεξία",
+      "subtitle": "Συμπτώματα, συναισθήματα, συνήθειες.",
+      "path": "manuals/el/grammar/b1/topics/ygeia-kai-euexia.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/el/grammar/b1/topics/ygeia-kai-euexia.html"
+    },
+    {
+      "id": "el-b1-ypiresies-ygeias",
+      "lang": "el",
+      "level": "b1",
+      "slug": "ypiresies-ygeias",
+      "title": "Υπηρεσίες Υγείας",
+      "subtitle": "Ραντεβού, ασφάλιση, παραπεμπτικό.",
+      "path": "manuals/el/grammar/b1/topics/ypiresies-ygeias.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/el/grammar/b1/topics/ypiresies-ygeias.html"
+    },
+    {
+      "id": "el-b1-ypotaktiki-rimata",
+      "lang": "el",
+      "level": "b1",
+      "slug": "ypotaktiki-rimata",
+      "title": "Υποτακτική μετά από Ρήματα",
+      "subtitle": "Θέλω να, μπορώ να, πρέπει να.",
+      "path": "manuals/el/grammar/b1/topics/ypotaktiki-rimata.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/el/grammar/b1/topics/ypotaktiki-rimata.html"
+    },
+    {
+      "id": "el-b1-ypotaktiki-skopos",
+      "lang": "el",
+      "level": "b1",
+      "slug": "ypotaktiki-skopos",
+      "title": "Υποτακτική και Σκοπός",
+      "subtitle": "Για να, ώστε να, χωρίς να.",
+      "path": "manuals/el/grammar/b1/topics/ypotaktiki-skopos.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/el/grammar/b1/topics/ypotaktiki-skopos.html"
+    },
+    {
+      "id": "el-b1-ypothetika-euches",
+      "lang": "el",
+      "level": "b1",
+      "slug": "ypothetika-euches",
+      "title": "Υποθετικά, Ευχές και Παράπονα",
+      "subtitle": "Μακάρι να, θα ήθελα να, θα προτιμούσα να.",
+      "path": "manuals/el/grammar/b1/topics/ypothetika-euches.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/el/grammar/b1/topics/ypothetika-euches.html"
+    },
+    {
+      "id": "el-b1-ypothetikoi-logoi",
+      "lang": "el",
+      "level": "b1",
+      "slug": "ypothetikoi-logoi",
+      "title": "Υποθετικοί Λόγοι",
+      "subtitle": "Αν..., τότε... σε τρία επίπεδα.",
+      "path": "manuals/el/grammar/b1/topics/ypothetikoi-logoi.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/el/grammar/b1/topics/ypothetikoi-logoi.html"
+    },
+    {
       "id": "en-a1-adjectives",
       "lang": "en",
       "level": "a1",
@@ -2485,16 +2745,6 @@
       "url": "https://cosylanguages.github.io/COSYmanuals/manuals/en/grammar/a1/topics/much-many.html"
     },
     {
-      "id": "en-a1-numbers-dates",
-      "lang": "en",
-      "level": "a1",
-      "slug": "numbers-dates",
-      "title": "Numbers, Days & Months",
-      "subtitle": "Counting & talking about dates",
-      "path": "manuals/en/vocabulary/a1/topics/numbers-dates.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/en/vocabulary/a1/topics/numbers-dates.html"
-    },
-    {
       "id": "en-a1-part-1-building-blocks",
       "lang": "en",
       "level": "a1",
@@ -2795,16 +3045,6 @@
       "url": "https://cosylanguages.github.io/COSYmanuals/manuals/en/grammar/a1/topics/superlative-adjectives.html"
     },
     {
-      "id": "en-a1-telling-time",
-      "lang": "en",
-      "level": "a1",
-      "slug": "telling-time",
-      "title": "Telling the Time",
-      "subtitle": "Clocks, hours & seasons",
-      "path": "manuals/en/vocabulary/a1/topics/telling-time.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/en/vocabulary/a1/topics/telling-time.html"
-    },
-    {
       "id": "en-a1-there-is-are",
       "lang": "en",
       "level": "a1",
@@ -2893,16 +3133,6 @@
       "subtitle": "Subject + Verb + Object",
       "path": "manuals/en/grammar/a1/topics/word-order.html",
       "url": "https://cosylanguages.github.io/COSYmanuals/manuals/en/grammar/a1/topics/word-order.html"
-    },
-    {
-      "id": "en-a1-work-collocations",
-      "lang": "en",
-      "level": "a1",
-      "slug": "work-collocations",
-      "title": "Work Collocations: Have, Make, Do, Take, Send",
-      "subtitle": "Verbs that go together with work words",
-      "path": "manuals/en/vocabulary/a1/topics/work-collocations.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/en/vocabulary/a1/topics/work-collocations.html"
     },
     {
       "id": "en-a2-as-as",
@@ -5355,16 +5585,6 @@
       "url": "https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/allez-tout-droit.html"
     },
     {
-      "id": "fr-a1-appelez-une-ambulance-la-police",
-      "lang": "fr",
-      "level": "a1",
-      "slug": "appelez-une-ambulance-la-police",
-      "title": "Appelez une ambulance ! Appelez la police !",
-      "subtitle": "Donner l'alerte.",
-      "path": "manuals/fr/communication/a1/topics/appelez-une-ambulance-la-police.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/fr/communication/a1/topics/appelez-une-ambulance-la-police.html"
-    },
-    {
       "id": "fr-a1-articles",
       "lang": "fr",
       "level": "a1",
@@ -5765,16 +5985,6 @@
       "url": "https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/formules-daide-spontanee.html"
     },
     {
-      "id": "fr-a1-formules-de-politesse-sociales",
-      "lang": "fr",
-      "level": "a1",
-      "slug": "formules-de-politesse-sociales",
-      "title": "Les formules de politesse sociales",
-      "subtitle": "Bonjour, merci, s'il vous plaît, excusez-moi, au revoir.",
-      "path": "manuals/fr/communication/a1/topics/formules-de-politesse-sociales.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/fr/communication/a1/topics/formules-de-politesse-sociales.html"
-    },
-    {
       "id": "fr-a1-francais-monde-1",
       "lang": "fr",
       "level": "a1",
@@ -6025,16 +6235,6 @@
       "url": "https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/interrogation-au-futur.html"
     },
     {
-      "id": "fr-a1-jai-besoin-dun-medicament-pour",
-      "lang": "fr",
-      "level": "a1",
-      "slug": "jai-besoin-dun-medicament-pour",
-      "title": "J'ai besoin d'un médicament pour…",
-      "subtitle": "Demander un remède à la pharmacie.",
-      "path": "manuals/fr/communication/a1/topics/jai-besoin-dun-medicament-pour.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/fr/communication/a1/topics/jai-besoin-dun-medicament-pour.html"
-    },
-    {
       "id": "fr-a1-jai-je-nai-pas-de",
       "lang": "fr",
       "level": "a1",
@@ -6063,16 +6263,6 @@
       "subtitle": "Déclarer la perte d'un objet.",
       "path": "manuals/fr/grammar/a1/topics/jai-perdu-mon-ma.html",
       "url": "https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/jai-perdu-mon-ma.html"
-    },
-    {
-      "id": "fr-a1-jai-une-reservation-au-nom-de",
-      "lang": "fr",
-      "level": "a1",
-      "slug": "jai-une-reservation-au-nom-de",
-      "title": "J'ai une réservation au nom de…",
-      "subtitle": "S'annoncer à l'hôtel ou au restaurant.",
-      "path": "manuals/fr/communication/a1/topics/jai-une-reservation-au-nom-de.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/fr/communication/a1/topics/jai-une-reservation-au-nom-de.html"
     },
     {
       "id": "fr-a1-je-ne-mange-pas-de",
@@ -6323,16 +6513,6 @@
       "subtitle": "Localiser une personne ou une chose.",
       "path": "manuals/fr/grammar/a1/topics/ou-est-ou-sont.html",
       "url": "https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/ou-est-ou-sont.html"
-    },
-    {
-      "id": "fr-a1-ou-puis-je-changer-de-largent",
-      "lang": "fr",
-      "level": "a1",
-      "slug": "ou-puis-je-changer-de-largent",
-      "title": "Où puis-je changer de l'argent ?",
-      "subtitle": "Demander un service de change.",
-      "path": "manuals/fr/communication/a1/topics/ou-puis-je-changer-de-largent.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/fr/communication/a1/topics/ou-puis-je-changer-de-largent.html"
     },
     {
       "id": "fr-a1-ou-se-trouve",
@@ -6813,16 +6993,6 @@
       "subtitle": "Le plus grand, la moins chère, les meilleurs.",
       "path": "manuals/fr/grammar/a1/topics/superlatifs.html",
       "url": "https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/superlatifs.html"
-    },
-    {
-      "id": "fr-a1-sur-place-ou-a-emporter",
-      "lang": "fr",
-      "level": "a1",
-      "slug": "sur-place-ou-a-emporter",
-      "title": "Sur place ou à emporter ?",
-      "subtitle": "Choisir le mode de consommation.",
-      "path": "manuals/fr/communication/a1/topics/sur-place-ou-a-emporter.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/fr/communication/a1/topics/sur-place-ou-a-emporter.html"
     },
     {
       "id": "fr-a1-sur-quel-quai",
@@ -16735,26 +16905,6 @@
       "url": "https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a1/topics/verbi-riflessivi.html"
     },
     {
-      "id": "it-a2-curriculum-e-colloquio",
-      "lang": "it",
-      "level": "a2",
-      "slug": "curriculum-e-colloquio",
-      "title": "Il Curriculum e il Colloquio",
-      "subtitle": "Presentarsi a un colloquio di lavoro.",
-      "path": "manuals/it/communication/a2/topics/curriculum-e-colloquio.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/it/communication/a2/topics/curriculum-e-colloquio.html"
-    },
-    {
-      "id": "it-a2-dal-medico",
-      "lang": "it",
-      "level": "a2",
-      "slug": "dal-medico",
-      "title": "Dal Medico",
-      "subtitle": "Descrivere sintomi e capire le indicazioni.",
-      "path": "manuals/it/communication/a2/topics/dal-medico.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/it/communication/a2/topics/dal-medico.html"
-    },
-    {
       "id": "it-a2-dare-consigli",
       "lang": "it",
       "level": "a2",
@@ -16885,16 +17035,6 @@
       "url": "https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/topics/imperativo-con-pronomi.html"
     },
     {
-      "id": "it-a2-in-albergo",
-      "lang": "it",
-      "level": "a2",
-      "slug": "in-albergo",
-      "title": "In Albergo",
-      "subtitle": "Prenotare, chiedere e risolvere problemi.",
-      "path": "manuals/it/communication/a2/topics/in-albergo.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/it/communication/a2/topics/in-albergo.html"
-    },
-    {
       "id": "it-a2-l-articolo-partitivo",
       "lang": "it",
       "level": "a2",
@@ -16915,16 +17055,6 @@
       "url": "https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/topics/limperfetto-indicativo.html"
     },
     {
-      "id": "it-a2-media-e-tecnologia",
-      "lang": "it",
-      "level": "a2",
-      "slug": "media-e-tecnologia",
-      "title": "Media e Tecnologia",
-      "subtitle": "Parlare di abitudini digitali.",
-      "path": "manuals/it/vocabulary/a2/topics/media-e-tecnologia.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/it/vocabulary/a2/topics/media-e-tecnologia.html"
-    },
-    {
       "id": "it-a2-molto-poco-troppo",
       "lang": "it",
       "level": "a2",
@@ -16943,16 +17073,6 @@
       "subtitle": "Dire «devo», «bisogna», «è necessario».",
       "path": "manuals/it/grammar/a2/topics/obbligo-dovere-bisogna.html",
       "url": "https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/topics/obbligo-dovere-bisogna.html"
-    },
-    {
-      "id": "it-a2-parlare-del-proprio-lavoro",
-      "lang": "it",
-      "level": "a2",
-      "slug": "parlare-del-proprio-lavoro",
-      "title": "Parlare del Proprio Lavoro",
-      "subtitle": "Descrivere mansioni, orari e ambiente.",
-      "path": "manuals/it/communication/a2/topics/parlare-del-proprio-lavoro.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/it/communication/a2/topics/parlare-del-proprio-lavoro.html"
     },
     {
       "id": "it-a2-passato-prossimo-essere-avere",
@@ -17055,16 +17175,6 @@
       "url": "https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/topics/servizi-pubblici-e-moduli.html"
     },
     {
-      "id": "it-a2-sport-e-tempo-libero",
-      "lang": "it",
-      "level": "a2",
-      "slug": "sport-e-tempo-libero",
-      "title": "Sport e Tempo Libero",
-      "subtitle": "Parlare di hobby e frequenza.",
-      "path": "manuals/it/vocabulary/a2/topics/sport-e-tempo-libero.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/it/vocabulary/a2/topics/sport-e-tempo-libero.html"
-    },
-    {
       "id": "it-a2-stare-per-e-intenzioni",
       "lang": "it",
       "level": "a2",
@@ -17073,16 +17183,6 @@
       "subtitle": "Dire che qualcosa accadrà tra poco.",
       "path": "manuals/it/grammar/a2/topics/stare-per-e-intenzioni.html",
       "url": "https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/topics/stare-per-e-intenzioni.html"
-    },
-    {
-      "id": "it-a2-studi-e-formazione",
-      "lang": "it",
-      "level": "a2",
-      "slug": "studi-e-formazione",
-      "title": "Studi e Formazione",
-      "subtitle": "Raccontare il proprio percorso scolastico.",
-      "path": "manuals/it/communication/a2/topics/studi-e-formazione.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/it/communication/a2/topics/studi-e-formazione.html"
     },
     {
       "id": "it-a2-trapassato-prossimo",
@@ -17999,10 +18099,10 @@
       "lang": "pt",
       "level": "a1",
       "slug": "ser-vs-estar",
-      "title": "Ser vs Estar",
-      "subtitle": "Diferença entre características permanentes e estados temporários",
-      "path": "manuals/pt/grammar/a1/topics/pt-ser-estar.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/pt/grammar/a1/topics/pt-ser-estar.html"
+      "title": "Page Moved",
+      "subtitle": "",
+      "path": "manuals/pt/grammar/a1/topics/ser-vs-estar.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/pt/grammar/a1/topics/ser-vs-estar.html"
     },
     {
       "id": "pt-a1-verbos-reflexivos",
@@ -18183,16 +18283,6 @@
       "subtitle": "Полное спряжение «быть» + слова-сигналы будущего",
       "path": "manuals/ru/grammar/a1/topics/budushchee-vremya-spryazhenie.html",
       "url": "https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/budushchee-vremya-spryazhenie.html"
-    },
-    {
-      "id": "ru-a1-chisla-dni-mesyatsy",
-      "lang": "ru",
-      "level": "a1",
-      "slug": "chisla-dni-mesyatsy",
-      "title": "Числа, дни, месяцы",
-      "subtitle": "Считаем и говорим о датах",
-      "path": "manuals/ru/vocabulary/a1/topics/chisla-dni-mesyatsy.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/ru/vocabulary/a1/topics/chisla-dni-mesyatsy.html"
     },
     {
       "id": "ru-a1-chislitelnye-i-padezh",
@@ -18489,10 +18579,10 @@
       "lang": "ru",
       "level": "a1",
       "slug": "mnozhestvennoe-chislo",
-      "title": "Множественное число существительных",
-      "subtitle": "Именительный падеж множественного числа (-ы / -и, -а / -я)",
-      "path": "manuals/ru/grammar/a1/topics/mnozhestvennoe-chislo-sushchestvitelnykh.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/mnozhestvennoe-chislo-sushchestvitelnykh.html"
+      "title": "Page Moved",
+      "subtitle": "",
+      "path": "manuals/ru/grammar/a1/topics/mnozhestvennoe-chislo.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/mnozhestvennoe-chislo.html"
     },
     {
       "id": "ru-a1-mnozhestvennoe-chislo-sushchestvitelnykh",
@@ -18619,10 +18709,10 @@
       "lang": "ru",
       "level": "a1",
       "slug": "osobyy-glagol-khotet",
-      "title": "Особый глагол: хотеть",
-      "subtitle": "Единственный глагол, который использует оба спряжения сразу",
-      "path": "manuals/ru/grammar/a1/topics/glagol-khotet.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/glagol-khotet.html"
+      "title": "Page Moved",
+      "subtitle": "",
+      "path": "manuals/ru/grammar/a1/topics/osobyy-glagol-khotet.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/osobyy-glagol-khotet.html"
     },
     {
       "id": "ru-a1-otritsatelnye-mestoimeniya-nikto-nishto",
@@ -18659,10 +18749,10 @@
       "lang": "ru",
       "level": "a1",
       "slug": "poryadkovye-chislitelnye",
-      "title": "Порядковые числительные",
-      "subtitle": "Первый, второй, третий — они ведут себя как прилагательные",
-      "path": "manuals/ru/grammar/a1/topics/poryadkovye-chislitelnye-1-10.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/poryadkovye-chislitelnye-1-10.html"
+      "title": "Page Moved",
+      "subtitle": "",
+      "path": "manuals/ru/grammar/a1/topics/poryadkovye-chislitelnye.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/poryadkovye-chislitelnye.html"
     },
     {
       "id": "ru-a1-poryadkovye-chislitelnye-1-10",
@@ -18699,10 +18789,10 @@
       "lang": "ru",
       "level": "a1",
       "slug": "povelitelnoe-naklonenie",
-      "title": "Повелительное наклонение",
-      "subtitle": "Инструкции, просьбы и запреты — две формы вежливости",
-      "path": "manuals/ru/grammar/a1/topics/povelitelnoe-naklonenie-imperativ.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/povelitelnoe-naklonenie-imperativ.html"
+      "title": "Page Moved",
+      "subtitle": "",
+      "path": "manuals/ru/grammar/a1/topics/povelitelnoe-naklonenie.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/povelitelnoe-naklonenie.html"
     },
     {
       "id": "ru-a1-povelitelnoe-naklonenie-imperativ",
@@ -19155,16 +19245,6 @@
       "url": "https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/ves-kazhdyy-nikto-nishto.html"
     },
     {
-      "id": "ru-a1-vezhlivye-prosby-i-poveleniya",
-      "lang": "ru",
-      "level": "a1",
-      "slug": "vezhlivye-prosby-i-poveleniya",
-      "title": "Формулы вежливости и просьбы",
-      "subtitle": "Скажите, пожалуйста. Будьте добры. Извините.",
-      "path": "manuals/ru/communication/a1/topics/vezhlivye-prosby-i-poveleniya.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/ru/communication/a1/topics/vezhlivye-prosby-i-poveleniya.html"
-    },
-    {
       "id": "ru-a1-vinitelnyy-padezh",
       "lang": "ru",
       "level": "a1",
@@ -19209,10 +19289,10 @@
       "lang": "ru",
       "level": "a1",
       "slug": "voprositelnye-slova",
-      "title": "Вопросительные слова",
-      "subtitle": "Как спрашивать информацию",
-      "path": "manuals/ru/grammar/a1/topics/voprositelnye-slova-kto-chto-gde-kuda.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/voprositelnye-slova-kto-chto-gde-kuda.html"
+      "title": "Page Moved",
+      "subtitle": "",
+      "path": "manuals/ru/grammar/a1/topics/voprositelnye-slova.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/voprositelnye-slova.html"
     },
     {
       "id": "ru-a1-voprositelnye-slova-kto-chto-gde-kuda",
@@ -19243,16 +19323,6 @@
       "subtitle": "По-моему, кажется, конечно, наверное.",
       "path": "manuals/ru/grammar/a1/topics/vvodnye-slova-kazhetsya-po-moemu.html",
       "url": "https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/vvodnye-slova-kazhetsya-po-moemu.html"
-    },
-    {
-      "id": "ru-a1-ya-khotel-by-khotite",
-      "lang": "ru",
-      "level": "a1",
-      "slug": "ya-khotel-by-khotite",
-      "title": "Я хотел(а) бы... / Хотите...?",
-      "subtitle": "Вежливая просьба и предложение",
-      "path": "manuals/ru/communication/a1/topics/ya-khotel-by-khotite.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/ru/communication/a1/topics/ya-khotel-by-khotite.html"
     },
     {
       "id": "ru-a1-zvonkie-i-glukhie-soglasnye",
