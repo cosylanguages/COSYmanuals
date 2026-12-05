@@ -9,7 +9,7 @@
     "check:links": "node scripts/check-internal-links.mjs --strict manuals && node scripts/check-internal-links.mjs --strict library"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.14.0",
+    "@axe-core/playwright": "4.14.1",
     "playwright": "1.64.1"
   }
 }
