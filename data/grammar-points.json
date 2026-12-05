@@ -2491,8 +2491,8 @@
       "slug": "numbers-dates",
       "title": "Numbers, Days & Months",
       "subtitle": "Counting & talking about dates",
-      "path": "manuals/en/grammar/a1/topics/numbers-dates.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/en/grammar/a1/topics/numbers-dates.html"
+      "path": "manuals/en/vocabulary/a1/topics/numbers-dates.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/en/vocabulary/a1/topics/numbers-dates.html"
     },
     {
       "id": "en-a1-part-1-building-blocks",
@@ -2801,8 +2801,8 @@
       "slug": "telling-time",
       "title": "Telling the Time",
       "subtitle": "Clocks, hours & seasons",
-      "path": "manuals/en/grammar/a1/topics/telling-time.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/en/grammar/a1/topics/telling-time.html"
+      "path": "manuals/en/vocabulary/a1/topics/telling-time.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/en/vocabulary/a1/topics/telling-time.html"
     },
     {
       "id": "en-a1-there-is-are",
@@ -2901,8 +2901,8 @@
       "slug": "work-collocations",
       "title": "Work Collocations: Have, Make, Do, Take, Send",
       "subtitle": "Verbs that go together with work words",
-      "path": "manuals/en/grammar/a1/topics/work-collocations.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/en/grammar/a1/topics/work-collocations.html"
+      "path": "manuals/en/vocabulary/a1/topics/work-collocations.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/en/vocabulary/a1/topics/work-collocations.html"
     },
     {
       "id": "en-a2-as-as",
@@ -5361,8 +5361,8 @@
       "slug": "appelez-une-ambulance-la-police",
       "title": "Appelez une ambulance ! Appelez la police !",
       "subtitle": "Donner l'alerte.",
-      "path": "manuals/fr/grammar/a1/topics/appelez-une-ambulance-la-police.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/appelez-une-ambulance-la-police.html"
+      "path": "manuals/fr/communication/a1/topics/appelez-une-ambulance-la-police.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/fr/communication/a1/topics/appelez-une-ambulance-la-police.html"
     },
     {
       "id": "fr-a1-articles",
@@ -5771,8 +5771,8 @@
       "slug": "formules-de-politesse-sociales",
       "title": "Les formules de politesse sociales",
       "subtitle": "Bonjour, merci, s'il vous plaît, excusez-moi, au revoir.",
-      "path": "manuals/fr/grammar/a1/topics/formules-de-politesse-sociales.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/formules-de-politesse-sociales.html"
+      "path": "manuals/fr/communication/a1/topics/formules-de-politesse-sociales.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/fr/communication/a1/topics/formules-de-politesse-sociales.html"
     },
     {
       "id": "fr-a1-francais-monde-1",
@@ -6031,8 +6031,8 @@
       "slug": "jai-besoin-dun-medicament-pour",
       "title": "J'ai besoin d'un médicament pour…",
       "subtitle": "Demander un remède à la pharmacie.",
-      "path": "manuals/fr/grammar/a1/topics/jai-besoin-dun-medicament-pour.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/jai-besoin-dun-medicament-pour.html"
+      "path": "manuals/fr/communication/a1/topics/jai-besoin-dun-medicament-pour.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/fr/communication/a1/topics/jai-besoin-dun-medicament-pour.html"
     },
     {
       "id": "fr-a1-jai-je-nai-pas-de",
@@ -6071,8 +6071,8 @@
       "slug": "jai-une-reservation-au-nom-de",
       "title": "J'ai une réservation au nom de…",
       "subtitle": "S'annoncer à l'hôtel ou au restaurant.",
-      "path": "manuals/fr/grammar/a1/topics/jai-une-reservation-au-nom-de.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/jai-une-reservation-au-nom-de.html"
+      "path": "manuals/fr/communication/a1/topics/jai-une-reservation-au-nom-de.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/fr/communication/a1/topics/jai-une-reservation-au-nom-de.html"
     },
     {
       "id": "fr-a1-je-ne-mange-pas-de",
@@ -6331,8 +6331,8 @@
       "slug": "ou-puis-je-changer-de-largent",
       "title": "Où puis-je changer de l'argent ?",
       "subtitle": "Demander un service de change.",
-      "path": "manuals/fr/grammar/a1/topics/ou-puis-je-changer-de-largent.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/ou-puis-je-changer-de-largent.html"
+      "path": "manuals/fr/communication/a1/topics/ou-puis-je-changer-de-largent.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/fr/communication/a1/topics/ou-puis-je-changer-de-largent.html"
     },
     {
       "id": "fr-a1-ou-se-trouve",
@@ -6821,8 +6821,8 @@
       "slug": "sur-place-ou-a-emporter",
       "title": "Sur place ou à emporter ?",
       "subtitle": "Choisir le mode de consommation.",
-      "path": "manuals/fr/grammar/a1/topics/sur-place-ou-a-emporter.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/fr/grammar/a1/topics/sur-place-ou-a-emporter.html"
+      "path": "manuals/fr/communication/a1/topics/sur-place-ou-a-emporter.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/fr/communication/a1/topics/sur-place-ou-a-emporter.html"
     },
     {
       "id": "fr-a1-sur-quel-quai",
@@ -16741,8 +16741,8 @@
       "slug": "curriculum-e-colloquio",
       "title": "Il Curriculum e il Colloquio",
       "subtitle": "Presentarsi a un colloquio di lavoro.",
-      "path": "manuals/it/grammar/a2/topics/curriculum-e-colloquio.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/topics/curriculum-e-colloquio.html"
+      "path": "manuals/it/communication/a2/topics/curriculum-e-colloquio.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/it/communication/a2/topics/curriculum-e-colloquio.html"
     },
     {
       "id": "it-a2-dal-medico",
@@ -16751,8 +16751,8 @@
       "slug": "dal-medico",
       "title": "Dal Medico",
       "subtitle": "Descrivere sintomi e capire le indicazioni.",
-      "path": "manuals/it/grammar/a2/topics/dal-medico.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/topics/dal-medico.html"
+      "path": "manuals/it/communication/a2/topics/dal-medico.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/it/communication/a2/topics/dal-medico.html"
     },
     {
       "id": "it-a2-dare-consigli",
@@ -16891,8 +16891,8 @@
       "slug": "in-albergo",
       "title": "In Albergo",
       "subtitle": "Prenotare, chiedere e risolvere problemi.",
-      "path": "manuals/it/grammar/a2/topics/in-albergo.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/topics/in-albergo.html"
+      "path": "manuals/it/communication/a2/topics/in-albergo.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/it/communication/a2/topics/in-albergo.html"
     },
     {
       "id": "it-a2-l-articolo-partitivo",
@@ -16921,8 +16921,8 @@
       "slug": "media-e-tecnologia",
       "title": "Media e Tecnologia",
       "subtitle": "Parlare di abitudini digitali.",
-      "path": "manuals/it/grammar/a2/topics/media-e-tecnologia.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/topics/media-e-tecnologia.html"
+      "path": "manuals/it/vocabulary/a2/topics/media-e-tecnologia.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/it/vocabulary/a2/topics/media-e-tecnologia.html"
     },
     {
       "id": "it-a2-molto-poco-troppo",
@@ -16951,8 +16951,8 @@
       "slug": "parlare-del-proprio-lavoro",
       "title": "Parlare del Proprio Lavoro",
       "subtitle": "Descrivere mansioni, orari e ambiente.",
-      "path": "manuals/it/grammar/a2/topics/parlare-del-proprio-lavoro.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/topics/parlare-del-proprio-lavoro.html"
+      "path": "manuals/it/communication/a2/topics/parlare-del-proprio-lavoro.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/it/communication/a2/topics/parlare-del-proprio-lavoro.html"
     },
     {
       "id": "it-a2-passato-prossimo-essere-avere",
@@ -17061,8 +17061,8 @@
       "slug": "sport-e-tempo-libero",
       "title": "Sport e Tempo Libero",
       "subtitle": "Parlare di hobby e frequenza.",
-      "path": "manuals/it/grammar/a2/topics/sport-e-tempo-libero.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/topics/sport-e-tempo-libero.html"
+      "path": "manuals/it/vocabulary/a2/topics/sport-e-tempo-libero.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/it/vocabulary/a2/topics/sport-e-tempo-libero.html"
     },
     {
       "id": "it-a2-stare-per-e-intenzioni",
@@ -17081,8 +17081,8 @@
       "slug": "studi-e-formazione",
       "title": "Studi e Formazione",
       "subtitle": "Raccontare il proprio percorso scolastico.",
-      "path": "manuals/it/grammar/a2/topics/studi-e-formazione.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/it/grammar/a2/topics/studi-e-formazione.html"
+      "path": "manuals/it/communication/a2/topics/studi-e-formazione.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/it/communication/a2/topics/studi-e-formazione.html"
     },
     {
       "id": "it-a2-trapassato-prossimo",
@@ -18001,8 +18001,8 @@
       "slug": "ser-vs-estar",
       "title": "Ser vs Estar",
       "subtitle": "Diferença entre características permanentes e estados temporários",
-      "path": "manuals/pt/grammar/a1/topics/ser-vs-estar.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/pt/grammar/a1/topics/ser-vs-estar.html"
+      "path": "manuals/pt/grammar/a1/topics/pt-ser-estar.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/pt/grammar/a1/topics/pt-ser-estar.html"
     },
     {
       "id": "pt-a1-verbos-reflexivos",
@@ -18191,8 +18191,8 @@
       "slug": "chisla-dni-mesyatsy",
       "title": "Числа, дни, месяцы",
       "subtitle": "Считаем и говорим о датах",
-      "path": "manuals/ru/grammar/a1/topics/chisla-dni-mesyatsy.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/chisla-dni-mesyatsy.html"
+      "path": "manuals/ru/vocabulary/a1/topics/chisla-dni-mesyatsy.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/ru/vocabulary/a1/topics/chisla-dni-mesyatsy.html"
     },
     {
       "id": "ru-a1-chislitelnye-i-padezh",
@@ -18491,8 +18491,8 @@
       "slug": "mnozhestvennoe-chislo",
       "title": "Множественное число существительных",
       "subtitle": "Именительный падеж множественного числа (-ы / -и, -а / -я)",
-      "path": "manuals/ru/grammar/a1/topics/mnozhestvennoe-chislo.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/mnozhestvennoe-chislo.html"
+      "path": "manuals/ru/grammar/a1/topics/mnozhestvennoe-chislo-sushchestvitelnykh.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/mnozhestvennoe-chislo-sushchestvitelnykh.html"
     },
     {
       "id": "ru-a1-mnozhestvennoe-chislo-sushchestvitelnykh",
@@ -18621,8 +18621,8 @@
       "slug": "osobyy-glagol-khotet",
       "title": "Особый глагол: хотеть",
       "subtitle": "Единственный глагол, который использует оба спряжения сразу",
-      "path": "manuals/ru/grammar/a1/topics/osobyy-glagol-khotet.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/osobyy-glagol-khotet.html"
+      "path": "manuals/ru/grammar/a1/topics/glagol-khotet.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/glagol-khotet.html"
     },
     {
       "id": "ru-a1-otritsatelnye-mestoimeniya-nikto-nishto",
@@ -18661,8 +18661,8 @@
       "slug": "poryadkovye-chislitelnye",
       "title": "Порядковые числительные",
       "subtitle": "Первый, второй, третий — они ведут себя как прилагательные",
-      "path": "manuals/ru/grammar/a1/topics/poryadkovye-chislitelnye.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/poryadkovye-chislitelnye.html"
+      "path": "manuals/ru/grammar/a1/topics/poryadkovye-chislitelnye-1-10.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/poryadkovye-chislitelnye-1-10.html"
     },
     {
       "id": "ru-a1-poryadkovye-chislitelnye-1-10",
@@ -18701,8 +18701,8 @@
       "slug": "povelitelnoe-naklonenie",
       "title": "Повелительное наклонение",
       "subtitle": "Инструкции, просьбы и запреты — две формы вежливости",
-      "path": "manuals/ru/grammar/a1/topics/povelitelnoe-naklonenie.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/povelitelnoe-naklonenie.html"
+      "path": "manuals/ru/grammar/a1/topics/povelitelnoe-naklonenie-imperativ.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/povelitelnoe-naklonenie-imperativ.html"
     },
     {
       "id": "ru-a1-povelitelnoe-naklonenie-imperativ",
@@ -19161,8 +19161,8 @@
       "slug": "vezhlivye-prosby-i-poveleniya",
       "title": "Формулы вежливости и просьбы",
       "subtitle": "Скажите, пожалуйста. Будьте добры. Извините.",
-      "path": "manuals/ru/grammar/a1/topics/vezhlivye-prosby-i-poveleniya.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/vezhlivye-prosby-i-poveleniya.html"
+      "path": "manuals/ru/communication/a1/topics/vezhlivye-prosby-i-poveleniya.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/ru/communication/a1/topics/vezhlivye-prosby-i-poveleniya.html"
     },
     {
       "id": "ru-a1-vinitelnyy-padezh",
@@ -19211,8 +19211,8 @@
       "slug": "voprositelnye-slova",
       "title": "Вопросительные слова",
       "subtitle": "Как спрашивать информацию",
-      "path": "manuals/ru/grammar/a1/topics/voprositelnye-slova.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/voprositelnye-slova.html"
+      "path": "manuals/ru/grammar/a1/topics/voprositelnye-slova-kto-chto-gde-kuda.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/voprositelnye-slova-kto-chto-gde-kuda.html"
     },
     {
       "id": "ru-a1-voprositelnye-slova-kto-chto-gde-kuda",
@@ -19251,8 +19251,8 @@
       "slug": "ya-khotel-by-khotite",
       "title": "Я хотел(а) бы... / Хотите...?",
       "subtitle": "Вежливая просьба и предложение",
-      "path": "manuals/ru/grammar/a1/topics/ya-khotel-by-khotite.html",
-      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/ru/grammar/a1/topics/ya-khotel-by-khotite.html"
+      "path": "manuals/ru/communication/a1/topics/ya-khotel-by-khotite.html",
+      "url": "https://cosylanguages.github.io/COSYmanuals/manuals/ru/communication/a1/topics/ya-khotel-by-khotite.html"
     },
     {
       "id": "ru-a1-zvonkie-i-glukhie-soglasnye",

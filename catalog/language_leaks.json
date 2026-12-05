@@ -1336,16 +1336,6 @@
       ]
     },
     {
-      "path": "manuals/pt/print/full.html",
-      "lang": "pt",
-      "noindex": true,
-      "leaks": 2,
-      "strings": [
-        "Page Moved",
-        "This page has moved to a new location. If you are not redirected automatically, please follow the link below."
-      ]
-    },
-    {
       "path": "manuals/ru/grammar/a1/topics/mnozhestvennoe-chislo.html",
       "lang": "ru",
       "noindex": true,
@@ -1397,16 +1387,6 @@
       "strings": [
         "Page Moved",
         "Redirecting \u00b7 COSYlanguages",
-        "This page has moved to a new location. If you are not redirected automatically, please follow the link below."
-      ]
-    },
-    {
-      "path": "manuals/ru/print/full.html",
-      "lang": "ru",
-      "noindex": true,
-      "leaks": 10,
-      "strings": [
-        "Page Moved",
         "This page has moved to a new location. If you are not redirected automatically, please follow the link below."
       ]
     },
