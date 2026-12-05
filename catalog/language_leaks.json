@@ -159,12 +159,11 @@
       "path": "manuals/ba/general/a1/index.html",
       "lang": "ba",
       "noindex": true,
-      "leaks": 23,
+      "leaks": 21,
       "strings": [
         "Access the complete, topic-by-topic interactive textbooks for BA A1:",
         "BA General Course (A1)",
         "BA General Manual (A1) \u00b7 Student Portal",
-        "COSYmanuals \u00b7 Direct Student Reference Manuals & Coursebooks",
         "Dialogues, speaking tasks, and interactive prompts.",
         "Grammar rules, sentence formulas, and structural explanations.",
         "Keep this link saved for your live lessons and homework. Your teacher will assign specific sections from these manuals.",
@@ -173,7 +172,6 @@
         "Open Vocabulary Manual \u2192",
         "Thematic word lists, key phrases, and target expressions.",
         "Welcome to your course manual directory. Below you can access your core study manuals, topic lesson pages, and print editions for this level.",
-        "\ud83c\udf10 Part of the COSY Family",
         "\ud83c\udf93 Student Course Manuals \u00b7 BA",
         "\ud83c\udfaf Student Direct Access:",
         "\ud83d\udcac Communication",
@@ -354,12 +352,11 @@
       "path": "manuals/ba/general/b2/index.html",
       "lang": "ba",
       "noindex": true,
-      "leaks": 21,
+      "leaks": 19,
       "strings": [
         "Access the complete, topic-by-topic interactive textbooks for BA B2:",
         "BA General Course (B2)",
         "BA General Manual (B2) \u00b7 Student Portal",
-        "COSYmanuals \u00b7 Direct Student Reference Manuals & Coursebooks",
         "Dialogues, speaking tasks, and interactive prompts.",
         "Grammar rules, sentence formulas, and structural explanations.",
         "Keep this link saved for your live lessons and homework. Your teacher will assign specific sections from these manuals.",
@@ -368,7 +365,6 @@
         "Open Vocabulary Manual \u2192",
         "Thematic word lists, key phrases, and target expressions.",
         "Welcome to your course manual directory. Below you can access your core study manuals, topic lesson pages, and print editions for this level.",
-        "\ud83c\udf10 Part of the COSY Family",
         "\ud83c\udf93 Student Course Manuals \u00b7 BA",
         "\ud83c\udfaf Student Direct Access:",
         "\ud83d\udcac Communication",
@@ -443,15 +439,6 @@
       ]
     },
     {
-      "path": "manuals/ba/teacher-access.html",
-      "lang": "ba",
-      "noindex": true,
-      "leaks": 1,
-      "strings": [
-        "\ud83c\udf10 Part of the COSY Family"
-      ]
-    },
-    {
       "path": "manuals/cv/index-a1.html",
       "lang": "cv",
       "noindex": true,
@@ -469,15 +456,6 @@
       "leaks": 1,
       "strings": [
         "Unit 1: Grammar & Vocabulary Foundation (CV)"
-      ]
-    },
-    {
-      "path": "manuals/cv/teacher-access.html",
-      "lang": "cv",
-      "noindex": true,
-      "leaks": 1,
-      "strings": [
-        "\ud83c\udf10 Part of the COSY Family"
       ]
     },
     {
@@ -637,10 +615,9 @@
       "path": "manuals/hy/general/a1/index.html",
       "lang": "hy",
       "noindex": true,
-      "leaks": 23,
+      "leaks": 21,
       "strings": [
         "Access the complete, topic-by-topic interactive textbooks for HY A1:",
-        "COSYmanuals \u00b7 Direct Student Reference Manuals & Coursebooks",
         "Dialogues, speaking tasks, and interactive prompts.",
         "Grammar rules, sentence formulas, and structural explanations.",
         "HY General Course (A1)",
@@ -651,7 +628,6 @@
         "Open Vocabulary Manual \u2192",
         "Thematic word lists, key phrases, and target expressions.",
         "Welcome to your course manual directory. Below you can access your core study manuals, topic lesson pages, and print editions for this level.",
-        "\ud83c\udf10 Part of the COSY Family",
         "\ud83c\udf93 Student Course Manuals \u00b7 HY",
         "\ud83c\udfaf Student Direct Access:",
         "\ud83d\udcac Communication",
@@ -830,10 +806,9 @@
       "path": "manuals/hy/general/c1/index.html",
       "lang": "hy",
       "noindex": true,
-      "leaks": 21,
+      "leaks": 19,
       "strings": [
         "Access the complete, topic-by-topic interactive textbooks for HY C1:",
-        "COSYmanuals \u00b7 Direct Student Reference Manuals & Coursebooks",
         "Dialogues, speaking tasks, and interactive prompts.",
         "Grammar rules, sentence formulas, and structural explanations.",
         "HY General Course (C1)",
@@ -844,7 +819,6 @@
         "Open Vocabulary Manual \u2192",
         "Thematic word lists, key phrases, and target expressions.",
         "Welcome to your course manual directory. Below you can access your core study manuals, topic lesson pages, and print editions for this level.",
-        "\ud83c\udf10 Part of the COSY Family",
         "\ud83c\udf93 Student Course Manuals \u00b7 HY",
         "\ud83c\udfaf Student Direct Access:",
         "\ud83d\udcac Communication",
@@ -915,15 +889,6 @@
       "leaks": 1,
       "strings": [
         "Unit 1: Grammar & Vocabulary Foundation (HY)"
-      ]
-    },
-    {
-      "path": "manuals/hy/teacher-access.html",
-      "lang": "hy",
-      "noindex": true,
-      "leaks": 1,
-      "strings": [
-        "\ud83c\udf10 Part of the COSY Family"
       ]
     },
     {
@@ -1083,10 +1048,9 @@
       "path": "manuals/ka/general/a1/index.html",
       "lang": "ka",
       "noindex": true,
-      "leaks": 23,
+      "leaks": 21,
       "strings": [
         "Access the complete, topic-by-topic interactive textbooks for KA A1:",
-        "COSYmanuals \u00b7 Direct Student Reference Manuals & Coursebooks",
         "Dialogues, speaking tasks, and interactive prompts.",
         "Grammar rules, sentence formulas, and structural explanations.",
         "KA General Course (A1)",
@@ -1097,7 +1061,6 @@
         "Open Vocabulary Manual \u2192",
         "Thematic word lists, key phrases, and target expressions.",
         "Welcome to your course manual directory. Below you can access your core study manuals, topic lesson pages, and print editions for this level.",
-        "\ud83c\udf10 Part of the COSY Family",
         "\ud83c\udf93 Student Course Manuals \u00b7 KA",
         "\ud83c\udfaf Student Direct Access:",
         "\ud83d\udcac Communication",
@@ -1276,10 +1239,9 @@
       "path": "manuals/ka/general/c1/index.html",
       "lang": "ka",
       "noindex": true,
-      "leaks": 21,
+      "leaks": 19,
       "strings": [
         "Access the complete, topic-by-topic interactive textbooks for KA C1:",
-        "COSYmanuals \u00b7 Direct Student Reference Manuals & Coursebooks",
         "Dialogues, speaking tasks, and interactive prompts.",
         "Grammar rules, sentence formulas, and structural explanations.",
         "KA General Course (C1)",
@@ -1290,7 +1252,6 @@
         "Open Vocabulary Manual \u2192",
         "Thematic word lists, key phrases, and target expressions.",
         "Welcome to your course manual directory. Below you can access your core study manuals, topic lesson pages, and print editions for this level.",
-        "\ud83c\udf10 Part of the COSY Family",
         "\ud83c\udf93 Student Course Manuals \u00b7 KA",
         "\ud83c\udfaf Student Direct Access:",
         "\ud83d\udcac Communication",
@@ -1364,12 +1325,89 @@
       ]
     },
     {
-      "path": "manuals/ka/teacher-access.html",
-      "lang": "ka",
+      "path": "manuals/pt/grammar/a1/topics/ser-vs-estar.html",
+      "lang": "pt",
       "noindex": true,
-      "leaks": 1,
+      "leaks": 3,
       "strings": [
-        "\ud83c\udf10 Part of the COSY Family"
+        "Page Moved",
+        "Redirecting \u00b7 COSYlanguages",
+        "This page has moved to a new location. If you are not redirected automatically, please follow the link below."
+      ]
+    },
+    {
+      "path": "manuals/pt/print/full.html",
+      "lang": "pt",
+      "noindex": true,
+      "leaks": 2,
+      "strings": [
+        "Page Moved",
+        "This page has moved to a new location. If you are not redirected automatically, please follow the link below."
+      ]
+    },
+    {
+      "path": "manuals/ru/grammar/a1/topics/mnozhestvennoe-chislo.html",
+      "lang": "ru",
+      "noindex": true,
+      "leaks": 3,
+      "strings": [
+        "Page Moved",
+        "Redirecting \u00b7 COSYlanguages",
+        "This page has moved to a new location. If you are not redirected automatically, please follow the link below."
+      ]
+    },
+    {
+      "path": "manuals/ru/grammar/a1/topics/osobyy-glagol-khotet.html",
+      "lang": "ru",
+      "noindex": true,
+      "leaks": 3,
+      "strings": [
+        "Page Moved",
+        "Redirecting \u00b7 COSYlanguages",
+        "This page has moved to a new location. If you are not redirected automatically, please follow the link below."
+      ]
+    },
+    {
+      "path": "manuals/ru/grammar/a1/topics/poryadkovye-chislitelnye.html",
+      "lang": "ru",
+      "noindex": true,
+      "leaks": 3,
+      "strings": [
+        "Page Moved",
+        "Redirecting \u00b7 COSYlanguages",
+        "This page has moved to a new location. If you are not redirected automatically, please follow the link below."
+      ]
+    },
+    {
+      "path": "manuals/ru/grammar/a1/topics/povelitelnoe-naklonenie.html",
+      "lang": "ru",
+      "noindex": true,
+      "leaks": 3,
+      "strings": [
+        "Page Moved",
+        "Redirecting \u00b7 COSYlanguages",
+        "This page has moved to a new location. If you are not redirected automatically, please follow the link below."
+      ]
+    },
+    {
+      "path": "manuals/ru/grammar/a1/topics/voprositelnye-slova.html",
+      "lang": "ru",
+      "noindex": true,
+      "leaks": 3,
+      "strings": [
+        "Page Moved",
+        "Redirecting \u00b7 COSYlanguages",
+        "This page has moved to a new location. If you are not redirected automatically, please follow the link below."
+      ]
+    },
+    {
+      "path": "manuals/ru/print/full.html",
+      "lang": "ru",
+      "noindex": true,
+      "leaks": 10,
+      "strings": [
+        "Page Moved",
+        "This page has moved to a new location. If you are not redirected automatically, please follow the link below."
       ]
     },
     {
@@ -1530,10 +1568,9 @@
       "path": "manuals/tt/general/a1/index.html",
       "lang": "tt",
       "noindex": true,
-      "leaks": 23,
+      "leaks": 21,
       "strings": [
         "Access the complete, topic-by-topic interactive textbooks for TT A1:",
-        "COSYmanuals \u00b7 Direct Student Reference Manuals & Coursebooks",
         "Dialogues, speaking tasks, and interactive prompts.",
         "Grammar rules, sentence formulas, and structural explanations.",
         "Keep this link saved for your live lessons and homework. Your teacher will assign specific sections from these manuals.",
@@ -1544,7 +1581,6 @@
         "TT General Manual (A1) \u00b7 Student Portal",
         "Thematic word lists, key phrases, and target expressions.",
         "Welcome to your course manual directory. Below you can access your core study manuals, topic lesson pages, and print editions for this level.",
-        "\ud83c\udf10 Part of the COSY Family",
         "\ud83c\udf93 Student Course Manuals \u00b7 TT",
         "\ud83c\udfaf Student Direct Access:",
         "\ud83d\udcac Communication",
@@ -1725,10 +1761,9 @@
       "path": "manuals/tt/general/b2/index.html",
       "lang": "tt",
       "noindex": true,
-      "leaks": 21,
+      "leaks": 19,
       "strings": [
         "Access the complete, topic-by-topic interactive textbooks for TT B2:",
-        "COSYmanuals \u00b7 Direct Student Reference Manuals & Coursebooks",
         "Dialogues, speaking tasks, and interactive prompts.",
         "Grammar rules, sentence formulas, and structural explanations.",
         "Keep this link saved for your live lessons and homework. Your teacher will assign specific sections from these manuals.",
@@ -1739,7 +1774,6 @@
         "TT General Manual (B2) \u00b7 Student Portal",
         "Thematic word lists, key phrases, and target expressions.",
         "Welcome to your course manual directory. Below you can access your core study manuals, topic lesson pages, and print editions for this level.",
-        "\ud83c\udf10 Part of the COSY Family",
         "\ud83c\udf93 Student Course Manuals \u00b7 TT",
         "\ud83c\udfaf Student Direct Access:",
         "\ud83d\udcac Communication",
@@ -1822,15 +1856,6 @@
       "leaks": 1,
       "strings": [
         "Unit 1: Grammar & Vocabulary Foundation (TT)"
-      ]
-    },
-    {
-      "path": "manuals/tt/teacher-access.html",
-      "lang": "tt",
-      "noindex": true,
-      "leaks": 1,
-      "strings": [
-        "\ud83c\udf10 Part of the COSY Family"
       ]
     },
     {
