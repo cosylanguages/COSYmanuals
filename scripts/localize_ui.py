@@ -18,7 +18,7 @@ APPLY = set(DATA["apply"]); ROWS = DATA["strings"]; PATS = [(re.compile(p["regex
 EN = {re.sub(r"\s+", " ", r["en"]).strip(): r for r in ROWS}
 TOKEN = re.compile(r"<(script|style)\b.*?</\1>|(>)([^<>]+)(?=<)", re.S | re.I)
 HTML_TAG = re.compile(r"<html\b[^>]*>", re.I)
-# "Unidad 0: Unidad 0: Primeros Pasos": the source repeated the heading prefix; keep it once
+# "Unidad 1: Unidad 1: Primeros Pasos": the source repeated the heading prefix; keep it once
 DUP = re.compile(r"^(?P<w>[^\W\d_]+ \d+[\s\u00a0]*:)\s*(?P=w)\s*")
 
 def norm(t): return re.sub(r"\s+", " ", html.unescape(t)).strip()

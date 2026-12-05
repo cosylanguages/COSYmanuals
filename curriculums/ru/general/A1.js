@@ -1,7 +1,7 @@
 if(!window.curriculumData) window.curriculumData = {};
 window.curriculumData.ru_a1 = [
 {
-  id:'u0', num:0, color:'#10B981', label:'Раздел 0: Первые шаги (A1)',
+  id:'u0', num:0, color:'#10B981', label:'Первые шаги (A1)',
   arc:'Приветствия → Алфавит → Числа 1-20 → Базовое произношение',
   lessons_count:5,
   lessons:[

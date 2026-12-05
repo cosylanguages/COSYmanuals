@@ -2,7 +2,7 @@
 
 > **Derived Manual Document**: Extracted automatically from COSYplatform curriculum source dataset. Do not hand-edit directly.
 
-## Unit 0: 0 нче бүлек: Беренче адымнар (A1)
+## Беренче адымнар (A1)
 
 ### Lesson 1: Сәлам һәм Рәхим итегез
 

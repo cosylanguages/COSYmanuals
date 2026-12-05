@@ -2,7 +2,7 @@
 
 > **Derived Manual Document**: Extracted automatically from COSYplatform curriculum source dataset. Do not hand-edit directly.
 
-## Unit 0: Unidade 0: Primeiros Passos (A1)
+## Primeiros Passos (A1)
 
 ### Lesson 1: Olá & Bem-vindos
 
