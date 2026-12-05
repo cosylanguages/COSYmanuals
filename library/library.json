@@ -960,6 +960,12 @@
           "level": "A2",
           "meta": "5 topics",
           "path": "manuals/it/communication/a2/index.html"
+        },
+        {
+          "label": "Communication",
+          "level": "B1",
+          "meta": "5 topics",
+          "path": "manuals/it/communication/b1/index.html"
         }
       ],
       "name": "Italian",
@@ -971,6 +977,18 @@
           "level": "A1",
           "meta": "3 manuals",
           "path": "manuals/it/general/a1/index.html"
+        },
+        {
+          "label": "General",
+          "level": "A2",
+          "meta": "3 manuals",
+          "path": "manuals/it/general/a2/index.html"
+        },
+        {
+          "label": "General",
+          "level": "B1",
+          "meta": "3 manuals",
+          "path": "manuals/it/general/b1/index.html"
         }
       ]
     },
@@ -1058,6 +1076,12 @@
           "path": "manuals/el/grammar/a2/index.html"
         },
         {
+          "label": "Grammar",
+          "level": "B1",
+          "meta": "26 topics",
+          "path": "manuals/el/grammar/b1/index.html"
+        },
+        {
           "label": "Vocabulary",
           "level": "A1",
           "meta": "23 topics",
@@ -1070,10 +1094,28 @@
           "path": "manuals/el/vocabulary/a2/index.html"
         },
         {
+          "label": "Vocabulary",
+          "level": "B1",
+          "meta": "5 topics",
+          "path": "manuals/el/vocabulary/b1/index.html"
+        },
+        {
           "label": "Communication",
           "level": "A1",
           "meta": "17 topics",
           "path": "manuals/el/communication/a1/index.html"
+        },
+        {
+          "label": "Communication",
+          "level": "A2",
+          "meta": "5 topics",
+          "path": "manuals/el/communication/a2/index.html"
+        },
+        {
+          "label": "Communication",
+          "level": "B1",
+          "meta": "5 topics",
+          "path": "manuals/el/communication/b1/index.html"
         }
       ],
       "name": "Greek",
@@ -1085,6 +1127,18 @@
           "level": "A1",
           "meta": "3 manuals",
           "path": "manuals/el/general/a1/index.html"
+        },
+        {
+          "label": "General",
+          "level": "A2",
+          "meta": "3 manuals",
+          "path": "manuals/el/general/a2/index.html"
+        },
+        {
+          "label": "General",
+          "level": "B1",
+          "meta": "3 manuals",
+          "path": "manuals/el/general/b1/index.html"
         },
         {
           "label": "Exam",

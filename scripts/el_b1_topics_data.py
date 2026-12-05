@@ -20,6 +20,11 @@ def T(slug, title, subtitle, eyebrow, outcome, examples, formula, table, rule, *
                   ('Ποια πρόταση είναι σωστή;', ['η πρόταση με τη δομή του πίνακα', 'η πρόταση χωρίς σύνδεση'], 0, rule)],
         memory=formula, connect=[])
     data.update(kw)
+    if len(data['practice']) < 3:
+        wrong, right = data['traps'][0]
+        data['practice'].append(
+            (f'Ποιο είναι το συχνό λάθος στη δομή «{title}»;', [wrong, right], 1, data['rule'])
+        )
     return data
 
 
