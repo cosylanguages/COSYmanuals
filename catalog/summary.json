@@ -50,13 +50,13 @@
   },
   "el": {
    "english_leak_pages": 0,
-   "hub": 15,
+   "hub": 16,
    "lang_wrong": 0,
    "other_stub": 0,
-   "pages": 253,
+   "pages": 257,
    "topic_real": 150,
    "topic_stub": 0,
-   "track_manual": 6,
+   "track_manual": 9,
    "unit": 79,
    "visual_pages": 107
   },
@@ -110,13 +110,13 @@
   },
   "it": {
    "english_leak_pages": 0,
-   "hub": 19,
+   "hub": 21,
    "lang_wrong": 0,
    "other_stub": 0,
-   "pages": 309,
+   "pages": 317,
    "topic_real": 157,
    "topic_stub": 0,
-   "track_manual": 3,
+   "track_manual": 9,
    "unit": 120,
    "visual_pages": 106
   },
@@ -587,5 +587,5 @@
    0
   ]
  },
- "total_pages": 4758
+ "total_pages": 4770
 }
