@@ -2,10 +2,10 @@
   "title": "Meisterfaden für verwirrende deutsche Grammatikstrukturen (A vs B)",
   "language": "de",
   "levels": {
-    "a0_a2": [
+    "a1_a2": [
       {
         "id": "sie-vs-sie-vs-sie",
-        "level": "A0-A1",
+        "level": "A1",
         "point": "sie (Singular) vs sie (Plural) vs Sie (Höflichkeitsform)",
         "core_difference": "Großschreibung und Verbkonjugation unterscheiden das weibliche 'sie', das plurale 'sie' und das höfliche 'Sie'.",
         "usage_a": "sie (3. Person Singular) verlangt die Verbendung -t (z. B. sie wohnt).",
@@ -17,7 +17,7 @@
       },
       {
         "id": "kein-vs-nicht",
-        "level": "A0-A1",
+        "level": "A1",
         "point": "kein vs nicht (Deutsche Verneinung)",
         "core_difference": "Verwenden Sie 'kein' zur Verneinung von Nomen mit unbestimmtem oder ohne Artikel; verwenden Sie 'nicht' für Verben, Adjektive und bestimmte Nomen.",
         "usage_a": "kein wird wie der unbestimmte Artikel 'ein' dekliniert und verneint Substantive.",

@@ -2,10 +2,10 @@
   "title": "Master Guide to Confusing English Grammar Usage (A vs B)",
   "language": "en",
   "levels": {
-    "a0_a2": [
+    "a1_a2": [
       {
         "id": "a-vs-an",
-        "level": "A0-A1",
+        "level": "A1",
         "point": "a vs an",
         "core_difference": "Use 'a' before consonant sounds; use 'an' before vowel sounds.",
         "usage_a": "Use 'a' when the next word begins with a consonant sound (e.g. a car, a university /j-sound/).",
@@ -17,7 +17,7 @@
       },
       {
         "id": "a-vs-the",
-        "level": "A0-A1",
+        "level": "A1",
         "point": "a / an vs the vs zero article (Ø)",
         "core_difference": "a/an = non-specific singular countable; the = specific/known; Ø = general plural/uncountable.",
         "usage_a": "Use a/an when introducing something for the first time or any one of a category.",
@@ -29,7 +29,7 @@
       },
       {
         "id": "present-simple-vs-continuous",
-        "level": "A0-A1",
+        "level": "A1",
         "point": "Present Simple vs Present Continuous",
         "core_difference": "Present Simple = habits, routines, facts. Present Continuous = actions happening right now or temporary situations.",
         "usage_a": "Present Simple for permanent truths and regular habits (always, usually, every day).",
@@ -41,7 +41,7 @@
       },
       {
         "id": "because-vs-so",
-        "level": "A0-A1",
+        "level": "A1",
         "point": "because vs so",
         "core_difference": "Use 'because' to state the reason/cause (Why?); use 'so' to state the result/effect (What happened next?).",
         "usage_a": "Use 'because' followed by the cause/reason for an action.",

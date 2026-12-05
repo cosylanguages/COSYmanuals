@@ -9,7 +9,7 @@ This document establishes the official synchronization policy and authority hier
 To prevent data divergence, duplicate maintenance, and drift across ecosystem repositories:
 
 1. **Vocabulary Canon Authority**:
-   - `vocabulary/_canonical/en/A0-A1_master.json` in **COSYlanguages** is the **sole writable master copy** of the A0-A1 English vocabulary canon for the entire COSY ecosystem.
+   - `vocabulary/_canonical/en/A1_master.json` in **COSYlanguages** is the **sole writable master copy** of the A1 English vocabulary canon for the entire COSY ecosystem.
 2. **Curriculum Canon Authority**:
    - `curriculums/<lang>/<track>/<LEVEL>.json` (e.g., `curriculums/en/general/A1.json`) in **COSYplatform** is the **sole writable master copy** of curriculum data for the entire COSY ecosystem, validated by `curriculums/_schema/curriculum.schema.json`.
    - The files under `curriculums/` in this repository are pointers to those files, not copies. (This section previously named COSYlanguages as the master; COSYlanguages holds no curriculum data.)
@@ -29,8 +29,8 @@ A standalone checker tool is provided in `scripts/check-canon-drift.mjs` to dete
 ### Running the Checker
 
 ```bash
-# Audit a vocabulary mirror against vocabulary/_canonical/en/A0-A1_master.json
-node scripts/check-canon-drift.mjs path/to/mirror_A0-A1_master.json
+# Audit a vocabulary mirror against vocabulary/_canonical/en/A1_master.json
+node scripts/check-canon-drift.mjs path/to/mirror_A1_master.json
 
 # Audit a curriculum mirror against curriculum/en/general/A1.json
 node scripts/check-canon-drift.mjs path/to/mirror_A1.json
@@ -61,7 +61,7 @@ The following companion note must be added manually to the READMEs of downstream
 
 ```markdown
 > ⚠️ **Read-Only Mirror Notice**:
-> The vocabulary dataset (`A0-A1_master.json`) in this repository is a **read-only mirror**. Curriculum files (`A1.json` - `C2.json`) are pointers to [COSYplatform](https://github.com/cosylanguages/COSYplatform), where the canonical curricula live.
+> The vocabulary dataset (`A1_master.json`) in this repository is a **read-only mirror**. Curriculum files (`A1.json` - `C2.json`) are pointers to [COSYplatform](https://github.com/cosylanguages/COSYplatform), where the canonical curricula live.
 > 
 > **Do not edit these dataset files directly in this repository.** Proposed changes (word additions, definition edits, lesson adjustments) must be submitted as an Issue or PR to the repository that owns the data ([COSYplatform](https://github.com/cosylanguages/COSYplatform) for curricula) referencing the specific word or lesson ID. See `CANON_SOURCE_OF_TRUTH.md` in `COSYlanguages` for details.
 ```

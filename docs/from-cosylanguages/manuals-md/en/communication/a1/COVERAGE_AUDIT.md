@@ -1,6 +1,6 @@
 # A1 Communication Manual: 17 Situational Categories Coverage Audit
 
-This audit evaluates the coverage of 17 core CEFR A0–A1 situational communication categories across the 10 existing System pages in `manuals/en/communication/a1/` (both `part-1.html` through `part-10.html` overview pages and topic pages in `topics/`).
+This audit evaluates the coverage of 17 core CEFR A1 situational communication categories across the 10 existing System pages in `manuals/en/communication/a1/` (both `part-1.html` through `part-10.html` overview pages and topic pages in `topics/`).
 
 ---
 

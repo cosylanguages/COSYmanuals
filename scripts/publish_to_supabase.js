@@ -26,7 +26,7 @@ const SUPABASE_SERVICE_ROLE_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY;
 const ROOT_DIR = path.resolve(__dirname, '..');
 const DRAFTS_DIR = path.join(ROOT_DIR, 'drafts');
 const CATALOG_DIR = path.join(ROOT_DIR, 'catalog');
-const ALLOWED_LEVELS = new Set(['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2']);
+const ALLOWED_LEVELS = new Set(['A1', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2']);
 
 function fail(message) {
   console.error(`Error: ${message}`);
@@ -95,7 +95,7 @@ function readManualMetadata(manualId, catalogDir = CATALOG_DIR) {
     throw new Error(`Catalog metadata for ${manualId} must contain a two-letter lowercase language code.`);
   }
   if (!ALLOWED_LEVELS.has(metadata.level)) {
-    throw new Error(`Catalog metadata for ${manualId} must contain a valid CEFR level (A0-C2).`);
+    throw new Error(`Catalog metadata for ${manualId} must contain a valid CEFR level (A1-C2).`);
   }
 
   return metadata;

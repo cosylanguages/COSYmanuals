@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Generator script for COSYlanguages English Communication Manual (Level A0–A1) Interactive Web Edition.
+Generator script for COSYlanguages English Communication Manual (Level A1) Interactive Web Edition.
 Generates manuals/en/communication/a1/index.html, 10 section hub HTML pages (part-1.html .. part-10.html),
 assets (style.css, app.js), and 10 topic HTML pages in manuals/en/communication/a1/topics/.
 Follows communication/COMMUNICATION_STANDARD.md strictly.
@@ -15,7 +15,7 @@ ASSETS_DIR = os.path.join(BASE_DIR, "assets")
 os.makedirs(TOPICS_DIR, exist_ok=True)
 os.makedirs(ASSETS_DIR, exist_ok=True)
 
-STYLE_CSS = """/* COSYlanguages · Level A0-A1 Communication Manual Stylesheet */
+STYLE_CSS = """/* COSYlanguages · Level A1 Communication Manual Stylesheet */
 @import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,600;0,700;0,800;0,900;1,600&family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap');
 
 :root {
@@ -204,7 +204,7 @@ footer.site a { color: #eafaf5; }
 footer.site .container { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
 """
 
-APP_JS = """// COSYlanguages A0-A1 Communication Manual Shared JS
+APP_JS = """// COSYlanguages A1 Communication Manual Shared JS
 (function(){
  "use strict";
  function initTTS(){
@@ -897,7 +897,7 @@ SYSTEMS = [
   <div class="check-progress"></div>
 </div>
 <div class="celebration-box">
-  🎉 Congratulations! You have completed the Level A0–A1 Communication System!
+  🎉 Congratulations! You have completed the Level A1 Communication System!
 </div>
 <div class="quiz-panel" data-quiz='[{"correct": 1}]'>
   <div class="quiz-head"><h2>Quick check</h2><span class="quiz-score">Score: 0 / 1</span></div>
@@ -921,7 +921,7 @@ def render_topbar(is_topic=False):
  <span class="brand-name">COSY<em>languages</em> · Comm A1</span>
  </a>
  <nav class="topbar-nav">
- <a href="../../english-a0-a1.html" style="font-weight:700;">← English Hub</a>
+ <a href="../../english-a1.html" style="font-weight:700;">← English Hub</a>
  {nav_links}
  </nav>
  </div>
@@ -930,7 +930,7 @@ def render_topbar(is_topic=False):
 def render_footer():
     return """<footer class="site">
  <div class="container">
- <div>COSYlanguages · English Communication Manual (Level A0–A1)</div>
+ <div>COSYlanguages · English Communication Manual (Level A1)</div>
  <div><a href="../../../index.html">&larr; Back to cosylanguages.github.io</a></div>
  </div>
 </footer>"""
@@ -992,7 +992,7 @@ def build_all():
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{s["title"]} · COSYlanguages Level A0–A1</title>
+<title>{s["title"]} · COSYlanguages Level A1</title>
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -1035,15 +1035,15 @@ def build_all():
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>COSYlanguages English Communication Manual (Level A0–A1) · COSYlanguages</title>
+<title>COSYlanguages English Communication Manual (Level A1) · COSYlanguages</title>
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 {render_topbar(is_topic=False)}
 <section class="hero">
  <div class="container">
- <span class="hero-kicker">COSYlanguages · Level A0–A1</span>
- <h1>English Communication Manual · Level A0–A1</h1>
+ <span class="hero-kicker">COSYlanguages · Level A1</span>
+ <h1>English Communication Manual · Level A1</h1>
  <p class="lead">Everyday Spoken Interaction & Speech Acts. 10 modular conversation systems aligned with CEFR Breakthrough & Breakthrough-plus descriptors.</p>
  </div>
 </section>
@@ -1059,7 +1059,7 @@ def build_all():
     with open(os.path.join(BASE_DIR, "index.html"), "w", encoding="utf-8") as f:
         f.write(index_html)
 
-    print("Successfully built Level A0–A1 English Communication Manual!")
+    print("Successfully built Level A1 English Communication Manual!")
 
 if __name__ == "__main__":
     build_all()

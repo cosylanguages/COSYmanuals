@@ -2,10 +2,10 @@
   "title": "Guida alle Confusione Grammaticali in Italiano (A vs B)",
   "language": "it",
   "levels": {
-    "a0_a2": [
+    "a1_a2": [
       {
         "id": "essere-vs-avere",
-        "level": "A0-A1",
+        "level": "A1",
         "point": "Essere vs Avere",
         "core_difference": "Essere = stato, identità, descrizione; Avere = possesso, età, sensazioni fisiche.",
         "usage_a": "Utilizzare 'essere' per descrivere chi si è, nazionalità, professione e stato d'animo (Sono italiano, Sono felice).",
@@ -25,7 +25,7 @@
       },
       {
         "id": "c-e-vs-ci-sono",
-        "level": "A0-A1",
+        "level": "A1",
         "point": "C'è vs Ci sono",
         "core_difference": "C'è = presenza/esistenza di un elemento singolare; Ci sono = presenza/esistenza di più elementi (plurale).",
         "usage_a": "Utilizzare 'c'è' prima di sostantivi singolari.",

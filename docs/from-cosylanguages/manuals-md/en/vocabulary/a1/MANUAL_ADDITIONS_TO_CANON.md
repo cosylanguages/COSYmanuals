@@ -1,6 +1,6 @@
 # A1 Vocabulary Manual Alignment & Reconciliation Report
 
-This document records all vocabulary additions to the canonical master list (`A0-A1_master.json`) and removals from the A1 Manual topic pages (`manuals/en/vocabulary/a1/topics/*.html`).
+This document records all vocabulary additions to the canonical master list (`A1_master.json`) and removals from the A1 Manual topic pages (`manuals/en/vocabulary/a1/topics/*.html`).
 
 ---
 

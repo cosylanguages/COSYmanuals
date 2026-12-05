@@ -21,7 +21,7 @@ Conversations are not rigid scripts; they are dynamic, non-linear interactions a
 
 ## The Three-Book Thesis
 
-COSYlanguages structures A0–A1 language acquisition across three complementary, interconnected manuals:
+COSYlanguages structures A1 language acquisition across three complementary, interconnected manuals:
 
 * **Book 1 · Grammar Manual:** *How sentences work.* Focuses on structural mechanics, syntax, verb conjugations, case patterns, word order, and sentence formation rules.
 * **Book 2 · Vocabulary Manual:** *What words mean.* Focuses on semantic fields, thematic word lists, regional lexical variants, collocations, and opposite pairs.
@@ -66,4 +66,4 @@ A critical distinction must be maintained between Book 2 Part 14 and Book 3:
 1. **Schema & Standard Consolidation:** Maintain `communication/_schema/communication.schema.json` and `communication/COMMUNICATION_STANDARD.md` to enforce systemic visual and structural rules.
 2. **Template Standardization:** Align `templates/communication/index-template.html` and `unit-template.html` with canonical roadmap standards.
 3. **Interactive Hub & Units:** Ensure `manuals/en/communication/index.html` and its 11 unit files (`part-0.html` through `part-10.html`) strictly embody the 10 Communication Systems and cross-cutting layers.
-4. **Language Hub Activation:** Maintain active Book 3 integration across all 14 language hubs in `manuals/*-a0-a1.html`.
+4. **Language Hub Activation:** Maintain active Book 3 integration across all 14 language hubs in `manuals/*-a1.html`.

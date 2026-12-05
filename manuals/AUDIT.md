@@ -18,7 +18,7 @@ The `manuals/` root folder contains **948 files** (851 HTML topic pages and modu
    - **Minority/Regional Languages (`ba`, `br`, `cv`, `hy`, `ka`)**: Structured A2 grammar and vocabulary topic files (8–9 files each).
    - **Russian (`ru`), Greek (`el`)**: A1/A2 grammar topic frameworks (4–6 files each).
    - **German (`de`)**: Root index and redirect stubs (1 file in `de/`, root HTML stubs).
-   - **Root Stubs**: 33 HTML legacy redirect files at `manuals/` root (`english-a0-a1.html`, `francaise-a0-a1.html`, etc.) redirecting users to consolidated language portal indices (`manuals/{iso}/index.html`).
+   - **Root Stubs**: 33 HTML legacy redirect files at `manuals/` root (`english-a1.html`, `francaise-a1.html`, etc.) redirecting users to consolidated language portal indices (`manuals/{iso}/index.html`).
 
 2. **Irregular Verb Organization**:
    - **English (`en`)**: Irregular verbs are explicitly covered in `manuals/en/grammar/a1/topics/irregular-verbs.html` and `past-simple-irregular.html`. Verbs are **grouped by pattern** rather than listed alphabetically (Group 1: no change; Group 2: vowel change only; Group 3: add -t/-d; Group 4: highly irregular).

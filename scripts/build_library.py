@@ -25,7 +25,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CATALOG = os.path.join(ROOT, "catalog", "pages.json")
 OUTDIR = os.path.join(ROOT, "library")
 
-LEVELS = ["a0", "a1", "a2", "b1", "b2", "c1", "c2"]
+LEVELS = ["a1", "a1", "a2", "b1", "b2", "c1", "c2"]
 MODULES = ["grammar", "vocabulary", "communication"]
 TRACKS = ["general", "spoken", "exam", "professional", "travelling", "relocation"]
 

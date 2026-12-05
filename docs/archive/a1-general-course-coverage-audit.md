@@ -1,7 +1,7 @@
-# A0–A1 General English Course: Coverage Audit Report
+# A1 General English Course: Coverage Audit Report
 
 > **Document Status**: Canonical Audit Report
-> **Target Reference**: `docs/a0-a1-unit-crosswalk.md`
+> **Target Reference**: `docs/a1-unit-crosswalk.md`
 > **Scope**: Comprehensive audit of all A1 topic files across `manuals/en/grammar/a1/topics/`, `manuals/en/vocabulary/a1/topics/`, and `manuals/en/communication/a1/topics/`.
 > **Date**: September 2026
 
@@ -9,7 +9,7 @@
 
 ##  EXECUTIVE SUMMARY
 
-This audit evaluates the content coverage of COSYmanuals' English A1 manuals against the canonical 20-unit A0–A1 General English Course syllabus defined in `docs/a0-a1-unit-crosswalk.md`.
+This audit evaluates the content coverage of COSYmanuals' English A1 manuals against the canonical 20-unit A1 General English Course syllabus defined in `docs/a1-unit-crosswalk.md`.
 
 ### Key Audit Findings
 
@@ -172,7 +172,7 @@ Below is the prioritized list of **10 missing situational communication topic pa
 
 1. **Maintain Audit Strictness**:
    - Per task mandate, **no new HTML topic files were authored in this audit task**.
-   - The reference crosswalk (`docs/a0-a1-unit-crosswalk.md`) and this audit report (`reports/a1-general-course-coverage-audit.md`) establish the exact blueprint for follow-up Phase 1 tasks.
+   - The reference crosswalk (`docs/a1-unit-crosswalk.md`) and this audit report (`reports/a1-general-course-coverage-audit.md`) establish the exact blueprint for follow-up Phase 1 tasks.
 
 2. **Phase 1 Authoring Tasks for Follow-Up**:
    - Author the 10 missing communication pages under `manuals/en/communication/a1/topics/`.
@@ -184,4 +184,4 @@ Below is the prioritized list of **10 missing situational communication topic pa
    - Embed standardized COSYplatform outbound CTA callout banners on each page.
 
 3. **Index & Hub Updates**:
-   - Update `manuals/en/communication/a1/index.html` and `manuals/en/index-a0-a1.html` once the missing communication topic pages are authored.
+   - Update `manuals/en/communication/a1/index.html` and `manuals/en/index-a1.html` once the missing communication topic pages are authored.

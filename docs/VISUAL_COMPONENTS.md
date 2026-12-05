@@ -77,7 +77,7 @@ Three beats, all in the page's own language, using only words the learner has me
 ```
 - **Vocabulary theme.** Every grammar point gets the theme its use naturally lives in, and every example comes from it. Frequency adverbs: daily routine. To be: meeting people. Prepositions of place: home and rooms. Past simple: yesterday and weekends. Name it in the `gv-theme` chip so teachers and learners see it.
 - **People are neutral.** `gv-av` avatars use a neutral colour, because role colours mean subject / verb / object everywhere.
-- **Level shape.** A0-A1: named people, 3-4 gap lines. A2: two small sets side by side. B1: sentence pairs with different meaning. B2+: a short text, find the pattern. The component is the same; only the content changes.
+- **Level shape.** A1: named people, 3-4 gap lines. A2: two small sets side by side. B1: sentence pairs with different meaning. B2+: a short text, find the pattern. The component is the same; only the content changes.
 - **Print.** `<details>` prints closed: each gap becomes a blank line to write on, and the answers are in the formula that follows. Use `gv-screen` / `gv-print` for wording that only fits one medium ("tap" / "write").
 - Lint (`check_visuals.py`): needs a labelled section, a non-empty `gv-theme`, at least two gap lines, a `gv-sr` label on every gap, one answer element per gap, and a formula.
 

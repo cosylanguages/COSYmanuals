@@ -57,7 +57,7 @@ EN_LEVEL_FOLDER = re.compile(r'(grammar|vocabulary)-([abc][12])')
 HUB_NAMES = {'bashqort': 'ba', 'brezhoneg': 'br', 'chavash': 'cv', 'deutsch': 'de', 'ellinika': 'el', 'english': 'en',
              'espanol': 'es', 'francaise': 'fr', 'hayots': 'hy', 'italiano': 'it', 'portugues': 'pt', 'qartuli': 'ka',
              'russkiy': 'ru', 'tatar': 'tt'}
-HUB_RE = re.compile(r'manuals/(?:[a-z]{2}/)?([a-z]+)-(a0-a1|a2|b1|b2|c1|c2)\.html')
+HUB_RE = re.compile(r'manuals/(?:[a-z]{2}/)?([a-z]+)-(a1|a2|b1|b2|c1|c2)\.html')
 
 SRC_ROOT = None
 ROOT_DIRS = {'css', 'practice', 'languages', 'images', 'js', 'comparative', 'hybrid', 'apps', 'sounds', 'data'}
@@ -143,7 +143,7 @@ def matches(k, a):
 def map_source_target(resolved):
     """Map a path in the COSYlanguages tree to the equivalent path in COSYmanuals, or None."""
     parts = resolved.split('/')
-    m = HUB_RE.fullmatch(resolved) or re.fullmatch(r'manuals/(?:.*/)?([a-z]+)-(a0-a1|a2|b1|b2|c1|c2)\.html', resolved)
+    m = HUB_RE.fullmatch(resolved) or re.fullmatch(r'manuals/(?:.*/)?([a-z]+)-(a1|a2|b1|b2|c1|c2)\.html', resolved)
     if m and m.group(1) in HUB_NAMES:        # also repairs dead links such as manuals/fr/grammar/francaise-a2.html
         return f'manuals/{HUB_NAMES[m.group(1)]}/index-{m.group(2)}.html'
     if parts[0] == 'manuals':

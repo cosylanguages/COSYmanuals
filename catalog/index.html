@@ -83,7 +83,7 @@
   function fill() {
     KEYS.forEach(function (k) {
       var c = {}; rows.forEach(function (r) { var v = r[k]; if (v != null && v !== "") c[v] = (c[v] || 0) + 1; });
-      var sel = $(k), order = k === "level" ? ["a0","a1","a2","b1","b2","c1","c2"] : Object.keys(c).sort();
+      var sel = $(k), order = k === "level" ? ["a1","a1","a2","b1","b2","c1","c2"] : Object.keys(c).sort();
       sel.appendChild(new Option("All", ""));
       order.forEach(function (v) { if (c[v]) sel.appendChild(new Option(v + " (" + c[v] + ")", v)); });
       sel.addEventListener("change", function () { shown = PAGE; save(); render(); });

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Generator script for COSYlanguages English Vocabulary Manual (Level A0–A1) Interactive Web Edition.
+Generator script for COSYlanguages English Vocabulary Manual (Level A1) Interactive Web Edition.
 Generates manuals/en/vocabulary/a1/index.html, 10 section hub HTML pages (part-1.html .. part-10.html),
 assets (style.css, app.js), 10 topic HTML pages in manuals/en/vocabulary/a1/topics/,
 and sets up redirect stubs in vocabulary-manual/.
@@ -132,7 +132,7 @@ def make_grid(terms):
     </div>''')
     return f'  <div class="vocab-grid">\n' + '\n'.join(cards) + '\n  </div>'
 
-STYLE_CSS = """/* COSYlanguages · Level A0-A1 Vocabulary Manual Stylesheet */
+STYLE_CSS = """/* COSYlanguages · Level A1 Vocabulary Manual Stylesheet */
 @import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,600;0,700;0,800;0,900;1,600&family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap');
 
 :root {
@@ -269,7 +269,7 @@ footer { background: var(--teal-900); color: rgba(255,255,255,.8); padding: 40px
 .footer-bottom { max-width: 1000px; margin: 30px auto 0; text-align: center; border-top: 1px solid rgba(255,255,255,.1); padding-top: 20px; font-size: 0.8rem; }
 """
 
-APP_JS = """// COSYlanguages A0-A1 Vocabulary Interactive App JS
+APP_JS = """// COSYlanguages A1 Vocabulary Interactive App JS
 document.addEventListener('DOMContentLoaded', () => {
   // Quiz interaction
   document.querySelectorAll('.quiz-option').forEach(btn => {
@@ -722,10 +722,10 @@ def render_topbar(is_topic=False):
  <div class="topbar-inner">
  <a class="brand" href="{prefix}index.html">
  <span class="brand-mark">cl</span>
- <span class="brand-name">COSY<em>languages</em> · Vocabulary A0–A1</span>
+ <span class="brand-name">COSY<em>languages</em> · Vocabulary A1</span>
  </a>
  <nav class="topbar-nav">
- <a href="../../manuals/english-a0-a1.html" style="font-weight: 700;">← English Hub</a>
+ <a href="../../manuals/english-a1.html" style="font-weight: 700;">← English Hub</a>
  <a href="{prefix}part-1.html">Part 1</a>
  <a href="{prefix}part-2.html">Part 2</a>
  <a href="{prefix}part-3.html">Part 3</a>
@@ -746,8 +746,8 @@ def render_footer():
  <div class="footer-col">
  <h4>Courses</h4>
  <ul>
- <li><a href="../../../../manuals/english-a0-a1.html">English Ecosystem</a></li>
- <li><a href="../../../../manuals/francaise-a0-a1.html">French Manuals</a></li>
+ <li><a href="../../../../manuals/english-a1.html">English Ecosystem</a></li>
+ <li><a href="../../../../manuals/francaise-a1.html">French Manuals</a></li>
  <li><a href="../../../../manuals/it/index.html">Italian Manuals</a></li>
  </ul>
  </div>
@@ -768,7 +768,7 @@ def render_footer():
  </div>
  </div>
  <div class="footer-bottom">
- &copy; COSYlanguages · Level A0–A1 English Visual Dictionary & Vocabulary Course
+ &copy; COSYlanguages · Level A1 English Visual Dictionary & Vocabulary Course
  </div>
 </footer>"""
 
@@ -815,7 +815,7 @@ def build_all():
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{p["topic_title"]} · COSYlanguages A0–A1 Vocabulary</title>
+<title>{p["topic_title"]} · COSYlanguages A1 Vocabulary</title>
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -844,7 +844,7 @@ def build_all():
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{p["title"]} · COSYlanguages Level A0–A1</title>
+<title>{p["title"]} · COSYlanguages Level A1</title>
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -888,16 +888,16 @@ def build_all():
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>COSYlanguages English Vocabulary Manual (Level A0–A1) · COSYlanguages</title>
+<title>COSYlanguages English Vocabulary Manual (Level A1) · COSYlanguages</title>
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 {render_topbar(is_topic=False)}
 <section class="hero">
  <div class="container">
- <span class="hero-kicker">COSYlanguages · Level A0–A1</span>
+ <span class="hero-kicker">COSYlanguages · Level A1</span>
  <h1>English Visual Dictionary & Vocabulary Manual</h1>
- <p class="lead">From First Contact to Everyday Fluency. 10 thematic modules, 16 units, and 120+ sub-modules aligned with CEFR A0–A1 descriptors.</p>
+ <p class="lead">From First Contact to Everyday Fluency. 10 thematic modules, 16 units, and 120+ sub-modules aligned with CEFR A1 descriptors.</p>
  </div>
 </section>
 <main class="container">
@@ -921,7 +921,7 @@ def build_all():
 <title>Redirecting...</title>
 </head>
 <body>
-<p>Redirecting to <a href="../manuals/en/vocabulary/a1/index.html">Level A0-A1 English Vocabulary Manual</a>...</p>
+<p>Redirecting to <a href="../manuals/en/vocabulary/a1/index.html">Level A1 English Vocabulary Manual</a>...</p>
 </body>
 </html>"""
     with open(os.path.join(LEGACY_DIR, "index.html"), "w", encoding="utf-8") as f:
@@ -941,7 +941,7 @@ def build_all():
         with open(os.path.join(LEGACY_DIR, p["file"]), "w", encoding="utf-8") as f:
             f.write(r_part)
 
-    print("Successfully built Level A0–A1 English Vocabulary Manual & Redirect Stubs!")
+    print("Successfully built Level A1 English Vocabulary Manual & Redirect Stubs!")
 
 if __name__ == "__main__":
     build_all()

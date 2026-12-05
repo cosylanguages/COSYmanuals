@@ -28,7 +28,7 @@ MANUALS_DIR = os.path.join(REPO_ROOT, "manuals", "ru", "vocabulary")
 LEVELS = ["a1", "a2", "b1", "b2", "c1", "c2"]
 
 LEVEL_TITLES = {
-    "a1": "Уровень A0–A1 · Начальный",
+    "a1": "Уровень A1 · Начальный",
     "a2": "Уровень A2 · Элементарный",
     "b1": "Уровень B1 · Средний",
     "b2": "Уровень B2 · Выше среднего",
@@ -537,7 +537,7 @@ def main():
   <div class="sd-header-inner">
     <nav class="sd-jump-links" aria-label="Быстрая навигация">
       <a class="sd-jump-link" href="../grammar/index.html">← Грамматика RU</a>
-      <a class="sd-jump-link" href="../../russkiy-a0-a1.html">Русский Hub</a>
+      <a class="sd-jump-link" href="../../russkiy-a1.html">Русский Hub</a>
       <a class="sd-jump-link" href="a1/index.html">A1</a>
       <a class="sd-jump-link" href="a2/index.html">A2</a>
       <a class="sd-jump-link" href="b1/index.html">B1</a>
@@ -779,7 +779,7 @@ def main():
     <nav class="sd-jump-links" aria-label="Быстрая навигация">
       <a class="sd-jump-link" href="../index.html">← Все Уровни</a>
       <a class="sd-jump-link" href="../../grammar/index.html">Грамматика RU</a>
-      <a class="sd-jump-link" href="../../../russkiy-a0-a1.html">Русский Hub</a>
+      <a class="sd-jump-link" href="../../../russkiy-a1.html">Русский Hub</a>
     </nav>
   </div>
 </header>

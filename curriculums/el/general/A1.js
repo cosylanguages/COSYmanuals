@@ -1,7 +1,7 @@
 if(!window.curriculumData) window.curriculumData = {};
 window.curriculumData.el_a1 = [
 {
-  id:'u0', num:0, color:'#10B981', label:'Ενότητα 0: Πρώτα Βήματα (A0)',
+  id:'u0', num:0, color:'#10B981', label:'Ενότητα 0: Πρώτα Βήματα (A1)',
   arc:'Χαιρετισμοί → Το Αλφάβητο → Αριθμοί 1-20 → Βασική Προφορά',
   lessons_count:5,
   lessons:[

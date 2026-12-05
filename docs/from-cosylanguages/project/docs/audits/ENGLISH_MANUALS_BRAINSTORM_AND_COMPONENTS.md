@@ -1,6 +1,6 @@
 # COSYlanguages English Manuals — Visual Component Taxonomy & Pedagogical Blueprint
 
-**Scope:** All English-language educational manuals across COSYlanguages — Grammar (A0–A1, A2, B1, B2), Vocabulary (A0–A1, A2, B1, B2), and Communication (A0–A1, A2, B1, B2).
+**Scope:** All English-language educational manuals across COSYlanguages — Grammar (A1, A2, B1, B2), Vocabulary (A1, A2, B1, B2), and Communication (A1, A2, B1, B2).
 
 ---
 
@@ -14,7 +14,7 @@ Visual patterns provide cognitive anchors that make abstract linguistic relation
 4. 🧱 **Vertical Stack / Building Blocks**: Represents structural hierarchy or top-to-bottom spatial relationships (sentence assembly, body/clothing layers, building layouts, register ladders).
 
 ### 🎯 CEFR Level Strictness & Strategic Cross-Level Bridge Elements
-- Each level manual strictly adheres to its target CEFR scope (A0–A1 elementary foundations, A2 pre-intermediate expansion, B1 intermediate nuance, B2 upper-intermediate mastery).
+- Each level manual strictly adheres to its target CEFR scope (A1 elementary foundations, A2 pre-intermediate expansion, B1 intermediate nuance, B2 upper-intermediate mastery).
 - **Cross-level bridge elements**: On select topics where contrasts clarify understanding (e.g., contrasting A1 *can* with B1 *be able to*, or A1 *I think* with B2 *It is widely posited that*), advanced forms are included in a distinct callout box marked with a bridge icon (🌉 *Bridge to higher level*) without overwhelming the core CEFR target.
 
 ---
@@ -25,14 +25,14 @@ Visual patterns provide cognitive anchors that make abstract linguistic relation
 
 | CEFR Level | Visual Shape | Concept / Topic | 5-Point Scale / Nodes |
 |---|---|---|---|
-| **A0–A1** | Gradient Scale | Preference Verbs | `hate` → `dislike` → `don't mind` → `like` → `love` |
-| **A0–A1** | Gradient Scale | Frequency Adverbs | `never` → `rarely` → `sometimes` → `usually/often` → `always` |
-| **A0–A1** | Gradient Scale | Certainty Adverbs | `definitely not` → `probably not` → `maybe` → `probably` → `definitely` |
-| **A0–A1** | Gradient Scale | Quantifiers (Countable) | `none / no` → `a few / some` → `many / a lot of` → `most` → `all / every` |
-| **A0–A1** | Gradient Scale | Quantifiers (Uncountable) | `none / no` → `a little / some` → `much / a lot of` → `most` → `all` |
-| **A0–A1** | 3-Node Scale | Comparative Degree | `small` → `smaller` → `the smallest` |
-| **A0–A1** | Decision Tree | Article Selection | Is it specific? → Is it countable? → Singular/Plural? → (`a/an`, `the`, `some`, `Ø`) |
-| **A0–A1** | Decision Tree | Obligation & Prohibition | Obligation branch (`must`, `have to`) vs Prohibition branch (`mustn't`) vs No obligation (`don't have to`) |
+| **A1** | Gradient Scale | Preference Verbs | `hate` → `dislike` → `don't mind` → `like` → `love` |
+| **A1** | Gradient Scale | Frequency Adverbs | `never` → `rarely` → `sometimes` → `usually/often` → `always` |
+| **A1** | Gradient Scale | Certainty Adverbs | `definitely not` → `probably not` → `maybe` → `probably` → `definitely` |
+| **A1** | Gradient Scale | Quantifiers (Countable) | `none / no` → `a few / some` → `many / a lot of` → `most` → `all / every` |
+| **A1** | Gradient Scale | Quantifiers (Uncountable) | `none / no` → `a little / some` → `much / a lot of` → `most` → `all` |
+| **A1** | 3-Node Scale | Comparative Degree | `small` → `smaller` → `the smallest` |
+| **A1** | Decision Tree | Article Selection | Is it specific? → Is it countable? → Singular/Plural? → (`a/an`, `the`, `some`, `Ø`) |
+| **A1** | Decision Tree | Obligation & Prohibition | Obligation branch (`must`, `have to`) vs Prohibition branch (`mustn't`) vs No obligation (`don't have to`) |
 | **A2** | Gradient Scale | Past Certainty / Deduction | `can't have` → `might have` → `could have` → `should have` → `must have` |
 | **A2** | Gradient Scale | Degree Intensifiers | `barely` → `slightly` → `quite` → `very` → `extremely` |
 | **A2** | Gradient Scale | Ability Progression | `cannot` → `can` → `could` → `manage to` → `be able to` |
@@ -51,21 +51,21 @@ Visual patterns provide cognitive anchors that make abstract linguistic relation
 
 | CEFR Level | Visual Shape | Theme | 5-Point Scale / Nodes |
 |---|---|---|---|
-| **A0–A1** | Gradient Scale | Size | `tiny` → `small` → `medium` → `big` → `huge` |
-| **A0–A1** | Gradient Scale | Temperature | `freezing` → `cold` → `cool` → `warm` → `hot` (`boiling`) |
-| **A0–A1** | Gradient Scale | Speed | `very slow` → `slow` → `moderate` → `fast` → `very fast` |
-| **A0–A1** | Gradient Scale | Quality / Opinion | `terrible` → `bad` → `okay / average` → `good` → `excellent` |
-| **A0–A1** | Gradient Scale | Mood / Emotion | `miserable` → `sad` → `okay / fine` → `happy` → `ecstatic` |
-| **A0–A1** | Gradient Scale | Price | `very cheap` → `cheap` → `average` → `expensive` → `very expensive` |
-| **A0–A1** | Gradient Scale | Distance | `very close` → `near` → `medium distance` → `far` → `very far` |
-| **A0–A1** | Gradient Scale | Difficulty | `very easy` → `easy` → `medium` → `difficult` → `very difficult` |
-| **A0–A1** | Gradient Scale | Age (Objects) | `brand new` → `new` → `a bit old` → `old` → `ancient` |
-| **A0–A1** | Gradient Scale | Volume / Loudness | `silent` → `quiet` → `normal` → `loud` → `very loud` |
-| **A0–A1** | Gradient Scale | Cleanliness | `spotless` → `clean` → `a bit dirty` → `dirty` → `filthy` |
-| **A0–A1** | Decision Tree | Family Tree | Grandparents → Parents → Self / Siblings → Children |
-| **A0–A1** | Circular Cycle | Daily Routine Cycle | Morning → Afternoon → Evening → Night → [Repeat] |
-| **A0–A1** | Circular Cycle | Seasons / Calendar Cycle | Spring → Summer → Autumn → Winter → [Repeat] |
-| **A0–A1** | Vertical Stack | Body / Clothing Top-to-Bottom | Head / Hat → Torso / Shirt → Legs / Pants → Feet / Shoes |
+| **A1** | Gradient Scale | Size | `tiny` → `small` → `medium` → `big` → `huge` |
+| **A1** | Gradient Scale | Temperature | `freezing` → `cold` → `cool` → `warm` → `hot` (`boiling`) |
+| **A1** | Gradient Scale | Speed | `very slow` → `slow` → `moderate` → `fast` → `very fast` |
+| **A1** | Gradient Scale | Quality / Opinion | `terrible` → `bad` → `okay / average` → `good` → `excellent` |
+| **A1** | Gradient Scale | Mood / Emotion | `miserable` → `sad` → `okay / fine` → `happy` → `ecstatic` |
+| **A1** | Gradient Scale | Price | `very cheap` → `cheap` → `average` → `expensive` → `very expensive` |
+| **A1** | Gradient Scale | Distance | `very close` → `near` → `medium distance` → `far` → `very far` |
+| **A1** | Gradient Scale | Difficulty | `very easy` → `easy` → `medium` → `difficult` → `very difficult` |
+| **A1** | Gradient Scale | Age (Objects) | `brand new` → `new` → `a bit old` → `old` → `ancient` |
+| **A1** | Gradient Scale | Volume / Loudness | `silent` → `quiet` → `normal` → `loud` → `very loud` |
+| **A1** | Gradient Scale | Cleanliness | `spotless` → `clean` → `a bit dirty` → `dirty` → `filthy` |
+| **A1** | Decision Tree | Family Tree | Grandparents → Parents → Self / Siblings → Children |
+| **A1** | Circular Cycle | Daily Routine Cycle | Morning → Afternoon → Evening → Night → [Repeat] |
+| **A1** | Circular Cycle | Seasons / Calendar Cycle | Spring → Summer → Autumn → Winter → [Repeat] |
+| **A1** | Vertical Stack | Body / Clothing Top-to-Bottom | Head / Hat → Torso / Shirt → Legs / Pants → Feet / Shoes |
 | **A2** | Gradient Scale | Work / Stress Intensity | `relaxed` → `busy` → `swamped` → `overwhelmed` → `burnt out` |
 | **A2** | Gradient Scale | Weather Severity | `breeze` → `gale` → `storm` → `tempest` → `hurricane` |
 | **A2** | Vertical Stack | House / Building Layout | Roof / Attic → Upper floors → Ground floor → Basement / Cellar |
@@ -81,14 +81,14 @@ Visual patterns provide cognitive anchors that make abstract linguistic relation
 
 | CEFR Level | Function | Formality Gradient (Formal → Informal / Polite → Blunt) |
 |---|---|---|
-| **A0–A1** | Greetings | `Good morning, how do you do?` → `Hello` → `Hi` → `Hey` → `Yo` |
-| **A0–A1** | Requests | `Would you mind...?` → `Could you...?` → `Can you...?` → `Please...` → `[imperative]` |
-| **A0–A1** | Agreement | `I completely agree` → `I agree` → `I'm not sure` → `I disagree` → `I completely disagree` |
-| **A0–A1** | Apologies | `I'm terribly sorry` → `I'm sorry` → `Sorry` → `My bad` → `Oops` |
-| **A0–A1** | Reactions | `That's amazing!` → `That's nice` → `That's okay` → `That's not great` → `That's terrible` |
-| **A0–A1** | Farewells | `It was a pleasure, goodbye` → `Goodbye` → `Bye` → `See you` → `Later` |
-| **A0–A1** | Offering Help | `Allow me to help you` → `Can I help you?` → `Need help?` → `Want a hand?` |
-| **A0–A1** | Suggestions | `I would suggest...` → `How about...?` → `Why don't we...?` → `Let's...` → `We should...` |
+| **A1** | Greetings | `Good morning, how do you do?` → `Hello` → `Hi` → `Hey` → `Yo` |
+| **A1** | Requests | `Would you mind...?` → `Could you...?` → `Can you...?` → `Please...` → `[imperative]` |
+| **A1** | Agreement | `I completely agree` → `I agree` → `I'm not sure` → `I disagree` → `I completely disagree` |
+| **A1** | Apologies | `I'm terribly sorry` → `I'm sorry` → `Sorry` → `My bad` → `Oops` |
+| **A1** | Reactions | `That's amazing!` → `That's nice` → `That's okay` → `That's not great` → `That's terrible` |
+| **A1** | Farewells | `It was a pleasure, goodbye` → `Goodbye` → `Bye` → `See you` → `Later` |
+| **A1** | Offering Help | `Allow me to help you` → `Can I help you?` → `Need help?` → `Want a hand?` |
+| **A1** | Suggestions | `I would suggest...` → `How about...?` → `Why don't we...?` → `Let's...` → `We should...` |
 | **A2** | Expressing Opinions | `I strongly believe...` → `In my opinion...` → `I think...` → `It seems to me...` → `I guess...` |
 | **A2** | Refusing Invitations | `I'm honored, but I cannot` → `I'd love to, but...` → `Sorry, I can't make it` → `I can't` → `No way` |
 | **A2** | Asking for Clarification | `I beg your pardon?` → `Could you repeat that?` → `What was that?` → `Say again?` → `Huh?` |

@@ -2,10 +2,10 @@
   "title": "Guide Master des Confusions Grammaticales en Français (A vs B)",
   "language": "fr",
   "levels": {
-    "a0_a2": [
+    "a1_a2": [
       {
         "id": "tu-vs-vous",
-        "level": "A0-A1",
+        "level": "A1",
         "point": "Tu vs Vous",
         "core_difference": "Tu = singulier informel ; Vous = vouvoiement de politesse ou pluriel.",
         "usage_a": "Utilisez 'tu' pour une personne familière ou un ami (tutoiement).",
@@ -17,7 +17,7 @@
       },
       {
         "id": "c-est-vs-il-est",
-        "level": "A0-A1",
+        "level": "A1",
         "point": "C'est vs Il est / Elle est",
         "core_difference": "C'est + nom déterminé / appréciation ; Il/Elle est + adjectif / profession sans article.",
         "usage_a": "C'est + nom déterminé (C'est mon frère) ou appréciation générale (C'est beau).",
@@ -29,7 +29,7 @@
       },
       {
         "id": "savoir-vs-connaitre",
-        "level": "A0-A1",
+        "level": "A1",
         "point": "Savoir vs Connaître",
         "core_difference": "Savoir + verbe ou proposition (compétence ou fait) ; Connaître + nom (familiarité avec une personne ou un lieu).",
         "usage_a": "Savoir + infinitif (Savoir faire quelque chose) ou + que/qui/où (Savoir un fait).",

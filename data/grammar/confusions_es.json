@@ -2,10 +2,10 @@
   "title": "Guía maestra de puntos gramaticales confusos en español (A vs B)",
   "language": "es",
   "levels": {
-    "a0_a2": [
+    "a1_a2": [
       {
         "id": "ser-vs-estar",
-        "level": "A0-A1",
+        "level": "A1",
         "point": "ser vs estar (verbos de estado e identidad)",
         "core_difference": "Ser = características permanentes, origen, identidad, profesión y tiempo. Estar = estados temporales, emociones, ubicación y acciones en curso.",
         "usage_a": "Utilice 'ser' para identidad, origen, características esenciales, hora y profesión.",

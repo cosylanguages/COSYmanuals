@@ -28,7 +28,7 @@ MANUALS_DIR = os.path.join(REPO_ROOT, "manuals", "fr", "vocabulary")
 LEVELS = ["a1", "a2", "b1", "b2", "c1", "c2"]
 
 LEVEL_TITLES = {
-    "a1": "Niveau A0–A1 · Débutant",
+    "a1": "Niveau A1 · Débutant",
     "a2": "Niveau A2 · Élémentaire",
     "b1": "Niveau B1 · Intermédiaire",
     "b2": "Niveau B2 · Intermédiaire Supérieur",
@@ -530,7 +530,7 @@ def main():
   <div class="sd-header-inner">
     <nav class="sd-jump-links" aria-label="Navigation rapide">
       <a class="sd-jump-link" href="../index.html">← Tous les Niveaux</a>
-      <a class="sd-jump-link" href="../../francaise-a0-a1.html">Hub Français</a>
+      <a class="sd-jump-link" href="../../francaise-a1.html">Hub Français</a>
     </nav>
   </div>
 </header>

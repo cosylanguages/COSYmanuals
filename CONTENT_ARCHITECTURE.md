@@ -77,9 +77,9 @@ All topic HTML pages under `manuals/<lang>/grammar/<level>/topics/` follow the s
 In addition to user-facing HTML pages, `COSYmanuals` maintains structured JSON datasets under `data/grammar/`:
 
 ### 4.1 Grammatical Confusions Datasets (`confusions_<lang>.json`)
-Provides canonical "A vs B" contrast data across CEFR levels (`a0_a2`, `b1_b2`):
+Provides canonical "A vs B" contrast data across CEFR levels (`a1_a2`, `b1_b2`):
 - `id`: Unique slug (e.g., `because-vs-so`, `c-e-vs-ci-sono`).
-- `level`: Target CEFR level (e.g., `A0-A1`, `A2`, `B1`).
+- `level`: Target CEFR level (e.g., `A1`, `A2`, `B1`).
 - `point`: Concise contrast title.
 - `core_difference`: High-level summary of distinction.
 - `usage_a` / `usage_b` / `usage_c`: Contextual rules for each option.

@@ -1,7 +1,7 @@
 """Repair gateway and language-switcher links that were never resolved by the depth rules.
 
 Covers three families the main repair pass leaves alone:
- * gateways named after the language ('manuals/english-a0-a1.html', 'manuals/de/deutsch-a2.html');
+ * gateways named after the language ('manuals/english-a1.html', 'manuals/de/deutsch-a2.html');
  * language switchers that repeat the language segment ('de/grammar/a1/en/en.html');
  * morphology links to pages that live in topics/.
 
@@ -17,10 +17,10 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 GATEWAY = {
-    'manuals/english-a0-a1.html': 'manuals/en/index-a0-a1.html',
-    'manuals/francaise-a0-a1.html': 'manuals/fr/index-a0-a1.html',
-    'manuals/italiano-a0-a1.html': 'manuals/it/index-a0-a1.html',
-    'manuals/russkiy-a0-a1.html': 'manuals/ru/index-a0-a1.html',
+    'manuals/english-a1.html': 'manuals/en/index-a1.html',
+    'manuals/francaise-a1.html': 'manuals/fr/index-a1.html',
+    'manuals/italiano-a1.html': 'manuals/it/index-a1.html',
+    'manuals/russkiy-a1.html': 'manuals/ru/index-a1.html',
     'manuals/russkiy-a2.html': 'manuals/ru/index-a2.html',
     'manuals/de/deutsch-a2.html': 'manuals/de/index-a2.html',
     'manuals/el/ellinika-a2.html': 'manuals/el/index-a2.html',
@@ -31,9 +31,9 @@ GATEWAY = {
     'manuals/en/vocabulary/english-c1.html': 'manuals/en/vocabulary/c1/index.html',
     'manuals/en/vocabulary/english-c2.html': 'manuals/en/vocabulary/c2/index.html',
     'manuals/manuals/index.html': 'manuals/index.html',
-    'manuals/manuals/english-a0-a1.html': 'manuals/en/index-a0-a1.html',
-    'manuals/manuals/francaise-a0-a1.html': 'manuals/fr/index-a0-a1.html',
-    'manuals/manuals/italiano-a0-a1.html': 'manuals/it/index-a0-a1.html',
+    'manuals/manuals/english-a1.html': 'manuals/en/index-a1.html',
+    'manuals/manuals/francaise-a1.html': 'manuals/fr/index-a1.html',
+    'manuals/manuals/italiano-a1.html': 'manuals/it/index-a1.html',
 }
 
 

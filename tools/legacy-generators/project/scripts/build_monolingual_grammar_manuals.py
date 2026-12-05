@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Generator script for COSYlanguages Monolingual A0-A1 Interactive Web Edition Grammar Manuals.
+Generator script for COSYlanguages Monolingual A1 Interactive Web Edition Grammar Manuals.
 Pure Grammar Focus: Structural grammar rules, cases, declensions, verb tenses, and paradigms.
 """
 
@@ -854,7 +854,7 @@ MANUALS = [ { 'back_link': 'Torna al sito COSYlanguages',
                                   'table_rows': [ ['4 uscite', 'rosso', 'rossa', 'rossi / rosse'],
                                                   ['2 uscite', 'grande', 'grande', 'grandi']],
                                   'title': 'Aggettivi qualificativi'}]}],
-    'title': 'Grammatica italiana (A0–A1)'},
+    'title': 'Grammatica italiana (A1)'},
   { 'back_link': 'Volver a COSYlanguages',
     'dir': 'gramatica-espanola',
     'lang': 'es',
@@ -1442,7 +1442,7 @@ MANUALS = [ { 'back_link': 'Torna al sito COSYlanguages',
                                                     'adjetivo + -ísimo/a/os/as',
                                                     'Este café está buenísimo.']],
                                   'title': 'Comparativo y superlativo'}]}],
-    'title': 'Gramática española (A0–A1)'},
+    'title': 'Gramática española (A1)'},
   { 'back_link': 'Zurück zu COSYlanguages',
     'dir': 'deutsche-grammatik',
     'lang': 'de',
@@ -2019,7 +2019,7 @@ MANUALS = [ { 'back_link': 'Torna al sito COSYlanguages',
                                                     'am + Adjektiv + -sten',
                                                     'am schnellsten / am ältesten']],
                                   'title': 'Komparativ und Superlativ'}]}],
-    'title': 'Deutsche Grammatik (A0–A1)'},
+    'title': 'Deutsche Grammatik (A1)'},
   { 'back_link': 'Voltar para COSYlanguages',
     'dir': 'gramatica-portuguesa',
     'lang': 'pt',
@@ -2628,7 +2628,7 @@ MANUALS = [ { 'back_link': 'Torna al sito COSYlanguages',
                                                     'adjetivo + -íssimo/a/os/as',
                                                     'Este café é altíssimo / ótimo.']],
                                   'title': 'Comparativo e superlativo'}]}],
-    'title': 'Gramática portuguesa (A0–A1)'},
+    'title': 'Gramática portuguesa (A1)'},
   { 'back_link': 'COSYlanguages төп сайтына кайту',
     'dir': 'manuals/tt/grammar',
     'lang': 'tt',
@@ -3230,7 +3230,7 @@ MANUALS = [ { 'back_link': 'Torna al sito COSYlanguages',
                                                     'в два часа, в 2026 году'],
                                                   ['Дата белдерү', 'Сан + Ай исеме + Килеш', '15 нче майда', '15 мая']],
                                   'title': 'Саннар, килешләр һәм даталар'}]}],
-    'title': 'Татар теле грамматикасы (A0–A1)'},
+    'title': 'Татар теле грамматикасы (A1)'},
   { 'back_link': 'COSYlanguages төп сайтына ҡайтыу',
     'dir': 'bashqort-tele-grammatikahy',
     'lang': 'ba',
@@ -3824,7 +3824,7 @@ MANUALS = [ { 'back_link': 'Torna al sito COSYlanguages',
                                                     '15 нсе майҙа',
                                                     '15 мая']],
                                   'title': 'Һандар, килештәр һәм даталар'}]}],
-    'title': 'Башҡорт теле грамматикаһы (A0–A1)'},
+    'title': 'Башҡорт теле грамматикаһы (A1)'},
   { 'back_link': 'COSYlanguages тĕп сайта таврăнмалли',
     'dir': 'chavash-grammatika',
     'lang': 'cv',
@@ -4466,7 +4466,7 @@ MANUALS = [ { 'back_link': 'Torna al sito COSYlanguages',
                                                     '15-мĕш çу уйăхĕнче',
                                                     '15 мая']],
                                   'title': 'Хисеп ячĕсем, падежсем тата датасем'}]}],
-    'title': 'Чăваш грамматики (A0–A1)'},
+    'title': 'Чăваш грамматики (A1)'},
   { 'back_link': 'Վերադառնալ COSYlanguages գլխավոր էջ',
     'dir': 'hayots-lezvi-kerakanutyun',
     'lang': 'hy',
@@ -5122,7 +5122,7 @@ MANUALS = [ { 'back_link': 'Torna al sito COSYlanguages',
                                                     'մայիսի 15-ին',
                                                     'on May 15th']],
                                   'title': 'Դասական թվականներ, հոլովում և ամսաթվեր'}]}],
-    'title': 'Հայոց լեզվի քերականություն (A0–A1)'},
+    'title': 'Հայոց լեզվի քերականություն (A1)'},
   { 'back_link': 'COSYlanguages-ის მთავარ გვერდზე დაბრუნება',
     'dir': 'qartuli-gramatika',
     'lang': 'ka',
@@ -5767,7 +5767,7 @@ MANUALS = [ { 'back_link': 'Torna al sito COSYlanguages',
                                                     '15 მაისს',
                                                     'on May 15th']],
                                   'title': 'რიგობითი რიცხვითი სახელები, ბრუნება და თარიღები'}]}],
-    'title': 'ქართული ენა · გრამატიკა (A0–A1)'}]
+    'title': 'ქართული ენა · გრამატიკა (A1)'}]
 
 def render_topbar(m, active_sec_id=None, is_topic=False):
     rel_prefix = "../" if is_topic else ""
@@ -5958,7 +5958,7 @@ def generate_manual(m):
 {render_topbar(m, active_sec_id=None, is_topic=False)}
 <section class="hero">
   <div class="container">
-    <span class="hero-kicker">COSYlanguages &middot; A0&ndash;A1</span>
+    <span class="hero-kicker">COSYlanguages &middot; A1&ndash;A1</span>
     <h1>{m["title"]}</h1>
     <p class="lead">{m["lead"]}</p>
   </div>

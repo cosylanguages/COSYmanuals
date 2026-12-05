@@ -41,11 +41,11 @@ def parse_entry(path_rel, size_bytes, is_pdf=False):
             "file_type": "pdf",
             "size_bytes": size_bytes,
             "language": lang,
-            "level": "A0-A1",
+            "level": "A1",
             "topic": "print_grammar_manual",
             "unit": None,
             "classification": "free-intended",
-            "reason": "A0-A1 printable reference booklet for foundational starter level"
+            "reason": "A1 printable reference booklet for foundational starter level"
         }
 
     # HTML files
@@ -57,7 +57,7 @@ def parse_entry(path_rel, size_bytes, is_pdf=False):
 
     for i in range(3, len(parts)):
         pt_u = parts[i].upper()
-        if pt_u in ["A0", "A1", "A2", "B1", "B2", "C1", "C2", "A0-A1"]:
+        if pt_u in ["A1", "A1", "A2", "B1", "B2", "C1", "C2", "A1"]:
             level = pt_u
             if i + 1 < len(parts):
                 if parts[i+1] == "topics" and i + 2 < len(parts):
@@ -78,12 +78,12 @@ def parse_entry(path_rel, size_bytes, is_pdf=False):
             topic = subject_or_track
 
     # Classification logic:
-    # 1. A0/A1 starter level course materials -> free-intended
+    # 1. A1/A1 starter level course materials -> free-intended
     # 2. Specialized tracks (professional, exam, relocation) -> paid-intended
     # 3. Intermediate and Advanced levels (A2, B1, B2, C1, C2) -> paid-intended
-    if level in ["A0", "A1", "A0-A1"]:
+    if level in ["A1", "A1", "A1"]:
         classification = "free-intended"
-        reason = "A0/A1 starter level course material provided freely as introductory/foundation tier"
+        reason = "A1/A1 starter level course material provided freely as introductory/foundation tier"
     elif subject_or_track in ["professional", "exam", "relocation"]:
         classification = "paid-intended"
         reason = f"Specialized commercial track ({subject_or_track}) reserved for contracted/paid students"
@@ -92,7 +92,7 @@ def parse_entry(path_rel, size_bytes, is_pdf=False):
         reason = f"Intermediate/Advanced level ({level}) content designated for contracted/paid students"
     elif level == "A2":
         classification = "paid-intended"
-        reason = "A2 elementary level content beyond free A0/A1 starter tier"
+        reason = "A2 elementary level content beyond free A1/A1 starter tier"
     else:
         classification = "needs founder decision"
         reason = "Unclear level or track structure needing founder determination"

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Generator script for COSYlanguages Monolingual A0-A1 Interactive Web Edition Vocabulary Manuals.
+Generator script for COSYlanguages Monolingual A1 Interactive Web Edition Vocabulary Manuals.
 Builds self-contained vocabulary manuals across 9 target languages:
 1. lessico-italiano (Italian)
 2. vocabulario-espanol (Spanish)
@@ -181,7 +181,7 @@ UI_VOCAB_STRINGS = {
 MANUALS_VOCAB = [
     {
         "dir": "lessico-italiano",
-        "title": "Lessico italiano (A0–A1)",
+        "title": "Lessico italiano (A1)",
         "nav_title": "Lessico italiano",
         "lang": "it",
         "lead": "Il manuale interattivo di lessico italiano COSYlanguages: moduli tematici, flashcard interattive, ricerca rapida e quiz.",
@@ -1345,7 +1345,7 @@ MANUALS_VOCAB = [
     },
     {
         "dir": "vocabulario-espanol",
-        "title": "Vocabulario español (A0–A1)",
+        "title": "Vocabulario español (A1)",
         "nav_title": "Vocabulario español",
         "lang": "es",
         "lead": "El manual interactivo de vocabulario español COSYlanguages: módulos temáticos, tarjetas interactivas y ejercicios.",
@@ -2509,7 +2509,7 @@ MANUALS_VOCAB = [
     },
     {
         "dir": "deutscher-wortschatz",
-        "title": "Deutscher Wortschatz (A0–A1)",
+        "title": "Deutscher Wortschatz (A1)",
         "nav_title": "Deutscher Wortschatz",
         "lang": "de",
         "lead": "Das interaktive Handbuch des deutschen Wortschatzes COSYlanguages: Themenmodule, Lernkarten und Übungen.",
@@ -3673,7 +3673,7 @@ MANUALS_VOCAB = [
     },
     {
         "dir": "vocabulario-portugues",
-        "title": "Vocabulário português (A0–A1)",
+        "title": "Vocabulário português (A1)",
         "nav_title": "Vocabulário português",
         "lang": "pt",
         "lead": "O manual interativo de vocabulário português COSYlanguages: módulos temáticos, cartões interativos e exercícios.",
@@ -4837,7 +4837,7 @@ MANUALS_VOCAB = [
     },
     {
         "dir": "manuals/tt/vocabulary",
-        "title": "Татар теле лексикасы (A0–A1)",
+        "title": "Татар теле лексикасы (A1)",
         "nav_title": "Татар теле лексикасы",
         "lang": "tt",
         "lead": "Татар теле сүзлеге буенча интерактив белешмәлек: тематик бүлекләр, карточкалар һәм флеш-тестлар.",
@@ -6002,7 +6002,7 @@ MANUALS_VOCAB = [
 
     {
             "dir": "bashqort-tele-leksikahy",
-            "title": "Башҡорт теле лексикаһы (A0–A1)",
+            "title": "Башҡорт теле лексикаһы (A1)",
             "nav_title": "Башҡорт теле лексикаһы",
             "lang": "ba",
             "lead": "Башҡорт теле һүҙлеге буйынса интерактив белешмәлек: тематик бүлектәр, карточкалар һәм күнегеүҙәр.",
@@ -6523,7 +6523,7 @@ MANUALS_VOCAB = [
     },
     {
             "dir": "chavash-leksiki",
-            "title": "Чăваш лексики (A0–A1)",
+            "title": "Чăваш лексики (A1)",
             "nav_title": "Чăваш лексики",
             "lang": "cv",
             "lead": "Чăваш сăмахлăхĕн интерактивлă справочникĕ: тематика пайĕсем, картсем тата хăвăра тĕрĕслени.",
@@ -7044,7 +7044,7 @@ MANUALS_VOCAB = [
     },
     {
             "dir": "hayots-lezvi-barapashar",
-            "title": "Հայոց լեզվի բառապաշար (A0–A1)",
+            "title": "Հայոց լեզվի բառապաշար (A1)",
             "nav_title": "Հայոց լեզվի բառապաշար",
             "lang": "hy",
             "lead": "Հայոց լեզվի բառապաշարի ինտերակտիվ ուղեցույց. թեմատիկ մասեր, քարտեր և վարժություններ:",
@@ -7565,7 +7565,7 @@ MANUALS_VOCAB = [
     },
     {
             "dir": "qartuli-leqsika",
-            "title": "ქართული ლექსიკა (A0–A1)",
+            "title": "ქართული ლექსიკა (A1)",
             "nav_title": "ქართული ლექსიკა",
             "lang": "ka",
             "lead": "ქართული ენის ლექსიკის ინტერაქტიული სახელმძღვანელო: თემატური ნაწილები, ბარათები და სავარჯიშოები.",
@@ -8261,7 +8261,7 @@ def generate_manual(m):
 {render_topbar(m, active_sec_id=None, is_topic=False)}
 <section class="hero">
   <div class="container">
-    <span class="hero-kicker">COSYlanguages &middot; A0&ndash;A1</span>
+    <span class="hero-kicker">COSYlanguages &middot; A1&ndash;A1</span>
     <h1>{m["title"]}</h1>
     <p class="lead">{m["lead"]}</p>
   </div>

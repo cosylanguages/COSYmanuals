@@ -624,7 +624,7 @@ TOPICS_DATA = {
         "body_html": """<div class="box outcome-banner" style="background:rgba(28,143,86,0.08); border-left:4px solid var(--role-verb, #1c8f56); padding:12px 16px; margin-bottom:20px; border-radius:4px;">
   <strong>🎯 What you can communicate after this page:</strong> You can distinguish between habits/routines and actions happening right now.
 </div>
-<p>New to this book? This page is a fast refresher of two tenses from A0-A1 level. If you already know them well, skip straight to Part 1 · Talking About the Past.</p>
+<p>New to this book? This page is a fast refresher of two tenses from A1 level. If you already know them well, skip straight to Part 1 · Talking About the Past.</p>
 <div class="table-wrap"><table>
 <thead><tr><th>Feature</th><th>Present Simple</th><th>Present Continuous</th></tr></thead>
 <tbody>

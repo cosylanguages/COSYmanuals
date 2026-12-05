@@ -21,56 +21,56 @@
 - manuals/ru/communication/a1/topics/telefonnye-zvonki-i-soobshcheniya.html: Короткие телефонные звонки и мессенджеры · Русский Язык A1
 - manuals/ru/communication/a1/topics/vyrazhenie-vkusov-i-predpochtenij.html: Выражение вкусов, симпатий и предпочтений · Русский Язык A1
 - manuals/ru/communication/a1/topics/zakaz-v-kafe-i-restorane.html: Заказ еды и напитков в кафе и ресторане · Русский Язык A1
-- manuals/ru/grammar/a1/topics/alfavit-i-zvuki.html: Алфавит, буквы и гласные звуки · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/budushchee-vremya-slozhashchee.html: Сложное будущее время (буду + инфинитив) · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/datelnyy-padezh-vozrast-i-adresat.html: Дательный падеж: возраст (мне... лет) и адресат (кому?) · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/dni-nedeli-i-mesyatsy.html: Дни недели, месяца и времена года с предлогами · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/glagol-khotet.html: Особый глагол «хотеть» и конструкция «я хотел бы» · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/glagoly-dvizheniya-idti-ekhat.html: Глаголы движения без приставок: «идти» vs «ехать» · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/glagoly-dvizheniya-khodit-ezdit.html: Глаголы движения: многонаправленные «ходить» и «ездить» · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/glagoly-moch-i-umet.html: Модальные глаголы «мочь» и «уметь» · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/kolichestvennye-chislitelnye-1-100.html: Количественные числительные (1–100) · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/konstruktsii-mozhno-nelzya-nuzhno.html: Безличные конструкции: «можно», «нельзя», «нужно / надо» · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/konstruktsii-skuchno-veselo-interesno.html: Предикативные наречия состояния (мне скучно, интересно, жарко) · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/konstruktsiya-menya-zovut.html: Конструкция «Меня зовут...» · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/konstruktsiya-nravitsya-lyubit.html: Различие конструкций «любить» и «нравиться» · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/konstruktsiya-u-menya-est.html: Конструкция «У меня есть...» и её отрицание «У меня нет...» · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/lichnye-mestoimeniya-i-nulevaya-svyazka.html: Личные местоимения и нулевая связка · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/mnozhestvennoe-chislo-sushchestvitelnykh.html: Множественное число существительных · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/narechiya-mesta-i-napravleniya.html: Наречия места и направления (здесь/сюда, там/туда, дома/домой) · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/nastoyashchee-vremya-spryazhenie-1.html: Настоящее время: 1-е спряжение глаголов (-ать, -ять) · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/nastoyashchee-vremya-spryazhenie-2.html: Настоящее время: 2-е спряжение глаголов (-ить, -еть) · Грамматика русского языка A0–A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/alfavit-i-zvuki.html: Алфавит, буквы и гласные звуки · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/budushchee-vremya-slozhashchee.html: Сложное будущее время (буду + инфинитив) · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/datelnyy-padezh-vozrast-i-adresat.html: Дательный падеж: возраст (мне... лет) и адресат (кому?) · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/dni-nedeli-i-mesyatsy.html: Дни недели, месяца и времена года с предлогами · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/glagol-khotet.html: Особый глагол «хотеть» и конструкция «я хотел бы» · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/glagoly-dvizheniya-idti-ekhat.html: Глаголы движения без приставок: «идти» vs «ехать» · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/glagoly-dvizheniya-khodit-ezdit.html: Глаголы движения: многонаправленные «ходить» и «ездить» · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/glagoly-moch-i-umet.html: Модальные глаголы «мочь» и «уметь» · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/kolichestvennye-chislitelnye-1-100.html: Количественные числительные (1–100) · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/konstruktsii-mozhno-nelzya-nuzhno.html: Безличные конструкции: «можно», «нельзя», «нужно / надо» · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/konstruktsii-skuchno-veselo-interesno.html: Предикативные наречия состояния (мне скучно, интересно, жарко) · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/konstruktsiya-menya-zovut.html: Конструкция «Меня зовут...» · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/konstruktsiya-nravitsya-lyubit.html: Различие конструкций «любить» и «нравиться» · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/konstruktsiya-u-menya-est.html: Конструкция «У меня есть...» и её отрицание «У меня нет...» · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/lichnye-mestoimeniya-i-nulevaya-svyazka.html: Личные местоимения и нулевая связка · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/mnozhestvennoe-chislo-sushchestvitelnykh.html: Множественное число существительных · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/narechiya-mesta-i-napravleniya.html: Наречия места и направления (здесь/сюда, там/туда, дома/домой) · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/nastoyashchee-vremya-spryazhenie-1.html: Настоящее время: 1-е спряжение глаголов (-ать, -ять) · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/nastoyashchee-vremya-spryazhenie-2.html: Настоящее время: 2-е спряжение глаголов (-ить, -еть) · Грамматика русского языка A1 · COSYlanguages
 - manuals/ru/grammar/a1/topics/noun-gender.html: Род существительных · COSYlanguages Грамматика А0–А1
-- manuals/ru/grammar/a1/topics/osobye-glagoly-zhit-pisat-pit.html: Особые глаголы настоящего времени (жить, писать, пить, петь) · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/otNegative-mestoimeniya-nikto-nishto.html: Отрицательные местоимения и наречия (никто, ничто, никогда) · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/poryadkovye-chislitelnye-1-10.html: Порядковые числительные (1–10) · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/poryadok-slov-v-predlozhenii.html: Порядок слов в русском предложении и логическое ударение · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/povelitelnoe-naklonenie-imperativ.html: Повелительное наклонение (Императив: читай! читайте!) · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/predlozhnyy-padezh-mesto.html: Предложный падеж: местоположение (где? в/на) · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/predlozhnyy-padezh-o-kom-o-chem.html: Предложный падеж: объект мысли и речи (о ком? о чём?) · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/prevoskhodnaya-stepen-samyy.html: Превосходная степень прилагательных (самый + прилагательное) · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/proshedshee-vremya-glagola-byt.html: Прошедшее время глагола «быть» (был, была, было, были) · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/proshedshee-vremya-glagolov.html: Прошедшее время глаголов: образование и согласование в роде · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/reduktsiya-glasnykh.html: Редукция гласных и свободное ударение · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/rod-imyen-sushchestvitelnykh.html: Род имён существительных (мужской, женский, средний) · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/roditelnyy-padezh-chislitelnye.html: Согласование существительных с числительными (1, 2-4, 5-20) · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/roditelnyy-padezh-prinadlezhnost.html: Родительный падеж: принадлежность и отсутствие (кого? чего? нет...) · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/soglasovanie-prilagatelnykh.html: Согласование прилагательных в роде и числе · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/soyuzy-i-a-no.html: Соединительные и противительные союз (и, а, но) · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/soyuzy-prichiny-potomu-chto-tak-kak.html: Союзы причины: «потому что» и «так как» · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/soyuzy-tseli-chtoby.html: Союз цели «чтобы» + инфинитив · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/sravnitelnaya-stepen-bolee-i-sufiks-ee.html: Сравнительная степень прилагательных (более... / -ее) · Грамматика русского языка A0–A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/osobye-glagoly-zhit-pisat-pit.html: Особые глаголы настоящего времени (жить, писать, пить, петь) · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/otNegative-mestoimeniya-nikto-nishto.html: Отрицательные местоимения и наречия (никто, ничто, никогда) · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/poryadkovye-chislitelnye-1-10.html: Порядковые числительные (1–10) · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/poryadok-slov-v-predlozhenii.html: Порядок слов в русском предложении и логическое ударение · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/povelitelnoe-naklonenie-imperativ.html: Повелительное наклонение (Императив: читай! читайте!) · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/predlozhnyy-padezh-mesto.html: Предложный падеж: местоположение (где? в/на) · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/predlozhnyy-padezh-o-kom-o-chem.html: Предложный падеж: объект мысли и речи (о ком? о чём?) · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/prevoskhodnaya-stepen-samyy.html: Превосходная степень прилагательных (самый + прилагательное) · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/proshedshee-vremya-glagola-byt.html: Прошедшее время глагола «быть» (был, была, было, были) · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/proshedshee-vremya-glagolov.html: Прошедшее время глаголов: образование и согласование в роде · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/reduktsiya-glasnykh.html: Редукция гласных и свободное ударение · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/rod-imyen-sushchestvitelnykh.html: Род имён существительных (мужской, женский, средний) · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/roditelnyy-padezh-chislitelnye.html: Согласование существительных с числительными (1, 2-4, 5-20) · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/roditelnyy-padezh-prinadlezhnost.html: Родительный падеж: принадлежность и отсутствие (кого? чего? нет...) · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/soglasovanie-prilagatelnykh.html: Согласование прилагательных в роде и числе · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/soyuzy-i-a-no.html: Соединительные и противительные союз (и, а, но) · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/soyuzy-prichiny-potomu-chto-tak-kak.html: Союзы причины: «потому что» и «так как» · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/soyuzy-tseli-chtoby.html: Союз цели «чтобы» + инфинитив · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/sravnitelnaya-stepen-bolee-i-sufiks-ee.html: Сравнительная степень прилагательных (более... / -ее) · Грамматика русского языка A1 · COSYlanguages
 - manuals/ru/grammar/a1/topics/to-be.html: Глагол «быть» (Настоящее и прошедшее время) · COSYlanguages Грамматика А0–А1
-- manuals/ru/grammar/a1/topics/tvoritelnyy-padezh-professii.html: Творительный падеж: профессии и интересы (быть/работать/заниматься) · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/tvoritelnyy-padezh-sovmestnost.html: Творительный падеж: совместность действий (с кем? с чем?) · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/ukazatelnye-mestoimeniya-etot-eta-eto-eti.html: Указательные местоимения (этот, эта, это, эти) · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/vezhlivye-prosby-i-poveleniya.html: Формулы вежливости и просьбы (Скажите, пожалуйста / Будьте добры) · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/vinitelnyy-padezh-napravlenie.html: Винительный падеж направления (куда? в/на) · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/vinitelnyy-padezh-neodushevlennye.html: Винительный падеж: неодушевлённые существительные (что?) · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/vinitelnyy-padezh-odushevlennye.html: Винительный падеж: одушевлённые существительные (кого?) · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/voprositelnye-slova-kto-chto-gde-kuda.html: Вопросительные слова (Кто, Что, Где, Куда, Откуда) · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/vremya-i-chasy.html: Обозначение времени и часов (Который час? Во сколько?) · Грамматика русского языка A0–A1 · COSYlanguages
-- manuals/ru/grammar/a1/topics/vvodnye-slova-kazhetsya-po-moemu.html: Вводные слова мнения (по-моему, кажется, конечно) · Грамматика русского языка A0–A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/tvoritelnyy-padezh-professii.html: Творительный падеж: профессии и интересы (быть/работать/заниматься) · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/tvoritelnyy-padezh-sovmestnost.html: Творительный падеж: совместность действий (с кем? с чем?) · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/ukazatelnye-mestoimeniya-etot-eta-eto-eti.html: Указательные местоимения (этот, эта, это, эти) · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/vezhlivye-prosby-i-poveleniya.html: Формулы вежливости и просьбы (Скажите, пожалуйста / Будьте добры) · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/vinitelnyy-padezh-napravlenie.html: Винительный падеж направления (куда? в/на) · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/vinitelnyy-padezh-neodushevlennye.html: Винительный падеж: неодушевлённые существительные (что?) · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/vinitelnyy-padezh-odushevlennye.html: Винительный падеж: одушевлённые существительные (кого?) · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/voprositelnye-slova-kto-chto-gde-kuda.html: Вопросительные слова (Кто, Что, Где, Куда, Откуда) · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/vremya-i-chasy.html: Обозначение времени и часов (Который час? Во сколько?) · Грамматика русского языка A1 · COSYlanguages
+- manuals/ru/grammar/a1/topics/vvodnye-slova-kazhetsya-po-moemu.html: Вводные слова мнения (по-моему, кажется, конечно) · Грамматика русского языка A1 · COSYlanguages
 - manuals/ru/vocabulary/a1/topics/adjectives.html: Прилагательные &amp; Качества · Лексика RU A1
 - manuals/ru/vocabulary/a1/topics/colours.html: Цвета &amp; Оттенки · Лексика RU A1
 - manuals/ru/vocabulary/a1/topics/dishes.html: Блюда &amp; Кулинария · Лексика RU A1

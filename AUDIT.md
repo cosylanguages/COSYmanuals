@@ -22,11 +22,11 @@ Total remote branches inspected: **66** (including `main`).
 | `audit-language-name-curriculums-17443003468706227681` | 2026-09-28 | `132be0fc` | No new files added vs `main` (modifies 4,214 files, deletes 29). |
 | `design-system-accent-alignment-11229439525800191219` | 2026-10-03 | `0373dfd7` | No new files added vs `main` (modifies 3,966 files, deletes 16). |
 | `docs/reconcile-readme-cosyplatform-4391613171178178732` | 2026-09-24 | `3ecf3fc4` | No new files added vs `main` (modifies 3,569 files, deletes 1,170). |
-| `feat/a0-a1-confusing-grammar-guide-7158795291083510464` | 2026-10-05 | `8aaef053` | No new files added vs `main` (modifies 3,008 files, deletes 8). |
-| `feat/a0-a1-general-lesson-spec-2595713322348264915` | 2026-09-22 | `3cceea84` | Adds 19 files not on main (`curriculums/english/.gitkeep`, etc.). |
+| `feat/a1-confusing-grammar-guide-7158795291083510464` | 2026-10-05 | `8aaef053` | No new files added vs `main` (modifies 3,008 files, deletes 8). |
+| `feat/a1-general-lesson-spec-2595713322348264915` | 2026-09-22 | `3cceea84` | Adds 19 files not on main (`curriculums/english/.gitkeep`, etc.). |
 | `feat/b1-visual-dictionary-curriculum-4876863232450797015` | 2026-09-24 | `1f29aaeb` | No new files added vs `main` (modifies 3,535 files, deletes 1,212). |
 | `feat/confusing-english-grammar-guides-3522519158972421097` | 2026-10-05 | `e7e59b20` | No new files added vs `main` (modifies 3,008 files, deletes 8). |
-| `feat/english-a0-a1-grammar-manuals-audit-4896033743790190066` | 2026-09-13 | `6b9bc1aa` | Adds 25 files not on main (`manuals/en/grammar/a1/GRAMMAR_STANDARD.md`, etc.). |
+| `feat/english-a1-grammar-manuals-audit-4896033743790190066` | 2026-09-13 | `6b9bc1aa` | Adds 25 files not on main (`manuals/en/grammar/a1/GRAMMAR_STANDARD.md`, etc.). |
 | `feat/extend-en-conjunctions-when-if-although-5272241828038665272` | 2026-09-30 | `cf25dc88` | No new files added vs `main` (modifies 4,214 files, deletes 27). |
 | `feat/land-reference-grammar-data-and-schemas-7298878101049554896` | 2026-09-25 | `8649841f` | No new files added vs `main` (modifies 3,569 files, deletes 1,070). |
 | `feat/migrate-communication-standard-10482245797481990771` | 2026-09-25 | `5b1842eb` | No new files added vs `main` (modifies 3,647 files, deletes 983). |
@@ -143,7 +143,7 @@ Root directory contains 5,442 total files across 12 top-level subdirectories.
     - `marathons/pronunciation-bootcamp-el/` (depth 2): Greek Pronunciation Bootcamp (~8 files total).
     - `marathons/pronunciation-bootcamp-en/` (depth 2): English Pronunciation Bootcamp (~15 files total).
     - `marathons/pronunciation-bootcamp-ru/` (depth 2): Russian Pronunciation Bootcamp (~15 files total).
-    - `marathons/speaking-marathon-30-days/` (depth 2): 30-Day Speak & Think Marathon (~246 files total: `a0-a2/`, `b1-b2/` daily lessons).
+    - `marathons/speaking-marathon-30-days/` (depth 2): 30-Day Speak & Think Marathon (~246 files total: `a1-a2/`, `b1-b2/` daily lessons).
     - `marathons/vocabulary-marathon-500-words/` (depth 2): 500-Word Vocabulary Marathon (~1 file total).
   - `reports/` (depth 1): Verification reports, audit documents, and Playwright screenshots (~3 files total, 3 files directly).
   - `schemas/` (depth 1): Reusable JSON schemas (~1 file directly: `ccq.schema.json`).
@@ -173,7 +173,7 @@ The repository covers **14 ISO language codes**: `ba` (Bashkir), `br` (Breton), 
 |---|---|---|
 | **Curriculums (`curriculums/`)** | `ba`, `br`, `de`, `el`, `en`, `es`, `fr`, `hy`, `it`, `ka`, `pt`, `ru`, `tt` | **A1, A2, B1, B2, C1, C2** (General, Spoken, Travel, Business, Relocation, Exam). |
 | **Manuals & Textbooks (`manuals/`)** | All 14 languages (`ba`, `br`, `cv`, `de`, `el`, `en`, `es`, `fr`, `hy`, `it`, `ka`, `pt`, `ru`, `tt`) | **A1, A2, B1, B2, C1, C2** (Grammar, Vocabulary, Communication, Skill Tracks). |
-| **Marathons (`marathons/`)** | `en`, `fr`, `ru`, `el`, `es`, `it` | **A0, A1, A2, B1, B2** (14-Day Grammar, 30-Day Speak & Think, Pronunciation Bootcamps). |
+| **Marathons (`marathons/`)** | `en`, `fr`, `ru`, `el`, `es`, `it` | **A1, A1, A2, B1, B2** (14-Day Grammar, 30-Day Speak & Think, Pronunciation Bootcamps). |
 | **Reference Grammar (`data/grammar/reference/`)** | `en`, `fr`, `it`, `ru`, `el` | **A1, A2, B1, B2, C1, C2** (Syntax, Morphology, Phonology, CCQs). |
 | **Grammar Confusions (`data/grammar/`)** | `en`, `fr`, `ru`, `it`, `el` | **A1, A2, B1, B2, C1, C2** (`confusions_*.json`). |
 | **Student Workbooks (`student-workbooks/`)** | `de`, `el`, `en`, `es`, `fr`, `it`, `pt`, `ru` | **A1** (`a1.json` per language). |

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Generator script for COSYlanguages Monolingual French Vocabulary Manual (A0-A1) Interactive Web Edition.
+Generator script for COSYlanguages Monolingual French Vocabulary Manual (A1) Interactive Web Edition.
 Generates lexique-francais/index.html, 6 module hub HTML pages (module-1.html .. module-6.html),
 assets (style.css, app.js), and 42 topic HTML pages in lexique-francais/topics/.
 """
@@ -18,7 +18,7 @@ os.makedirs(ASSETS_DIR, exist_ok=True)
 
 # CSS content for lexique-francais/assets/style.css
 STYLE_CSS = """/* ==========================================================================
-   COSYlanguages — Lexique français (A0–A1) — Web Edition
+   COSYlanguages — Lexique français (A1) — Web Edition
    ========================================================================== */
 
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap');
@@ -254,7 +254,7 @@ footer.site .container{display:flex; justify-content:space-between; gap:20px; fl
 """
 
 # JS content for lexique-francais/assets/app.js
-APP_JS = """// COSYlanguages — Lexique français (A0–A1) — Shared Interactivity
+APP_JS = """// COSYlanguages — Lexique français (A1) — Shared Interactivity
 (function(){
   "use strict";
 
@@ -1123,7 +1123,7 @@ def generate_topic_html(mod, topic, prev_topic, next_topic):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title} · Lexique français (A0–A1)</title>
+<title>{title} · Lexique français (A1)</title>
 
 <link rel="stylesheet" href="../assets/style.css">
 </head>
@@ -1205,7 +1205,7 @@ def generate_topic_html(mod, topic, prev_topic, next_topic):
 <footer class="site">
   <div class="container">
     <div>
-      <strong>COSYlanguages · Lexique français (A0–A1)</strong>
+      <strong>COSYlanguages · Lexique français (A1)</strong>
       <div style="font-size:12px; opacity:0.8; margin-top:4px;">Édition Web Monolingue Interactive</div>
     </div>
     <div>
@@ -1248,7 +1248,7 @@ def generate_module_html(mod, prev_mod, next_mod):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title} · Lexique français (A0–A1)</title>
+<title>{title} · Lexique français (A1)</title>
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -1292,7 +1292,7 @@ def generate_module_html(mod, prev_mod, next_mod):
 <footer class="site">
   <div class="container">
     <div>
-      <strong>COSYlanguages · Lexique français (A0–A1)</strong>
+      <strong>COSYlanguages · Lexique français (A1)</strong>
     </div>
     <div>
       <a href="index.html">Accueil du manuel</a> · <a href="../grammaire-francaise/index.html">Grammaire française</a>
@@ -1330,7 +1330,7 @@ def generate_index_html():
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lexique français (A0–A1) · Manuel Interactif COSYlanguages</title>
+<title>Lexique français (A1) · Manuel Interactif COSYlanguages</title>
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -1342,7 +1342,7 @@ def generate_index_html():
       <div class="brand-name">COSYlanguages <em>Lexique français</em></div>
     </a>
     <nav class="topbar-nav">
-      <a href="../manuals/francaise-a0-a1.html">Centre A0–A1</a>
+      <a href="../manuals/francaise-a1.html">Centre A1</a>
       <a href="../grammaire-francaise/index.html">Manuel de grammaire 📘</a>
     </nav>
   </div>
@@ -1352,7 +1352,7 @@ def generate_index_html():
 
   <header class="page-head">
     <div class="eyebrow">MANUEL MONOLINGUE D'ACQUISITION LEXICALE</div>
-    <h1>Lexique français (A0–A1)</h1>
+    <h1>Lexique français (A1)</h1>
     <p class="subtitle">Guide méthodique du vocabulaire thématique fondamental du français</p>
     <hr class="rule">
   </header>
@@ -1374,11 +1374,11 @@ def generate_index_html():
 <footer class="site">
   <div class="container">
     <div>
-      <strong>COSYlanguages · Lexique français (A0–A1)</strong>
+      <strong>COSYlanguages · Lexique français (A1)</strong>
       <div style="font-size:12px; opacity:0.8; margin-top:4px;">© 2026 COSYlanguages · Tous droits réservés</div>
     </div>
     <div>
-      <a href="../manuals/francaise-a0-a1.html">Centre d'apprentissage Français A0–A1</a> · <a href="../grammaire-francaise/index.html">Grammaire française</a>
+      <a href="../manuals/francaise-a1.html">Centre d'apprentissage Français A1</a> · <a href="../grammaire-francaise/index.html">Grammaire française</a>
     </div>
   </div>
 </footer>

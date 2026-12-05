@@ -18,7 +18,7 @@
   - [2. Visual Architecture & Semantic Role Palette](#2-visual-architecture--semantic-role-palette)
   - [3. Typography & Information Density](#3-typography--information-density)
 - [PART III — Curriculum Framework](#part-iii--curriculum-framework)
-  - [1. CEFR Level Calibrations (A0–C2)](#1-cefr-level-calibrations-a0c2)
+  - [1. CEFR Level Calibrations (A1–C2)](#1-cefr-level-calibrations-a0c2)
   - [2. Progression Pathways](#2-progression-pathways)
 - [PART IV — Grammar Manual Standards](#part-iv--grammar-manual-standards)
   - [1. Anatomy of a Standard Grammar Page](#1-anatomy-of-a-standard-grammar-page)
@@ -172,9 +172,9 @@ COSYlanguages uses a standardized semantic color-coding palette across all gramm
 
 ## PART III — Curriculum Framework
 
-### 1. CEFR Level Calibrations (A0–C2)
+### 1. CEFR Level Calibrations (A1–C2)
 
-- **A0 (Absolute Beginner)**: Recognition of basic sound-to-letter correspondences, core subject pronouns, essential present tense forms, and immediate concrete survival vocabulary.
+- **A1 (Absolute Beginner)**: Recognition of basic sound-to-letter correspondences, core subject pronouns, essential present tense forms, and immediate concrete survival vocabulary.
 - **A1 (Breakthrough)**: Basic sentence building using word order patterns, article gender agreement, simple present/past tenses, and high-frequency thematic domains (family, routines, food).
 - **A2 (Waystage)**: Expanded tenses (imperfect vs. compound past), basic modality, prepositions of time/space, and active participation in everyday transactions.
 - **B1 (Threshold)**: Expressing opinions, describing emotions, hypothetical situations (conditional), and discussing abstract topics in Speaking & Cinema Clubs.

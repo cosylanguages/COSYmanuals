@@ -2,7 +2,7 @@
 
 > **Derived Manual Document**: Extracted automatically from COSYplatform curriculum source dataset. Do not hand-edit directly.
 
-## Unit 0: პირველი ნაბიჯები (A0)
+## Unit 0: პირველი ნაბიჯები (A1)
 
 ### Lesson 1: Hello & Welcome
 

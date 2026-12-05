@@ -29,9 +29,9 @@ def repair(page, page_dir):
         if lang_tab:
             new = f'../../../{lang_tab.group(1)}/index.html'
             return f'href="{new}"' if resolve(page_dir, new) else m.group(0)
-        old_site = re.fullmatch(r'\.\./\.\./manuals/english-a0-a1\.html', href)
+        old_site = re.fullmatch(r'\.\./\.\./manuals/english-a1\.html', href)
         if old_site:
-            return 'href="../../../index-a0-a1.html"'
+            return 'href="../../../index-a1.html"'
         flat = re.fullmatch(r'(morphology|syntax)/([\w-]+\.html)', href)
         if flat and resolve(page_dir, flat.group(2)):
             return f'href="{flat.group(2)}"'

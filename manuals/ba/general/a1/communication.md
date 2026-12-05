@@ -2,7 +2,7 @@
 
 > **Derived Manual Document**: Extracted automatically from COSYplatform curriculum source dataset. Do not hand-edit directly.
 
-## Unit 0: 0-се бүлек: Беренсе аҙымдар (A0)
+## Unit 0: 0-се бүлек: Беренсе аҙымдар (A1)
 
 ### Lesson 1: Сәләм һәм Рәхим итегеҙ
 

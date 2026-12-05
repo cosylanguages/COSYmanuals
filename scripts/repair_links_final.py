@@ -40,7 +40,7 @@ def repair(target):
     hits = [f for f in FILES if ascii_slug(os.path.basename(f)).lower() == key]
     if len(hits) == 1:
         return hits[0]
-    if 'gateway' in base or base in ('english-a0-a1.html',):
+    if 'gateway' in base or base in ('english-a1.html',):
         return None
     return None
 

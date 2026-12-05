@@ -85,7 +85,6 @@ def level_href(lang: str, level: str) -> str | None:
         f"communication/{level}/index.html",
         f"{level}/index.html",
         f"index-{level}.html",
-        "index-a0-a1.html" if level == "a1" else "",
     ])
 
 

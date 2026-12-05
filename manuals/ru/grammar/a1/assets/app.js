@@ -1,4 +1,4 @@
-// COSYlanguages — Грамматика русского языка (A0–A1) — shared interactivity
+// COSYlanguages — Грамматика русского языка (A1) — shared interactivity
 (function(){
   "use strict";
 

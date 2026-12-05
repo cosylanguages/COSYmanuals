@@ -1,4 +1,4 @@
-// COSYlanguages — Лексика русского языка (A0–A1) — shared interactivity
+// COSYlanguages — Лексика русского языка (A1) — shared interactivity
 (function(){
   "use strict";
 

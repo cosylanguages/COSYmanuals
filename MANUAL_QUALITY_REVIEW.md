@@ -4,9 +4,9 @@
 
 Review date: 2026-10-22
 
-Scope: representative public HTML pages in the English A0–A1 grammar tree and French A0–A1 grammar tree. This is a focused sample, not a complete language or curriculum audit.
+Scope: representative public HTML pages in the English A1 grammar tree and French A1 grammar tree. This is a focused sample, not a complete language or curriculum audit.
 
-## English A0–A1: Part 1, “The Building Blocks of English”
+## English A1: Part 1, “The Building Blocks of English”
 
 Reviewed: `manuals/en/grammar/a1/topics/part-1-building-blocks.html` and its linked index.
 
@@ -19,14 +19,14 @@ Reviewed: `manuals/en/grammar/a1/topics/part-1-building-blocks.html` and its lin
 
 ### Issues to address
 1. **Quiz relevance:** the opening comprehension-check questions were generic and did not assess the page's actual learning outcomes. They have been replaced with concrete capitalization and abbreviation questions.
-2. **Scope overload:** one A0–A1 page covers alphabetization, spelling, phonology, connected speech, suffix pronunciation, numbers, money, dates, time, and fractions. Split into shorter learning units or clearly mark optional/reference sections.
+2. **Scope overload:** one A1 page covers alphabetization, spelling, phonology, connected speech, suffix pronunciation, numbers, money, dates, time, and fractions. Split into shorter learning units or clearly mark optional/reference sections.
 3. **Pronunciation variation:** several IPA examples assume a particular accent (for example, vowel values in “car”, “hope”, and “teacher”). Label the reference accent and provide a note that pronunciation varies by variety of English.
 4. **Overgeneralized rule:** the “Magic-E” description reads as universal. Present it as a useful spelling pattern with exceptions (for example, “have”, “give”, and “love”) rather than a rule without exceptions.
 5. **Objective alignment:** the outcome promises accurate use of dates, prices, pronunciation, and fractions, but the opening quiz only sampled two small areas. Add short, specific practice tasks for the remaining outcomes.
 6. **Accessibility verification:** inspect all quiz JavaScript for keyboard operation, focus visibility, answer announcement, and score updates. A visual review alone cannot confirm that dynamic feedback is announced to assistive technology.
 7. **Print behavior:** print CSS reveals quiz explanations and hides some navigation, but headings may force a page break before every H1. Test real print/PDF output to avoid unnecessary blank pages and verify tables/examples do not split badly.
 
-## French A0–A1: grammar index and noun-gender lesson
+## French A1: grammar index and noun-gender lesson
 
 Reviewed: `manuals/fr/grammar/a1/index.html`, `domaine-1.html`, and `topics/genre-des-noms-1.html`.
 

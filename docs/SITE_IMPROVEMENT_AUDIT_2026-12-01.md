@@ -261,7 +261,7 @@ all manuals are open.
 | `founder-portal.html` | `admin/` or `staff/`, noindex, not linked from learner pages |
 | `general/` track label | "Course tracks" or "Programme manuals" in navigation; keep the path |
 | `part-1` … `part-11` | "Chapter review" in the catalog, not "topic" |
-| `index-a0-a1.html` | `a0-a1.html` or a generated level route; unify with `grammar/a1/index.html` |
+| `index-a1.html` | `a1.html` or a generated level route; unify with `grammar/a1/index.html` |
 | `rosetta-wall/` and `hybrid/` | Keep the URLs if they are real products; otherwise retire with redirects |
 
 ### 5.3 Classify

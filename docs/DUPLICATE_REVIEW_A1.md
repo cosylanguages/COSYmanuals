@@ -37,7 +37,7 @@ Replace each retired page with a tiny redirect shell (the repo already uses one:
 
 ## What I did not check
 
-- Other levels (A0, A2-C2) and other languages. The same patterns probably exist (older `*-*` generations; unlinked tiers).
+- Other levels (A1, A2-C2) and other languages. The same patterns probably exist (older `*-*` generations; unlinked tiers).
 - Whether a teacher considers any older page's *exercises* better than the twin's. All have a quiz either way; text overlap is low because the twins were written independently.
 
 ## Open items found while doing this

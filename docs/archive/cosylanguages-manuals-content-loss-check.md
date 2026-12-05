@@ -39,14 +39,14 @@ Each pair was evaluated by extracting visible text (excluding tags, scripts, sty
 - > "Άμεσο και έμμεσο αντικείμενο (τον, την, το / του, της)"
 - > "Πιο... από / -ότερος και ο πιο... / -ότατος"
 
-### `manuals/ellinika-a0-a1.html` -> `manuals/el/index-a0-a1.html`
+### `manuals/ellinika-a1.html` -> `manuals/el/index-a1.html`
 **Missing Snippets:**
 - > "BOOK 3 · COMING SOON Speech &amp; Conversation Daily dialogues, speech patterns, and real-time situational practice for active communication."
 
 ### `manuals/en/communication/index.html` -> `manuals/en/communication/a1/index.html`
 **Missing Snippets:**
 - > "Master natural spoken interaction across CEFR levels A1 through C1 with phrase building blocks, flow maps, natural speech contrasts, and pragmatic strategies."
-- > "CEFR LEVEL A0–A1 Level A1 · Everyday Spoken Interaction 10 conversation systems: greetings, basic questions, ordering food, directions, shopping, phone phrases, and simple small talk."
+- > "CEFR LEVEL A1 Level A1 · Everyday Spoken Interaction 10 conversation systems: greetings, basic questions, ordering food, directions, shopping, phone phrases, and simple small talk."
 - > "CEFR LEVEL A2 Level A2 · Everyday Social Interaction 10 conversation systems: telling simple stories, making plans, comparing options, phone calls, and transactional dialogue."
 - > "CEFR LEVEL B1 Level B1 · Independent Spoken Interaction 49 conversation systems: structured talks, polite disagreement, negotiating trade-offs, handling complaints, and job interviews."
 - > "CEFR LEVEL B2 Level B2 · Spoken Fluency &amp; Argument 10 conversation systems: comparing photo scenes, defending arguments, diplomatic hedging, abstract debate, and chairing discussions."
@@ -124,7 +124,7 @@ Each pair was evaluated by extracting visible text (excluding tags, scripts, sty
 
 ### `manuals/fr/grammar/a1/index.html` -> `manuals/fr/grammar/a1/index.html`
 **Missing Snippets:**
-- > "COSYlanguages · Manuel Niveau A0–A1 Grammaire Française A0–A1 Des éléments fondamentaux de la prononciation à la structure de la phrase simple. Total : 134 leçons de grammaire."
+- > "COSYlanguages · Manuel Niveau A1 Grammaire Française A1 Des éléments fondamentaux de la prononciation à la structure de la phrase simple. Total : 134 leçons de grammaire."
 - > "Verbe être (présent) — formes affirmatives"
 - > "Consulter la leçon, les exemples, les CCQs et les exercices interactifs sur Verbe être (présent) — formes affirmatives."
 - > "Consulter la leçon, les exemples, les CCQs et les exercices interactifs sur Verbe s'appeler (présent)."
@@ -156,12 +156,12 @@ Each pair was evaluated by extracting visible text (excluding tags, scripts, sty
 
 ### `manuals/fr/vocabulary/a1/index.html` -> `manuals/fr/vocabulary/a1/index.html`
 **Missing Snippets:**
-- > "COSYlanguages · Niveau A0–A1 · Débutant Lexique Français (A1) Le vocabulaire essentiel du quotidien : présentations, famille, nourriture, maison, vêtements, ville, transports et activités."
+- > "COSYlanguages · Niveau A1 · Débutant Lexique Français (A1) Le vocabulaire essentiel du quotidien : présentations, famille, nourriture, maison, vêtements, ville, transports et activités."
 - > "Les Adjectifs &amp; Qualificatifs Module thématique contenant 191 termes essentiels. 191 termes → Les Animaux &amp; le Monde Vivant Module thématique contenant 14 termes essentiels. 14 termes → Le Corps Humain &amp; la Santé Module thématique contenant 16 termes essentiels. 16 termes → Les Vêtements &amp; la Mode Module thématique contenant 25 termes essentiels. 25 termes → Les Couleurs &amp; Formes Module thématique contenant 5 termes essentiels. 5 termes → Gastronomie &amp; Plats Culinaires Module thématique contenant 1 termes essentiels. 1 termes → La Famille &amp; les Relations Module thématique contenant 20 termes essentiels. 20 termes → Nourriture &amp; Boissons Module thématique contenant 45 termes essentiels. 45 termes → La Maison &amp; le Mobilier Module thématique contenant 55 termes essentiels. 55 termes → Mots Outils &amp; Connecteurs Module thématique contenant 40 termes essentiels. 40 termes → Salutations &amp; Civilités Module thématique contenant 5 termes essentiels. 5 termes → Expressions Imagées &amp; Idiotismes Module thématique contenant 157 termes essentiels. 157 termes → Métiers &amp; Professions Module thématique contenant 31 termes essentiels. 31 termes → Lieux, Transports &amp; Orientations Module thématique contenant 64 termes essentiels. 64 termes → Nationalités &amp; Pays Module thématique contenant 3 termes essentiels. 3 termes → La Nature &amp; l'Environnement Module thématique contenant 8 termes essentiels. 8 termes → Nombres &amp; Quantités Module thématique contenant 5 termes essentiels. 5 termes → Description des Personnes Module thématique contenant 11 termes essentiels. 11 termes → La Ville &amp; les Espaces Publics Module thématique contenant 22 termes essentiels. 22 termes → L'École &amp; la Formation Module thématique contenant 13 termes essentiels. 13 termes → Achats &amp; Commerce Module thématique contenant 28 termes essentiels. 28 termes → Vie Sociale &amp; Interprétations Module thématique contenant 19 termes essentiels. 19 termes → Technologies &amp; Médias Numériques Module thématique contenant 13 termes essentiels. 13 termes → Le Temps &amp; le Calendrier Module thématique contenant 42 termes essentiels. 42 termes → Voyages &amp; Hébergement Module thématique contenant 33 termes essentiels. 33 termes → Verbes d'Action &amp; d'État Module thématique contenant 206 termes essentiels. 206 termes → Vocabulaire Général &amp; Mots Clés Module thématique contenant 11 termes essentiels. 11 termes →"
 
 ### `manuals/index.html` -> `manuals/index.html`
 **Missing Snippets:**
-- > "Complete interactive manuals across 6 CEFR levels (A0 to C2) covering structural grammar rules, thematic vocabulary, and conversation systems."
+- > "Complete interactive manuals across 6 CEFR levels (A1 to C2) covering structural grammar rules, thematic vocabulary, and conversation systems."
 - > "🌟 Unified Hub 📘 Grammar 📚 Vocabulary 💬 Communication"
 - > "🌟 Unified Hub 📘 Grammar 📚 Vocabulary 💬 Communication"
 - > "🌟 Unified Hub 📘 Grammar 📚 Vocabulary 💬 Communication"
@@ -169,7 +169,7 @@ Each pair was evaluated by extracting visible text (excluding tags, scripts, sty
 
 ### `manuals/it/grammar/a1/index.html` -> `manuals/it/grammar/a1/index.html`
 **Missing Snippets:**
-- > "COSYlanguages · Livello A0–A1 Corso di Grammatica Italiana Dagli Elementi Fondamentali della Pronuncia alla Struttura della Frase."
+- > "COSYlanguages · Livello A1 Corso di Grammatica Italiana Dagli Elementi Fondamentali della Pronuncia alla Struttura della Frase."
 - > "Alfabeto, consonanti doppie, suoni di C e G, gruppi speciali (GLI, GN, SC) e accento tonico."
 
 ### `manuals/it/index.html` -> `manuals/it/index.html`
@@ -226,12 +226,12 @@ Each pair was evaluated by extracting visible text (excluding tags, scripts, sty
 
 ### `manuals/ru/vocabulary/a1/index.html` -> `manuals/ru/vocabulary/a1/index.html`
 **Missing Snippets:**
-- > "COSYlanguages · Уровень A0–A1 · Начальный Лексика Русского Языка (A1) Базовая лексика для повседневного общения: знакомство, семья, еда, числа, цвета, обиходные глаголы и ключевые выражения."
+- > "COSYlanguages · Уровень A1 · Начальный Лексика Русского Языка (A1) Базовая лексика для повседневного общения: знакомство, семья, еда, числа, цвета, обиходные глаголы и ключевые выражения."
 - > "Прилагательные &amp; Качества Тематический модуль, содержащий 116 ключевых терминов. 116 терминов &rarr; Цвета &amp; Оттенки Тематический модуль, содержащий 5 ключевых терминов. 5 терминов &rarr; Блюда &amp; Кулинария Тематический модуль, содержащий 2 ключевых терминов. 2 терминов &rarr; Семья &amp; Родственники Тематический модуль, содержащий 5 ключевых терминов. 5 терминов &rarr; Еда &amp; Напитки Тематический модуль, содержащий 5 ключевых терминов. 5 терминов &rarr; Служебные слова &amp; Грамматика Тематический модуль, содержащий 4 ключевых терминов. 4 терминов &rarr; Приветствия &amp; Этикет Тематический модуль, содержащий 5 ключевых терминов. 5 терминов &rarr; Идиомы &amp; Фразеологизмы Тематический модуль, содержащий 158 ключевых терминов. 158 терминов &rarr; Страны, Города &amp; Локации Тематический модуль, содержащий 13 ключевых терминов. 13 терминов &rarr; Национальности &amp; Языки Тематический модуль, содержащий 3 ключевых терминов. 3 терминов &rarr; Числа &amp; Количества Тематический модуль, содержащий 5 ключевых терминов. 5 терминов &rarr; Выдающиеся Люди &amp; Персоналии Тематический модуль, содержащий 1 ключевых терминов. 1 терминов &rarr; Глаголы &amp; Действия Тематический модуль, содержащий 154 ключевых терминов. 154 терминов &rarr; Общая Лексика &amp; Понятия Тематический модуль, содержащий 109 ключевых терминов. 109 терминов &rarr;"
 
 ### `manuals/tt/grammar/index.html` -> `manuals/tt/grammar/a1/index.html`
 **Missing Snippets:**
-- > "COSYlanguages &middot; A0&ndash;A1 Татар теле грамматикасы (A0–A1) Татар теле грамматикасы буенча интерактив белешмәлек: бүлекләр, сингармонизм, килешләр, фигыльләр һәм күнегүләр."
+- > "COSYlanguages &middot; A1&ndash;A1 Татар теле грамматикасы (A1) Татар теле грамматикасы буенча интерактив белешмәлек: бүлекләр, сингармонизм, килешләр, фигыльләр һәм күнегүләр."
 - > "1 нче бүлек · Исемнәр, сингармонизм һәм килешләр"
 - > "Сузыклар сингарнизмы, 6 килеш һәм иялек кушымчалары"
 - > "2 нче бүлек · Зат алышмалары, сыйфатлар һәм сүзләр тәртибе"
@@ -247,7 +247,7 @@ Each pair was evaluated by extracting visible text (excluding tags, scripts, sty
 
 ### `manuals/tt/vocabulary/index.html` -> `manuals/tt/vocabulary/a1/index.html`
 **Missing Snippets:**
-- > "COSYlanguages &middot; A0&ndash;A1 Татар теле лексикасы (A0–A1) Татар теле сүзлеге буенча интерактив белешмәлек: тематик бүлекләр, карточкалар һәм флеш-тестлар."
+- > "COSYlanguages &middot; A1&ndash;A1 Татар теле лексикасы (A1) Татар теле сүзлеге буенча интерактив белешмәлек: тематик бүлекләр, карточкалар һәм флеш-тестлар."
 - > "Гаилә әгъзалары, танышу, саннар һәм бәдән"
 - > "Транспорт, юнәлешләр, һөнәрләр һәм мәктәп"
 - > "5 нче бүлек · Сәламәтлек, технология һәм табигать"
@@ -263,7 +263,7 @@ THE FOLLOWING 37 PAIRS NEED A HUMAN DECISION:
 - `manuals/el/grammar/a2/index.html` vs `manuals/el/grammar/a2/index.html`
 - `manuals/el/grammar/a2/part-1.html` vs `manuals/el/grammar/a2/part-1.html`
 - `manuals/el/grammar/a2/part-2.html` vs `manuals/el/grammar/a2/part-2.html`
-- `manuals/ellinika-a0-a1.html` vs `manuals/el/index-a0-a1.html`
+- `manuals/ellinika-a1.html` vs `manuals/el/index-a1.html`
 - `manuals/en/communication/index.html` vs `manuals/en/communication/a1/index.html`
 - `manuals/en/communication/part-0.html` vs `manuals/en/communication/a1/part-0.html`
 - `manuals/en/communication/part-1.html` vs `manuals/en/communication/a1/part-1.html`

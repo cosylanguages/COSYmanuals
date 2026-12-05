@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Generator script for COSYlanguages English Grammar Manual (A0-A1) Interactive Web Edition.
+Generator script for COSYlanguages English Grammar Manual (A1) Interactive Web Edition.
 Generates grammar/index.html, 5 section hub HTML pages (part-1.html .. part-4.html, appendix.html),
 assets (style.css, app.js), and 42 topic HTML pages in grammar/topics/.
 """
@@ -205,7 +205,7 @@ def render_topbar(active_part_id=None, is_topic=False):
     if is_topic:
         pass
     else:
-        nav_links.append('<a href="../manuals/english-a0-a1.html" style="font-weight: 700;">← English Hub</a>')
+        nav_links.append('<a href="../manuals/english-a1.html" style="font-weight: 700;">← English Hub</a>')
 
     for p in PARTS:
         act = 'class="active"' if active_part_id == p["id"] else 'class=""'
@@ -217,7 +217,7 @@ def render_topbar(active_part_id=None, is_topic=False):
  <div class="topbar-inner">
  <a class="brand" href="{rel_prefix}index.html">
  <span class="brand-mark">cl</span>
- <span class="brand-name">COSY<em>languages</em> · Grammar A0&ndash;A1</span>
+ <span class="brand-name">COSY<em>languages</em> · Grammar A1&ndash;A1</span>
  </a>
  <nav class="topbar-nav">
  {nav_html}
@@ -228,7 +228,7 @@ def render_topbar(active_part_id=None, is_topic=False):
 def render_footer(is_topic=False):
     return '''<footer class="site">
  <div class="container">
- <div>COSYlanguages · English Grammar Manual, Level A0&ndash;A1 · interactive web edition</div>
+ <div>COSYlanguages · English Grammar Manual, Level A1&ndash;A1 · interactive web edition</div>
  <div><a href="https://cosylanguages.github.io/COSYlanguages/index.html">&larr; Back to cosylanguages.github.io</a></div>
  </div>
 </footer>'''
@@ -351,15 +351,15 @@ def build_all():
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>COSYlanguages English Grammar Manual (A0–A1) · COSYlanguages</title>
-<meta name="description" content="Interactive edition of the COSYlanguages A0-A1 English grammar manual: 42 topics with diagrams, self-checks and quizzes.">
+<title>COSYlanguages English Grammar Manual (A1) · COSYlanguages</title>
+<meta name="description" content="Interactive edition of the COSYlanguages A1 English grammar manual: 42 topics with diagrams, self-checks and quizzes.">
 <link rel="stylesheet" href="assets/style.css">
 
 </head>
 <body>
 {topbar_html}<section class="hero">
  <div class="container">
- <span class="hero-kicker">COSYlanguages · Level A0&ndash;A1</span>
+ <span class="hero-kicker">COSYlanguages · Level A1&ndash;A1</span>
  <h1>English Grammar,<br>built one block at a time.</h1>
  <p class="lead">An interactive companion to the COSYlanguages Grammar Manual · 42 topics, each with
  visuals, click-to-reveal mistakes, self-check lists and a quick quiz.</p>

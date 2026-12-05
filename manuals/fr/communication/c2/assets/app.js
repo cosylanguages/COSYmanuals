@@ -1,4 +1,4 @@
-// COSYlanguages A0-A1 Communication Manual Shared JS
+// COSYlanguages A1 Communication Manual Shared JS
 (function(){
  "use strict";
  function initTTS(){

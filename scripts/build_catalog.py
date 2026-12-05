@@ -14,7 +14,7 @@ lang_ok leaks access
 Deterministic output (sorted), so diffs show real changes only."""
 import collections, html, importlib.util, json, os, re, sys
 
-LEVELS = ["a0", "a1", "a2", "b1", "b2", "c1", "c2"]; MODS = ["grammar", "vocabulary", "communication"]
+LEVELS = ["a1", "a1", "a2", "b1", "b2", "c1", "c2"]; MODS = ["grammar", "vocabulary", "communication"]
 TRACKS = ["general", "spoken", "professional", "travelling", "exam", "relocation"]
 COLS = ["path", "lang", "track", "module", "level", "kind", "status", "title", "bytes", "visuals", "tables", "quiz", "lang_ok", "leaks", "access"]
 OUT = "catalog"

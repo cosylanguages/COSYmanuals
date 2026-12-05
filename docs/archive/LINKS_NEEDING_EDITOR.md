@@ -64,5 +64,5 @@ Five Russian grammar topics are linked from index pages (`manuals/ru/grammar/{a2
 ## 4. Remaining Legacy English and Hub Links
 
 - **`manuals/en/vocabulary/a1/part-14.html`** ➔ Link to `../manuals/en/communication/part-1.html`
-- **`manuals/en/grammar/a1/appendix.html`** ➔ Link to `../manuals/english-a0-a1.html`
-- **`manuals/fr/grammar/a1/index.html`** ➔ Link to `../manuals/index-a0-a1.html`
+- **`manuals/en/grammar/a1/appendix.html`** ➔ Link to `../manuals/english-a1.html`
+- **`manuals/fr/grammar/a1/index.html`** ➔ Link to `../manuals/index-a1.html`

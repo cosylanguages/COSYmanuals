@@ -48,7 +48,7 @@ for level in ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']:
   <div class="sd-header-inner">
     <nav class="sd-jump-links" aria-label="In-page section navigation">
       <a class="sd-jump-link" href="../index.html" style="font-weight: 700;">← Все уровни грамматики</a>
-      <a class="sd-jump-link" href="../../../russkiy-a0-a1.html">Русский Хаб</a>
+      <a class="sd-jump-link" href="../../../russkiy-a1.html">Русский Хаб</a>
     </nav>
   </div>
 </header>
@@ -68,7 +68,7 @@ for level in ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']:
  <div class="footer-col">
  <h4>Курсы</h4>
  <ul>
- <li><a href="../../../russkiy-a0-a1.html">Русский Экосистемный Хаб</a></li>
+ <li><a href="../../../russkiy-a1.html">Русский Экосистемный Хаб</a></li>
  <li><a href="../index.html">Грамматика русского языка</a></li>
  </ul>
  </div>
@@ -122,7 +122,7 @@ master_index_html = f"""<!doctype html>
 <header class="sd-sticky-header">
   <div class="sd-header-inner">
     <nav class="sd-jump-links" aria-label="In-page section navigation">
-      <a class="sd-jump-link" href="../../russkiy-a0-a1.html" style="font-weight: 700;">← Русский Хаб</a>
+      <a class="sd-jump-link" href="../../russkiy-a1.html" style="font-weight: 700;">← Русский Хаб</a>
       <a class="sd-jump-link" href="../../index.html">Все учебники</a>
     </nav>
   </div>
@@ -143,7 +143,7 @@ master_index_html = f"""<!doctype html>
  <div class="footer-col">
  <h4>Курсы</h4>
  <ul>
- <li><a href="../../russkiy-a0-a1.html">Русский Хаб A0–A1</a></li>
+ <li><a href="../../russkiy-a1.html">Русский Хаб A1</a></li>
  <li><a href="../../russkiy-a2.html">Русский Хаб A2</a></li>
  </ul>
  </div>

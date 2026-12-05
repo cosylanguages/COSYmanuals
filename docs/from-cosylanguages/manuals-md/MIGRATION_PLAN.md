@@ -4,7 +4,7 @@
 > **Target Goal**: Restructure `manuals/` from a hybrid flat/legacy directory structure into a standardized, ISO language-coded hierarchy (`manuals/<language-code>/{grammar,vocabulary,communication}/<level>/`).
 
 ## Executive Summary
-The `manuals/` directory currently contains **2,213 files** spanning 14 target languages (`en`, `fr`, `it`, `ru`, `el`, `es`, `de`, `pt`, `br`, `tt`, `ba`, `cv`, `ka`, `hy`). While modern additions follow ISO-code conventions (e.g. `manuals/en/grammar/a1/`), a substantial number of legacy directories and top-level files exist in non-standardized locations (e.g., `manuals/grammaire-francaise/`, `manuals/vocabulary-a2/`, `manuals/english-a0-a1.html`).
+The `manuals/` directory currently contains **2,213 files** spanning 14 target languages (`en`, `fr`, `it`, `ru`, `el`, `es`, `de`, `pt`, `br`, `tt`, `ba`, `cv`, `ka`, `hy`). While modern additions follow ISO-code conventions (e.g. `manuals/en/grammar/a1/`), a substantial number of legacy directories and top-level files exist in non-standardized locations (e.g., `manuals/grammaire-francaise/`, `manuals/vocabulary-a2/`, `manuals/english-a1.html`).
 This document provides a **complete file inventory**, an **analysis of `apps/free-portal/`**, a **repo-wide link breakage audit**, and a **proposed standardized target directory structure** for human review prior to executing the migration.
 
 ---
@@ -130,7 +130,7 @@ manuals/
 ├── AUDIT.md / _TEMPLATE.md              # Repository Documentation & Templates
 └── <lang_code>/                         # ISO Language Code (en, fr, it, ru, el, es, de, pt, br, tt, ba, cv, ka, hy)
     ├── index.html                       # Language Master Hub
-    ├── index-a0-a1.html                 # Level Directory Hub (e.g. A0-A1)
+    ├── index-a1.html                 # Level Directory Hub (e.g. A1)
     ├── index-a2.html                    # Level Directory Hub (e.g. A2)
     ├── grammar/                         # Grammar Manual Domain
     │   └── <level>/                     # CEFR Level (a1, a2, b1, b2, c1, c2)
@@ -153,12 +153,12 @@ manuals/
 ```
 
 ### Standardized Naming Rules & Target Path Corrections
-1. **Level Directory Hubs**: Root files like `manuals/english-a0-a1.html` move to `manuals/en/index-a0-a1.html`.
+1. **Level Directory Hubs**: Root files like `manuals/english-a1.html` move to `manuals/en/index-a1.html`.
 2. **Legacy Monolingual Folders**: Folders like `manuals/grammaire-francaise/` move to `manuals/fr/grammar/a1/` and `manuals/lexique-francais/` move to `manuals/fr/vocabulary/a1/`.
 3. **Legacy English Folders**: `manuals/grammar-a2/` moves to `manuals/en/grammar/a2/`, `manuals/vocabulary-manual/` moves to `manuals/en/vocabulary/a1/`, and `manuals/communication-manual/` moves to `manuals/en/communication/a1/`.
 4. **Explicit Correction Note (Tatar `tt/` A1 Level Depth Standard)**:
    - **Observation**: Tatar manual files at `manuals/tt/grammar/` (`bulek-1.html`..`bulek-4.html`, `index.html`, `topics/*.html`, `assets/`) and `manuals/tt/vocabulary/` (`bulek-1.html`..`bulek-6.html`, `index.html`, `topics/*.html`, `assets/`) were previously located directly under `tt/grammar/` and `tt/vocabulary/` without an explicit level directory segment, unlike `tt/grammar/a2/` and `tt/vocabulary/a2/` which do have one.
-   - **CEFR Verification**: Verification of HTML titles (`<title>Татар теле грамматикасы (A0–A1)</title>`, `<title>Татар теле лексикасы (A0–A1)</title>`) and hero kickers (`COSYlanguages · A0–A1`) confirms that these topics are indeed the **A0–A1 tier**.
+   - **CEFR Verification**: Verification of HTML titles (`<title>Татар теле грамматикасы (A1)</title>`, `<title>Татар теле лексикасы (A1)</title>`) and hero kickers (`COSYlanguages · A1`) confirms that these topics are indeed the **A1 tier**.
    - **Target Path Correction**: In this migration plan, their target paths are explicitly corrected from `manuals/tt/grammar/...` and `manuals/tt/vocabulary/...` to **`manuals/tt/grammar/a1/...`** and **`manuals/tt/vocabulary/a1/...`**, enforcing 100% architectural parity with all other 13 target languages.
 
 ---
@@ -171,40 +171,40 @@ The table below lists all **2,213 files** currently in `manuals/`, detailing cur
 | `AUDIT.md` | Repository Meta Documentation (`meta`) | MD | 10836 B (10.6 KB) | Markdown Documentation / Template | `manuals/AUDIT.md` |
 | `MIGRATION_PLAN.md` | Unknown (`unknown`) | MD | 383359 B (374.4 KB) | Markdown Documentation / Template | `manuals/unknown/MIGRATION_PLAN.md` |
 | `_TEMPLATE.md` | Repository Meta Documentation (`meta`) | MD | 2665 B (2.6 KB) | Markdown Documentation / Template | `manuals/_TEMPLATE.md` |
-| `bashqort-a0-a1.html` | Bashkir (`ba`) | HTML | 1315 B (1.3 KB) | Level Directory Hub | `manuals/ba/index-a0-a1.html` |
+| `bashqort-a1.html` | Bashkir (`ba`) | HTML | 1315 B (1.3 KB) | Level Directory Hub | `manuals/ba/index-a1.html` |
 | `bashqort-a2.html` | Bashkir (`ba`) | HTML | 6697 B (6.5 KB) | Level Directory Hub | `manuals/ba/index-a2.html` |
-| `brezhoneg-a0-a1.html` | Breton (`br`) | HTML | 6885 B (6.7 KB) | Level Directory Hub | `manuals/br/index-a0-a1.html` |
+| `brezhoneg-a1.html` | Breton (`br`) | HTML | 6885 B (6.7 KB) | Level Directory Hub | `manuals/br/index-a1.html` |
 | `brezhoneg-a2.html` | Breton (`br`) | HTML | 6368 B (6.2 KB) | Level Directory Hub | `manuals/br/index-a2.html` |
-| `chavash-a0-a1.html` | Chuvash (`cv`) | HTML | 1315 B (1.3 KB) | Level Directory Hub | `manuals/cv/index-a0-a1.html` |
+| `chavash-a1.html` | Chuvash (`cv`) | HTML | 1315 B (1.3 KB) | Level Directory Hub | `manuals/cv/index-a1.html` |
 | `chavash-a2.html` | Chuvash (`cv`) | HTML | 6718 B (6.6 KB) | Level Directory Hub | `manuals/cv/index-a2.html` |
-| `deutsch-a0-a1.html` | German (`de`) | HTML | 1315 B (1.3 KB) | Level Directory Hub | `manuals/de/index-a0-a1.html` |
+| `deutsch-a1.html` | German (`de`) | HTML | 1315 B (1.3 KB) | Level Directory Hub | `manuals/de/index-a1.html` |
 | `deutsch-a2.html` | German (`de`) | HTML | 6701 B (6.5 KB) | Level Directory Hub | `manuals/de/index-a2.html` |
-| `ellinika-a0-a1.html` | Greek (`el`) | HTML | 7509 B (7.3 KB) | Level Directory Hub | `manuals/el/index-a0-a1.html` |
+| `ellinika-a1.html` | Greek (`el`) | HTML | 7509 B (7.3 KB) | Level Directory Hub | `manuals/el/index-a1.html` |
 | `ellinika-a2.html` | Greek (`el`) | HTML | 7462 B (7.3 KB) | Level Directory Hub | `manuals/el/index-a2.html` |
-| `english-a0-a1.html` | English (`en`) | HTML | 7145 B (7.0 KB) | Level Directory Hub | `manuals/en/index-a0-a1.html` |
+| `english-a1.html` | English (`en`) | HTML | 7145 B (7.0 KB) | Level Directory Hub | `manuals/en/index-a1.html` |
 | `english-a2.html` | English (`en`) | HTML | 7479 B (7.3 KB) | Level Directory Hub | `manuals/en/index-a2.html` |
 | `english-b1.html` | English (`en`) | HTML | 7541 B (7.4 KB) | Level Directory Hub | `manuals/en/index-b1.html` |
 | `english-b2.html` | English (`en`) | HTML | 7619 B (7.4 KB) | Level Directory Hub | `manuals/en/index-b2.html` |
 | `english-c1.html` | English (`en`) | HTML | 7269 B (7.1 KB) | Level Directory Hub | `manuals/en/index-c1.html` |
 | `english-c2.html` | English (`en`) | HTML | 7298 B (7.1 KB) | Level Directory Hub | `manuals/en/index-c2.html` |
-| `espanol-a0-a1.html` | Spanish (`es`) | HTML | 1315 B (1.3 KB) | Level Directory Hub | `manuals/es/index-a0-a1.html` |
+| `espanol-a1.html` | Spanish (`es`) | HTML | 1315 B (1.3 KB) | Level Directory Hub | `manuals/es/index-a1.html` |
 | `espanol-a2.html` | Spanish (`es`) | HTML | 6908 B (6.7 KB) | Level Directory Hub | `manuals/es/index-a2.html` |
-| `francaise-a0-a1.html` | French (`fr`) | HTML | 6989 B (6.8 KB) | Level Directory Hub | `manuals/fr/index-a0-a1.html` |
+| `francaise-a1.html` | French (`fr`) | HTML | 6989 B (6.8 KB) | Level Directory Hub | `manuals/fr/index-a1.html` |
 | `francaise-a2.html` | French (`fr`) | HTML | 6884 B (6.7 KB) | Level Directory Hub | `manuals/fr/index-a2.html` |
-| `hayots-a0-a1.html` | Armenian (`hy`) | HTML | 1315 B (1.3 KB) | Level Directory Hub | `manuals/hy/index-a0-a1.html` |
+| `hayots-a1.html` | Armenian (`hy`) | HTML | 1315 B (1.3 KB) | Level Directory Hub | `manuals/hy/index-a1.html` |
 | `hayots-a2.html` | Armenian (`hy`) | HTML | 6834 B (6.7 KB) | Level Directory Hub | `manuals/hy/index-a2.html` |
 | `index.html` | Shared / Master Index (`shared`) | HTML | 70350 B (68.7 KB) | Hub / Section Index | `manuals/index.html` |
-| `italiano-a0-a1.html` | Italian (`it`) | HTML | 1315 B (1.3 KB) | Level Directory Hub | `manuals/it/index-a0-a1.html` |
+| `italiano-a1.html` | Italian (`it`) | HTML | 1315 B (1.3 KB) | Level Directory Hub | `manuals/it/index-a1.html` |
 | `italiano-a2.html` | Italian (`it`) | HTML | 6825 B (6.7 KB) | Level Directory Hub | `manuals/it/index-a2.html` |
-| `portugues-a0-a1.html` | Portuguese (`pt`) | HTML | 1315 B (1.3 KB) | Level Directory Hub | `manuals/pt/index-a0-a1.html` |
+| `portugues-a1.html` | Portuguese (`pt`) | HTML | 1315 B (1.3 KB) | Level Directory Hub | `manuals/pt/index-a1.html` |
 | `portugues-a2.html` | Portuguese (`pt`) | HTML | 6931 B (6.8 KB) | Level Directory Hub | `manuals/pt/index-a2.html` |
-| `qartuli-a0-a1.html` | Georgian (`ka`) | HTML | 1315 B (1.3 KB) | Level Directory Hub | `manuals/ka/index-a0-a1.html` |
+| `qartuli-a1.html` | Georgian (`ka`) | HTML | 1315 B (1.3 KB) | Level Directory Hub | `manuals/ka/index-a1.html` |
 | `qartuli-a2.html` | Georgian (`ka`) | HTML | 7086 B (6.9 KB) | Level Directory Hub | `manuals/ka/index-a2.html` |
-| `russkiy-a0-a1.html` | Russian (`ru`) | HTML | 7606 B (7.4 KB) | Level Directory Hub | `manuals/ru/index-a0-a1.html` |
+| `russkiy-a1.html` | Russian (`ru`) | HTML | 7606 B (7.4 KB) | Level Directory Hub | `manuals/ru/index-a1.html` |
 | `russkiy-a2.html` | Russian (`ru`) | HTML | 7557 B (7.4 KB) | Level Directory Hub | `manuals/ru/index-a2.html` |
-| `tatar-a0-a1.html` | Tatar (`tt`) | HTML | 1315 B (1.3 KB) | Level Directory Hub | `manuals/tt/index-a0-a1.html` |
+| `tatar-a1.html` | Tatar (`tt`) | HTML | 1315 B (1.3 KB) | Level Directory Hub | `manuals/tt/index-a1.html` |
 | `tatar-a2.html` | Tatar (`tt`) | HTML | 6723 B (6.6 KB) | Level Directory Hub | `manuals/tt/index-a2.html` |
-| `it/COSYlanguages_Italian_Grammar_Manual_A0-A1.pdf` | Italian (`it`) | PDF | 5305086 B (5180.7 KB) | PDF Cheat Sheet / Reference Document | `manuals/it/COSYlanguages_Italian_Grammar_Manual_A0-A1.pdf` |
+| `it/COSYlanguages_Italian_Grammar_Manual_A1.pdf` | Italian (`it`) | PDF | 5305086 B (5180.7 KB) | PDF Cheat Sheet / Reference Document | `manuals/it/COSYlanguages_Italian_Grammar_Manual_A1.pdf` |
 | `it/index.html` | Italian (`it`) | HTML | 4143 B (4.0 KB) | Hub / Section Index | `manuals/it/index.html` |
 | `it/vocabulary/a2/index.html` | Italian (`it`) | HTML | 2207 B (2.2 KB) | Hub / Section Index | `manuals/it/vocabulary/a2/index.html` |
 | `it/vocabulary/a2/module-1.html` | Italian (`it`) | HTML | 1956 B (1.9 KB) | Hub / Section Index | `manuals/it/vocabulary/a2/module-1.html` |
@@ -333,7 +333,7 @@ The table below lists all **2,213 files** currently in `manuals/`, detailing cur
 | `qartuli-gramatika/topics/zmna-da-droebrivi-fortmebi.html` | Georgian (`ka`) | HTML | 5382 B (5.3 KB) | Topic Manual Module | `manuals/ka/grammar/a1/topics/zmna-da-droebrivi-fortmebi.html` |
 | `qartuli-gramatika/assets/app.js` | Georgian (`ka`) | JS | 1352 B (1.3 KB) | JavaScript Application Logic | `manuals/ka/grammar/a1/assets/app.js` |
 | `qartuli-gramatika/assets/style.css` | Georgian (`ka`) | CSS | 5391 B (5.3 KB) | CSS Stylesheet | `manuals/ka/grammar/a1/assets/style.css` |
-| `el/COSYlanguages_-_A0-A1_Greek_Grammar_Manual.pdf` | Greek (`el`) | PDF | 814952 B (795.9 KB) | PDF Cheat Sheet / Reference Document | `manuals/el/COSYlanguages_-_A0-A1_Greek_Grammar_Manual.pdf` |
+| `el/COSYlanguages_-_A1_Greek_Grammar_Manual.pdf` | Greek (`el`) | PDF | 814952 B (795.9 KB) | PDF Cheat Sheet / Reference Document | `manuals/el/COSYlanguages_-_A1_Greek_Grammar_Manual.pdf` |
 | `el/grammar/index.html` | Greek (`el`) | HTML | 186 B (0.2 KB) | Hub / Section Index | `manuals/el/grammar/index.html` |
 | `el/grammar/a1/index.html` | Greek (`el`) | HTML | 2174 B (2.1 KB) | Hub / Section Index | `manuals/el/grammar/a1/index.html` |
 | `el/grammar/a1/part-1.html` | Greek (`el`) | HTML | 2152 B (2.1 KB) | Hub / Section Index | `manuals/el/grammar/a1/part-1.html` |
@@ -636,7 +636,7 @@ The table below lists all **2,213 files** currently in `manuals/`, detailing cur
 | `communication-manual/part-9.html` | English (`en`) | HTML | 1445 B (1.4 KB) | Hub / Section Index | `manuals/en/communication/a1/part-9.html` |
 | `communication-manual/assets/app.js` | English (`en`) | JS | 1515 B (1.5 KB) | JavaScript Application Logic | `manuals/en/communication/a1/assets/app.js` |
 | `communication-manual/assets/style.css` | English (`en`) | CSS | 7868 B (7.7 KB) | CSS Stylesheet | `manuals/en/communication/a1/assets/style.css` |
-| `ru/Russian_A0-A1_Grammar_Manual_rebuilt.pdf` | Russian (`ru`) | PDF | 773958 B (755.8 KB) | PDF Cheat Sheet / Reference Document | `manuals/ru/Russian_A0-A1_Grammar_Manual_rebuilt.pdf` |
+| `ru/Russian_A1_Grammar_Manual_rebuilt.pdf` | Russian (`ru`) | PDF | 773958 B (755.8 KB) | PDF Cheat Sheet / Reference Document | `manuals/ru/Russian_A1_Grammar_Manual_rebuilt.pdf` |
 | `ru/grammar/index.html` | Russian (`ru`) | HTML | 186 B (0.2 KB) | Hub / Section Index | `manuals/ru/grammar/index.html` |
 | `ru/grammar/a1/index.html` | Russian (`ru`) | HTML | 2148 B (2.1 KB) | Hub / Section Index | `manuals/ru/grammar/a1/index.html` |
 | `ru/grammar/a1/part-1.html` | Russian (`ru`) | HTML | 2935 B (2.9 KB) | Hub / Section Index | `manuals/ru/grammar/a1/part-1.html` |
@@ -967,7 +967,7 @@ The table below lists all **2,213 files** currently in `manuals/`, detailing cur
 | `es/grammar/a2/topics/si-presente-futuro.html` | Spanish (`es`) | HTML | 4866 B (4.8 KB) | Topic Manual Module | `manuals/es/grammar/a2/topics/si-presente-futuro.html` |
 | `es/grammar/a2/assets/app.js` | Spanish (`es`) | JS | 2380 B (2.3 KB) | JavaScript Application Logic | `manuals/es/grammar/a2/assets/app.js` |
 | `es/grammar/a2/assets/style.css` | Spanish (`es`) | CSS | 8937 B (8.7 KB) | CSS Stylesheet | `manuals/es/grammar/a2/assets/style.css` |
-| `en/cosylanguages_a0_a1_english_grammar_manual.pdf` | English (`en`) | PDF | 719447 B (702.6 KB) | PDF Cheat Sheet / Reference Document | `manuals/en/cosylanguages_a0_a1_english_grammar_manual.pdf` |
+| `en/cosylanguages_a1_english_grammar_manual.pdf` | English (`en`) | PDF | 719447 B (702.6 KB) | PDF Cheat Sheet / Reference Document | `manuals/en/cosylanguages_a1_english_grammar_manual.pdf` |
 | `en/vocabulary/c1/index.html` | English (`en`) | HTML | 7343 B (7.2 KB) | Hub / Section Index | `manuals/en/vocabulary/c1/index.html` |
 | `en/vocabulary/c1/part-1.html` | English (`en`) | HTML | 3575 B (3.5 KB) | Hub / Section Index | `manuals/en/vocabulary/c1/part-1.html` |
 | `en/vocabulary/c1/part-10.html` | English (`en`) | HTML | 2763 B (2.7 KB) | Hub / Section Index | `manuals/en/vocabulary/c1/part-10.html` |

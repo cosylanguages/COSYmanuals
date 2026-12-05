@@ -8,7 +8,7 @@ This document outlines the strategic roadmap, architectural specification, direc
 
 COSYlanguages enforces a strict structural separation between learning resources:
 1. **Grammar Manuals** (e.g. `grammatica-italiana/`, `grammatika-russkogo-yazyka/`): Focus purely on grammatical mechanics, rules, cases, declensions, verb tenses, word order, and morphological paradigms.
-2. **Vocabulary Manuals** (e.g. `lessico-italiano/`, `leksika-russkogo-yazyka/`): Focus on thematic vocabulary acquisition, CEFR A0–A1 word fields, interactive flashcards, search filtering, and contextual usage examples.
+2. **Vocabulary Manuals** (e.g. `lessico-italiano/`, `leksika-russkogo-yazyka/`): Focus on thematic vocabulary acquisition, CEFR A1 word fields, interactive flashcards, search filtering, and contextual usage examples.
 
 ---
 
@@ -18,15 +18,15 @@ All vocabulary manuals are **100% monolingual**, utilizing native transliterated
 
 | Language | Code | Native Directory Path | Native Manual Title | Native Module Term |
 |:---|:---|:---|:---|:---|
-| **Italian** | `it` | `lessico-italiano/` | Lessico italiano (A0–A1) | Modulo |
-| **Spanish** | `es` | `vocabulario-espanol/` | Vocabulario español (A0–A1) | Módulo |
-| **German** | `de` | `deutscher-wortschatz/` | Deutscher Wortschatz (A0–A1) | Modul |
-| **Portuguese** | `pt` | `vocabulario-portugues/` | Vocabulário português (A0–A1) | Módulo |
-| **Tatar** | `tt` | `tatar-teli-leksikasy/` | Татар теле лексикасы (A0–A1) | Бүлек |
-| **Bashkir** | `ba` | `bashqort-tele-leksikahy/` | Башҡорт теле лексикаһы (A0–A1) | Бүлек |
-| **Chuvash** | `cv` | `chavash-leksiki/` | Чăваш лексики (A0–A1) | Пайлăк |
-| **Armenian** | `hy` | `hayots-lezvi-barapashar/` | Հայոց լեզվի բառապաշար (A0–A1) | Մաս |
-| **Georgian** | `ka` | `qartuli-leqsika/` | ქართული ლექსიკა (A0–A1) | ნაწილი |
+| **Italian** | `it` | `lessico-italiano/` | Lessico italiano (A1) | Modulo |
+| **Spanish** | `es` | `vocabulario-espanol/` | Vocabulario español (A1) | Módulo |
+| **German** | `de` | `deutscher-wortschatz/` | Deutscher Wortschatz (A1) | Modul |
+| **Portuguese** | `pt` | `vocabulario-portugues/` | Vocabulário português (A1) | Módulo |
+| **Tatar** | `tt` | `tatar-teli-leksikasy/` | Татар теле лексикасы (A1) | Бүлек |
+| **Bashkir** | `ba` | `bashqort-tele-leksikahy/` | Башҡорт теле лексикаһы (A1) | Бүлек |
+| **Chuvash** | `cv` | `chavash-leksiki/` | Чăваш лексики (A1) | Пайлăк |
+| **Armenian** | `hy` | `hayots-lezvi-barapashar/` | Հայոց լեզվի բառապաշար (A1) | Մաս |
+| **Georgian** | `ka` | `qartuli-leqsika/` | ქართული ლექსიკა (A1) | ნაწილი |
 
 ---
 

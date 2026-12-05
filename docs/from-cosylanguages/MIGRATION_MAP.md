@@ -9,7 +9,7 @@ This document presents a comprehensive audit and migration specification for the
 A thorough audit of the repository confirms that the following directories serve **separate, structured JSON data and interactive application roles** and are **fundamentally distinct** from the rendered static HTML manuals:
 
 - `apps/`: Standalone PWA applications (conjugators, gender trainers, event hubs).
-- `curriculum/`: Structured CEFR JSON datasets (`A0_A1`, `A2`, `B1`, `B2`, `C1`, `C2`) defining learning paths.
+- `curriculum/`: Structured CEFR JSON datasets (`A1`, `A2`, `B1`, `B2`, `C1`, `C2`) defining learning paths.
 - `data/`: Core configuration JSON files (`active.json`, `coming_soon.json`, pricing, UI strings).
 - `reference-grammar/`: Language-keyed structured morphology/syntax reference JSON schemas and audits.
 - `vocabulary/`: Structured JSON vocabulary datasets keyed by ISO language code.
@@ -21,17 +21,17 @@ A thorough audit of the repository confirms that the following directories serve
 ## 2. Specific Investigation Findings
 
 ### 2.1. Chuvash ISO Code Gap Analysis
-- **Current State:** `chavash-grammatika/` and `chavash-leksiki/` exist in the repo root, and `manuals/chavash-a0-a1.html` links to them. However, Chuvash is missing from the Language Registry table in `CONTENT_ARCHITECTURE.md`.
+- **Current State:** `chavash-grammatika/` and `chavash-leksiki/` exist in the repo root, and `manuals/chavash-a1.html` links to them. However, Chuvash is missing from the Language Registry table in `CONTENT_ARCHITECTURE.md`.
 - **Finding & Recommendation:** This is a documentation gap in `CONTENT_ARCHITECTURE.md`. The official ISO 639-1 / ISO 639-3 code for Chuvash is **`cv`**. The migration map uses `cv` as the target directory (`manuals/cv/grammar/` and `manuals/cv/vocabulary/`). `CONTENT_ARCHITECTURE.md` must be updated to register Chuvash (`cv`).
 
 ### 2.2. Loose Files in `manuals/` (Stray Files & PDFs)
 - **Stray Backtick File (`manuals/``` `):** A 2-byte orphan file containing a single backtick exists at `manuals/``` `.
   - *Recommendation:* Flagged for **immediate deletion**.
 - **PDF Manual Files:**
-  - `manuals/COSYlanguages_-_A0-A1_Greek_Grammar_Manual.pdf` (1 reference in `manuals/ellinika-a0-a1.html`).
-  - `manuals/COSYlanguages_Italian_Grammar_Manual_A0-A1.pdf` (0 external references).
-  - `manuals/Russian_A0-A1_Grammar_Manual_rebuilt.pdf` (0 external references).
-  - `manuals/cosylanguages_a0_a1_english_grammar_manual.pdf` (0 external references).
+  - `manuals/COSYlanguages_-_A1_Greek_Grammar_Manual.pdf` (1 reference in `manuals/ellinika-a1.html`).
+  - `manuals/COSYlanguages_Italian_Grammar_Manual_A1.pdf` (0 external references).
+  - `manuals/Russian_A1_Grammar_Manual_rebuilt.pdf` (0 external references).
+  - `manuals/cosylanguages_a1_english_grammar_manual.pdf` (0 external references).
   - *Recommendation:* These PDFs are legacy export artifacts superseded by the interactive web edition manuals. They should either be moved alongside their respective language manual (e.g., `manuals/el/grammar-manual.pdf`) or deleted if no longer maintained.
 
 ### 2.3. Key Core Files Path Audit
@@ -55,7 +55,7 @@ A thorough audit of the repository confirms that the following directories serve
   - `geriou-brezhoneg/` $\rightarrow$ `manuals/br/vocabulary/`
 
 ### Multi-Level English Landing Page Routing
-- `manuals/english-a0-a1.html` $\rightarrow$ `manuals/en/index.html` (Primary A0–A1 Landing Page)
+- `manuals/english-a1.html` $\rightarrow$ `manuals/en/index.html` (Primary A1 Landing Page)
 - `manuals/english-a2.html` $\rightarrow$ `manuals/en/a2.html` (A2 Landing Page)
 - `manuals/english-b1.html` $\rightarrow$ `manuals/en/b1.html` (B1 Landing Page)
 - `manuals/english-b2.html` $\rightarrow$ `manuals/en/b2.html` (B2 Landing Page)
@@ -68,7 +68,7 @@ A thorough audit of the repository confirms that the following directories serve
 
 | Old Path | New Path | Reason | Risk | Notes |
 |---|---|---|---|---|
-| `grammar/` | `manuals/en/grammar/a1/` | Standardize English A0–A1 grammar manual into ISO structure | **High** | 779 referencing files (Practice engine, navigation, comparative matrix). Needs JS engine alias / redirect. |
+| `grammar/` | `manuals/en/grammar/a1/` | Standardize English A1 grammar manual into ISO structure | **High** | 779 referencing files (Practice engine, navigation, comparative matrix). Needs JS engine alias / redirect. |
 | `manuals/en/grammar/a2/` | `manuals/en/grammar/a2/` | Standardize English A2 grammar manual | **Medium** | 2 referencing files. Sub-folder path changes. |
 | `manuals/en/grammar/b1/` | `manuals/en/grammar/b1/` | Standardize English B1 grammar manual | **Medium** | 2 referencing files. Sub-folder path changes. |
 | `manuals/en/grammar/b2/` | `manuals/en/grammar/b2/` | Standardize English B2 grammar manual | **Medium** | 2 referencing files. Sub-folder path changes. |
@@ -99,25 +99,25 @@ A thorough audit of the repository confirms that the following directories serve
 | `chavash-leksiki/` | `manuals/cv/vocabulary/` | Standardize Chuvash vocabulary manual under ISO code `cv` | **Medium** | 4 referencing files. |
 | `yezhadur-brezhoneg/` | `manuals/br/grammar/` | Standardize Breton grammar manual (*Yezhadur* = Grammar) | **High** | 22 referencing files. Corrected prompt swap. |
 | `geriou-brezhoneg/` | `manuals/br/vocabulary/` | Standardize Breton vocabulary manual (*Gerioù* = Vocabulary) | **High** | 23 referencing files. Corrected prompt swap. |
-| `manuals/english-a0-a1.html` | `manuals/en/index.html` | Consolidate English A0–A1 hub into language directory | **High** | 20 referencing files. Primary landing page for English manual. |
+| `manuals/english-a1.html` | `manuals/en/index.html` | Consolidate English A1 hub into language directory | **High** | 20 referencing files. Primary landing page for English manual. |
 | `manuals/english-a2.html` | `manuals/en/a2.html` | Consolidate English A2 hub into language directory | **High** | 10 referencing files. |
 | `manuals/english-b1.html` | `manuals/en/b1.html` | Consolidate English B1 hub into language directory | **High** | 13 referencing files. |
 | `manuals/english-b2.html` | `manuals/en/b2.html` | Consolidate English B2 hub into language directory | **High** | 14 referencing files. |
-| `manuals/deutsch-a0-a1.html` | `manuals/de/index.html` | Consolidate German hub into language directory | **Low** | 0 external references. |
-| `manuals/espanol-a0-a1.html` | `manuals/es/index.html` | Consolidate Spanish hub into language directory | **Low** | 0 external references. |
-| `manuals/francaise-a0-a1.html` | `manuals/fr/index.html` | Consolidate French hub into language directory | **Medium** | 2 referencing files (`languages/fr.html`, `languages/fr/index.html`). |
-| `manuals/italiano-a0-a1.html` | `manuals/it/index.html` | Consolidate Italian hub into language directory | **Low** | 0 external references. |
-| `manuals/ellinika-a0-a1.html` | `manuals/el/index.html` | Consolidate Greek hub into language directory | **Medium** | 1 referencing file (`manuals/index.html`). |
-| `manuals/russkiy-a0-a1.html` | `manuals/ru/index.html` | Consolidate Russian hub into language directory | **Medium** | 2 referencing files (`languages/ru.html`, `languages/ru/index.html`). |
-| `manuals/portugues-a0-a1.html` | `manuals/pt/index.html` | Consolidate Portuguese hub into language directory | **Low** | 0 external references. |
-| `manuals/hayots-a0-a1.html` | `manuals/hy/index.html` | Consolidate Armenian hub into language directory | **Low** | 0 external references. |
-| `manuals/qartuli-a0-a1.html` | `manuals/ka/index.html` | Consolidate Georgian hub into language directory | **Low** | 0 external references. |
-| `manuals/tatar-a0-a1.html` | `manuals/tt/index.html` | Consolidate Tatar hub into language directory | **Low** | 0 external references. |
-| `manuals/bashqort-a0-a1.html` | `manuals/ba/index.html` | Consolidate Bashkir hub into language directory | **Low** | 0 external references. |
-| `manuals/chavash-a0-a1.html` | `manuals/cv/index.html` | Consolidate Chuvash hub into language directory | **Low** | 0 external references. |
-| `manuals/brezhoneg-a0-a1.html` | `manuals/br/index.html` | Consolidate Breton hub into language directory | **Medium** | 2 referencing files. |
+| `manuals/deutsch-a1.html` | `manuals/de/index.html` | Consolidate German hub into language directory | **Low** | 0 external references. |
+| `manuals/espanol-a1.html` | `manuals/es/index.html` | Consolidate Spanish hub into language directory | **Low** | 0 external references. |
+| `manuals/francaise-a1.html` | `manuals/fr/index.html` | Consolidate French hub into language directory | **Medium** | 2 referencing files (`languages/fr.html`, `languages/fr/index.html`). |
+| `manuals/italiano-a1.html` | `manuals/it/index.html` | Consolidate Italian hub into language directory | **Low** | 0 external references. |
+| `manuals/ellinika-a1.html` | `manuals/el/index.html` | Consolidate Greek hub into language directory | **Medium** | 1 referencing file (`manuals/index.html`). |
+| `manuals/russkiy-a1.html` | `manuals/ru/index.html` | Consolidate Russian hub into language directory | **Medium** | 2 referencing files (`languages/ru.html`, `languages/ru/index.html`). |
+| `manuals/portugues-a1.html` | `manuals/pt/index.html` | Consolidate Portuguese hub into language directory | **Low** | 0 external references. |
+| `manuals/hayots-a1.html` | `manuals/hy/index.html` | Consolidate Armenian hub into language directory | **Low** | 0 external references. |
+| `manuals/qartuli-a1.html` | `manuals/ka/index.html` | Consolidate Georgian hub into language directory | **Low** | 0 external references. |
+| `manuals/tatar-a1.html` | `manuals/tt/index.html` | Consolidate Tatar hub into language directory | **Low** | 0 external references. |
+| `manuals/bashqort-a1.html` | `manuals/ba/index.html` | Consolidate Bashkir hub into language directory | **Low** | 0 external references. |
+| `manuals/chavash-a1.html` | `manuals/cv/index.html` | Consolidate Chuvash hub into language directory | **Low** | 0 external references. |
+| `manuals/brezhoneg-a1.html` | `manuals/br/index.html` | Consolidate Breton hub into language directory | **Medium** | 2 referencing files. |
 | `manuals/``` | *[DELETE]* | Delete orphan 2-byte file with backtick filename | **Low** | 0 functional references (appeared in raw string matches only). |
-| `manuals/*.pdf` | `manuals/<lang>/[file].pdf` or *[DELETE]* | Relocate legacy PDF manuals to language folders or remove | **Low** | Superseded by HTML manuals; only Greek PDF referenced once in `ellinika-a0-a1.html`. |
+| `manuals/*.pdf` | `manuals/<lang>/[file].pdf` or *[DELETE]* | Relocate legacy PDF manuals to language folders or remove | **Low** | Superseded by HTML manuals; only Greek PDF referenced once in `ellinika-a1.html`. |
 | `docs/` | `project/docs/` | Group project documentation under `project/` | **Low** | 1 referencing file (`project/` organization). |
 | `scripts/` | `project/scripts/` | Group build/audit scripts under `project/` | **High** | 40 referencing files. Build scripts (`build_monolingual_grammar_manuals.py` etc.) need internal path updates. |
 | `tests/` | `project/tests/` | Group Playwright/JS test suites under `project/` | **High** | 56 referencing files. Test configs & path fixtures require update. |

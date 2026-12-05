@@ -1,4 +1,4 @@
-// COSYlanguages A0-A1 Grammar Manual · shared interactivity
+// COSYlanguages A1 Grammar Manual · shared interactivity
 (function(){
  "use strict";
 

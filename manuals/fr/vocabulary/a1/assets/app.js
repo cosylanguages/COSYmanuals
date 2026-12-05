@@ -1,4 +1,4 @@
-// COSYlanguages — Lexique français (A0–A1) — Shared Interactivity
+// COSYlanguages — Lexique français (A1) — Shared Interactivity
 (function(){
   "use strict";
 

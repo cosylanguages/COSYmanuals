@@ -53,7 +53,7 @@ function mainInner(html, sourcePath) {
     .trim();
 }
 
-const LEVEL_ORDER = ['a0', 'a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
+const LEVEL_ORDER = ['a1', 'a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
 
 function build() {
   const registry = JSON.parse(fs.readFileSync(REGISTRY, 'utf8'));

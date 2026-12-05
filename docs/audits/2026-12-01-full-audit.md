@@ -164,7 +164,7 @@ Language home pages are barely pages:
 | `manuals/fr/index.html` | 17 | 13 |
 | `manuals/ru/index.html` | 15 | 12 |
 
-A French learner arriving at `manuals/fr/` sees “French manuals · Grammar · Vocabulaire · Communication · Examens DELF/DALF · Level hub: A0–A1 · Level hub: A2” and nothing else. There is no explanation of the level system, no “start here”, no count of lessons, no path to B1–C2, and no human voice. The rich level hubs exist — `manuals/fr/grammar/b1/index.html` is 8,485 words and 261 links — but the language page does not surface them properly.
+A French learner arriving at `manuals/fr/` sees “French manuals · Grammar · Vocabulaire · Communication · Examens DELF/DALF · Level hub: A1 · Level hub: A2” and nothing else. There is no explanation of the level system, no “start here”, no count of lessons, no path to B1–C2, and no human voice. The rich level hubs exist — `manuals/fr/grammar/b1/index.html` is 8,485 words and 261 links — but the language page does not surface them properly.
 
 ### 2.4 Navigation and wayfinding
 

@@ -1,10 +1,10 @@
-# COSYlanguages A0-A1 Grammar Revision Roadmap
+# COSYlanguages A1 Grammar Revision Roadmap
 
-This document outlines the systematic, page-by-page revision mapping and checklists for all A0-A1 (Starter/Elementary) grammar points in the English and Russian manuals, fully calibrated to ensure maximum cognitive accessibility for pure beginner (A0) and high-beginner (A1) adult learners.
+This document outlines the systematic, page-by-page revision mapping and checklists for all A1 (Starter/Elementary) grammar points in the English and Russian manuals, fully calibrated to ensure maximum cognitive accessibility for pure beginner (A1) and high-beginner (A1) adult learners.
 
 ---
 
-## 1. English A0-A1 Revision Checklist
+## 1. English A1 Revision Checklist
 
 | Page/Concept | Target Vocabulary Theme | Visual Diagram Type | "Think like English" Key Insight | "Can you already use this?" Communication Checkboxes |
 |:---|:---|:---|:---|:---|
@@ -17,7 +17,7 @@ This document outlines the systematic, page-by-page revision mapping and checkli
 
 ---
 
-## 2. Russian A0-A1 Revision Checklist
+## 2. Russian A1 Revision Checklist
 
 | Page/Concept | Target Vocabulary Theme | Visual Diagram Type | "Think like Russian" Key Insight | "Can you already use this?" Communication Checkboxes |
 |:---|:---|:---|:---|:---|
@@ -29,7 +29,7 @@ This document outlines the systematic, page-by-page revision mapping and checkli
 
 ---
 
-## 3. General A0-A1 Pedagogical Rules
+## 3. General A1 Pedagogical Rules
 
 1. **No jargon:** Avoid terms like "Present Indicative" or "Nominative Declension" without immediate, plain-language translation.
 2. **Recognition First:** Always ask the student to identify endings or patterns before forcing them to construct a full word form.

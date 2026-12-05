@@ -53,7 +53,7 @@ ated.
 ### 2. `marathons/`
 - **Current Inventory in COSYmanuals**:
   - `marathons/speaking-marathon-30-days/index.html` (30-day intensive speaking challenge UI).
-  - `marathons/pronunciation-bootcamp/levels/*.html` (A0–C2 interactive audio pronunciation drills with `fr-marathon-engine.js`).
+  - `marathons/pronunciation-bootcamp/levels/*.html` (A1–C2 interactive audio pronunciation drills with `fr-marathon-engine.js`).
   - `marathons/grammar-intensive-14-days/` & `marathons/vocabulary-marathon-500-words/`.
 - **COSYplatform Sibling Listing**:
   - `COSYplatform/marathons/` hosts identical interactive marathon engines and level dashboards.
