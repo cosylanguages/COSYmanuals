@@ -57,6 +57,8 @@ def main():
             t = re.search(r"<title>(.*?)</title>", s, re.S); title = re.sub(r"\s+", " ", html.unescape(t.group(1))).strip() if t else ""
             hl = re.search(r'<html[^>]*\blang="([^"]*)"', s[:4000])
             redirect = bool(re.search(r'<meta[^>]+http-equiv=["\']refresh', s, re.I))
+            if redirect and re.search(r'(^|[/_-])a0([/_-]|$)', p, re.I):
+                continue
             rows.append([p, lang, track, module, level, kind, "locked-stub" if stub else "redirect" if redirect else "real", title, len(s.encode("utf-8", "replace")),
                          len(re.findall(r'class="[^"]*\bgv-(?:timeline|paradigm|tree|contrast|formula)\b', s)),
                          s.count("<table"), int("quiz" in s.lower()),
