@@ -50,15 +50,15 @@
   },
   "el": {
    "english_leak_pages": 0,
-   "hub": 14,
+   "hub": 15,
    "lang_wrong": 0,
    "other_stub": 0,
-   "pages": 247,
-   "topic_real": 145,
+   "pages": 253,
+   "topic_real": 150,
    "topic_stub": 0,
    "track_manual": 6,
    "unit": 79,
-   "visual_pages": 102
+   "visual_pages": 107
   },
   "en": {
    "english_leak_pages": 0,
@@ -110,15 +110,15 @@
   },
   "it": {
    "english_leak_pages": 0,
-   "hub": 17,
+   "hub": 19,
    "lang_wrong": 0,
    "other_stub": 0,
-   "pages": 302,
-   "topic_real": 152,
+   "pages": 309,
+   "topic_real": 157,
    "topic_stub": 0,
    "track_manual": 3,
    "unit": 120,
-   "visual_pages": 101
+   "visual_pages": 106
   },
   "ka": {
    "english_leak_pages": 10,
@@ -236,6 +236,10 @@
   ],
   "el/communication/a1": [
    17,
+   0
+  ],
+  "el/communication/a2": [
+   5,
    0
   ],
   "el/grammar/a1": [
@@ -438,6 +442,10 @@
    5,
    0
   ],
+  "it/communication/b1": [
+   5,
+   0
+  ],
   "it/grammar/a1": [
    29,
    0
@@ -579,5 +587,5 @@
    0
   ]
  },
- "total_pages": 4745
+ "total_pages": 4758
 }
