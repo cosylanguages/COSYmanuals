@@ -396,9 +396,12 @@ body > footer {
   border-top: 3px double var(--ml-strong);
   margin-top: 46px;
   padding: 26px 20px 30px;
-  background: none;
+  background: var(--ml-paper);
   color: var(--ml-ink2);
 }
+body > footer .footer-col h4 { color: var(--ml-muted) !important; }
+body > footer .footer-col ul a { color: var(--ml-ink2) !important; }
+body > footer .footer-col ul a:hover { color: var(--ml-accent) !important; }
 body > footer h4 {
   font: 700 .66rem var(--ml-body);
   letter-spacing: .16em;
