@@ -15,6 +15,8 @@
   <meta name="twitter:title" content="COSYmanuals — Open Language Manual Library">
   <meta name="twitter:description" content="Browse language manuals, grammar references, communication frames, and interactive language bootcamps across CEFR levels A1 to C2.">
   <link rel="stylesheet" href="shared/styles/style.css">
+  <link rel="stylesheet" href="shared/styles/manual-look.css">
+  <link rel="stylesheet" href="shared/styles/landing.css">
   <link rel="stylesheet" href="shared/styles/print.css">
   <!-- Supabase JS Client (used by shared auth and editor scripts) -->
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.1" defer integrity="sha384-YieCqqg9gQufX7+5HcFvCEg/n3KUEdl8/Jb+A6J0npf1mB740VayvwKjTrtCeUoy" crossorigin="anonymous"></script>
@@ -27,109 +29,214 @@
 <body>
 <div data-ecosystem-strip data-self="manuals"></div>
 
-  <header class="manual-header">
-    <div class="header-content">
-      <div class="logo-badge">
-        <span>📖 COSYmanuals</span>
-        <span class="private-tag">Open Language Manual Library</span>
-      </div>
-    </div>
-  </header>
+<header class="ml-masthead">
+  <div class="ml-masthead__inner">
+    <a class="ml-wordmark" href="index.html" aria-label="COSYmanuals home">
+      <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+        <circle cx="20" cy="20" r="7.5"/>
+        <path d="M20 4v4M20 32v4M4 20h4M32 20h4M8.7 8.7l2.8 2.8M28.5 28.5l2.8 2.8M31.3 8.7l-2.8 2.8M11.5 28.5l-2.8 2.8"/>
+      </svg>
+      <span>COSYmanuals</span>
+    </a>
+    <p class="ml-masthead__tag">Open language manual library · 14 languages · free to read</p>
+    <nav class="ml-masthead__nav" aria-label="Primary">
+      <a href="library/index.html">Library</a>
+      <a href="manuals/index.html">Manuals</a>
+      <a href="catalog/index.html">Catalog</a>
+      <a href="https://cosylanguages.github.io/COSYlanguages/index.html">COSYlanguages</a>
+    </nav>
+  </div>
+</header>
 
-  <main class="container">
-    <div class="notice-card">
-      <div class="notice-icon">📚</div>
-      <h1 class="notice-title">COSYmanuals Library</h1>
-      <p class="notice-body">
-        An open library of grammar, vocabulary and communication manuals across 14 languages.
-        Every manual is free to read — no login required.
+<main class="ml-main">
+
+  <section class="ml-hero">
+    <div class="ml-hero__copy">
+      <p class="ml-kicker">The open shelf</p>
+      <h1>Manuals you can read, <em>mark up, and keep.</em></h1>
+      <p class="ml-deck">Grammar, vocabulary and communication references across fourteen languages. No login, no drip-feed, no unlocking the next lesson — open a book and start on page one.</p>
+      <div class="ml-actions">
+        <a class="ml-btn ml-btn--primary" href="library/index.html">Open the library →</a>
+        <a class="ml-btn" href="manuals/index.html">Browse by language</a>
+      </div>
+      <p class="ml-note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19z"/><path d="M14 7l3 3"/></svg>
+        <span>Free to read. Free to print. Written by teachers, checked by other teachers.</span>
       </p>
-      <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
-        <a href="library/index.html" class="btn">Open the Library →</a>
-        <a href="https://cosylanguages.github.io/COSYlanguages/index.html" target="_blank" rel="noopener" class="btn">COSYlanguages Home</a>
-      </div>
     </div>
 
-    <!-- Interactive Bootcamps Section -->
-    <section class="section-card">
-      <h2>🗣️ Interactive Bootcamps & Marathons</h2>
-      <p class="section-subtitle">CELTA-staged decoding marathons, speaking challenges, and grammar confusions.</p>
+    <figure class="ml-figure">
+      <span class="ml-stamp">Est. 2019 · Leeds</span>
+      <svg class="ml-art" viewBox="0 0 520 400" role="img" aria-label="A hand-drawn still life: a stack of books, an open book, a pencil and a small sun">
+        <!-- sun -->
+        <g class="stroke">
+          <circle class="gold" cx="88" cy="72" r="26"/>
+          <path d="M88 28v-11M88 116v11M44 72H33M132 72h11M57 41l-8-8M119 103l8 8M119 41l8-8M57 103l-8 8"/>
+        </g>
+        <!-- index card -->
+        <g transform="rotate(-4 206 188)">
+          <rect class="paper stroke" x="150" y="150" width="112" height="76" rx="2"/>
+          <path class="thin" d="M164 168h84M164 184h84M164 200h54"/>
+          <path d="M150 176h112" fill="none" stroke="#be123c" stroke-width="1.4"/>
+        </g>
+        <!-- open book -->
+        <g>
+          <path class="paper stroke" d="M386 232q-42-14-86-10v76q44-4 86 10z"/>
+          <path class="paper stroke" d="M386 232q42-14 86-10v76q-44-4-86 10z"/>
+          <path class="stroke" d="M386 232v76"/>
+          <path class="thin" d="M318 248q30-2 54 8M318 268q30-2 54 8M318 288q30-2 54 8"/>
+          <path class="thin" d="M454 248q-30-2-54 8M454 268q-30-2-54 8M454 288q-30-2-54 8"/>
+        </g>
+        <!-- book stack -->
+        <g>
+          <rect class="teal stroke" x="54" y="310" width="196" height="40" rx="3"/>
+          <rect class="paper stroke" x="68" y="272" width="170" height="38" rx="3"/>
+          <rect class="gold stroke" x="50" y="236" width="162" height="36" rx="3"/>
+          <path class="thin" d="M50 254h162M68 291h170M54 330h196"/>
+          <path class="thin" d="M92 246h40M96 282h44M92 322h46"/>
+        </g>
+        <!-- pencil -->
+        <g transform="rotate(-30 392 116)">
+          <rect class="gold stroke" x="378" y="56" width="24" height="112" rx="2"/>
+          <path class="paper stroke" d="M378 168l12 28 12-28z"/>
+          <path class="ink" d="M386 190l4 8 4-8z"/>
+          <rect class="crimson stroke" x="378" y="44" width="24" height="13" rx="2"/>
+          <path class="thin" d="M390 57v111"/>
+        </g>
+        <!-- sparkles -->
+        <path class="ink" d="M196 118l4 12 12 4-12 4-4 12-4-12-12-4 12-4z"/>
+        <path class="teal" d="M436 196l3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/>
+      </svg>
+      <span class="ml-tape">read it, mark it, keep it</span>
+    </figure>
+  </section>
 
-      <div class="marathon-grid">
-        <article class="marathon-card">
-          <div>
-            <div class="marathon-card-header">
-              <span class="badge-lang">🗣️ Speaking</span>
-              <span class="badge-cefr level-pill-a1">30 days</span>
-            </div>
-            <h3>30-Day Speak &amp; Think Marathon</h3>
-            <p>Daily speaking routines for learners, returners and anyone rebuilding confidence far from home.</p>
-          </div>
-          <a href="marathons/speaking-marathon-30-days/index.html" class="marathon-card-link">Start the speaking marathon →</a>
-        </article>
+  <section class="ml-shelf" aria-labelledby="shelf-title">
+    <div class="ml-section-head">
+      <p class="ml-kicker">The shelves</p>
+      <h2 id="shelf-title">Fourteen languages, one card catalogue.</h2>
+      <p>Every language has grammar, vocabulary and communication manuals from A1 to C2. Pick a spine.</p>
+    </div>
+    <div class="ml-spines">
+      <a class="ml-spine" href="manuals/en/index.html"><span class="ml-spine__code">EN</span><span><span class="ml-spine__native">English</span><span class="ml-spine__en">English</span></span></a>
+      <a class="ml-spine" href="manuals/fr/index.html"><span class="ml-spine__code">FR</span><span><span class="ml-spine__native">Français</span><span class="ml-spine__en">French</span></span></a>
+      <a class="ml-spine" href="manuals/ru/index.html"><span class="ml-spine__code">RU</span><span><span class="ml-spine__native">Русский</span><span class="ml-spine__en">Russian</span></span></a>
+      <a class="ml-spine" href="manuals/de/index.html"><span class="ml-spine__code">DE</span><span><span class="ml-spine__native">Deutsch</span><span class="ml-spine__en">German</span></span></a>
+      <a class="ml-spine" href="manuals/es/index.html"><span class="ml-spine__code">ES</span><span><span class="ml-spine__native">Español</span><span class="ml-spine__en">Spanish</span></span></a>
+      <a class="ml-spine" href="manuals/it/index.html"><span class="ml-spine__code">IT</span><span><span class="ml-spine__native">Italiano</span><span class="ml-spine__en">Italian</span></span></a>
+      <a class="ml-spine" href="manuals/pt/index.html"><span class="ml-spine__code">PT</span><span><span class="ml-spine__native">Português</span><span class="ml-spine__en">Portuguese</span></span></a>
+      <a class="ml-spine" href="manuals/el/index.html"><span class="ml-spine__code">EL</span><span><span class="ml-spine__native">Ελληνικά</span><span class="ml-spine__en">Greek</span></span></a>
+      <a class="ml-spine" href="manuals/hy/index.html"><span class="ml-spine__code">HY</span><span><span class="ml-spine__native">Հայերեն</span><span class="ml-spine__en">Armenian</span></span></a>
+      <a class="ml-spine" href="manuals/ka/index.html"><span class="ml-spine__code">KA</span><span><span class="ml-spine__native">ქართული</span><span class="ml-spine__en">Georgian</span></span></a>
+      <a class="ml-spine" href="manuals/ba/index.html"><span class="ml-spine__code">BA</span><span><span class="ml-spine__native">Башҡорт</span><span class="ml-spine__en">Bashkir</span></span></a>
+      <a class="ml-spine" href="manuals/br/index.html"><span class="ml-spine__code">BR</span><span><span class="ml-spine__native">Brezhoneg</span><span class="ml-spine__en">Breton</span></span></a>
+      <a class="ml-spine" href="manuals/cv/index.html"><span class="ml-spine__code">CV</span><span><span class="ml-spine__native">Чӑваш</span><span class="ml-spine__en">Chuvash</span></span></a>
+      <a class="ml-spine" href="manuals/tt/index.html"><span class="ml-spine__code">TT</span><span><span class="ml-spine__native">Татар</span><span class="ml-spine__en">Tatar</span></span></a>
+    </div>
+  </section>
 
-        <article class="marathon-card">
-          <div>
-            <div class="marathon-card-header">
-              <span class="badge-lang">🇬🇧 English</span>
-              <span class="badge-cefr level-pill-a1">14 days</span>
-            </div>
-            <h3>Grammar Confusions: A vs B</h3>
-            <p>Two weeks of paired contrasts for the English rules learners mix up most.</p>
-          </div>
-          <a href="marathons/grammar-intensive-14-days/index.html" class="marathon-card-link">Open the grammar intensive →</a>
-        </article>
-        <article class="marathon-card">
-          <div>
-            <div class="marathon-card-header">
-              <span class="badge-lang">🇫🇷 French</span>
-              <span class="badge-cefr level-pill-a1">A1 – C2</span>
-            </div>
-            <h3>French Pronunciation Bootcamp</h3>
-            <p>Decoding rules, CaReFuL final consonants, nasal vowels, e caduc, and liaisons.</p>
-          </div>
-          <a href="marathons/pronunciation-bootcamp/index.html" class="marathon-card-link">Launch French Bootcamp →</a>
-        </article>
+  <section class="ml-field" aria-labelledby="field-title">
+    <div class="ml-section-head">
+      <p class="ml-kicker">Field guides</p>
+      <h2 id="field-title">Marathons &amp; bootcamps</h2>
+      <p>Short, structured runs for when you want a handrail: thirty days of speaking, two weeks of grammar confusions, a fortnight of pronunciation.</p>
+    </div>
+    <div class="ml-cards">
+      <article class="ml-card">
+        <div class="ml-card__top">
+          <svg class="ml-card__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 10h32v22H22l-9 8v-8H8z"/><path d="M16 19h16M16 25h10"/></svg>
+          <span class="ml-card__tag">Speaking · 30 days</span>
+        </div>
+        <h3>30-Day Speak &amp; Think Marathon</h3>
+        <p>Daily speaking routines for learners, returners and anyone rebuilding confidence far from home.</p>
+        <a class="ml-card__link" href="marathons/speaking-marathon-30-days/index.html">Start the speaking marathon →</a>
+      </article>
 
-        <article class="marathon-card">
-          <div>
-            <div class="marathon-card-header">
-              <span class="badge-lang">🇬🇧 English</span>
-              <span class="badge-cefr level-pill-a1">A1 – C2</span>
-            </div>
-            <h3>English Pronunciation Marathon</h3>
-            <p>Magic E, R-controlled vowels, silent letter clusters, Schwa /ə/, and doubling rules.</p>
-          </div>
-          <a href="marathons/pronunciation-bootcamp-en/index.html" class="marathon-card-link">Launch English Bootcamp →</a>
-        </article>
+      <article class="ml-card">
+        <div class="ml-card__top">
+          <svg class="ml-card__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 9v29M14 40h20M8 17h32"/><path d="M8 17l-5 9h10zM40 17l-5 9h10z"/><circle cx="24" cy="10" r="2.4"/></svg>
+          <span class="ml-card__tag">English · 14 days</span>
+        </div>
+        <h3>Grammar Confusions: A vs B</h3>
+        <p>Two weeks of paired contrasts for the English rules learners mix up most.</p>
+        <a class="ml-card__link" href="marathons/grammar-intensive-14-days/index.html">Open the grammar intensive →</a>
+      </article>
 
-        <article class="marathon-card">
-          <div>
-            <div class="marathon-card-header">
-              <span class="badge-lang">🇷🇺 Russian</span>
-              <span class="badge-cefr level-pill-a1">A1 – C2</span>
-            </div>
-            <h3>Марафон Русской Фонетики</h3>
-            <p>Russian Cyrillic, vowel reduction, soft/hard palatalization, and voicing assimilation.</p>
-          </div>
-          <a href="marathons/pronunciation-bootcamp-ru/index.html" class="marathon-card-link">Launch Russian Bootcamp →</a>
-        </article>
+      <article class="ml-card">
+        <div class="ml-card__top">
+          <svg class="ml-card__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 20v8h7l9 7V13l-9 7z"/><path d="M33 18a9 9 0 0 1 0 12M38 13a15 15 0 0 1 0 22"/></svg>
+          <span class="ml-card__tag">French · A1–C2</span>
+        </div>
+        <h3>French Pronunciation Bootcamp</h3>
+        <p>Decoding rules, CaReFuL final consonants, nasal vowels, e caduc and liaisons.</p>
+        <a class="ml-card__link" href="marathons/pronunciation-bootcamp/index.html">Launch the French bootcamp →</a>
+      </article>
 
-        <article class="marathon-card">
-          <div>
-            <div class="marathon-card-header">
-              <span class="badge-lang">🇬🇷 Greek</span>
-              <span class="badge-cefr level-pill-a1">A1 – C2</span>
-            </div>
-            <h3>Μαραθώνιος Ελληνικής Προφοράς</h3>
-            <p>Modern Greek alphabet, stress rules, iotacism (/i/), and digraphs.</p>
-          </div>
-          <a href="marathons/pronunciation-bootcamp-el/index.html" class="marathon-card-link">Launch Greek Bootcamp →</a>
-        </article>
-      </div>
-    </section>
-  </main>
+      <article class="ml-card">
+        <div class="ml-card__top">
+          <svg class="ml-card__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 20v8h7l9 7V13l-9 7z"/><path d="M33 18a9 9 0 0 1 0 12M38 13a15 15 0 0 1 0 22"/></svg>
+          <span class="ml-card__tag">English · A1–C2</span>
+        </div>
+        <h3>English Pronunciation Marathon</h3>
+        <p>Magic E, R-controlled vowels, silent letter clusters, schwa and doubling rules.</p>
+        <a class="ml-card__link" href="marathons/pronunciation-bootcamp-en/index.html">Launch the English marathon →</a>
+      </article>
 
+      <article class="ml-card">
+        <div class="ml-card__top">
+          <svg class="ml-card__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 20v8h7l9 7V13l-9 7z"/><path d="M33 18a9 9 0 0 1 0 12M38 13a15 15 0 0 1 0 22"/></svg>
+          <span class="ml-card__tag">Russian · A1–C2</span>
+        </div>
+        <h3>Марафон русской фонетики</h3>
+        <p>Cyrillic, vowel reduction, soft and hard palatalisation, and voicing assimilation.</p>
+        <a class="ml-card__link" href="marathons/pronunciation-bootcamp-ru/index.html">Launch the Russian marathon →</a>
+      </article>
+
+      <article class="ml-card">
+        <div class="ml-card__top">
+          <svg class="ml-card__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 20v8h7l9 7V13l-9 7z"/><path d="M33 18a9 9 0 0 1 0 12M38 13a15 15 0 0 1 0 22"/></svg>
+          <span class="ml-card__tag">Greek · A1–C2</span>
+        </div>
+        <h3>Μαραθώνιος ελληνικής προφοράς</h3>
+        <p>Modern Greek alphabet, stress rules, iotacism and digraphs.</p>
+        <a class="ml-card__link" href="marathons/pronunciation-bootcamp-el/index.html">Launch the Greek marathon →</a>
+      </article>
+    </div>
+
+    <div class="ml-quote">
+      <blockquote>A manual is a tool, not a subscription.</blockquote>
+      <cite>House rule · COSYmanuals</cite>
+    </div>
+  </section>
+
+  <section class="ml-colophon" aria-label="About this library">
+    <div>
+      <h3>About the shelf</h3>
+      <p>COSYmanuals is the open reference shelf of COSYlanguages: grammar, vocabulary and communication manuals written and checked by teachers in Leeds. Read online, print a booklet, or take the PDF.</p>
+      <p class="ml-signoff">— the manuals desk</p>
+    </div>
+    <div>
+      <h3>Read</h3>
+      <a href="library/index.html">The library</a>
+      <a href="manuals/index.html">Manuals by language</a>
+      <a href="catalog/index.html">The catalog</a>
+      <a href="manuals/en/print/index.html">Print booklets</a>
+    </div>
+    <div>
+      <h3>Elsewhere</h3>
+      <a href="https://cosylanguages.github.io/COSYlanguages/index.html">COSYlanguages</a>
+      <a href="https://cosylanguages.github.io/COSYplatform/">COSYplatform</a>
+      <a href="https://cosylanguages.github.io/COSYevents/">COSYevents</a>
+      <a href="https://cosylanguages.github.io/COSYmagazine/">COSYmagazine</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="ml-foot">
+  <span>© 2026 COSYlanguages · Open language manuals</span>
+  <span>No accounts · no trackers · free to read</span>
+</footer>
 
 <script src="shared/vendor/ecosystem-strip/ecosystem-strip.js?v=20261202-3" defer></script>
 </body>
