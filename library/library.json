@@ -4,7 +4,7 @@
   "languages": [
     {
       "code": "en",
-      "flag": "🇬🇧",
+      "flag": "EN",
       "home": "manuals/en/index.html",
       "modules": [
         {
@@ -286,7 +286,7 @@
     },
     {
       "code": "fr",
-      "flag": "🇫🇷",
+      "flag": "FR",
       "home": "manuals/fr/index.html",
       "modules": [
         {
@@ -544,7 +544,7 @@
     },
     {
       "code": "ru",
-      "flag": "🇷🇺",
+      "flag": "RU",
       "home": "manuals/ru/index.html",
       "modules": [
         {
@@ -778,7 +778,7 @@
     },
     {
       "code": "de",
-      "flag": "🇩🇪",
+      "flag": "DE",
       "home": "manuals/de/index.html",
       "modules": [
         {
@@ -844,7 +844,7 @@
     },
     {
       "code": "es",
-      "flag": "🇪🇸",
+      "flag": "ES",
       "home": "manuals/es/index.html",
       "modules": [
         {
@@ -910,7 +910,7 @@
     },
     {
       "code": "it",
-      "flag": "🇮🇹",
+      "flag": "IT",
       "home": "manuals/it/index.html",
       "modules": [
         {
@@ -994,7 +994,7 @@
     },
     {
       "code": "pt",
-      "flag": "🇵🇹",
+      "flag": "PT",
       "home": "manuals/pt/index.html",
       "modules": [
         {
@@ -1060,7 +1060,7 @@
     },
     {
       "code": "el",
-      "flag": "🇬🇷",
+      "flag": "EL",
       "home": "manuals/el/index.html",
       "modules": [
         {
@@ -1150,7 +1150,7 @@
     },
     {
       "code": "hy",
-      "flag": "🇦🇲",
+      "flag": "HY",
       "home": "manuals/hy/index.html",
       "modules": [
         {
@@ -1198,7 +1198,7 @@
     },
     {
       "code": "ka",
-      "flag": "🇬🇪",
+      "flag": "KA",
       "home": "manuals/ka/index.html",
       "modules": [
         {
@@ -1246,7 +1246,7 @@
     },
     {
       "code": "ba",
-      "flag": "🏴",
+      "flag": "BA",
       "home": "manuals/ba/index.html",
       "modules": [
         {
@@ -1294,7 +1294,7 @@
     },
     {
       "code": "br",
-      "flag": "🏴",
+      "flag": "BR",
       "home": "manuals/br/index.html",
       "modules": [
         {
@@ -1354,7 +1354,7 @@
     },
     {
       "code": "cv",
-      "flag": "🏴",
+      "flag": "CV",
       "home": "manuals/cv/index.html",
       "modules": [
         {
@@ -1389,7 +1389,7 @@
     },
     {
       "code": "tt",
-      "flag": "🏴",
+      "flag": "TT",
       "home": "manuals/tt/index.html",
       "modules": [
         {
