@@ -419,3 +419,144 @@ body > footer .footer-bottom {
   .all-pages-list { columns: 1; }
   .part-card { padding-left: 22px !important; }
 }
+
+/* ── Lesson sheets (extract_manuals output) ─────────────────────────────── */
+main.container > div.page-head .eyebrow {
+  background: none !important;
+  color: var(--ml-accent) !important;
+  border: 0 !important;
+  border-bottom: 2px solid var(--ml-accent) !important;
+  border-radius: 0 !important;
+  padding: 0 0 .25rem !important;
+  letter-spacing: .16em !important;
+  font-size: .7rem !important;
+  font-weight: 800 !important;
+  text-transform: uppercase;
+}
+main.container > div.page-head h1 { color: var(--ml-ink) !important; letter-spacing: -.01em; }
+main.container > div.page-head p { color: var(--ml-ink2) !important; }
+main.container > div.page-head > a[style*="background"] {
+  background: var(--ml-ink) !important;
+  color: var(--ml-paper) !important;
+  border: 2px solid var(--ml-strong) !important;
+  border-radius: 2px !important;
+  box-shadow: 3px 3px 0 rgba(28,25,23,.18) !important;
+  padding: .5rem .8rem !important;
+  font-weight: 800 !important;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  font-size: .78rem !important;
+}
+main.container > section > h2 {
+  color: var(--ml-ink) !important;
+  border-bottom: 3px double var(--ml-strong) !important;
+  padding-bottom: .4rem !important;
+}
+main.container > section > div[style*="background:#ffffff"] {
+  background: var(--ml-card) !important;
+  border: 2px solid var(--ml-strong) !important;
+  border-left: 6px solid var(--ml-accent) !important;
+  border-radius: 3px !important;
+  box-shadow: 4px 4px 0 rgba(28,25,23,.14) !important;
+  padding: 1.1rem 1.25rem !important;
+}
+main.container > section > div[style*="background:#ffffff"] h4 {
+  color: var(--ml-ink) !important;
+  font-family: var(--ml-display);
+  font-size: 1.12rem !important;
+}
+.lesson-cando {
+  background: var(--ml-aged) !important;
+  border-left: 4px solid var(--ml-accent) !important;
+  border-radius: 2px !important;
+  color: var(--ml-ink) !important;
+  padding: .55rem .8rem !important;
+}
+.lesson-notes-extra {
+  background: var(--ml-paper) !important;
+  border: 1px solid var(--ml-rule) !important;
+  border-left: 4px solid var(--ml-strong) !important;
+  border-radius: 2px !important;
+  color: var(--ml-ink2) !important;
+  padding: .55rem .8rem !important;
+}
+.lesson-notes-extra .gv-notes dt { color: var(--ml-muted) !important; text-transform: uppercase; letter-spacing: .1em; font-size: .68rem; }
+.lesson-notes-extra .gv-notes dd { color: var(--ml-ink) !important; }
+
+/* ── Topic pages: guided-discovery sheets and practice banners ──────────── */
+.gv-open {
+  background: var(--ml-card) !important;
+  border: 2px solid var(--ml-strong) !important;
+  border-left: 6px solid var(--ml-accent) !important;
+  border-radius: 3px !important;
+  box-shadow: 4px 4px 0 rgba(28,25,23,.14);
+}
+.gv-theme {
+  border-radius: 2px !important;
+  background: var(--ml-aged) !important;
+  color: var(--ml-ink) !important;
+  border: 1px solid var(--ml-strong);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  font-size: .68rem !important;
+}
+.gv-slot {
+  border-radius: 2px !important;
+  background: var(--ml-paper) !important;
+  border: 1.5px solid var(--ml-strong) !important;
+}
+.box.outcome-banner, .box.practice-cta-banner {
+  background: var(--ml-aged) !important;
+  border: 2px solid var(--ml-strong) !important;
+  border-left: 6px solid var(--ml-accent) !important;
+  border-radius: 3px !important;
+  box-shadow: 3px 3px 0 rgba(28,25,23,.14) !important;
+  color: var(--ml-ink) !important;
+}
+.btn-practice-link {
+  background: var(--ml-ink) !important;
+  color: var(--ml-paper) !important;
+  border: 2px solid var(--ml-strong) !important;
+  border-radius: 2px !important;
+  box-shadow: 3px 3px 0 rgba(28,25,23,.18) !important;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+}
+.content-block, .part-card {
+  background: var(--ml-card) !important;
+  border: 2px solid var(--ml-strong) !important;
+  border-radius: 3px !important;
+  box-shadow: 4px 4px 0 rgba(28,25,23,.12) !important;
+}
+.quiz-panel { border: 2px solid var(--ml-strong) !important; border-radius: 3px !important; background: var(--ml-card) !important; }
+.qexplain { border-radius: 2px !important; background: var(--ml-aged) !important; border-left: 4px solid var(--ml-accent) !important; }
+.quiz-score, .quiz-reset, .pager a { border-radius: 2px !important; }
+.dialogue-box, .frame-box, .pron-callout { border-radius: 0 2px 2px 0 !important; }
+.gv-formula {
+  background: var(--ml-paper) !important;
+  border: 1.5px solid var(--ml-strong) !important;
+  border-inline-start: 5px solid var(--ml-accent) !important;
+  border-radius: 2px !important;
+}
+.ccq-panel {
+  background: var(--ml-card) !important;
+  border: 2px solid var(--ml-strong) !important;
+  border-left: 6px solid var(--ml-accent) !important;
+  border-radius: 3px !important;
+  box-shadow: 4px 4px 0 rgba(28,25,23,.14) !important;
+}
+.box2 { border-radius: 2px !important; }
+.flashcard {
+  background: var(--ml-card) !important;
+  border: 2px solid var(--ml-strong) !important;
+  border-radius: 3px !important;
+  box-shadow: 4px 4px 0 rgba(28,25,23,.14) !important;
+}
+.flashcard:hover { transform: none !important; box-shadow: 5px 5px 0 rgba(28,25,23,.18) !important; }
+.flashcard .word { color: var(--ml-ink) !important; font-family: var(--ml-display); }
+.flashcard .tag { color: var(--ml-accent) !important; font-size: .85rem; letter-spacing: 0; text-transform: none; }
+.flashcard.flipped { border-left: 6px solid var(--ml-accent) !important; }
+footer.site { background: var(--ml-paper) !important; color: var(--ml-ink) !important; border-top: 2px solid var(--ml-strong) !important; }
+.flashcard-grid .flashcard { cursor: default; }
+.flashcard-grid .flashcard .definition { display: block !important; margin-top: .5rem; }
+.flashcard-grid .flashcard .example { display: block !important; }
