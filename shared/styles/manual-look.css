@@ -272,3 +272,150 @@ h1, h2, h3 { overflow-wrap: break-word; }
   table.grammar-table { width: 100%; table-layout: fixed; }
   table.grammar-table th, table.grammar-table td { overflow-wrap: anywhere; }
 }
+
+/* ==========================================================================
+   Level indexes, part pages and course shelves.
+   These pages already load this file, but their older `.hero` / `.part-card`
+   rules painted navy banners and app tiles over the paper. Flatten them into
+   the same printed catalogue as the front door: masthead, letterpress cards,
+   a spine of colour instead of a top stripe, and a dotted index at the foot.
+   ========================================================================== */
+.hero {
+  background: none !important;
+  color: var(--ml-ink) !important;
+  padding: 6px 0 18px !important;
+  text-align: left !important;
+  border-bottom: 3px double var(--ml-strong);
+  margin: 0 0 28px;
+}
+.hero > .container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px !important;
+}
+.hero-kicker {
+  color: var(--ml-muted) !important;
+  margin-bottom: 8px;
+  font-family: var(--ml-body) !important;
+}
+.hero h1 {
+  font-size: clamp(2rem, 4.6vw, 3rem) !important;
+  line-height: 1.02 !important;
+  margin: 0 0 10px !important;
+}
+.hero p.lead {
+  color: var(--ml-ink2) !important;
+  font-family: var(--ml-display) !important;
+  font-style: italic;
+  max-width: 62ch !important;
+  margin: 0 !important;
+}
+
+.parts-grid { gap: 16px !important; }
+.part-card {
+  background: var(--ml-card) !important;
+  border: 2px solid var(--ml-strong) !important;
+  border-radius: 3px !important;
+  box-shadow: 4px 4px 0 rgba(28, 25, 23, .13) !important;
+  padding: 20px 20px 16px 26px !important;
+  overflow: visible !important;
+}
+.part-card:hover {
+  transform: translate(-2px, -2px) !important;
+  box-shadow: 6px 6px 0 rgba(28, 25, 23, .18) !important;
+  border-color: var(--ml-strong) !important;
+}
+.part-card .stripe {
+  top: 0 !important;
+  bottom: 0 !important;
+  left: 0 !important;
+  right: auto !important;
+  width: 9px !important;
+  height: auto !important;
+}
+.part-card .pnum {
+  font: 700 .66rem var(--ml-body) !important;
+  letter-spacing: .16em;
+  color: var(--ml-muted) !important;
+}
+.part-card h2 {
+  font-family: var(--ml-display) !important;
+  color: var(--ml-ink) !important;
+  font-weight: 800 !important;
+  letter-spacing: -.01em;
+}
+.part-card p { color: var(--ml-ink2) !important; }
+.part-card ul { margin: 8px 0 0; padding-left: 18px; }
+.part-card ul a { color: var(--ml-accent); }
+.part-card .topics-count {
+  color: var(--ml-accent) !important;
+  font: 700 .7rem var(--ml-body) !important;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.part-card[style*="25a894"] { border-color: var(--ml-accent) !important; }
+
+/* index pages need a wider sheet than the 760px reading column */
+@supports selector(:has(*)) {
+  main.container:has(.parts-grid),
+  main.container:has(.all-pages) { max-width: 1000px !important; }
+}
+
+/* the long "all pages at this level" list becomes a printed index */
+.all-pages {
+  border-top: 3px double var(--ml-strong);
+  margin-top: 38px;
+  padding-top: 18px;
+}
+.all-pages h2 {
+  font-family: var(--ml-display);
+  font-size: 1.35rem;
+  margin: 0 0 12px;
+}
+.all-pages-list {
+  columns: 2;
+  column-gap: 34px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.all-pages-list li {
+  break-inside: avoid;
+  border-bottom: 1px dotted var(--ml-rule);
+}
+.all-pages-list a {
+  display: block;
+  padding: 5px 0;
+  color: var(--ml-ink2);
+  text-decoration: none;
+}
+.all-pages-list a:hover { color: var(--ml-accent); }
+
+/* page footer as a colophon */
+body > footer {
+  border-top: 3px double var(--ml-strong);
+  margin-top: 46px;
+  padding: 26px 20px 30px;
+  background: none;
+  color: var(--ml-ink2);
+}
+body > footer h4 {
+  font: 700 .66rem var(--ml-body);
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--ml-muted);
+}
+body > footer a { color: var(--ml-ink2); }
+body > footer a:hover { color: var(--ml-accent); }
+body > footer .footer-bottom {
+  border-top: 1px solid var(--ml-rule);
+  margin-top: 18px;
+  padding-top: 12px;
+  font-size: .75rem;
+  color: var(--ml-muted);
+}
+
+@media (max-width: 640px) {
+  .all-pages-list { columns: 1; }
+  .part-card { padding-left: 22px !important; }
+}
