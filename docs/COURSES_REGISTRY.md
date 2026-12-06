@@ -14,6 +14,8 @@ The courses registry (`data/courses/courses.json`) serves as the central directo
    - `course_types_available`: Array of active course type IDs for that language.
    - `levels_available`: Map of `course_type` ID to an array of existing CEFR levels (e.g., `["A1", "A2", "B1", "B2", "C1", "C2"]`).
 
+`tests/course-registry.test.mjs` checks both fields against the actual `curriculums/{iso}/{course_type}/{level}.json` folders. Update the registry whenever a curriculum folder is added or removed.
+
 ---
 
 ## ➕ How to Add a New Course Type
