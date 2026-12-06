@@ -16,6 +16,8 @@ Organised by: language → course type → CEFR level file.
 > 3. Add it to the schema enum in `curriculum.schema.json`
 > 4. Create the folder under each active language
 > 5. Create the matching course page in `courses/[course_type]/`
+>
+> `tests/course-registry.test.mjs` checks that `data/courses/courses.json` matches the folders.
 
 ## Planned course types (not yet active)
 See `planning/general/planned_courses.md` for course types that are designed but not yet built.
