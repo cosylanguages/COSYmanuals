@@ -24,12 +24,6 @@
           "recycled": "Module 1 foundational progression",
           "num": 1,
           "code": "M01-L01",
-          "ageAdaptation": {
-            "children": "Learn the alphabet song with gestures and TPR body movements for each letter, followed by a fast-paced flashcard greeting game.",
-            "teens": "Interactive digital spell-off competition using smartphones/tablets and online group polls to race spelling names aloud.",
-            "adults": "Focus on real-life transactional workplace introductions, business card exchange roleplays, and explicit phonics/spelling rules.",
-            "seniors": "Practice greetings in familiar concrete social contexts with large-print letter cards, a deliberate pace, and comfortable acoustic repetition."
-          },
           "growingTask": {
             "selfPortrait": "Hello, good morning! My name is Alex, A-L-E-X.",
             "dialogue": "A: Hello, good morning!\nB: Hi! Good morning!"
@@ -56,12 +50,6 @@
           "recycled": "Module 1 foundational progression",
           "num": 2,
           "code": "M01-L02",
-          "ageAdaptation": {
-            "children": "Puppet roleplay and matching game linking pronoun/verb cards ('I am' / 'You are') with physical movements and high-fives.",
-            "teens": "Competitive pair-matching game on digital whiteboards creating avatar profile cards with positive/negative identity statements.",
-            "adults": "Explicit grammar rule breakdown of contractions ('I'm' vs 'I am') applied directly to professional self-introductions and identity forms.",
-            "seniors": "Guided turn-taking dialogue practice in a quiet setting using clear visual contrast charts for affirmative and negative forms."
-          },
           "growingTask": {
             "selfPortrait": "I am a student. I am not a teacher.",
             "dialogue": "A: Are you a student?\nB: Yes, I am. You are a friend."
@@ -87,12 +75,6 @@
           "recycled": "Module 1 foundational progression",
           "num": 3,
           "code": "M01-L03",
-          "ageAdaptation": {
-            "children": "Circle greeting game passing a ball while singing 'How are you?' and practicing handshakes with funny character voices.",
-            "teens": "Speed-friending rotation activity and digital messaging roleplay using polite first-meeting phrases and peer feedback.",
-            "adults": "Formal vs informal context comparison (networking event vs casual meetup) with explicit intonation practice for polite inquiries.",
-            "seniors": "Pair dialogues focused on daily neighborhood encounters, emphasizing clear pronunciation, steady pacing, and gentle repetition."
-          },
           "growingTask": {
             "selfPortrait": "Nice to meet you! I'm fine, thanks.",
             "dialogue": "A: What's your name?\nB: I'm Alex. How are you?\nA: I'm fine, thanks. And you?"
@@ -115,12 +97,6 @@
           "recycled": "Module 1 foundational progression",
           "num": 4,
           "code": "M01-L04",
-          "ageAdaptation": {
-            "children": "TPR action story game responding to spoken imperatives ('listen', 'repeat') with energetic physical gestures and rhythm chants.",
-            "teens": "Peer video recording challenge creating short greeting clips and voting on the best polite spoken expressions.",
-            "adults": "Transactional spoken simulations (arriving at a reception desk or customer service counter) focusing on natural polite intonation.",
-            "seniors": "Structured conversational practice simulating community club greetings with audio-supported repetition and ample thinking time."
-          },
           "growingTask": {
             "dialogue": "A: Welcome! Excuse me, is this the English class?\nB: Yes, it is! Take care and see you later."
           },
@@ -146,12 +122,6 @@
           "recycled": "Module 1 foundational progression",
           "num": 5,
           "code": "M01-L05",
-          "ageAdaptation": {
-            "children": "Interactive review board game with visual station challenges for spelling, greeting puppets, and 'to be' chant rewards.",
-            "teens": "Gamified digital quiz competition with instant leaderboard feedback covering alphabet, greetings, and 'to be' questions.",
-            "adults": "Self-assessment check-grid with targeted error-analysis exercise and practical written/spoken grammar review tasks.",
-            "seniors": "Unhurried paper-based or group review session with clear visual layouts, reviewing core Unit 1 concepts through shared recall."
-          },
           "grammarIds": [
             "en-a1-can-cant"
           ]
@@ -287,12 +257,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D008\"\ncando: \"I can talk about jobs and workplaces using 'a/an'.\"\nspeaking: \"Pair and group tasks: practise use indefinite articles a/an with occupations; describe essential community workplaces\"\nlistening: \"Listen to a short dialogue about \"Where Do Real Heroes Work\" and answer three questions.\"\nreading: \"Read a short text about \"Where Do Real Heroes Work\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"Where Do Real Heroes Work\" using the target grammar.\"",
           "code": "EN-GEN-A1-D008",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"Where Do Real Heroes Work\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"Where Do Real Heroes Work\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"Where Do Real Heroes Work\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"Where Do Real Heroes Work\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: Where Do Real Heroes Work. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"Where Do Real Heroes Work\".\nB: Well, ... because ..."
@@ -336,12 +300,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D009\"\ncando: \"I can say where I live and describe my neighbourhood.\"\nspeaking: \"Pair and group tasks: Ask and answer about homes and neighbourhoods; describe your street.\"\nlistening: \"Listen to a short dialogue about \"Where I Live\" and answer three questions.\"\nreading: \"Read a short text about \"Where I Live\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"Where I Live\" using the target grammar.\"",
           "code": "EN-GEN-A1-D009",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"Where I Live\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"Where I Live\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"Where I Live\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"Where I Live\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: Where I Live. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"Where I Live\".\nB: Well, ... because ..."
@@ -385,12 +343,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D010\"\ncando: \"I can describe a messy room and say what needs tidying.\"\nspeaking: \"Pair and group tasks: Describe a picture of a messy room; decide what to tidy first.\"\nlistening: \"Listen to a short dialogue about \"What a Mess\" and answer three questions.\"\nreading: \"Read a short text about \"What a Mess\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"What a Mess\" using the target grammar.\"",
           "code": "EN-GEN-A1-D010",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"What a Mess\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"What a Mess\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"What a Mess\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"What a Mess\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: What a Mess. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"What a Mess\".\nB: Well, ... because ..."
@@ -434,12 +386,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D011\"\ncando: \"I can describe and choose things that make a room cosy.\"\nspeaking: \"Pair and group tasks: Choose three objects for a cosy room and explain your choices.\"\nlistening: \"Listen to a short dialogue about \"Making It COSY\" and answer three questions.\"\nreading: \"Read a short text about \"Making It COSY\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"Making It COSY\" using the target grammar.\"",
           "code": "EN-GEN-A1-D011",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"Making It COSY\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"Making It COSY\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"Making It COSY\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"Making It COSY\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: Making It COSY. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"Making It COSY\".\nB: Well, ... because ..."
@@ -482,12 +428,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D012\"\ncando: \"I can talk about sharing a room and dividing space.\"\nspeaking: \"Pair and group tasks: Roleplay two roommates agreeing on how to share a room.\"\nlistening: \"Listen to a short dialogue about \"A Room for Two\" and answer three questions.\"\nreading: \"Read a short text about \"A Room for Two\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"A Room for Two\" using the target grammar.\"",
           "code": "EN-GEN-A1-D012",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"A Room for Two\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"A Room for Two\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"A Room for Two\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"A Room for Two\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: A Room for Two. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"A Room for Two\".\nB: Well, ... because ..."
@@ -531,12 +471,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D013\"\ncando: \"I can ask how someone feels and offer help.\"\nspeaking: \"Pair and group tasks: Roleplay checking on a friend who looks unwell.\"\nlistening: \"Listen to a short dialogue about \"Are You Ok\" and answer three questions.\"\nreading: \"Read a short text about \"Are You Ok\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"Are You Ok\" using the target grammar.\"",
           "code": "EN-GEN-A1-D013",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"Are You Ok\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"Are You Ok\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"Are You Ok\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"Are You Ok\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: Are You Ok. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"Are You Ok\".\nB: Well, ... because ..."
@@ -580,12 +514,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D014\"\ncando: \"I can ask for and give simple directions.\"\nspeaking: \"Pair and group tasks: Use a simple map to ask for and give directions to a hotel.\"\nlistening: \"Listen to a short dialogue about \"How Can I Get to the Hotel\" and answer three questions.\"\nreading: \"Read a short text about \"How Can I Get to the Hotel\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"How Can I Get to the Hotel\" using the target grammar.\"",
           "code": "EN-GEN-A1-D014",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"How Can I Get to the Hotel\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"How Can I Get to the Hotel\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"How Can I Get to the Hotel\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"How Can I Get to the Hotel\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: How Can I Get to the Hotel. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"How Can I Get to the Hotel\".\nB: Well, ... because ..."
@@ -629,12 +557,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D015\"\ncando: \"I can talk about rules and say what people must and mustn’t do.\"\nspeaking: \"Pair and group tasks: Write five rules for a library and explain them to a partner.\"\nlistening: \"Listen to a short dialogue about \"You Must Behave\" and answer three questions.\"\nreading: \"Read a short text about \"You Must Behave\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"You Must Behave\" using the target grammar.\"",
           "code": "EN-GEN-A1-D015",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"You Must Behave\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"You Must Behave\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"You Must Behave\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"You Must Behave\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: You Must Behave. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"You Must Behave\".\nB: Well, ... because ..."
@@ -677,12 +599,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D016\"\ncando: \"I can describe routines and habits in a relationship.\"\nspeaking: \"Pair and group tasks: Talk about the habits that keep a relationship strong.\"\nlistening: \"Listen to a short dialogue about \"For Better or for Worse\" and answer three questions.\"\nreading: \"Read a short text about \"For Better or for Worse\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"For Better or for Worse\" using the target grammar.\"",
           "code": "EN-GEN-A1-D016",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"For Better or for Worse\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"For Better or for Worse\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"For Better or for Worse\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"For Better or for Worse\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: For Better or for Worse. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"For Better or for Worse\".\nB: Well, ... because ..."
@@ -728,12 +644,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D025\"\ncando: \"I can say and use numbers 1–12.\"\nspeaking: \"Pair and group tasks: Count objects, say phone numbers and prices using numbers 1–12.\"\nlistening: \"Listen to a short dialogue about \"Ge A1 Numbers 1 12\" and answer three questions.\"\nreading: \"Read a short text about \"Ge A1 Numbers 1 12\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"Ge A1 Numbers 1 12\" using the target grammar.\"",
           "code": "EN-GEN-A1-D025",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"Ge A1 Numbers 1 12\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"Ge A1 Numbers 1 12\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"Ge A1 Numbers 1 12\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"Ge A1 Numbers 1 12\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: Ge A1 Numbers 1 12. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"Ge A1 Numbers 1 12\".\nB: Well, ... because ..."
@@ -781,12 +691,6 @@
           "recycled": "Numbers 0-100, personal details, possessive adjectives",
           "num": 1,
           "code": "M02-L01",
-          "ageAdaptation": {
-            "children": "World map flag-matching game with physical country tag racing and chant drills for nationalities.",
-            "teens": "Digital map quiz racing peers to identify flag icons and spell nationality adjectives online.",
-            "adults": "Business origin introductions and travel document reading exercises focusing on capital letter capitalization rules.",
-            "seniors": "Large-print geographical card sorting with steady pronunciation practice for country and language pairs."
-          },
           "growingTask": {
             "selfPortrait": "I am from France. I speak French and English.",
             "dialogue": "A: Where are you from?\nB: I am from France. I speak French."
@@ -823,12 +727,6 @@
           "recycled": "Family vocabulary, verb have, possessive adjectives",
           "num": 2,
           "code": "M02-L02",
-          "ageAdaptation": {
-            "children": "Famous cartoon character guessing game using 'Where is he/she from?' card prompts and movement responses.",
-            "teens": "Avatar celebrity origin trivia challenge with digital polls and timed third-person question rounds.",
-            "adults": "International team profile review practicing third-person singular and plural 'to be' origin statements.",
-            "seniors": "Paired picture inquiry using clear pronoun visual charts ('he is' / 'they are') in a calm, structured dialogue."
-          },
           "growingTask": {
             "selfPortrait": "My friend is from Italy. She is Italian.",
             "dialogue": "A: Where is she from?\nB: She is from Italy. She is Italian."
@@ -860,12 +758,6 @@
           "recycled": "Personal appearance, verb to be",
           "num": 3,
           "code": "M02-L03",
-          "ageAdaptation": {
-            "children": "Roleplay passport stamp activity where kids 'fly' between classroom stations and state where they live.",
-            "teens": "Interactive messaging simulation filling out student profile bios with residence and spoken language details.",
-            "adults": "Expat relocation profile workshop contrasting 'come from' (origin) and 'live in' (current residence).",
-            "seniors": "Guided interview exercise sharing life background, native languages, and current city residence with steady repetition."
-          },
           "growingTask": {
             "selfPortrait": "I come from France, but I live in London.",
             "dialogue": "A: Where do you live?\nB: I live in London, but I come from France."
@@ -907,12 +799,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D031\"\ncando: \"I can exchange greetings, introduce myself, and ask for basic personal details.\"\nspeaking: \"Pair and group tasks: practise exchange social greetings and polite introductions; ask partners for basic personal details\"\nlistening: \"Listen to a short dialogue about \"Nice to Meet You\" and answer three questions.\"\nreading: \"Read a short text about \"Nice to Meet You\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"Nice to Meet You\" using the target grammar.\"",
           "code": "EN-GEN-A1-D031",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"Nice to Meet You\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"Nice to Meet You\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"Nice to Meet You\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"Nice to Meet You\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: Nice to Meet You. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"Nice to Meet You\".\nB: Well, ... because ..."
@@ -955,12 +841,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D032\"\ncando: \"I can talk about my nationality, origin, language, and city.\"\nspeaking: \"Pair and group tasks: practise state nationality, origin, and city of residence; use capital letters for countries and languages\"\nlistening: \"Listen to a short dialogue about \"More About Me\" and answer three questions.\"\nreading: \"Read a short text about \"More About Me\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"More About Me\" using the target grammar.\"",
           "code": "EN-GEN-A1-D032",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"More About Me\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"More About Me\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"More About Me\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"More About Me\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: More About Me. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"More About Me\".\nB: Well, ... because ..."
@@ -1004,12 +884,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D033\"\ncando: \"I can describe a family in a cultural-exchange context.\"\nspeaking: \"Pair and group tasks: practise discuss family structure in cultural exchange contexts; use possessive adjectives and 's accurately\"\nlistening: \"Listen to a short dialogue about \"Family Exchange\" and answer three questions.\"\nreading: \"Read a short text about \"Family Exchange\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"Family Exchange\" using the target grammar.\"",
           "code": "EN-GEN-A1-D033",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"Family Exchange\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"Family Exchange\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"Family Exchange\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"Family Exchange\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: Family Exchange. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"Family Exchange\".\nB: Well, ... because ..."
@@ -1053,12 +927,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D034\"\ncando: \"I can talk about people from different countries and cultures.\"\nspeaking: \"Pair and group tasks: practise discuss global nationalities and cultural backgrounds; use Wh- question intonation\"\nlistening: \"Listen to a short dialogue about \"World of People\" and answer three questions.\"\nreading: \"Read a short text about \"World of People\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"World of People\" using the target grammar.\"",
           "code": "EN-GEN-A1-D034",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"World of People\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"World of People\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"World of People\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"World of People\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: World of People. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"World of People\".\nB: Well, ... because ..."
@@ -1101,12 +969,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D035\"\ncando: \"I can talk about group leisure activities and make simple plans.\"\nspeaking: \"Pair and group tasks: practise express group leisure preferences; use love / like / enjoy + -ing in social contexts\"\nlistening: \"Listen to a short dialogue about \"Lets Have Fun Together\" and answer three questions.\"\nreading: \"Read a short text about \"Lets Have Fun Together\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"Lets Have Fun Together\" using the target grammar.\"",
           "code": "EN-GEN-A1-D035",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"Lets Have Fun Together\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"Lets Have Fun Together\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"Lets Have Fun Together\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"Lets Have Fun Together\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: Lets Have Fun Together. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"Lets Have Fun Together\".\nB: Well, ... because ..."
@@ -1149,12 +1011,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D036\"\ncando: \"I can talk about basic office routines and work collocations.\"\nspeaking: \"Pair and group tasks: practise understand basic office dynamics and collocations; talk about work hours, teams, and projects\"\nlistening: \"Listen to a short dialogue about \"Corporate Culture\" and answer three questions.\"\nreading: \"Read a short text about \"Corporate Culture\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"Corporate Culture\" using the target grammar.\"",
           "code": "EN-GEN-A1-D036",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"Corporate Culture\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"Corporate Culture\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"Corporate Culture\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"Corporate Culture\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: Corporate Culture. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"Corporate Culture\".\nB: Well, ... because ..."
@@ -1198,12 +1054,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D037\"\ncando: \"I can describe what people are wearing and talk about style.\"\nspeaking: \"Pair and group tasks: Describe photos of outfits and say what you like or dislike.\"\nlistening: \"Listen to a short dialogue about \"World Fashion\" and answer three questions.\"\nreading: \"Read a short text about \"World Fashion\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"World Fashion\" using the target grammar.\"",
           "code": "EN-GEN-A1-D037",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"World Fashion\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"World Fashion\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"World Fashion\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"World Fashion\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: World Fashion. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"World Fashion\".\nB: Well, ... because ..."
@@ -1251,12 +1101,6 @@
           "recycled": "Subject pronouns, verb to be, basic adjectives",
           "num": 1,
           "code": "M03-L01",
-          "ageAdaptation": {
-            "children": "Drawing a cartoon family tree with puppet roleplays stating ages and family titles.",
-            "teens": "Digital photo story creation building a family tree slideshow with ages and names.",
-            "adults": "Practical family background introductions focusing on numbers 1–100 and plural noun forms.",
-            "seniors": "Sharing family photographs in pairs with comfortable turn-taking and large-print age cards."
-          },
           "growingTask": {
             "selfPortrait": "My mother is 50 years old. I have one brother and one sister.",
             "dialogue": "A: How old is your mother?\nB: She is 50 years old."
@@ -1284,12 +1128,6 @@
           "recycled": "Everyday objects, demonstratives, possessive adjectives",
           "num": 2,
           "code": "M03-L02",
-          "ageAdaptation": {
-            "children": "Object-matching game with physical tags identifying 'his car' / 'her hat' / 'their toys'.",
-            "teens": "Whiteboard team race matching possessive adjectives to celebrity family trees.",
-            "adults": "Structural possessive breakdown contrasting possessive 's ('John's father') vs verb 'to be' ('John's tall').",
-            "seniors": "Guided visual chart practice clarifying 'his' vs 'her' through structured picture prompts."
-          },
           "growingTask": {
             "selfPortrait": "My brother's name is Mark. His wife is my aunt's daughter.",
             "dialogue": "A: What is your brother's name?\nB: His name is Mark."
@@ -1322,12 +1160,6 @@
           "recycled": "Everyday objects, articles, possessive pronouns",
           "num": 3,
           "code": "M03-L03",
-          "ageAdaptation": {
-            "children": "Flashcard comparison game describing older vs younger siblings using funny avatar drawings.",
-            "teens": "Pair-matching activity creating digital profiles describing marital status and family closeness.",
-            "adults": "Structured writing task building a 5-sentence family description with 'have/has got'.",
-            "seniors": "Conversational photo-sharing circle discussing family members and who looks like whom."
-          },
           "growingTask": {
             "selfPortrait": "My younger sister is single. We live together in a close family.",
             "dialogue": "A: Is your sister married?\nB: No, she is single. We live together."
@@ -1370,12 +1202,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D043\"\ncando: \"I can say what food is in my fridge and make a shopping list.\"\nspeaking: \"Pair and group tasks: Compare two fridges and write a shopping list.\"\nlistening: \"Listen to a short dialogue about \"Whats in Your Fridge\" and answer three questions.\"\nreading: \"Read a short text about \"Whats in Your Fridge\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"Whats in Your Fridge\" using the target grammar.\"",
           "code": "EN-GEN-A1-D043",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"Whats in Your Fridge\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"Whats in Your Fridge\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"Whats in Your Fridge\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"Whats in Your Fridge\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: Whats in Your Fridge. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"Whats in Your Fridge\".\nB: Well, ... because ..."
@@ -1419,12 +1245,6 @@
           "recycled": "Personal details, basic adjectives, demonstratives",
           "num": 1,
           "code": "M04-L01",
-          "ageAdaptation": {
-            "children": "Building a toy house with block furniture and hiding toy animals under/on/next to objects.",
-            "teens": "Designing a digital floorplan using interactive interior design tools and labeling furniture locations.",
-            "adults": "Real estate location description drills placing furniture accurately using prepositions of place.",
-            "seniors": "Describing room arrangements from memory using clear preposition cards in unhurried pair work."
-          },
           "growingTask": {
             "selfPortrait": "My desk is in front of the window in my bedroom.",
             "dialogue": "A: Where is the table?\nB: The table is in the kitchen next to the door."
@@ -1452,12 +1272,6 @@
           "recycled": "Types of homes, everyday objects, articles",
           "num": 2,
           "code": "M04-L02",
-          "ageAdaptation": {
-            "children": "Memory game observing a room illustration for 10 seconds, then stating 'There is a...' / 'There are two...'.",
-            "teens": "Digital room inspection quiz identifying differences between two photo interiors using 'there is/are'.",
-            "adults": "Rental apartment verification roleplay listing amenities using 'there is/are' positive and negative forms.",
-            "seniors": "Guided visual checklists describing living room contents using large-print contrast charts."
-          },
           "growingTask": {
             "selfPortrait": "There is a sofa and a television in my living room.",
             "dialogue": "A: Is there a balcony in the flat?\nB: Yes, there is. There are two rooms."
@@ -1488,12 +1302,6 @@
           "recycled": "Rooms, there is / there are, everyday objects",
           "num": 3,
           "code": "M04-L03",
-          "ageAdaptation": {
-            "children": "Drawing a 'cozy' or 'big' dream house and presenting descriptive adjectives with visual gestures.",
-            "teens": "Writing a social media post evaluating a living space using opinion and size adjectives.",
-            "adults": "Writing a descriptive email to a penpal detailing apartment rental features, size, and environment.",
-            "seniors": "Pair exchanges comparing quiet vs noisy neighborhoods and cozy home features using clear adjective scales."
-          },
           "growingTask": {
             "selfPortrait": "I live in a small, quiet flat. It is very cozy and clean.",
             "dialogue": "A: Is your house big?\nB: No, it is small, but it is comfortable and quiet."
@@ -1525,12 +1333,6 @@
           "recycled": "Furniture and household items, prepositions of place",
           "num": 4,
           "code": "M04-L04",
-          "ageAdaptation": {
-            "children": "Fantasy home presentation describing an ideal room with a view of a park or garden.",
-            "teens": "Recording a 1-minute video blog pitching a dream house design with spatial preferences.",
-            "adults": "Conversational roleplays discussing housing choices, views, and proximity to amenities.",
-            "seniors": "Structured conversation sharing ideal living preferences with audio-supported repetition."
-          },
           "growingTask": {
             "dialogue": "A: What is your dream house like?\nB: I like a cozy house near the park. It has got a beautiful view."
           },
@@ -1572,12 +1374,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D053\"\ncando: \"I can talk about relaxing and doing nothing.\"\nspeaking: \"Pair and group tasks: Discuss how you relax at the weekend and why rest matters.\"\nlistening: \"Listen to a short dialogue about \"The Art of Doing Nothing\" and answer three questions.\"\nreading: \"Read a short text about \"The Art of Doing Nothing\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"The Art of Doing Nothing\" using the target grammar.\"",
           "code": "EN-GEN-A1-D053",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"The Art of Doing Nothing\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"The Art of Doing Nothing\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"The Art of Doing Nothing\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"The Art of Doing Nothing\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: The Art of Doing Nothing. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"The Art of Doing Nothing\".\nB: Well, ... because ..."
@@ -1621,12 +1417,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D054\"\ncando: \"I can compare gifts and describe the best present I have received.\"\nspeaking: \"Pair and group tasks: Compare three gifts and choose the best one for a friend.\"\nlistening: \"Listen to a short dialogue about \"Best Present Ever\" and answer three questions.\"\nreading: \"Read a short text about \"Best Present Ever\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"Best Present Ever\" using the target grammar.\"",
           "code": "EN-GEN-A1-D054",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"Best Present Ever\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"Best Present Ever\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"Best Present Ever\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"Best Present Ever\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: Best Present Ever. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"Best Present Ever\".\nB: Well, ... because ..."
@@ -1670,12 +1460,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D055\"\ncando: \"I can talk about the best place I have ever seen.\"\nspeaking: \"Pair and group tasks: Describe the best place you have ever seen and why.\"\nlistening: \"Listen to a short dialogue about \"The Best Place Ive Ever Seen\" and answer three questions.\"\nreading: \"Read a short text about \"The Best Place Ive Ever Seen\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"The Best Place Ive Ever Seen\" using the target grammar.\"",
           "code": "EN-GEN-A1-D055",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"The Best Place Ive Ever Seen\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"The Best Place Ive Ever Seen\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"The Best Place Ive Ever Seen\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"The Best Place Ive Ever Seen\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: The Best Place Ive Ever Seen. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"The Best Place Ive Ever Seen\".\nB: Well, ... because ..."
@@ -1718,12 +1502,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D056\"\ncando: \"I can talk about holiday activities.\"\nspeaking: \"Pair and group tasks: Plan a holiday day and describe what everyone is doing.\"\nlistening: \"Listen to a short dialogue about \"Not Only Sunbathing\" and answer three questions.\"\nreading: \"Read a short text about \"Not Only Sunbathing\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"Not Only Sunbathing\" using the target grammar.\"",
           "code": "EN-GEN-A1-D056",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"Not Only Sunbathing\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"Not Only Sunbathing\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"Not Only Sunbathing\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"Not Only Sunbathing\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: Not Only Sunbathing. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"Not Only Sunbathing\".\nB: Well, ... because ..."
@@ -1767,12 +1545,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D057\"\ncando: \"I can describe differences between rich and poor areas.\"\nspeaking: \"Pair and group tasks: Compare two neighbourhoods and discuss the differences.\"\nlistening: \"Listen to a short dialogue about \"The Rich in the City\" and answer three questions.\"\nreading: \"Read a short text about \"The Rich in the City\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"The Rich in the City\" using the target grammar.\"",
           "code": "EN-GEN-A1-D057",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"The Rich in the City\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"The Rich in the City\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"The Rich in the City\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"The Rich in the City\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: The Rich in the City. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"The Rich in the City\".\nB: Well, ... because ..."
@@ -1816,12 +1588,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D058\"\ncando: \"I can compare air and water in different places.\"\nspeaking: \"Pair and group tasks: Compare air and water in the city and the countryside.\"\nlistening: \"Listen to a short dialogue about \"Air or Water\" and answer three questions.\"\nreading: \"Read a short text about \"Air or Water\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"Air or Water\" using the target grammar.\"",
           "code": "EN-GEN-A1-D058",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"Air or Water\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"Air or Water\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"Air or Water\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"Air or Water\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: Air or Water. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"Air or Water\".\nB: Well, ... because ..."
@@ -1865,12 +1631,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D072\"\ncando: \"I can understand and give classroom instructions.\"\nspeaking: \"Pair and group tasks: Give and follow classroom instructions in pairs.\"\nlistening: \"Listen to a short dialogue about \"Ge A1 Imperative\" and answer three questions.\"\nreading: \"Read a short text about \"Ge A1 Imperative\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"Ge A1 Imperative\" using the target grammar.\"",
           "code": "EN-GEN-A1-D072",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"Ge A1 Imperative\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"Ge A1 Imperative\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"Ge A1 Imperative\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"Ge A1 Imperative\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: Ge A1 Imperative. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"Ge A1 Imperative\".\nB: Well, ... because ..."
@@ -1913,12 +1673,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D073\"\ncando: \"I can say who owns things.\"\nspeaking: \"Pair and group tasks: Ask and answer Whose…? questions about everyday objects.\"\nlistening: \"Listen to a short dialogue about \"Ge A1 Possessive S\" and answer three questions.\"\nreading: \"Read a short text about \"Ge A1 Possessive S\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"Ge A1 Possessive S\" using the target grammar.\"",
           "code": "EN-GEN-A1-D073",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"Ge A1 Possessive S\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"Ge A1 Possessive S\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"Ge A1 Possessive S\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"Ge A1 Possessive S\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: Ge A1 Possessive S. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"Ge A1 Possessive S\".\nB: Well, ... because ..."
@@ -1967,12 +1721,6 @@
           "task": "Kitchen inventory check",
           "cando": "I can identify basic food items by category (fruit, vegetables, meat, fish, dairy).",
           "hw": "List 10 food items in your fridge",
-          "ageAdaptation": {
-            "children": "Pantomime action game acting out morning routines ('brush teeth', 'wake up') with clock face practice.",
-            "teens": "Digital routine timeline creation mapping daily schedules with clock icons.",
-            "adults": "Work-life balance timetable analysis practicing precise time prepositions ('at 7 o'clock').",
-            "seniors": "Daily activity recall in pairs using large clock visual aids and clear verb repetition."
-          },
           "growingTask": {
             "selfPortrait": "I wake up at 7 o'clock in the morning. I go to bed at 11 o'clock.",
             "dialogue": "A: What time do you wake up?\nB: I wake up at 7 o'clock."
@@ -2008,12 +1756,6 @@
           "task": "Meal schedule survey",
           "cando": "I can describe my daily meals and express what I like to eat and drink.",
           "hw": "Write 5 sentences about what you eat for breakfast and dinner",
-          "ageAdaptation": {
-            "children": "Habit frequency scale activity placing cards ('always', 'never') on a weekly chart with physical actions.",
-            "teens": "Interactive poll rating daily habits (gaming, studying) with frequency adverbs.",
-            "adults": "Grammar position drill placing adverbs of frequency correctly before main verbs.",
-            "seniors": "Pair discussion on weekly routines using clear percentage frequency charts."
-          },
           "growingTask": {
             "selfPortrait": "I usually drink coffee in the morning. On weekdays, I always start work at 9.",
             "dialogue": "A: Do you always drink coffee in the morning?\nB: Yes, I always do."
@@ -2049,12 +1791,6 @@
           "task": "Café ordering roleplay",
           "cando": "I can order hot and cold drinks politely in a café or bar.",
           "hw": "Write a dialogue ordering coffee and water at a café",
-          "ageAdaptation": {
-            "children": "Comic strip sequencing task using 'first, then, after that, finally' to arrange a daily story.",
-            "teens": "Creating a vlog script connecting daily activities chronologically with transition words.",
-            "adults": "Paragraph construction exercise describing a typical busy workday using sequence markers.",
-            "seniors": "Structured recall sharing weekend habits chronologically with gentle prompt cards."
-          },
           "growingTask": {
             "selfPortrait": "First, I have breakfast. Then, I go to work. After that, I go home.",
             "dialogue": "A: What do you do on your day off?\nB: First I wake up late. Then I meet friends."
@@ -2091,12 +1827,6 @@
           "task": "Restaurant dining roleplay",
           "cando": "I can read a menu, ask about dishes, and order a full meal at a restaurant.",
           "hw": "Design a 3-course dinner menu with prices",
-          "ageAdaptation": {
-            "children": "Interviewer roleplay holding a toy microphone and asking classmates about their schedules.",
-            "teens": "Pair interview recording activity presenting a summary of a partner's daily routine.",
-            "adults": "Communicative interview simulation asking precise Present Simple routine questions.",
-            "seniors": "Pair interview exchanges sharing daily habits at a relaxed pace with structured guides."
-          },
           "growingTask": {
             "dialogue": "A: What time do you usually wake up?\nB: I usually wake up at 7. What do you do after that?\nA: Then I have breakfast."
           },
@@ -2133,12 +1863,6 @@
           "task": "Recipe instruction exchange",
           "cando": "I can explain basic cooking steps and list ingredients for a simple recipe.",
           "hw": "Write down ingredients and steps for your favorite simple dish",
-          "ageAdaptation": {
-            "children": "Timetable board game review matching routines, times, and adverbs.",
-            "teens": "Digital speed review quiz testing frequency adverbs and Present Simple forms.",
-            "adults": "Self-assessment checklist and written error-correction exercise on routines.",
-            "seniors": "Paper-based review exercise summarizing daily schedule concepts calmly."
-          },
           "grammarIds": [
             "en-a1-imperatives"
           ]
@@ -2204,12 +1928,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D076\"\ncando: \"I can order food and drinks politely.\"\nspeaking: \"Pair and group tasks: Roleplay ordering a meal in a café.\"\nlistening: \"Listen to a short dialogue about \"Ready to Order\" and answer three questions.\"\nreading: \"Read a short text about \"Ready to Order\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"Ready to Order\" using the target grammar.\"",
           "code": "EN-GEN-A1-D076",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"Ready to Order\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"Ready to Order\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"Ready to Order\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"Ready to Order\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: Ready to Order. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"Ready to Order\".\nB: Well, ... because ..."
@@ -2253,12 +1971,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D077\"\ncando: \"I can describe how food tastes.\"\nspeaking: \"Pair and group tasks: Taste-test descriptions: describe and compare three dishes.\"\nlistening: \"Listen to a short dialogue about \"Eating Tasty\" and answer three questions.\"\nreading: \"Read a short text about \"Eating Tasty\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"Eating Tasty\" using the target grammar.\"",
           "code": "EN-GEN-A1-D077",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"Eating Tasty\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"Eating Tasty\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"Eating Tasty\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"Eating Tasty\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: Eating Tasty. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"Eating Tasty\".\nB: Well, ... because ..."
@@ -2301,12 +2013,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D078\"\ncando: \"I can buy things and ask about prices.\"\nspeaking: \"Pair and group tasks: Roleplay buying three items in a shop.\"\nlistening: \"Listen to a short dialogue about \"At a Shop\" and answer three questions.\"\nreading: \"Read a short text about \"At a Shop\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"At a Shop\" using the target grammar.\"",
           "code": "EN-GEN-A1-D078",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"At a Shop\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"At a Shop\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"At a Shop\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"At a Shop\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: At a Shop. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"At a Shop\".\nB: Well, ... because ..."
@@ -2910,12 +2616,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D084\"\ncando: \"I can describe symptoms and give simple advice.\"\nspeaking: \"Pair and group tasks: Roleplay a doctor giving advice for common problems.\"\nlistening: \"Listen to a short dialogue about \"Doctors Advice\" and answer three questions.\"\nreading: \"Read a short text about \"Doctors Advice\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"Doctors Advice\" using the target grammar.\"",
           "code": "EN-GEN-A1-D084",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"Doctors Advice\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"Doctors Advice\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"Doctors Advice\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"Doctors Advice\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: Doctors Advice. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"Doctors Advice\".\nB: Well, ... because ..."
@@ -3918,12 +3618,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D085\"\ncando: \"I can talk about animals and what they can do.\"\nspeaking: \"Pair and group tasks: Describe zoo animals and compare what they can do.\"\nlistening: \"Listen to a short dialogue about \"Going to the Zoo\" and answer three questions.\"\nreading: \"Read a short text about \"Going to the Zoo\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"Going to the Zoo\" using the target grammar.\"",
           "code": "EN-GEN-A1-D085",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"Going to the Zoo\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"Going to the Zoo\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"Going to the Zoo\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"Going to the Zoo\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: Going to the Zoo. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"Going to the Zoo\".\nB: Well, ... because ..."
@@ -4160,12 +3854,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D089\"\ncando: \"I can say how I feel when something good happens.\"\nspeaking: \"Pair and group tasks: Share good news and describe how it made you feel.\"\nlistening: \"Listen to a short dialogue about \"On Cloud Nine\" and answer three questions.\"\nreading: \"Read a short text about \"On Cloud Nine\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"On Cloud Nine\" using the target grammar.\"",
           "code": "EN-GEN-A1-D089",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"On Cloud Nine\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"On Cloud Nine\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"On Cloud Nine\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"On Cloud Nine\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: On Cloud Nine. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"On Cloud Nine\".\nB: Well, ... because ..."
@@ -4209,12 +3897,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D090\"\ncando: \"I can ask about and join a club or group.\"\nspeaking: \"Pair and group tasks: Interview a club member and decide whether to join.\"\nlistening: \"Listen to a short dialogue about \"Join a Group\" and answer three questions.\"\nreading: \"Read a short text about \"Join a Group\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"Join a Group\" using the target grammar.\"",
           "code": "EN-GEN-A1-D090",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"Join a Group\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"Join a Group\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"Join a Group\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"Join a Group\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: Join a Group. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"Join a Group\".\nB: Well, ... because ..."
@@ -4258,12 +3940,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D091\"\ncando: \"I can talk about abilities and limits.\"\nspeaking: \"Pair and group tasks: Discuss what you can and can’t do, and what you would like to learn.\"\nlistening: \"Listen to a short dialogue about \"No Limit\" and answer three questions.\"\nreading: \"Read a short text about \"No Limit\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"No Limit\" using the target grammar.\"",
           "code": "EN-GEN-A1-D091",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"No Limit\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"No Limit\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"No Limit\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"No Limit\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: No Limit. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"No Limit\".\nB: Well, ... because ..."
@@ -4880,12 +4556,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D093\"\ncando: \"I can talk about choosing between work and travel.\"\nspeaking: \"Pair and group tasks: Debate the pros and cons of working abroad versus travelling.\"\nlistening: \"Listen to a short dialogue about \"Work or Travel\" and answer three questions.\"\nreading: \"Read a short text about \"Work or Travel\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"Work or Travel\" using the target grammar.\"",
           "code": "EN-GEN-A1-D093",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"Work or Travel\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"Work or Travel\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"Work or Travel\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"Work or Travel\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: Work or Travel. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"Work or Travel\".\nB: Well, ... because ..."
@@ -5884,12 +5554,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D105\"\ncando: \"I can talk about future plans.\"\nspeaking: \"Pair and group tasks: Interview a partner about their plans for next weekend.\"\nlistening: \"Listen to a short dialogue about \"To Be Going to A1\" and answer three questions.\"\nreading: \"Read a short text about \"To Be Going to A1\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"To Be Going to A1\" using the target grammar.\"",
           "code": "EN-GEN-A1-D105",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"To Be Going to A1\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"To Be Going to A1\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"To Be Going to A1\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"To Be Going to A1\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: To Be Going to A1. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"To Be Going to A1\".\nB: Well, ... because ..."
@@ -5942,12 +5606,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D108\"\ncando: \"I can describe a healthy diet.\"\nspeaking: \"Pair and group tasks: Compare two daily menus and say which is healthier.\"\nlistening: \"Listen to a short dialogue about \"Happy Diet\" and answer three questions.\"\nreading: \"Read a short text about \"Happy Diet\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"Happy Diet\" using the target grammar.\"",
           "code": "EN-GEN-A1-D108",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"Happy Diet\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"Happy Diet\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"Happy Diet\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"Happy Diet\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: Happy Diet. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"Happy Diet\".\nB: Well, ... because ..."
@@ -5991,12 +5649,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D109\"\ncando: \"I can talk about someone’s life story.\"\nspeaking: \"Pair and group tasks: Present a short biography of a person you admire.\"\nlistening: \"Listen to a short dialogue about \"Biographies\" and answer three questions.\"\nreading: \"Read a short text about \"Biographies\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"Biographies\" using the target grammar.\"",
           "code": "EN-GEN-A1-D109",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"Biographies\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"Biographies\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"Biographies\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"Biographies\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: Biographies. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"Biographies\".\nB: Well, ... because ..."
@@ -6041,12 +5693,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D110\"\ncando: \"I can describe events in the past.\"\nspeaking: \"Pair and group tasks: Put historical events on a timeline and describe them.\"\nlistening: \"Listen to a short dialogue about \"History\" and answer three questions.\"\nreading: \"Read a short text about \"History\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"History\" using the target grammar.\"",
           "code": "EN-GEN-A1-D110",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"History\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"History\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"History\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"History\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: History. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"History\".\nB: Well, ... because ..."
@@ -6090,12 +5736,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D111\"\ncando: \"I can tell a story about a strange coincidence.\"\nspeaking: \"Pair and group tasks: Tell a coincidence story and ask follow-up questions.\"\nlistening: \"Listen to a short dialogue about \"Odd Coincidences\" and answer three questions.\"\nreading: \"Read a short text about \"Odd Coincidences\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"Odd Coincidences\" using the target grammar.\"",
           "code": "EN-GEN-A1-D111",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"Odd Coincidences\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"Odd Coincidences\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"Odd Coincidences\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"Odd Coincidences\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: Odd Coincidences. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"Odd Coincidences\".\nB: Well, ... because ..."
@@ -6139,12 +5779,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D112\"\ncando: \"I can tell a short story in the past.\"\nspeaking: \"Pair and group tasks: Tell a short personal story using sequence words.\"\nlistening: \"Listen to a short dialogue about \"The Power of Storytelling\" and answer three questions.\"\nreading: \"Read a short text about \"The Power of Storytelling\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"The Power of Storytelling\" using the target grammar.\"",
           "code": "EN-GEN-A1-D112",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"The Power of Storytelling\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"The Power of Storytelling\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"The Power of Storytelling\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"The Power of Storytelling\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: The Power of Storytelling. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"The Power of Storytelling\".\nB: Well, ... because ..."
@@ -6188,12 +5822,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D113\"\ncando: \"I can describe people’s appearance.\"\nspeaking: \"Pair and group tasks: Describe a classmate and let others guess who it is.\"\nlistening: \"Listen to a short dialogue about \"How Do I Look\" and answer three questions.\"\nreading: \"Read a short text about \"How Do I Look\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"How Do I Look\" using the target grammar.\"",
           "code": "EN-GEN-A1-D113",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"How Do I Look\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"How Do I Look\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"How Do I Look\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"How Do I Look\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: How Do I Look. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"How Do I Look\".\nB: Well, ... because ..."
@@ -6237,12 +5865,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D114\"\ncando: \"I can describe a person from a poster.\"\nspeaking: \"Pair and group tasks: Create a wanted poster and describe the suspect.\"\nlistening: \"Listen to a short dialogue about \"Wanted\" and answer three questions.\"\nreading: \"Read a short text about \"Wanted\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"Wanted\" using the target grammar.\"",
           "code": "EN-GEN-A1-D114",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"Wanted\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"Wanted\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"Wanted\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"Wanted\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: Wanted. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"Wanted\".\nB: Well, ... because ..."
@@ -6286,12 +5908,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D115\"\ncando: \"I can talk about winter weather.\"\nspeaking: \"Pair and group tasks: Give a short winter weather report.\"\nlistening: \"Listen to a short dialogue about \"Let It Snow\" and answer three questions.\"\nreading: \"Read a short text about \"Let It Snow\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"Let It Snow\" using the target grammar.\"",
           "code": "EN-GEN-A1-D115",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"Let It Snow\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"Let It Snow\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"Let It Snow\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"Let It Snow\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: Let It Snow. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"Let It Snow\".\nB: Well, ... because ..."
@@ -6335,12 +5951,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D116\"\ncando: \"I can talk about water and why it matters.\"\nspeaking: \"Pair and group tasks: Discuss why clean water is important and how to save it.\"\nlistening: \"Listen to a short dialogue about \"Amazing Water\" and answer three questions.\"\nreading: \"Read a short text about \"Amazing Water\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"Amazing Water\" using the target grammar.\"",
           "code": "EN-GEN-A1-D116",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"Amazing Water\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"Amazing Water\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"Amazing Water\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"Amazing Water\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: Amazing Water. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"Amazing Water\".\nB: Well, ... because ..."
@@ -6384,12 +5994,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D117\"\ncando: \"I can browse in a shop and reply politely to a shop assistant.\"\nspeaking: \"Pair and group tasks: Roleplay browsing and politely declining help.\"\nlistening: \"Listen to a short dialogue about \"Im Just Looking\" and answer three questions.\"\nreading: \"Read a short text about \"Im Just Looking\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"Im Just Looking\" using the target grammar.\"",
           "code": "EN-GEN-A1-D117",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"Im Just Looking\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"Im Just Looking\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"Im Just Looking\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"Im Just Looking\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: Im Just Looking. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"Im Just Looking\".\nB: Well, ... because ..."
@@ -6433,12 +6037,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D118\"\ncando: \"I can talk about sales and compare prices.\"\nspeaking: \"Pair and group tasks: Compare Black Friday offers and decide what is worth buying.\"\nlistening: \"Listen to a short dialogue about \"Black Friday\" and answer three questions.\"\nreading: \"Read a short text about \"Black Friday\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"Black Friday\" using the target grammar.\"",
           "code": "EN-GEN-A1-D118",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"Black Friday\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"Black Friday\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"Black Friday\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"Black Friday\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: Black Friday. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"Black Friday\".\nB: Well, ... because ..."
@@ -6482,12 +6080,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D119\"\ncando: \"I can describe common medical problems.\"\nspeaking: \"Pair and group tasks: Describe symptoms and ask for advice at a pharmacy.\"\nlistening: \"Listen to a short dialogue about \"Medical Problems\" and answer three questions.\"\nreading: \"Read a short text about \"Medical Problems\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"Medical Problems\" using the target grammar.\"",
           "code": "EN-GEN-A1-D119",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"Medical Problems\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"Medical Problems\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"Medical Problems\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"Medical Problems\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: Medical Problems. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"Medical Problems\".\nB: Well, ... because ..."
@@ -6530,12 +6122,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D120\"\ncando: \"I can talk about healthy habits.\"\nspeaking: \"Pair and group tasks: Discuss daily habits that support health and energy.\"\nlistening: \"Listen to a short dialogue about \"Not a Disease\" and answer three questions.\"\nreading: \"Read a short text about \"Not a Disease\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"Not a Disease\" using the target grammar.\"",
           "code": "EN-GEN-A1-D120",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"Not a Disease\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"Not a Disease\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"Not a Disease\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"Not a Disease\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: Not a Disease. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"Not a Disease\".\nB: Well, ... because ..."
@@ -6579,12 +6165,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D121\"\ncando: \"I can tell and ask the time.\"\nspeaking: \"Pair and group tasks: Ask and answer What time is it? and arrange a meeting time.\"\nlistening: \"Listen to a short dialogue about \"Time A1\" and answer three questions.\"\nreading: \"Read a short text about \"Time A1\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"Time A1\" using the target grammar.\"",
           "code": "EN-GEN-A1-D121",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"Time A1\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"Time A1\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"Time A1\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"Time A1\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: Time A1. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"Time A1\".\nB: Well, ... because ..."
@@ -6628,12 +6208,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D122\"\ncando: \"I can say and write dates.\"\nspeaking: \"Pair and group tasks: Ask and answer about birthdays and important dates.\"\nlistening: \"Listen to a short dialogue about \"Dates A1\" and answer three questions.\"\nreading: \"Read a short text about \"Dates A1\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"Dates A1\" using the target grammar.\"",
           "code": "EN-GEN-A1-D122",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"Dates A1\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"Dates A1\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"Dates A1\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"Dates A1\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: Dates A1. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"Dates A1\".\nB: Well, ... because ..."
@@ -6676,12 +6250,6 @@
           "teacher_notes": "code: \"EN-GEN-A1-D123\"\ncando: \"I can use numbers up to 100 in everyday situations.\"\nspeaking: \"Pair and group tasks: Practise prices, ages and phone numbers in short dialogues.\"\nlistening: \"Listen to a short dialogue about \"Numerals A1\" and answer three questions.\"\nreading: \"Read a short text about \"Numerals A1\" and find the target vocabulary.\"\nwriting: \"Write four to five sentences about \"Numerals A1\" using the target grammar.\"",
           "code": "EN-GEN-A1-D123",
           "recycled": "Recycles the previous lesson in this module.",
-          "ageAdaptation": {
-            "children": "Use pictures, mime and a short game to practise the language of \"Numerals A1\".",
-            "teens": "Use a quick pair challenge and a digital quiz to practise the language of \"Numerals A1\".",
-            "adults": "Use a real-life role-play and a short discussion to practise the language of \"Numerals A1\".",
-            "seniors": "Use large-print prompts, a slower pace and repetition to practise the language of \"Numerals A1\"."
-          },
           "growingTask": {
             "selfPortrait": "My one-minute talk: Numerals A1. I can use the target grammar and three new words.",
             "dialogue": "A: Tell me about \"Numerals A1\".\nB: Well, ... because ..."
