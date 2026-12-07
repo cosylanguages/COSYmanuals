@@ -243,9 +243,9 @@
     const toolbar = document.createElement('div');
     toolbar.id = 'founder-cms-toolbar';
     toolbar.innerHTML = `
-      <span style="font-weight: bold; color: #f7fafc;">👑 Founder CMS</span>
-      <button id="cms-btn-edit">✏️ Edit Page Content</button>
-      <button id="cms-btn-save" style="display: none;">💾 Save & Publish Live</button>
+      <span style="font-weight: bold; color: #f7fafc;">Founder CMS</span>
+      <button id="cms-btn-edit">✏ Edit Page Content</button>
+      <button id="cms-btn-save" style="display: none;">Save & Publish Live</button>
       <span id="cms-status-msg" id="founder-cms-status"></span>
     `;
 
@@ -288,7 +288,7 @@
         el.classList.add('cms-editable-active');
       });
     } else {
-      editBtn.textContent = '✏️ Edit Page Content';
+      editBtn.textContent = '✏ Edit Page Content';
       editBtn.classList.remove('active');
       saveBtn.style.display = 'none';
 

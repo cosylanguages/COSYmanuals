@@ -451,7 +451,7 @@
       '<div class="page-head" style="margin-top: 2rem;">\n <span class="eyebrow">' + escapeHtml(lang.toUpperCase()) + ' ' + escapeHtml(cefr.toUpperCase()) + ' Manual</span>\n' +
       ' <h1>' + escapeHtml(title) + '</h1>\n <p class="subtitle">' + escapeHtml(summary) + '</p>\n <hr class="rule">\n</div>\n\n' +
       '<div class="box gated-content-notice" style="background: var(--surface-2, #f8f9fa); border: 2px dashed var(--border-color, #ccc); padding: 2rem; border-radius: 8px; text-align: center; margin: 2rem 0;">\n' +
-      '  <div style="font-size: 2.5rem; margin-bottom: 1rem;">🔒</div>\n  <h2 style="margin-bottom: 0.5rem; font-size: 1.5rem;">Protected Ecosystem Content</h2>\n' +
+      '  <div style="font-size: 2.5rem; margin-bottom: 1rem;"></div>\n  <h2 style="margin-bottom: 0.5rem; font-size: 1.5rem;">Protected Ecosystem Content</h2>\n' +
       '  <p style="max-width: 600px; margin: 0 auto 1.5rem auto; color: var(--text-muted, #666);">\n    Full lesson text, rule guides, answer keys, and teacher materials for <strong>' + escapeHtml(title) + '</strong> are protected and hosted in Supabase database tables with Row Level Security.\n  </p>\n' +
       '  <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">\n' +
       '    <a href="' + escapeHtml(loginHref) + '" class="btn-primary" style="background: var(--cosy-manuals-accent, #6b202b); color: #fff; padding: 0.75rem 1.5rem; border-radius: 6px; text-decoration: none; font-weight: bold;">Log In to Access Content</a>\n' +

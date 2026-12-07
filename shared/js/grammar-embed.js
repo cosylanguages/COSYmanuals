@@ -176,7 +176,7 @@
       bar.className = 'cosy-embed__bar';
       const a = document.createElement('a');
       a.href = url;
-      a.textContent = '📘 ' + (titleFromDoc(doc) || id);
+      a.textContent = '' + (titleFromDoc(doc) || id);
       const src = document.createElement('span');
       src.className = 'cosy-embed__src';
       src.textContent = 'COSYmanuals · ' + id;

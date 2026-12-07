@@ -29,23 +29,23 @@
     // Free / open sites every visitor sees, in canonical order. The host's own entry is
     // dropped via data-self.
     var PUBLIC_DESTINATIONS = [
-        { key: 'languages', label: 'COSYlanguages', icon: '🏠', url: BASE + 'COSYlanguages/', promise: 'Lessons, teachers and the whole map', group: 'learn' },
-        { key: 'data',      label: 'COSYdata',      icon: '📊', url: BASE + 'COSYdata/',      promise: 'Vocabulary, dictionaries and open data', group: 'learn' },
-        { key: 'tools',     label: 'COSYtools',     icon: '🔎', url: BASE + 'COSYtools/',     promise: 'Conjugation, grammar and reference tools', group: 'learn' },
-        { key: 'practice',  label: 'COSYpractice',  icon: '🗣️', url: BASE + 'COSYpractice/',  promise: 'Daily drills and speaking prompts', group: 'learn' },
-        { key: 'manuals',   label: 'COSYmanuals',   icon: '📖', url: BASE + 'COSYmanuals/',   promise: 'Grammar manuals and textbooks', group: 'learn' },
-        { key: 'events',    label: 'COSYevents',    icon: '🎉', url: BASE + 'COSYevents/',    promise: 'Speaking clubs and live workshops', group: 'live' },
-        { key: 'games',     label: 'COSYgames',     icon: '🎮', url: BASE + 'COSYgames/',     promise: 'Games that make practice feel like play', group: 'live' },
-        { key: 'magazine',  label: 'COSYmagazine',  icon: '📰', url: BASE + 'COSYmagazine/',  promise: 'Articles, guides and podcasts', group: 'live' },
-        { key: 'world',     label: 'COSYworld',     icon: '🧭', url: BASE + 'COSYworld/',     promise: 'An open world for language adventures', group: 'live' }
+        { key: 'languages', label: 'COSYlanguages', icon: '', url: BASE + 'COSYlanguages/', promise: 'Lessons, teachers and the whole map', group: 'learn' },
+        { key: 'data',      label: 'COSYdata',      icon: '', url: BASE + 'COSYdata/',      promise: 'Vocabulary, dictionaries and open data', group: 'learn' },
+        { key: 'tools',     label: 'COSYtools',     icon: '', url: BASE + 'COSYtools/',     promise: 'Conjugation, grammar and reference tools', group: 'learn' },
+        { key: 'practice',  label: 'COSYpractice',  icon: '', url: BASE + 'COSYpractice/',  promise: 'Daily drills and speaking prompts', group: 'learn' },
+        { key: 'manuals',   label: 'COSYmanuals',   icon: '', url: BASE + 'COSYmanuals/',   promise: 'Grammar manuals and textbooks', group: 'learn' },
+        { key: 'events',    label: 'COSYevents',    icon: '', url: BASE + 'COSYevents/',    promise: 'Speaking clubs and live workshops', group: 'live' },
+        { key: 'games',     label: 'COSYgames',     icon: '', url: BASE + 'COSYgames/',     promise: 'Games that make practice feel like play', group: 'live' },
+        { key: 'magazine',  label: 'COSYmagazine',  icon: '', url: BASE + 'COSYmagazine/',  promise: 'Articles, guides and podcasts', group: 'live' },
+        { key: 'world',     label: 'COSYworld',     icon: '', url: BASE + 'COSYworld/',     promise: 'An open world for language adventures', group: 'live' }
     ];
 
     // The reserved tier. These stay visible to everyone so the two ecosystems are legible;
     // signed-out visitors get a locked card that leads to sign-in, signed-in visitors get
     // the live link. Role checks remain on COSYplatform and the live room, not here.
     var MEMBER_DESTINATIONS = [
-        { key: 'platform', label: 'COSYplatform', icon: '🧑‍🏫', url: BASE + 'COSYplatform/hub.html', promise: 'Your courses, progress and class space', group: 'space', isGated: true },
-        { key: 'live-classroom', label: 'Live classroom', icon: '🎥', url: BASE + 'COSYevents/live-classroom.html', promise: 'Join a booked speaking-club room', group: 'space', isGated: true }
+        { key: 'platform', label: 'COSYplatform', icon: '', url: BASE + 'COSYplatform/hub.html', promise: 'Your courses, progress and class space', group: 'space', isGated: true },
+        { key: 'live-classroom', label: 'Live classroom', icon: '', url: BASE + 'COSYevents/live-classroom.html', promise: 'Join a booked speaking-club room', group: 'space', isGated: true }
     ];
 
     var GROUPS = [
@@ -671,7 +671,7 @@
             n.setAttribute('aria-pressed', dark ? 'true' : 'false');
             n.setAttribute('aria-label', label);
             n.setAttribute('title', label);
-            if (!n.hasAttribute('data-keep-label')) n.textContent = dark ? '☀️' : '🌙';
+            if (!n.hasAttribute('data-keep-label')) n.textContent = dark ? '☀' : '☾';
         });
     }
 
@@ -686,7 +686,7 @@
         btn.id = 'cosy-theme-toggle';
         btn.className = 'cosy-theme-toggle-btn';
         btn.setAttribute('data-cosy-theme-toggle', '');
-        btn.textContent = currentTheme() === 'dark' ? '☀️' : '🌙';
+        btn.textContent = currentTheme() === 'dark' ? '☀' : '☾';
         return btn;
     }
 

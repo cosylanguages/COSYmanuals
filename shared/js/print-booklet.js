@@ -46,7 +46,7 @@
     const print = document.createElement('button');
     print.type = 'button';
     print.className = 'print-btn';
-    print.textContent = '🖨️ Print / Save as PDF';
+    print.textContent = ' Print / Save as PDF';
     print.addEventListener('click', function () { window.print(); });
     bar.append(print);
 
@@ -55,7 +55,7 @@
       dl.className = 'print-btn';
       dl.href = pdfHref;
       dl.setAttribute('download', '');
-      dl.textContent = '⬇️ Download PDF';
+      dl.textContent = '⬇ Download PDF';
       bar.append(dl);
     }
 
