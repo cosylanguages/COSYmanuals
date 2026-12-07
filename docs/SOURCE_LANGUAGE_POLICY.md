@@ -4,7 +4,7 @@
 
 Every lesson is **monolingual**. The target language explains the target language: definitions, rules, examples, hints, feedback and navigation are written in the language the learner is studying. A French lesson does not switch to English to explain a French rule, and a Bashkir lesson does not leave English headings in place.
 
-This is the child-acquisition idea adapted for teens and adults: learn the language by using the language, with enough scaffolding, repetition and human warmth to make it work. English may appear as a **contrast** when the lesson is explicitly about English, or as a short quoted form when the target-language term is genuinely unknown. It is not the default explanatory language.
+This is the child-acquisition idea adapted for adult learners: learn the language by using the language, with enough scaffolding, repetition and human warmth to make it work. English may appear as a **contrast** when the lesson is explicitly about English, or as a short quoted form when the target-language term is genuinely unknown. It is not the default explanatory language.
 
 ## Where English is allowed
 
