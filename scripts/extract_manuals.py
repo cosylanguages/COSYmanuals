@@ -583,10 +583,6 @@ def generate_communication_manual(curriculum_data):
             if not isinstance(growing_task, dict):
                 growing_task = {}
 
-            age_adaptation = lesson.get("ageAdaptation")
-            if not isinstance(age_adaptation, dict):
-                age_adaptation = {}
-
             lines.append(f"### Lesson {les_num}: {les_title}")
             lines.append("")
 
@@ -617,18 +613,6 @@ def generate_communication_manual(curriculum_data):
                     lines.append(rendered_notes)
                     lines.append("")
 
-            valid_adaptations = {
-                group: adapt.strip()
-                for group, adapt in age_adaptation.items()
-                if isinstance(adapt, str) and adapt.strip()
-            }
-
-            if valid_adaptations:
-                lines.append("**Pedagogical Adaptations:**")
-                for group, adaptation in valid_adaptations.items():
-                    lines.append(f"- **{str(group).title()}**: {adaptation}")
-                lines.append("")
-
     return "\n".join(lines)
 
 
@@ -658,7 +642,6 @@ def generate_communication_html(curriculum_data, out_dir=None):
             les_num = lesson.get("lesson", "")
             les_title = html.escape(str(lesson.get("title") or ""))
             growing_task = lesson.get("growingTask") or {}
-            age_adaptation = lesson.get("ageAdaptation") or {}
 
             self_portrait = growing_task.get("selfPortrait")
             dialogue = growing_task.get("dialogue")
@@ -681,18 +664,11 @@ def generate_communication_html(curriculum_data, out_dir=None):
                     code_badge = f' <span class="lesson-code-badge">{html.escape(notes["code"])}</span>'
                 notes_html = render_teacher_notes_html(notes)
 
-            adapt_html = ""
-            valid_adaptations = {g: a.strip() for g, a in age_adaptation.items() if isinstance(a, str) and a.strip()}
-            if valid_adaptations:
-                adapt_items = "".join([f"<li><strong>{html.escape(str(g)).title()}:</strong> {html.escape(a)}</li>" for g, a in valid_adaptations.items()])
-                adapt_html = f"<div style='font-size:0.88rem; color:#475569;'><strong>Age Adaptations:</strong><ul style='margin:4px 0 0 20px;'>{adapt_items}</ul></div>"
-
             lesson_blocks.append(f"""
             <div style="background:#ffffff; border:1px solid #e2e8f0; border-radius:8px; padding:16px; margin-bottom:14px;">
               <h4 style="margin:0 0 10px; color:#0f172a; font-size:1.1rem;">Lesson {les_num}: {les_title}{code_badge}</h4>
               {comm_html}
               {notes_html}
-              {adapt_html}
             </div>
             """)
 
