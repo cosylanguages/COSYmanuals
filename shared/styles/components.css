@@ -538,314 +538,30 @@ footer.site a, footer.main-footer a { color: #bcd6ee !important; }
 main.container footer { color: #4a5568 !important; }
 .mistakes .mflip .hint, .mistakes .mflip .hint * { color: #9c4a4a !important; }
 
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-
-  /* Content pages carry literal light fills in inline styles and one-off
-     rules; under the dark palette those blocks would stay light behind
-     light text. Only elements whose author hard-coded a background are
-     re-pointed at theme surfaces, so intentional tints keep their hue. */
-  table th[style*="background"],
-  table td[style*="background"],
-  tbody tr[style*="background"] {
-    background: color-mix(in srgb, var(--cosy-color-ink) 8%, var(--cosy-color-surface)) !important;
-    color: var(--cosy-color-ink) !important;
-    border-color: var(--cosy-color-border) !important;
-  }
-  .mflip[style*="background"],
-  .mistakes p[style*="background"] {
-    background: color-mix(in srgb, #e53e3e 16%, var(--cosy-color-surface)) !important;
-    color: var(--cosy-color-ink) !important;
-  }
-  .box[style*="background"],
-  .callout[style*="background"],
-  .note[style*="background"] {
-    background: color-mix(in srgb, var(--cosy-color-ink) 6%, var(--cosy-color-surface)) !important;
-    color: var(--cosy-color-ink) !important;
-  }
-  .eyebrow[style*="background"],
-  .hint[style*="background"],
-  .quiz-head[style*="background"],
-  .theme-pill[style*="background"],
-  .pnum[style*="background"] {
-    background: color-mix(in srgb, var(--cosy-color-ink) 10%, var(--cosy-color-surface)) !important;
-    color: var(--cosy-color-ink-soft) !important;
-  }
-  .notice-card .btn[style*="background"] {
-    background: var(--cosy-color-surface) !important;
-    color: var(--cosy-color-ink) !important;
-  }
-  
-  }
-}
-html[data-theme="dark"], body.theme-dark {
-/* Content pages carry literal light fills in inline styles and one-off
-   rules; under the dark palette those blocks would stay light behind
-   light text. Only elements whose author hard-coded a background are
-   re-pointed at theme surfaces, so intentional tints keep their hue. */
-table th[style*="background"],
-table td[style*="background"],
-tbody tr[style*="background"] {
-  background: color-mix(in srgb, var(--cosy-color-ink) 8%, var(--cosy-color-surface)) !important;
-  color: var(--cosy-color-ink) !important;
-  border-color: var(--cosy-color-border) !important;
-}
-.mflip[style*="background"],
-.mistakes p[style*="background"] {
-  background: color-mix(in srgb, #e53e3e 16%, var(--cosy-color-surface)) !important;
-  color: var(--cosy-color-ink) !important;
-}
-.box[style*="background"],
-.callout[style*="background"],
-.note[style*="background"] {
-  background: color-mix(in srgb, var(--cosy-color-ink) 6%, var(--cosy-color-surface)) !important;
-  color: var(--cosy-color-ink) !important;
-}
-.eyebrow[style*="background"],
-.hint[style*="background"],
-.quiz-head[style*="background"],
-.theme-pill[style*="background"],
-.pnum[style*="background"] {
-  background: color-mix(in srgb, var(--cosy-color-ink) 10%, var(--cosy-color-surface)) !important;
-  color: var(--cosy-color-ink-soft) !important;
-}
-.notice-card .btn[style*="background"] {
-  background: var(--cosy-color-surface) !important;
-  color: var(--cosy-color-ink) !important;
-}
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-
-  [style*="color:#0f172a"], [style*="color: #0f172a"],
-  [style*="color:#132321"], [style*="color: #132321"],
-  [style*="color:#1e293b"], [style*="color: #1e293b"],
-  [style*="color:#1a365d"], [style*="color: #1a365d"] { color: var(--cosy-color-ink) !important; }
-
-  [style*="color:#475569"], [style*="color: #475569"],
-  [style*="color:#64748b"], [style*="color: #64748b"],
-  [style*="color:#94a3b8"], [style*="color: #94a3b8"] { color: var(--cosy-color-ink-soft) !important; }
-
-  [style*="color:#1c8f56"], [style*="color: #1c8f56"] { color: color-mix(in srgb, #1c8f56 45%, #ffffff) !important; }
-  [style*="color:#2563eb"], [style*="color: #2563eb"] { color: color-mix(in srgb, #2563eb 45%, #ffffff) !important; }
-  [style*="color:#4f46e5"], [style*="color: #4f46e5"] { color: color-mix(in srgb, #4f46e5 45%, #ffffff) !important; }
-
-  [style*="background:#f1f5f9"], [style*="background: #f1f5f9"],
-  [style*="background:#f8fafc"], [style*="background: #f8fafc"],
-  [style*="background:#f7fafc"], [style*="background: #f7fafc"],
-  [style*="background:#eef0f1"], [style*="background: #eef0f1"] {
-    background: color-mix(in srgb, var(--cosy-color-ink) 8%, var(--cosy-color-surface)) !important;
-  }
-
-  [style*="background:#ffffff"], [style*="background: #ffffff"],
-  [style*="background:#fff"], [style*="background: #fff"],
-  [style*="background:white"] { background: var(--cosy-color-surface) !important; }
-
-  [style*="background:#fff3f3"], [style*="background: #fff3f3"] {
-    background: color-mix(in srgb, #e53e3e 16%, var(--cosy-color-surface)) !important;
-  }
-  [style*="background:#fff8e1"], [style*="background: #fff8e1"] {
-    background: color-mix(in srgb, #f0b429 16%, var(--cosy-color-surface)) !important;
-  }
-  [style*="background:#ebf8ff"], [style*="background: #ebf8ff"] {
-    background: color-mix(in srgb, #2563eb 16%, var(--cosy-color-surface)) !important;
-  }
-  [style*="background:#e8f5e9"], [style*="background: #e8f5e9"] {
-    background: color-mix(in srgb, #1c8f56 16%, var(--cosy-color-surface)) !important;
-  }
 
 
-  }
-}
-html[data-theme="dark"], body.theme-dark {
-
-  [style*="color:#0f172a"], [style*="color: #0f172a"],
-  [style*="color:#132321"], [style*="color: #132321"],
-  [style*="color:#1e293b"], [style*="color: #1e293b"],
-  [style*="color:#1a365d"], [style*="color: #1a365d"] { color: var(--cosy-color-ink) !important; }
-
-  [style*="color:#475569"], [style*="color: #475569"],
-  [style*="color:#64748b"], [style*="color: #64748b"],
-  [style*="color:#94a3b8"], [style*="color: #94a3b8"] { color: var(--cosy-color-ink-soft) !important; }
-
-  [style*="color:#1c8f56"], [style*="color: #1c8f56"] { color: color-mix(in srgb, #1c8f56 45%, #ffffff) !important; }
-  [style*="color:#2563eb"], [style*="color: #2563eb"] { color: color-mix(in srgb, #2563eb 45%, #ffffff) !important; }
-  [style*="color:#4f46e5"], [style*="color: #4f46e5"] { color: color-mix(in srgb, #4f46e5 45%, #ffffff) !important; }
-
-  [style*="background:#f1f5f9"], [style*="background: #f1f5f9"],
-  [style*="background:#f8fafc"], [style*="background: #f8fafc"],
-  [style*="background:#f7fafc"], [style*="background: #f7fafc"],
-  [style*="background:#eef0f1"], [style*="background: #eef0f1"] {
-    background: color-mix(in srgb, var(--cosy-color-ink) 8%, var(--cosy-color-surface)) !important;
-  }
-
-  [style*="background:#ffffff"], [style*="background: #ffffff"],
-  [style*="background:#fff"], [style*="background: #fff"],
-  [style*="background:white"] { background: var(--cosy-color-surface) !important; }
-
-  [style*="background:#fff3f3"], [style*="background: #fff3f3"] {
-    background: color-mix(in srgb, #e53e3e 16%, var(--cosy-color-surface)) !important;
-  }
-  [style*="background:#fff8e1"], [style*="background: #fff8e1"] {
-    background: color-mix(in srgb, #f0b429 16%, var(--cosy-color-surface)) !important;
-  }
-  [style*="background:#ebf8ff"], [style*="background: #ebf8ff"] {
-    background: color-mix(in srgb, #2563eb 16%, var(--cosy-color-surface)) !important;
-  }
-  [style*="background:#e8f5e9"], [style*="background: #e8f5e9"] {
-    background: color-mix(in srgb, #1c8f56 16%, var(--cosy-color-surface)) !important;
-  }
 
 
-}
 
-/* Inline colours: lesson pages hard-code a light palette */
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-  [style*="color:#0f172a" i], [style*="color: #0f172a" i], [style*="color:#132321" i], [style*="color: #132321" i], [style*="color:#1e293b" i], [style*="color: #1e293b" i], [style*="color:#1a365d" i], [style*="color: #1a365d" i], [style*="color:#111827" i], [style*="color: #111827" i], [style*="color:#0b1f17" i], [style*="color: #0b1f17" i] { color: var(--cosy-color-ink) !important; }
 
-  [style*="color:#475569" i], [style*="color: #475569" i], [style*="color:#64748b" i], [style*="color: #64748b" i], [style*="color:#94a3b8" i], [style*="color: #94a3b8" i], [style*="color:#4a5568" i], [style*="color: #4a5568" i], [style*="color:#6b7280" i], [style*="color: #6b7280" i] { color: var(--cosy-color-ink-soft) !important; }
 
-  [style*="color:#1c8f56" i], [style*="color: #1c8f56" i] { color: color-mix(in srgb, #1c8f56 45%, #ffffff) !important; }
-  [style*="color:#2563eb" i], [style*="color: #2563eb" i] { color: color-mix(in srgb, #2563eb 45%, #ffffff) !important; }
-  [style*="color:#4f46e5" i], [style*="color: #4f46e5" i] { color: color-mix(in srgb, #4f46e5 45%, #ffffff) !important; }
-  [style*="color:#2d6a4f" i], [style*="color: #2d6a4f" i] { color: color-mix(in srgb, #2d6a4f 45%, #ffffff) !important; }
-  [style*="color:#2b6cb0" i], [style*="color: #2b6cb0" i] { color: color-mix(in srgb, #2b6cb0 45%, #ffffff) !important; }
-  [style*="color:#3562e0" i], [style*="color: #3562e0" i] { color: color-mix(in srgb, #3562e0 45%, #ffffff) !important; }
-  [style*="color:#c9740a" i], [style*="color: #c9740a" i] { color: color-mix(in srgb, #c9740a 45%, #ffffff) !important; }
 
-  [style*="background:#ffffff" i], [style*="background: #ffffff" i], [style*="background-color:#ffffff" i], [style*="background-color: #ffffff" i] { background: var(--cosy-color-surface) !important; }
-  [style*="background:#fff" i], [style*="background: #fff" i], [style*="background-color:#fff" i], [style*="background-color: #fff" i] { background: var(--cosy-color-surface) !important; }
 
-  [style*="background:#f1f5f9" i], [style*="background: #f1f5f9" i], [style*="background-color:#f1f5f9" i], [style*="background-color: #f1f5f9" i] { background: color-mix(in srgb, #f1f5f9 8%, var(--cosy-color-surface)) !important; }
-  [style*="background:#f8fafc" i], [style*="background: #f8fafc" i], [style*="background-color:#f8fafc" i], [style*="background-color: #f8fafc" i] { background: color-mix(in srgb, #f8fafc 8%, var(--cosy-color-surface)) !important; }
-  [style*="background:#f7fafc" i], [style*="background: #f7fafc" i], [style*="background-color:#f7fafc" i], [style*="background-color: #f7fafc" i] { background: color-mix(in srgb, #f7fafc 8%, var(--cosy-color-surface)) !important; }
-  [style*="background:#eef0f1" i], [style*="background: #eef0f1" i], [style*="background-color:#eef0f1" i], [style*="background-color: #eef0f1" i] { background: color-mix(in srgb, #eef0f1 8%, var(--cosy-color-surface)) !important; }
-  [style*="background:#f5f6fa" i], [style*="background: #f5f6fa" i], [style*="background-color:#f5f6fa" i], [style*="background-color: #f5f6fa" i] { background: color-mix(in srgb, #f5f6fa 8%, var(--cosy-color-surface)) !important; }
-  [style*="background:#e6f0fa" i], [style*="background: #e6f0fa" i], [style*="background-color:#e6f0fa" i], [style*="background-color: #e6f0fa" i] { background: color-mix(in srgb, #e6f0fa 8%, var(--cosy-color-surface)) !important; }
-  [style*="background:#fff3f3" i], [style*="background: #fff3f3" i], [style*="background-color:#fff3f3" i], [style*="background-color: #fff3f3" i] { background: color-mix(in srgb, #fff3f3 16%, var(--cosy-color-surface)) !important; }
-  [style*="background:#fff8e1" i], [style*="background: #fff8e1" i], [style*="background-color:#fff8e1" i], [style*="background-color: #fff8e1" i] { background: color-mix(in srgb, #fff8e1 16%, var(--cosy-color-surface)) !important; }
-  [style*="background:#ebf8ff" i], [style*="background: #ebf8ff" i], [style*="background-color:#ebf8ff" i], [style*="background-color: #ebf8ff" i] { background: color-mix(in srgb, #ebf8ff 16%, var(--cosy-color-surface)) !important; }
-  [style*="background:#e8f5e9" i], [style*="background: #e8f5e9" i], [style*="background-color:#e8f5e9" i], [style*="background-color: #e8f5e9" i] { background: color-mix(in srgb, #e8f5e9 16%, var(--cosy-color-surface)) !important; }
-  }
-}
-html[data-theme="dark"], body.theme-dark {
-/* Inline colours: lesson pages hard-code a light palette (21k uses of
-   #0f172a on #f1f5f9), which turns into dark-on-dark text once the page
-   palette flips. Re-point the recurring literals at theme tokens. */
-[style*="color:#0f172a" i], [style*="color: #0f172a" i], [style*="color:#132321" i], [style*="color: #132321" i], [style*="color:#1e293b" i], [style*="color: #1e293b" i], [style*="color:#1a365d" i], [style*="color: #1a365d" i], [style*="color:#111827" i], [style*="color: #111827" i], [style*="color:#0b1f17" i], [style*="color: #0b1f17" i] { color: var(--cosy-color-ink) !important; }
 
-[style*="color:#475569" i], [style*="color: #475569" i], [style*="color:#64748b" i], [style*="color: #64748b" i], [style*="color:#94a3b8" i], [style*="color: #94a3b8" i], [style*="color:#4a5568" i], [style*="color: #4a5568" i], [style*="color:#6b7280" i], [style*="color: #6b7280" i] { color: var(--cosy-color-ink-soft) !important; }
-
-[style*="color:#1c8f56" i], [style*="color: #1c8f56" i] { color: color-mix(in srgb, #1c8f56 45%, #ffffff) !important; }
-[style*="color:#2563eb" i], [style*="color: #2563eb" i] { color: color-mix(in srgb, #2563eb 45%, #ffffff) !important; }
-[style*="color:#4f46e5" i], [style*="color: #4f46e5" i] { color: color-mix(in srgb, #4f46e5 45%, #ffffff) !important; }
-[style*="color:#2d6a4f" i], [style*="color: #2d6a4f" i] { color: color-mix(in srgb, #2d6a4f 45%, #ffffff) !important; }
-[style*="color:#2b6cb0" i], [style*="color: #2b6cb0" i] { color: color-mix(in srgb, #2b6cb0 45%, #ffffff) !important; }
-[style*="color:#3562e0" i], [style*="color: #3562e0" i] { color: color-mix(in srgb, #3562e0 45%, #ffffff) !important; }
-[style*="color:#c9740a" i], [style*="color: #c9740a" i] { color: color-mix(in srgb, #c9740a 45%, #ffffff) !important; }
-
-[style*="background:#ffffff" i], [style*="background: #ffffff" i], [style*="background-color:#ffffff" i], [style*="background-color: #ffffff" i] { background: var(--cosy-color-surface) !important; }
-[style*="background:#fff" i], [style*="background: #fff" i], [style*="background-color:#fff" i], [style*="background-color: #fff" i] { background: var(--cosy-color-surface) !important; }
-
-[style*="background:#f1f5f9" i], [style*="background: #f1f5f9" i], [style*="background-color:#f1f5f9" i], [style*="background-color: #f1f5f9" i] { background: color-mix(in srgb, #f1f5f9 8%, var(--cosy-color-surface)) !important; }
-[style*="background:#f8fafc" i], [style*="background: #f8fafc" i], [style*="background-color:#f8fafc" i], [style*="background-color: #f8fafc" i] { background: color-mix(in srgb, #f8fafc 8%, var(--cosy-color-surface)) !important; }
-[style*="background:#f7fafc" i], [style*="background: #f7fafc" i], [style*="background-color:#f7fafc" i], [style*="background-color: #f7fafc" i] { background: color-mix(in srgb, #f7fafc 8%, var(--cosy-color-surface)) !important; }
-[style*="background:#eef0f1" i], [style*="background: #eef0f1" i], [style*="background-color:#eef0f1" i], [style*="background-color: #eef0f1" i] { background: color-mix(in srgb, #eef0f1 8%, var(--cosy-color-surface)) !important; }
-[style*="background:#f5f6fa" i], [style*="background: #f5f6fa" i], [style*="background-color:#f5f6fa" i], [style*="background-color: #f5f6fa" i] { background: color-mix(in srgb, #f5f6fa 8%, var(--cosy-color-surface)) !important; }
-[style*="background:#e6f0fa" i], [style*="background: #e6f0fa" i], [style*="background-color:#e6f0fa" i], [style*="background-color: #e6f0fa" i] { background: color-mix(in srgb, #e6f0fa 8%, var(--cosy-color-surface)) !important; }
-[style*="background:#fff3f3" i], [style*="background: #fff3f3" i], [style*="background-color:#fff3f3" i], [style*="background-color: #fff3f3" i] { background: color-mix(in srgb, #fff3f3 16%, var(--cosy-color-surface)) !important; }
-[style*="background:#fff8e1" i], [style*="background: #fff8e1" i], [style*="background-color:#fff8e1" i], [style*="background-color: #fff8e1" i] { background: color-mix(in srgb, #fff8e1 16%, var(--cosy-color-surface)) !important; }
-[style*="background:#ebf8ff" i], [style*="background: #ebf8ff" i], [style*="background-color:#ebf8ff" i], [style*="background-color: #ebf8ff" i] { background: color-mix(in srgb, #ebf8ff 16%, var(--cosy-color-surface)) !important; }
-[style*="background:#e8f5e9" i], [style*="background: #e8f5e9" i], [style*="background-color:#e8f5e9" i], [style*="background-color: #e8f5e9" i] { background: color-mix(in srgb, #e8f5e9 16%, var(--cosy-color-surface)) !important; }
-}
-
-/* ── Dark-mode content panels ────────────────────────────────────────────
-   The manual pages hard-code pastel panel fills per language level, so the
-   shared dark palette never reaches them. Re-point the recurring families at
-   theme surfaces; the tint hue is preserved as a faint wash. */
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) :is(
-    .box, .notice-box, .mindset-box, .memory-box, .connect-box, .conversation-map,
-    .map-step, .building-blocks, .stage-box, .lesson-cando, .checklist,
-    .check-item, .ccq-panel, .quiz-panel, .outcome-banner, .hero-builder,
-    .rule-box, .box2, .box.why
-  ) {
-    background: color-mix(in srgb, var(--accent, #4a6b50) 10%, var(--cosy-color-surface, #222b22)) !important;
-    border-color: var(--cosy-color-border, #3a463a) !important;
-    color: var(--cosy-color-ink, #e8f0e9) !important;
-  }
-
-  :root:not([data-theme="light"]) :is(
-    .box, .notice-box, .mindset-box, .memory-box, .connect-box, .conversation-map,
-    .map-step, .building-blocks, .stage-box, .lesson-cando, .checklist,
-    .ccq-panel, .quiz-panel, .outcome-banner, .hero-builder, .rule-box,
-    .box2, .box.why
-  ) :is(h1, h2, h3, h4, h5, p, li, span, strong, b, em, a, td, th, div) {
-    color: var(--cosy-color-ink, #e8f0e9) !important;
-  }
-
-  :root:not([data-theme="light"]) :is(.page-head, .section-head) :is(h1, h2, h3) {
-    color: var(--cosy-color-ink, #e8f0e9) !important;
-  }
-
-  :root:not([data-theme="light"]) .flash-face.back {
-    background: color-mix(in srgb, var(--vocab-noun, #6b7fd0) 28%, #141a15) !important;
-    color: #ffffff !important;
-  }
-  :root:not([data-theme="light"]) .print-btn {
-    background: transparent !important;
-    color: #e8f0e9 !important;
-    border-color: #3a463a !important;
-  }
-
-  /* pastel label chips keep their fill in dark mode, so flatten them onto the
-     panel surface and let the ink carry the contrast */
-  :root:not([data-theme="light"]) :is(
-    .chip, .chip-grid > span, .tag, .pill, .word-chip, .task-box,
-    .hint-box, .note, table.mp-table > thead > th, table.mp-table thead th
-  ) {
-    background: color-mix(in srgb, var(--accent, #4a6b50) 16%, #1e241f) !important;
-    color: #e8f0e9 !important;
-    border-color: #3a463a !important;
-  }
-
-  /* print booklets colour corrections inline, so the literal has to be
-     matched by attribute rather than by token */
-  :root:not([data-theme="light"]) [style*="color:#107050"],
-  :root:not([data-theme="light"]) [style*="color: #107050"] { color: #74d6ae !important; }
-  :root:not([data-theme="light"]) [style*="color:#dc2626"],
-  :root:not([data-theme="light"]) [style*="color: #dc2626"] { color: #f08f8f !important; }
-  :root:not([data-theme="light"]) [style*="color:#16a34a"],
-  :root:not([data-theme="light"]) [style*="color: #16a34a"] { color: #86d9a2 !important; }
-  :root:not([data-theme="light"]) [style*="background:#f0f9f5"],
-  :root:not([data-theme="light"]) [style*="background: #f0f9f5"] { background: #1e2a24 !important; }
-
-  :root:not([data-theme="light"]) .mistakes .mflip span:not(.hint) {
-    color: #e8a3a3 !important;
-  }
-
-  :root:not([data-theme="light"]) .booklet-actions :is(.btn, button, a) {
-    background: var(--cosy-color-surface, #222b22) !important;
-    color: var(--cosy-color-ink, #e8f0e9) !important;
-    border-color: var(--cosy-color-border, #3a463a) !important;
-  }
-}
 
 /* Light-mode counterpart: the print booklets put the semantic colours inline,
    where a 3.0:1 green and 4.4:1 red sit on the pink mistakes wash. */
-@media (prefers-color-scheme: light) {
-  :root:not([data-theme="dark"]) [style*="color:#16a34a"],
-  :root:not([data-theme="dark"]) [style*="color: #16a34a"] { color: #15803d !important; }
-  :root:not([data-theme="dark"]) [style*="color:#dc2626"],
-  :root:not([data-theme="dark"]) [style*="color: #dc2626"] { color: #b91c1c !important; }
-}
 
-:root[data-theme="light"] [style*="color:#16a34a"],
-:root[data-theme="light"] [style*="color: #16a34a"] { color: #15803d !important; }
-:root[data-theme="light"] [style*="color:#dc2626"],
-:root[data-theme="light"] [style*="color: #dc2626"] { color: #b91c1c !important; }
+  :root [style*="color:#16a34a"],
+  :root [style*="color: #16a34a"] { color: #15803d !important; }
+  :root [style*="color:#dc2626"],
+  :root [style*="color: #dc2626"] { color: #b91c1c !important; }
+
+
+:root [style*="color:#16a34a"],
+:root [style*="color: #16a34a"] { color: #15803d !important; }
+:root [style*="color:#dc2626"],
+:root [style*="color: #dc2626"] { color: #b91c1c !important; }
 
 /* ==========================================================================
    Exercises on paper. Nothing on a printed page can be tapped, so every
@@ -960,7 +676,7 @@ html[data-theme="dark"], body.theme-dark {
 }
 
 /* practice and platform boxes: flat paper tint, not a gradient */
-html:not([data-theme="dark"]) .practice-cta-banner,
-html:not([data-theme="dark"]) .platform-link {
+html .practice-cta-banner,
+html .platform-link {
   background: #eef8f2 !important;
 }

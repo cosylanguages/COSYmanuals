@@ -15,18 +15,6 @@ header.manual-header .logo-badge span {
   letter-spacing: -.01em;
   color: var(--ml-ink, #1c1917);
 }
-.lib-theme-toggle {
-  border: 2px solid var(--ml-strong, #292524) !important;
-  border-radius: 3px !important;
-  background: var(--ml-card, #fff) !important;
-  color: var(--ml-ink, #1c1917) !important;
-  font: 700 .72rem var(--ml-body, system-ui) !important;
-  letter-spacing: .08em;
-  text-transform: uppercase;
-  padding: 6px 10px !important;
-  box-shadow: 2px 2px 0 var(--ml-strong, #292524);
-}
-
 .lib-nav {
   display: flex; flex-wrap: wrap; gap: 4px 20px;
   max-width: 1100px; margin: 0 auto; padding: 12px 1.5rem;
@@ -133,6 +121,6 @@ header.manual-header .logo-badge span {
 }
 
 @media print {
-  .lib-toolbar, .lib-lang-links, .lib-theme-toggle, .lib-nav { display: none !important; }
+  .lib-toolbar, .lib-lang-links, .lib-nav { display: none !important; }
   .lib-book { break-inside: avoid; box-shadow: none; }
 }
