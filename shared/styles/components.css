@@ -958,3 +958,8 @@ html[data-theme="dark"], body.theme-dark {
     max-width: 22ch;
   }
 }
+
+/* practice banner: flat paper tint, not a gradient */
+html:not([data-theme="dark"]) .practice-cta-banner[style*="linear-gradient"] {
+  background: #f2f8f4 !important;
+}
