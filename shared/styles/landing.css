@@ -165,7 +165,8 @@
   position: relative;
   border: 2px solid #1c1917;
   border-radius: 4px;
-  /* the print stays cream in both themes: #f3ede4;
+  /* the print stays cream in both themes */
+  background: #f3ede4;
   padding: 10px;
   box-shadow: 7px 7px 0 rgba(28, 25, 23, .18);
   transform: rotate(.6deg);
