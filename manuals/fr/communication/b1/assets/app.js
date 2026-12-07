@@ -11,10 +11,10 @@
      btn.style.background = 'none';
      btn.style.border = 'none';
      btn.style.cursor = 'pointer';
-     btn.innerHTML = '🔊';
+     btn.innerHTML = '';
      btn.addEventListener('click', function(e){
        e.stopPropagation();
-       var utterance = new SpeechSynthesisUtterance(el.textContent.replace('🔊','').trim());
+       var utterance = new SpeechSynthesisUtterance(el.textContent.replace('▸','').trim());
        utterance.lang = 'fr-FR';
        window.speechSynthesis.cancel();
        window.speechSynthesis.speak(utterance);
