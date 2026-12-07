@@ -61,7 +61,7 @@
   </div>
 
   <div class="box native"><h3>Denk wie ein Muttersprachler</h3><p>«haben» steht für Besitz, Zeit und Hunger.</p></div>
-<div class="mistakes"><div class="m-title">⚠ Häufige Fehler</div><div class="mflip"><div class="wrong-line"><span class="x">❌</span><span class="wrong-text">Ich hat Zeit.</span></div><span class="hint">klicken, um die richtige Form anzuzeigen</span><div class="right-line"><span class="c">✅</span><span>Ich habe Zeit.</span></div></div><div class="mflip"><div class="wrong-line"><span class="x">❌</span><span class="wrong-text">Wir habt Hunger.</span></div><span class="hint">klicken, um die richtige Form anzuzeigen</span><div class="right-line"><span class="c">✅</span><span>Wir haben Hunger.</span></div></div></div>
+<div class="mistakes"><div class="m-title">! Häufige Fehler</div><div class="mflip"><div class="wrong-line"><span class="x">✗</span><span class="wrong-text">Ich hat Zeit.</span></div><span class="hint">klicken, um die richtige Form anzuzeigen</span><div class="right-line"><span class="c">✓</span><span>Ich habe Zeit.</span></div></div><div class="mflip"><div class="wrong-line"><span class="x">✗</span><span class="wrong-text">Wir habt Hunger.</span></div><span class="hint">klicken, um die richtige Form anzuzeigen</span><div class="right-line"><span class="c">✓</span><span>Wir haben Hunger.</span></div></div></div>
 <div class="box native"><h3>Eselsbrücke</h3><p>ich habe, du hast, er/sie hat — die Endungen -e, -st, -t.</p></div>
 <div class="box connect"><h3>Verbindet mit</h3><p><a href="../topics/de-sein.html">Verb 'sein' · German Grammar</a> · <a href="../topics/sein-und-haben.html">Verben sein und haben</a></p></div>
 <div class="checklist" data-key="de-haben"><h3>Selbstcheck</h3><label class="check-item"><input type="checkbox"><span>Die Formen erkennen</span></label><label class="check-item"><input type="checkbox"><span>Sie in einem eigenen Satz anwenden</span></label></div>
@@ -74,8 +74,8 @@
 const answers={q1:'hast'};
 function answer(btn,qid,chosen){
   const correct=answers[qid]; const fb=document.getElementById('fb-'+qid);
-  if(chosen===correct){ btn.classList.add('correct'); fb.textContent='Richtig! ✅'; }
-  else { btn.classList.add('wrong'); fb.textContent='Falsch! ❌'; }
+  if(chosen===correct){ btn.classList.add('correct'); fb.textContent='Richtig! ✓'; }
+  else { btn.classList.add('wrong'); fb.textContent='Falsch! ✗'; }
 }
 </script>
 <script src="../assets/app.js?v=20261206-7"></script>

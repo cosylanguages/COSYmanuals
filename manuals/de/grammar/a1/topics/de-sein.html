@@ -68,7 +68,7 @@
   </section>
   <div class="box native"><h3>Denk wie ein Muttersprachler</h3><p>«sein» ist unregelmäßig: lerne die Formen als Paar mit dem Pronomen.</p></div>
 <div class="ccq-panel" data-quiz='[{"correct": 1}, {"correct": 0}]'><div class="print-key" aria-hidden="true"><span class="pk-score">&#9998; ___ / 2</span><span class="pk-ans">&#10003; 1&middot;b 2&middot;a</span></div><div class="quiz-head"><h3>Verstehenscheck (CCQ)</h3><span class="quiz-score">Punktzahl: 0 / 2</span></div><div class="qitem"><div class="qtext">«ich ___»: welche Form?</div><div class="qopts"><button class="qopt">ist</button><button class="qopt">bin</button><button class="qopt">bist</button></div><div class="qexplain">ich bin.</div></div><div class="qitem"><div class="qtext">«wir ___»: welche Form?</div><div class="qopts"><button class="qopt">sind</button><button class="qopt">ist</button><button class="qopt">seid</button></div><div class="qexplain">wir sind.</div></div></div>
-<div class="mistakes"><div class="m-title">⚠ Häufige Fehler</div><div class="mflip"><div class="wrong-line"><span class="x">❌</span><span class="wrong-text">Ich ist hier.</span></div><span class="hint">klicken, um die richtige Form anzuzeigen</span><div class="right-line"><span class="c">✅</span><span>Ich bin hier.</span></div></div><div class="mflip"><div class="wrong-line"><span class="x">❌</span><span class="wrong-text">Wir seid Lehrer.</span></div><span class="hint">klicken, um die richtige Form anzuzeigen</span><div class="right-line"><span class="c">✅</span><span>Wir sind Lehrer.</span></div></div></div>
+<div class="mistakes"><div class="m-title">! Häufige Fehler</div><div class="mflip"><div class="wrong-line"><span class="x">✗</span><span class="wrong-text">Ich ist hier.</span></div><span class="hint">klicken, um die richtige Form anzuzeigen</span><div class="right-line"><span class="c">✓</span><span>Ich bin hier.</span></div></div><div class="mflip"><div class="wrong-line"><span class="x">✗</span><span class="wrong-text">Wir seid Lehrer.</span></div><span class="hint">klicken, um die richtige Form anzuzeigen</span><div class="right-line"><span class="c">✓</span><span>Wir sind Lehrer.</span></div></div></div>
 <div class="box memory"><h3>Merktrick</h3><p>bin, bist, ist — sind, seid, sind.</p></div>
 <div class="box connect"><h3>Verbindet mit</h3><p><a href="sein-und-haben.html">Sein und haben</a> · <a href="praesens-regelmaessig.html">Das Präsens</a></p></div>
 <div class="checklist" data-key="de-sein"><h3>Selbstcheck</h3><label class="check-item"><input type="checkbox"><span>Die Formen erkennen</span></label><label class="check-item"><input type="checkbox"><span>Sie in einem eigenen Satz anwenden</span></label></div>
@@ -81,8 +81,8 @@
 const answers={q1:'bin'};
 function answer(btn,qid,chosen){
   const correct=answers[qid]; const fb=document.getElementById('fb-'+qid);
-  if(chosen===correct){ btn.classList.add('correct'); fb.textContent='Richtig! ✅'; }
-  else { btn.classList.add('wrong'); fb.textContent='Falsch! ❌'; }
+  if(chosen===correct){ btn.classList.add('correct'); fb.textContent='Richtig! ✓'; }
+  else { btn.classList.add('wrong'); fb.textContent='Falsch! ✗'; }
 }
 </script>
 <script src="../assets/app.js?v=20261206-7"></script>

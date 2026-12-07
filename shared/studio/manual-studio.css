@@ -349,7 +349,7 @@ body.ms-atelier {
   font-weight: 900;
   color: #fff;
 }
-.ms-checks .ok::before { content: "✓"; background: var(--ms-ok); }
+.ms-checks .ok::before { content: "ok"; background: var(--ms-ok); }
 .ms-checks .warn::before { content: "!"; background: var(--ms-warn); }
 .ms-checks .error::before { content: "×"; background: var(--ms-error); }
 .ms-checks small { display: block; margin-top: 1px; color: var(--ms-ink-3); font-size: 10.5px; line-height: 1.35; }

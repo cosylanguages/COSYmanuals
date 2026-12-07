@@ -244,7 +244,7 @@
     toolbar.id = 'founder-cms-toolbar';
     toolbar.innerHTML = `
       <span style="font-weight: bold; color: #f7fafc;">Founder CMS</span>
-      <button id="cms-btn-edit">✏ Edit Page Content</button>
+      <button id="cms-btn-edit">Edit Page Content</button>
       <button id="cms-btn-save" style="display: none;">Save & Publish Live</button>
       <span id="cms-status-msg" id="founder-cms-status"></span>
     `;
@@ -275,7 +275,7 @@
     const editables = getEditableElements();
 
     if (isEditMode) {
-      editBtn.textContent = '❌ Cancel Editing';
+      editBtn.textContent = 'Cancel Editing';
       editBtn.classList.add('active');
       saveBtn.style.display = 'inline-block';
 
@@ -288,7 +288,7 @@
         el.classList.add('cms-editable-active');
       });
     } else {
-      editBtn.textContent = '✏ Edit Page Content';
+      editBtn.textContent = 'Edit Page Content';
       editBtn.classList.remove('active');
       saveBtn.style.display = 'none';
 
@@ -332,9 +332,9 @@
 
       if (error) {
         console.error('[CMS Editor] Error saving overrides:', error);
-        statusMsg.textContent = '❌ Save failed!';
+        statusMsg.textContent = 'Save failed.';
       } else {
-        statusMsg.textContent = '✅ Saved & Published Live!';
+        statusMsg.textContent = 'Saved and published live.';
         setTimeout(() => {
           statusMsg.textContent = '';
         }, 3000);
@@ -342,7 +342,7 @@
       }
     } catch (err) {
       console.error('[CMS Editor] Unexpected error during save:', err);
-      statusMsg.textContent = '❌ Save error!';
+      statusMsg.textContent = 'Save error.';
     }
   }
 

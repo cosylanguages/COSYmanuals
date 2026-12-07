@@ -72,7 +72,7 @@
   </section>
   <div class="box native"><h3>Denk wie ein Muttersprachler</h3><p>Der Artikel verrät das Geschlecht; lerne ihn immer mit dem Nomen.</p></div>
 <div class="ccq-panel" data-quiz='[{"correct": 2}, {"correct": 2}]'><div class="print-key" aria-hidden="true"><span class="pk-score">&#9998; ___ / 2</span><span class="pk-ans">&#10003; 1&middot;c 2&middot;c</span></div><div class="quiz-head"><h3>Verstehenscheck (CCQ)</h3><span class="quiz-score">Punktzahl: 0 / 2</span></div><div class="qitem"><div class="qtext">Welcher Artikel gehört zu «Mann»?</div><div class="qopts"><button class="qopt">das</button><button class="qopt">die</button><button class="qopt">der</button></div><div class="qexplain">«Mann» ist maskulin: der Mann.</div></div><div class="qitem"><div class="qtext">Welcher Artikel steht im Plural?</div><div class="qopts"><button class="qopt">der</button><button class="qopt">das</button><button class="qopt">die</button></div><div class="qexplain">Im Plural heißt der Artikel immer «die».</div></div></div>
-<div class="mistakes"><div class="m-title">⚠ Häufige Fehler</div><div class="mflip"><div class="wrong-line"><span class="x">❌</span><span class="wrong-text">die Mann</span></div><span class="hint">klicken, um die richtige Form anzuzeigen</span><div class="right-line"><span class="c">✅</span><span>der Mann</span></div></div><div class="mflip"><div class="wrong-line"><span class="x">❌</span><span class="wrong-text">der Frau</span></div><span class="hint">klicken, um die richtige Form anzuzeigen</span><div class="right-line"><span class="c">✅</span><span>die Frau</span></div></div></div>
+<div class="mistakes"><div class="m-title">! Häufige Fehler</div><div class="mflip"><div class="wrong-line"><span class="x">✗</span><span class="wrong-text">die Mann</span></div><span class="hint">klicken, um die richtige Form anzuzeigen</span><div class="right-line"><span class="c">✓</span><span>der Mann</span></div></div><div class="mflip"><div class="wrong-line"><span class="x">✗</span><span class="wrong-text">der Frau</span></div><span class="hint">klicken, um die richtige Form anzuzeigen</span><div class="right-line"><span class="c">✓</span><span>die Frau</span></div></div></div>
 <div class="box memory"><h3>Merktrick</h3><p>der / die / das — drei Türen, ein Plural: die.</p></div>
 <div class="box connect"><h3>Verbindet mit</h3><p><a href="artikel-und-genus.html">Artikel und Genus</a> · <a href="bestimmter-unbestimmter-artikel.html">Bestimmter und unbestimmter Artikel</a></p></div>
 <div class="checklist" data-key="de-artikel"><h3>Selbstcheck</h3><label class="check-item"><input type="checkbox"><span>Die Formen erkennen</span></label><label class="check-item"><input type="checkbox"><span>Sie in einem eigenen Satz anwenden</span></label></div>
@@ -85,8 +85,8 @@
 const answers={q1:'das'};
 function answer(btn,qid,chosen){
   const correct=answers[qid]; const fb=document.getElementById('fb-'+qid);
-  if(chosen===correct){ btn.classList.add('correct'); fb.textContent='Richtig! ✅'; }
-  else { btn.classList.add('wrong'); fb.textContent='Falsch! ❌'; }
+  if(chosen===correct){ btn.classList.add('correct'); fb.textContent='Richtig! ✓'; }
+  else { btn.classList.add('wrong'); fb.textContent='Falsch! ✗'; }
 }
 </script>
 <script src="../assets/app.js?v=20261206-7"></script>

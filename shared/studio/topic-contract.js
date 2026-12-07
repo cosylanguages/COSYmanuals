@@ -113,7 +113,7 @@
           "languageName": "башҡорт теле",
           "memoryTitle": "Хәтерҙә ҡалдырыу ысулы",
           "mistakeHint": "дөрөҫ форманы күреү өсөн баҫығыҙ",
-          "mistakesTitle": "⚠ Йыш ебәрелгән хаталар",
+          "mistakesTitle": "Йыш ебәрелгән хаталар",
           "modules": {
             "communication": "аралашыу",
             "grammar": "грамматика",
@@ -128,24 +128,24 @@
           "platformOpen": "COSYplatform-да дәресте асыу →",
           "platformPractice": "Был теманы COSYplatform-да күнегегеҙ:",
           "previous": "← Артҡа",
-          "pronunciationTitle": " Әйтелеш тураһында иҫкәрмә",
+          "pronunciationTitle": "Әйтелеш тураһында иҫкәрмә",
           "quizTitle": "Һорауҙар",
           "resetQuiz": "Яңынан башлау",
           "score": "Балл:",
-          "whyTitle": "★ Был ни өсөн мөһим?"
+          "whyTitle": "Был ни өсөн мөһим?"
         },
         "br": {
           "backToIndex": "← Distro d'an Endalc'had",
           "ccqTitle": "Gwiriañ ar meizad",
           "celebration": "Bravo: echuet hoc'h eus an tem-mañ !",
-          "checklistTitle": "✓ GOUSTONIEREZH YEZHADUREL",
+          "checklistTitle": "GOUSTONIEREZH YEZHADUREL",
           "connectsTitle": "Liammet gant ar pezh a ouzoc'h dija",
           "footerLine": "{language} · {module}, Live {level} · embannadur etreoberiat",
           "formulaTitle": "Formulenn bennañ ha skouerioù",
           "languageName": "brezhoneg",
           "memoryTitle": "Evit derc'hel soñj",
           "mistakeHint": "Toucheit evit gwelet ar reizhadur →",
-          "mistakesTitle": "⚠ Fazioù boutin",
+          "mistakesTitle": "Fazioù boutin",
           "modules": {
             "communication": "keweriañ",
             "grammar": "yezhadur",
@@ -160,11 +160,11 @@
           "platformOpen": "Digeriñ ar gentel war COSYplatform →",
           "platformPractice": "Pleustrit an tem-mañ war COSYplatform :",
           "previous": "← A-raok",
-          "pronunciationTitle": " Notenn distagañ",
+          "pronunciationTitle": "Notenn distagañ",
           "quizTitle": "Amprouadenn hag obererezh",
           "resetQuiz": "Adlañsañ",
           "score": "Disoc'h :",
-          "whyTitle": "★ Prak e vez pouezus"
+          "whyTitle": "Prak e vez pouezus"
         },
         "cv": {
           "backToIndex": "← {level} индексне таврăн",
@@ -177,7 +177,7 @@
           "languageName": "чăваш чĕлхи",
           "memoryTitle": "Аста хурас мешĕ",
           "mistakeHint": "тĕрĕс калăпăша курма пусăр",
-          "mistakesTitle": "⚠ Еш пулакан йăнăшсем",
+          "mistakesTitle": "Еш пулакан йăнăшсем",
           "modules": {
             "communication": "çыхăну",
             "grammar": "грамматика",
@@ -192,11 +192,11 @@
           "platformOpen": "COSYplatform-ра урока уç →",
           "platformPractice": "Ку темăна COSYplatform-ра хăнăхтăр:",
           "previous": "← Каялла",
-          "pronunciationTitle": " Калаçу çинчен асăрхаттарни",
+          "pronunciationTitle": "Калаçу çинчен асăрхаттарни",
           "quizTitle": "Ыйтусем",
           "resetQuiz": "Татах каялла",
           "score": "Балл:",
-          "whyTitle": "★ Мĕншĕн ку пĕлтерĕшлĕ?"
+          "whyTitle": "Мĕншĕн ку пĕлтерĕшлĕ?"
         },
         "de": {
           "backToIndex": "← Zurück zum {level}-Index",
@@ -205,11 +205,11 @@
           "checklistTitle": "Selbsttest",
           "connectsTitle": "Verbindungen",
           "footerLine": "{language} · {module}, Niveau {level} · interaktive Webausgabe",
-          "formulaTitle": "⚡ Formel und Schlüsselbeispiele",
+          "formulaTitle": "Formel und Schlüsselbeispiele",
           "languageName": "Deutsch",
           "memoryTitle": "Eselsbrücke",
           "mistakeHint": "tippen Sie, um die richtige Form zu sehen",
-          "mistakesTitle": "⚠ Häufige Fehler",
+          "mistakesTitle": "Häufige Fehler",
           "modules": {
             "communication": "Kommunikation",
             "grammar": "Grammatik",
@@ -224,11 +224,11 @@
           "platformOpen": "Lektion auf COSYplatform öffnen →",
           "platformPractice": "Üben Sie dieses Thema auf COSYplatform:",
           "previous": "← Zurück",
-          "pronunciationTitle": " Aussprachehinweis",
+          "pronunciationTitle": "Aussprachehinweis",
           "quizTitle": "Quiz",
           "resetQuiz": "Quiz zurücksetzen",
           "score": "Punkte:",
-          "whyTitle": "★ Warum das wichtig ist"
+          "whyTitle": "Warum das wichtig ist"
         },
         "el": {
           "backToIndex": "← Επιστροφή στο ευρετήριο {level}",
@@ -237,11 +237,11 @@
           "checklistTitle": "Μπορείτε ήδη να το χρησιμοποιήσετε;",
           "connectsTitle": "Συνδέσεις",
           "footerLine": "{language} · {module}, επίπεδο {level} · διαδραστική έκδοση",
-          "formulaTitle": "⚡ Τύπος και βασικά παραδείγματα",
+          "formulaTitle": "Τύπος και βασικά παραδείγματα",
           "languageName": "ελληνικά",
           "memoryTitle": "Μνημονικός κανόνας",
           "mistakeHint": "πατήστε για να δείτε τον σωστό τύπο",
-          "mistakesTitle": "⚠ Συχνά λάθη",
+          "mistakesTitle": "Συχνά λάθη",
           "modules": {
             "communication": "επικοινωνία",
             "grammar": "γραμματική",
@@ -256,11 +256,11 @@
           "platformOpen": "Άνοιγμα μαθήματος στο COSYplatform →",
           "platformPractice": "Εξασκηθείτε σε αυτό το θέμα στο COSYplatform:",
           "previous": "← Προηγούμενο",
-          "pronunciationTitle": " Σημείωση προφοράς",
+          "pronunciationTitle": "Σημείωση προφοράς",
           "quizTitle": "Ασκήσεις",
           "resetQuiz": "Επανεκκίνηση κουίζ",
           "score": "Βαθμοί:",
-          "whyTitle": "★ Γιατί έχει σημασία"
+          "whyTitle": "Γιατί έχει σημασία"
         },
         "en": {
           "backToIndex": "← Back to the {level} index",
@@ -269,11 +269,11 @@
           "checklistTitle": "Can you already use this?",
           "connectsTitle": "Connects to what you already know",
           "footerLine": "{language} {module} Manual, Level {level} · interactive web edition",
-          "formulaTitle": "⚡ Formula & Key Examples",
+          "formulaTitle": "Formula & Key Examples",
           "languageName": "English",
           "memoryTitle": "Memory trick",
           "mistakeHint": "tap to see the correct form",
-          "mistakesTitle": "⚠ Common mistakes",
+          "mistakesTitle": "Common mistakes",
           "modules": {
             "communication": "Communication",
             "grammar": "Grammar",
@@ -288,11 +288,11 @@
           "platformOpen": "Open Lesson on COSYplatform →",
           "platformPractice": "Practice this topic on COSYplatform:",
           "previous": "← Previous",
-          "pronunciationTitle": " Pronunciation Note",
+          "pronunciationTitle": "Pronunciation Note",
           "quizTitle": "Quick check",
           "resetQuiz": "Reset quiz",
           "score": "Score:",
-          "whyTitle": "★ Why this matters"
+          "whyTitle": "Why this matters"
         },
         "es": {
           "backToIndex": "← Volver al índice de {level}",
@@ -301,11 +301,11 @@
           "checklistTitle": "Autoevaluación",
           "connectsTitle": "Relacionado con lo que ya sabes",
           "footerLine": "Manual de {module} en {language}, nivel {level} · edición interactiva",
-          "formulaTitle": "⚡ Fórmula y ejemplos clave",
+          "formulaTitle": "Fórmula y ejemplos clave",
           "languageName": "español",
           "memoryTitle": "Regla mnemotécnica",
           "mistakeHint": "toca para ver la forma correcta",
-          "mistakesTitle": "⚠ Errores frecuentes",
+          "mistakesTitle": "Errores frecuentes",
           "modules": {
             "communication": "comunicación",
             "grammar": "gramática",
@@ -320,11 +320,11 @@
           "platformOpen": "Abrir la lección en COSYplatform →",
           "platformPractice": "Practica este tema en COSYplatform:",
           "previous": "← Anterior",
-          "pronunciationTitle": " Nota de pronunciación",
+          "pronunciationTitle": "Nota de pronunciación",
           "quizTitle": "Cuestionario",
           "resetQuiz": "Reiniciar cuestionario",
           "score": "Puntuación:",
-          "whyTitle": "★ ¿Por qué es importante?"
+          "whyTitle": "¿Por qué es importante?"
         },
         "fr": {
           "backToIndex": "← Retour à l'index {level}",
@@ -333,11 +333,11 @@
           "checklistTitle": "Pouvez-vous déjà l'utiliser ?",
           "connectsTitle": "En lien avec ce que vous savez déjà",
           "footerLine": "Manuel de {module} {language}, niveau {level} · édition interactive",
-          "formulaTitle": "⚡ Formule et exemples clés",
+          "formulaTitle": "Formule et exemples clés",
           "languageName": "français",
           "memoryTitle": "Astuce mémoire",
           "mistakeHint": "touchez pour voir la forme correcte",
-          "mistakesTitle": "⚠ Erreurs fréquentes",
+          "mistakesTitle": "Erreurs fréquentes",
           "modules": {
             "communication": "communication",
             "grammar": "grammaire",
@@ -352,11 +352,11 @@
           "platformOpen": "Ouvrir la leçon sur COSYplatform →",
           "platformPractice": "Entraînez-vous sur ce thème sur COSYplatform :",
           "previous": "← Précédent",
-          "pronunciationTitle": " Note de prononciation",
+          "pronunciationTitle": "Note de prononciation",
           "quizTitle": "Exercice de contrôle",
           "resetQuiz": "Recommencer le quiz",
           "score": "Score :",
-          "whyTitle": "★ Pourquoi c'est important"
+          "whyTitle": "Pourquoi c'est important"
         },
         "hy": {
           "backToIndex": "← Վերադառնալ {level} ինդեքս",
@@ -369,7 +369,7 @@
           "languageName": "հայերեն",
           "memoryTitle": "Հիշելու եղանակ",
           "mistakeHint": "սեղմեք՝ ճիշտ ձևը տեսնելու համար",
-          "mistakesTitle": "⚠ Հաճախ հանդիպող սխալներ",
+          "mistakesTitle": "Հաճախ հանդիպող սխալներ",
           "modules": {
             "communication": "հաղորդակցություն",
             "grammar": "քերականություն",
@@ -384,11 +384,11 @@
           "platformOpen": "Բացել դասը COSYplatform-ում →",
           "platformPractice": "Փորձեք այս թեման COSYplatform-ում՝",
           "previous": "← Նախորդ",
-          "pronunciationTitle": " Արտասանության նշում",
+          "pronunciationTitle": "Արտասանության նշում",
           "quizTitle": "Հարցաշար",
           "resetQuiz": "Վերասկսել",
           "score": "Միավոր:",
-          "whyTitle": "★ Ինչու է սա կարևոր"
+          "whyTitle": "Ինչու է սա կարևոր"
         },
         "it": {
           "backToIndex": "← Torna all'indice {level}",
@@ -397,11 +397,11 @@
           "checklistTitle": "Sai già usare questa struttura?",
           "connectsTitle": "Collegamenti",
           "footerLine": "Manuale di {module} in {language}, livello {level} · edizione interattiva",
-          "formulaTitle": "⚡ Formula ed esempi chiave",
+          "formulaTitle": "Formula ed esempi chiave",
           "languageName": "italiano",
           "memoryTitle": "Trucco per ricordare",
           "mistakeHint": "tocca per vedere la forma corretta",
-          "mistakesTitle": "⚠ Errori frequenti",
+          "mistakesTitle": "Errori frequenti",
           "modules": {
             "communication": "comunicazione",
             "grammar": "grammatica",
@@ -416,11 +416,11 @@
           "platformOpen": "Apri la lezione su COSYplatform →",
           "platformPractice": "Esercitati su questo argomento su COSYplatform:",
           "previous": "← Precedente",
-          "pronunciationTitle": " Nota di pronuncia",
+          "pronunciationTitle": "Nota di pronuncia",
           "quizTitle": "Esercizi",
           "resetQuiz": "Ricomincia il quiz",
           "score": "Punteggio:",
-          "whyTitle": "★ Perché conta"
+          "whyTitle": "Perché conta"
         },
         "ka": {
           "backToIndex": "← დაბრუნება {level} ინდექსზე",
@@ -433,7 +433,7 @@
           "languageName": "ქართული",
           "memoryTitle": "დამახსოვრების წესი",
           "mistakeHint": "დააჭირეთ სწორი ფორმის სანახავად",
-          "mistakesTitle": "⚠ ხშირი შეცდომები",
+          "mistakesTitle": "ხშირი შეცდომები",
           "modules": {
             "communication": "კომუნიკაცია",
             "grammar": "გრამატიკა",
@@ -448,11 +448,11 @@
           "platformOpen": "გაკვეთილის გახსნა COSYplatform-ზე →",
           "platformPractice": "ივარჯიშეთ ამ თემაზე COSYplatform-ზე:",
           "previous": "← წინა",
-          "pronunciationTitle": " გამოთქმის შენიშვნა",
+          "pronunciationTitle": "გამოთქმის შენიშვნა",
           "quizTitle": "ქვიზი",
           "resetQuiz": "გადატვირთვა",
           "score": "ქულა:",
-          "whyTitle": "★ რატომ არის ეს მნიშვნელოვანი?"
+          "whyTitle": "რატომ არის ეს მნიშვნელოვანი?"
         },
         "pt": {
           "backToIndex": "← Voltar ao índice {level}",
@@ -461,11 +461,11 @@
           "checklistTitle": "Autoavaliação",
           "connectsTitle": "Relacionado com o que já sabes",
           "footerLine": "Manual de {module} em {language}, nível {level} · edição interativa",
-          "formulaTitle": "⚡ Fórmula e exemplos-chave",
+          "formulaTitle": "Fórmula e exemplos-chave",
           "languageName": "português",
           "memoryTitle": "Dica mnemônica",
           "mistakeHint": "toca para ver a forma correta",
-          "mistakesTitle": "⚠ Erros frequentes",
+          "mistakesTitle": "Erros frequentes",
           "modules": {
             "communication": "comunicação",
             "grammar": "gramática",
@@ -480,11 +480,11 @@
           "platformOpen": "Abrir a lição na COSYplatform →",
           "platformPractice": "Pratica este tema na COSYplatform:",
           "previous": "← Anterior",
-          "pronunciationTitle": " Nota de pronúncia",
+          "pronunciationTitle": "Nota de pronúncia",
           "quizTitle": "Questionário",
           "resetQuiz": "Reiniciar questionário",
           "score": "Pontuação:",
-          "whyTitle": "★ Por que é importante?"
+          "whyTitle": "Por que é importante?"
         },
         "ru": {
           "backToIndex": "← К индексу {level}",
@@ -493,11 +493,11 @@
           "checklistTitle": "Вы уже умеете это использовать?",
           "connectsTitle": "Связи с другими темами",
           "footerLine": "{language} · {module}, уровень {level} · интерактивное издание",
-          "formulaTitle": "⚡ Формула и ключевые примеры",
+          "formulaTitle": "Формула и ключевые примеры",
           "languageName": "русский",
           "memoryTitle": "Как запомнить",
           "mistakeHint": "нажмите, чтобы увидеть правильную форму",
-          "mistakesTitle": "⚠ Частые ошибки",
+          "mistakesTitle": "Частые ошибки",
           "modules": {
             "communication": "коммуникация",
             "grammar": "грамматика",
@@ -512,11 +512,11 @@
           "platformOpen": "Открыть урок на COSYplatform →",
           "platformPractice": "Практикуйте эту тему на COSYplatform:",
           "previous": "← Назад",
-          "pronunciationTitle": " Замечание о произношении",
+          "pronunciationTitle": "Замечание о произношении",
           "quizTitle": "Упражнения",
           "resetQuiz": "Пройти тест заново",
           "score": "Счёт:",
-          "whyTitle": "★ Почему это важно"
+          "whyTitle": "Почему это важно"
         },
         "tt": {
           "backToIndex": "← {level} индексына кайту",
@@ -529,7 +529,7 @@
           "languageName": "татар теле",
           "memoryTitle": "Истә калдыру ысулы",
           "mistakeHint": "дөрес формасын күрү өчен басыгыз",
-          "mistakesTitle": "⚠ Еш җибәрелә торган хаталар",
+          "mistakesTitle": "Еш җибәрелә торган хаталар",
           "modules": {
             "communication": "аралашу",
             "grammar": "грамматика",
@@ -544,11 +544,11 @@
           "platformOpen": "COSYplatform-да дәресне ачу →",
           "platformPractice": "Бу теманы COSYplatform-да күнектегез:",
           "previous": "← Артка",
-          "pronunciationTitle": " Әйтелеш турында искәрмә",
+          "pronunciationTitle": "Әйтелеш турында искәрмә",
           "quizTitle": "Сораулар",
           "resetQuiz": "Яңадан башлау",
           "score": "Балл:",
-          "whyTitle": "★ Бу ни өчен мөһим?"
+          "whyTitle": "Бу ни өчен мөһим?"
         }
       }
     },

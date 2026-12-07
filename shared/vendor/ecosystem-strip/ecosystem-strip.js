@@ -323,7 +323,7 @@
                         '<span class="cosy-eco-eyebrow cosy-strip-brand">' + escapeHTML(t.brand) + '</span>' +
                         '<h2 class="cosy-eco-panel-title">' + escapeHTML(t.panelTitle) + '</h2>' +
                     '</div>' +
-                    '<button type="button" class="cosy-eco-close" aria-label="' + escapeHTML(t.close) + '">✕</button>' +
+                    '<button type="button" class="cosy-eco-close" aria-label="' + escapeHTML(t.close) + '">&times;</button>' +
                 '</div>' +
                 '<p class="cosy-eco-panel-intro">' + introHTML(selfKey, t) + '</p>' +
                 '<div class="cosy-eco-panel-body">' + groupsHTML(selfKey, t, signedIn) + '</div>' +

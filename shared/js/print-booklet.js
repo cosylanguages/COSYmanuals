@@ -55,7 +55,7 @@
       dl.className = 'print-btn';
       dl.href = pdfHref;
       dl.setAttribute('download', '');
-      dl.textContent = '⬇ Download PDF';
+      dl.textContent = 'Download PDF';
       bar.append(dl);
     }
 
