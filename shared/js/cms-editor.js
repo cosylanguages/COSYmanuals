@@ -1,6 +1,6 @@
 /**
  * cms-editor.js - Founder Visual On-Page CMS Editor
- * COSYmanuals & COSY Ecosystem
+ * COSYmanuals & COSYlanguages ecosystem
  */
 
 (function () {
