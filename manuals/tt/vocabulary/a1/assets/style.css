@@ -19,7 +19,7 @@ body { margin: 0; padding: 0; font-family: var(--font-sans); background: var(--b
 .topbar-nav { display: flex; gap: 12px; }
 .topbar-nav a { text-decoration: none; color: var(--subtext); font-size: 14px; padding: 4px 8px; border-radius: 4px; }
 .topbar-nav a.active, .topbar-nav a:hover { background: rgba(0,0,0,0.05); color: var(--text); }
-.hero { background: linear-gradient(180deg, #ffffff 0%, var(--bg) 100%); padding: 48px 20px 32px; border-bottom: 1px solid var(--border); text-align: center; }
+.hero { background: #ffffff; padding: 48px 20px 32px; border-bottom: 1px solid var(--border); text-align: center; }
 .hero h1 { font-size: 36px; margin: 12px 0; }
 .lead { font-size: 18px; color: var(--subtext); max-width: 700px; margin: 0 auto 32px; }
 .container { max-width: 900px; margin: 0 auto; padding: 24px 20px; }

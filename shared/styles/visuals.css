@@ -63,9 +63,9 @@ figure.gv { margin:1.2rem 0; }
   height:1.1rem; transform:translateY(-50%); background:var(--c-bg,#ecefe9); border:2px solid var(--c-line,var(--gv-axis));
   border-radius:6px; z-index:1; }
 .gv-open-end   { border-inline-end-color:transparent; border-start-end-radius:0; border-end-end-radius:0;
-  background:linear-gradient(to right,var(--c-bg) 55%,transparent); }
+  background: var(--c-bg); }
 .gv-open-start { border-inline-start-color:transparent; border-start-start-radius:0; border-end-start-radius:0;
-  background:linear-gradient(to left,var(--c-bg) 55%,transparent); }
+  background: var(--c-bg); }
 .gv-label { position:absolute; left:0; transform:translateX(-50%); bottom:1.3rem; width:max-content;
   max-width:9rem; text-align:center; font-size:.9rem; line-height:1.25; font-weight:600;
   color:var(--c-ink,var(--gv-ink)); text-wrap:balance; }

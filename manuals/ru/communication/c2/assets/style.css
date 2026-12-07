@@ -108,7 +108,7 @@ a:hover { color: var(--teal-900); }
 .natural-card { background: #eff6ff; border: 1px solid #bfdbfe; border-radius: var(--radius-s); padding: 12px 16px; color: #1e40af; }
 
 /* Celebration */
-.celebration-box { background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%); border: 1px solid #f59e0b; border-radius: var(--radius-m); padding: 18px 22px; margin: 24px 0; color: #78350f; text-align: center; font-weight: 700; font-size: 16px; }
+.celebration-box { background: #fef3c7; border: 1px solid #f59e0b; border-radius: var(--radius-m); padding: 18px 22px; margin: 24px 0; color: #78350f; text-align: center; font-weight: 700; font-size: 16px; }
 
 /* Checklist & Quiz */
 .checklist { background: var(--mint-bg); border: 1px solid #b8e2d4; border-radius: var(--radius-m); padding: 20px 22px; margin: 28px 0; }

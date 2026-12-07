@@ -165,10 +165,7 @@
   position: relative;
   border: 2px solid #1c1917;
   border-radius: 4px;
-  /* the print stays cream in both themes: a sheet pinned on a dark wall still reads */
-  background:
-    radial-gradient(120% 120% at 30% 20%, rgba(13,110,102,.07), transparent 60%),
-    #f3ede4;
+  /* the print stays cream in both themes: #f3ede4;
   padding: 10px;
   box-shadow: 7px 7px 0 rgba(28, 25, 23, .18);
   transform: rotate(.6deg);

@@ -959,7 +959,8 @@ html[data-theme="dark"], body.theme-dark {
   }
 }
 
-/* practice banner: flat paper tint, not a gradient */
-html:not([data-theme="dark"]) .practice-cta-banner[style*="linear-gradient"] {
-  background: #f2f8f4 !important;
+/* practice and platform boxes: flat paper tint, not a gradient */
+html:not([data-theme="dark"]) .practice-cta-banner,
+html:not([data-theme="dark"]) .platform-link {
+  background: #eef8f2 !important;
 }

@@ -59,8 +59,7 @@ html { scroll-behavior: smooth; }
 body {
   margin: 0;
   background: var(--paper);
-  background-image: radial-gradient(circle at 10% 20%, rgba(227, 245, 239, 0.4) 0%, transparent 40%),
-                    radial-gradient(circle at 90% 80%, rgba(253, 243, 214, 0.3) 0%, transparent 40%);
+  background-image: none;
   background-attachment: fixed;
   color: var(--ink);
   font-family: var(--font-body);
@@ -245,7 +244,7 @@ footer.site a { color: #eafaf5; text-decoration: underline; }
 footer.site .container { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
 
 /* Hero Section & Interactive Builder */
-.hero { background: linear-gradient(135deg, var(--teal-900), #1c6b54); color: #eafaf5; padding: 56px 0 50px; position: relative; overflow: hidden; }
+.hero { background: var(--teal-900); color: #eafaf5; padding: 56px 0 50px; position: relative; overflow: hidden; }
 .hero .container { position: relative; z-index: 2; }
 .hero-kicker { font-family: var(--font-mono); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: #8fd6c4; font-weight: 700; }
 .hero h1 { font-family: var(--font-display); font-weight: 900; font-size: clamp(32px, 5.5vw, 52px); margin: 12px 0; letter-spacing: -.01em; line-height: 1.15; }

@@ -303,7 +303,7 @@ footer.site .container { display: flex; justify-content: space-between; gap: 20p
 .scale-bar {
   height: 8px;
   border-radius: 99px;
-  background: linear-gradient(90deg, var(--teal-100, #e4f4f0), var(--teal-600, #1c9483));
+  background: var(--teal-100, #e4f4f0);
   position: relative;
   margin: 26px 14px 52px;
   min-width: 280px;

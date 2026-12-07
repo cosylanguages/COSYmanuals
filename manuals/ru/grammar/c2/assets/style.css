@@ -85,7 +85,7 @@ img, svg { display: block; max-width: 100%; }
 .topbar-nav a:hover, .topbar-nav a.active { background: rgba(255,255,255,.12); color: #fff; }
 
 .hero {
-  background: linear-gradient(135deg, var(--teal-900), var(--teal-800));
+  background: var(--teal-900);
   color: #fff; padding: 48px 20px 40px; text-align: center;
 }
 .hero-kicker {
