@@ -208,7 +208,7 @@
     --shadow-lg:                         var(--cosy-shadow-lg);
     --box-shadow:                        var(--cosy-shadow-base);
 
-    /* ── 11. Cosy Button System Standard Tokens ─────────────────────────── */
+    /* ── 11. COSY Button System Standard Tokens ─────────────────────────── */
     --btn-font-sans:                     var(--cosy-font-sans);
     --btn-primary-bg:                    var(--cosy-manuals-accent);
     --btn-primary-color:                 #ffffff;
