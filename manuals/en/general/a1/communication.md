@@ -258,14 +258,14 @@ B: Well, ... because ...
 - **Adults**: Use a real-life role-play and a short discussion to practise the language of "What a Mess".
 - **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "What a Mess".
 
-### Lesson 14: Making It Cosy
+### Lesson 14: Making It COSY
 
 **Communicative Dialogue & Production Tasks:**
 
-- **Self-Portrait**: My one-minute talk: Making It Cosy. I can use the target grammar and three new words.
+- **Self-Portrait**: My one-minute talk: Making It COSY. I can use the target grammar and three new words.
 - **Dialogue Practice**:
 ```text
-A: Tell me about "Making It Cosy".
+A: Tell me about "Making It COSY".
 B: Well, ... because ...
 ```
 
@@ -274,15 +274,15 @@ B: Well, ... because ...
 - **Goal (Can-Do):** I can describe and choose things that make a room cosy.
 - **Notes:**
   - speaking: "Pair and group tasks: Choose three objects for a cosy room and explain your choices."
-  - listening: "Listen to a short dialogue about "Making It Cosy" and answer three questions."
-  - reading: "Read a short text about "Making It Cosy" and find the target vocabulary."
-  - writing: "Write four to five sentences about "Making It Cosy" using the target grammar."
+  - listening: "Listen to a short dialogue about "Making It COSY" and answer three questions."
+  - reading: "Read a short text about "Making It COSY" and find the target vocabulary."
+  - writing: "Write four to five sentences about "Making It COSY" using the target grammar."
 
 **Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Making It Cosy".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Making It Cosy".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Making It Cosy".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Making It Cosy".
+- **Children**: Use pictures, mime and a short game to practise the language of "Making It COSY".
+- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Making It COSY".
+- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Making It COSY".
+- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Making It COSY".
 
 ### Lesson 15: A Room for Two
 

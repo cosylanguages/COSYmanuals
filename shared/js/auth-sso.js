@@ -1,6 +1,6 @@
 /**
  * auth-sso.js - Ecosystem Cross-Domain Single Sign-On (SSO) Handler
- * COSYmanuals & COSY Ecosystem
+ * COSYmanuals & COSYlanguages ecosystem
  */
 
 (function () {
