@@ -549,6 +549,7 @@ main.container > section > div[style*="background:#ffffff"] h4 {
 .flashcard .tag { color: var(--ml-accent) !important; font-size: .85rem; letter-spacing: 0; text-transform: none; }
 .flashcard.flipped { border-left: 6px solid var(--ml-accent) !important; }
 footer.site { background: var(--ml-paper) !important; color: var(--ml-ink) !important; border-top: 2px solid var(--ml-strong) !important; }
+footer.site a, footer.site a:visited { color: var(--ml-ink2) !important; }
 .flashcard-grid .flashcard { cursor: default; }
 .flashcard-grid .flashcard .definition { display: block !important; margin-top: .5rem; }
 .flashcard-grid .flashcard .example { display: block !important; }
