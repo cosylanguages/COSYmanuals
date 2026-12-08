@@ -29,8 +29,8 @@
    "hub": 9,
    "lang_wrong": 0,
    "other_stub": 0,
-   "pages": 62,
-   "topic_real": 41,
+   "pages": 64,
+   "topic_real": 43,
    "topic_stub": 0,
    "track_manual": 0,
    "unit": 9,
@@ -203,7 +203,7 @@
    0
   ],
   "cv/grammar/a1": [
-   26,
+   28,
    0
   ],
   "cv/grammar/a2": [
@@ -599,5 +599,5 @@
    0
   ]
  },
- "total_pages": 4841
+ "total_pages": 4843
 }
