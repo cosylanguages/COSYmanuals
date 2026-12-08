@@ -77,8 +77,8 @@
    "hub": 14,
    "lang_wrong": 0,
    "other_stub": 0,
-   "pages": 118,
-   "topic_real": 70,
+   "pages": 119,
+   "topic_real": 71,
    "topic_stub": 0,
    "track_manual": 15,
    "unit": 16,
@@ -343,7 +343,7 @@
    0
   ],
   "es/grammar/a1": [
-   31,
+   32,
    0
   ],
   "es/grammar/a2": [
@@ -599,5 +599,5 @@
    0
   ]
  },
- "total_pages": 4851
+ "total_pages": 4852
 }
