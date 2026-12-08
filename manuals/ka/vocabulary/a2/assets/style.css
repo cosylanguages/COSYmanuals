@@ -37,7 +37,7 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font-family: 'Inter', system-ui, sans-serif;
+  font-family: 'Commissioner', system-ui, sans-serif;
   line-height: 1.6;
 }
 
@@ -71,7 +71,7 @@ body {
 
 .page-head { margin-bottom: 30px; }
 .eyebrow { font-size: 12px; font-weight: 800; text-transform: uppercase; color: var(--brand-700); letter-spacing: 0.05em; }
-h1 { font-family: 'Poppins', sans-serif; font-size: 32px; margin: 8px 0; color: var(--brand-900); }
+h1 { font-family: 'Commissioner', sans-serif; font-size: 32px; margin: 8px 0; color: var(--brand-900); }
 p.subtitle { font-size: 18px; color: var(--ink-soft); margin: 0; }
 
 .outcome-banner {
@@ -95,7 +95,7 @@ p.subtitle { font-size: 18px; color: var(--ink-soft); margin: 0; }
 .box.why { background: var(--why-bg); border-color: var(--why-line); color: var(--why-ink); }
 .box.native { background: var(--native-bg); border-color: var(--native-line); color: var(--native-ink); }
 .box.mistake { background: var(--mistake-bg); border-color: var(--mistake-line); color: var(--mistake-ink); }
-.box h3 { margin-top: 0; font-family: 'Poppins', sans-serif; }
+.box h3 { margin-top: 0; font-family: 'Commissioner', sans-serif; }
 
 .grammar-table, .vocab-table {
   width: 100%;

@@ -18,7 +18,7 @@
 }
 
 body {
-  font-family: var(--cosy-font-sans, 'Nunito', 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif);
+  font-family: var(--cosy-font-sans, 'Commissioner', sans-serif);
   background-color: var(--cosy-color-cream, #fdfcf8);
   color: var(--cosy-color-ink, #2a2a2a);
   line-height: var(--cosy-line-height-relaxed, 1.6);

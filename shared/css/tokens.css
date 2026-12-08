@@ -9,15 +9,15 @@
 :root {
     color-scheme: light;
     /* ── 1. Base Neutrals & Surface Palette (Light Mode) ──────────────── */
-    --cosy-color-cream:                  #fdfcf8;
+    --cosy-color-cream:                  #FAF7F2;
     --cosy-color-cream-dark:             #f5ede0;
     --cosy-color-warm-white:             #FFFEFB;
     --cosy-color-surface:                #FFFFFF;
 
-    --cosy-color-ink:                    #2a2a2a;
+    --cosy-color-ink:                    #1C1917;
     --cosy-color-ink-soft:               #4a4a4a;
-    --cosy-color-ink-muted:              #4a4a4a;
-    --cosy-color-ink-faint:              #5c5957;
+    --cosy-color-ink-muted:              #5C5957;
+    --cosy-color-ink-faint:              #6B6B6B;
     --cosy-color-muted:                  #5c5957;
 
     --cosy-color-border:                 rgba(74, 107, 80, 0.12);
@@ -134,8 +134,8 @@
     --focus-ring:                        0 0 0 3px rgba(107, 32, 43, 0.35);
 
     /* ── 7. Typography Scale & Font Stacks ──────────────────────────────── */
-    --cosy-font-sans:                    'Nunito', 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-    --cosy-font-serif:                   'Fraunces', 'Lora', Georgia, serif;
+    --cosy-font-sans:                    'Commissioner', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    --cosy-font-serif:                   'Fraunces', 'Literata', Georgia, 'Times New Roman', serif;
     --cosy-font-mono:                    'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
 
     --font-sans:                         var(--cosy-font-sans);
