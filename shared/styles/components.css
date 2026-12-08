@@ -361,13 +361,14 @@ header.manual-header {
   justify-content: center;
   background: var(--btn-primary-bg, var(--cosy-manuals-accent, #6b202b));
   color: #ffffff;
-  padding: 0.65rem 1.25rem;
+  padding: 0 28px;
   border-radius: var(--cosy-radius-full, 100px);
   text-decoration: none;
-  font-weight: var(--cosy-font-weight-extrabold, 800);
-  font-size: var(--cosy-font-size-sm, 0.875rem);
+  font-weight: 700;
+  font-size: 1rem;
   box-shadow: 0 4px 14px rgba(107, 32, 43, 0.18);
   transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+  min-height: 46px;
 }
 
 .marathon-card-link:hover, .btn:hover {
