@@ -1,9 +1,9 @@
 {
  "by_language": {
   "ba": {
-   "english_leak_pages": 40,
+   "english_leak_pages": 0,
    "hub": 11,
-   "lang_wrong": 8,
+   "lang_wrong": 0,
    "other_stub": 0,
    "pages": 68,
    "topic_real": 39,
@@ -13,7 +13,7 @@
    "visual_pages": 5
   },
   "br": {
-   "english_leak_pages": 1,
+   "english_leak_pages": 0,
    "hub": 13,
    "lang_wrong": 0,
    "other_stub": 0,
@@ -25,7 +25,7 @@
    "visual_pages": 5
   },
   "cv": {
-   "english_leak_pages": 34,
+   "english_leak_pages": 0,
    "hub": 9,
    "lang_wrong": 0,
    "other_stub": 0,
@@ -37,7 +37,7 @@
    "visual_pages": 5
   },
   "de": {
-   "english_leak_pages": 1,
+   "english_leak_pages": 0,
    "hub": 14,
    "lang_wrong": 0,
    "other_stub": 0,
@@ -49,7 +49,7 @@
    "visual_pages": 5
   },
   "el": {
-   "english_leak_pages": 1,
+   "english_leak_pages": 0,
    "hub": 21,
    "lang_wrong": 0,
    "other_stub": 0,
@@ -73,7 +73,7 @@
    "visual_pages": 189
   },
   "es": {
-   "english_leak_pages": 1,
+   "english_leak_pages": 0,
    "hub": 14,
    "lang_wrong": 0,
    "other_stub": 0,
@@ -85,7 +85,7 @@
    "visual_pages": 11
   },
   "fr": {
-   "english_leak_pages": 1,
+   "english_leak_pages": 0,
    "hub": 54,
    "lang_wrong": 0,
    "other_stub": 0,
@@ -97,9 +97,9 @@
    "visual_pages": 24
   },
   "hy": {
-   "english_leak_pages": 41,
+   "english_leak_pages": 0,
    "hub": 11,
-   "lang_wrong": 8,
+   "lang_wrong": 0,
    "other_stub": 0,
    "pages": 69,
    "topic_real": 40,
@@ -109,7 +109,7 @@
    "visual_pages": 5
   },
   "it": {
-   "english_leak_pages": 1,
+   "english_leak_pages": 0,
    "hub": 21,
    "lang_wrong": 0,
    "other_stub": 0,
@@ -121,9 +121,9 @@
    "visual_pages": 106
   },
   "ka": {
-   "english_leak_pages": 40,
+   "english_leak_pages": 0,
    "hub": 11,
-   "lang_wrong": 8,
+   "lang_wrong": 0,
    "other_stub": 0,
    "pages": 68,
    "topic_real": 39,
@@ -133,7 +133,7 @@
    "visual_pages": 2
   },
   "pt": {
-   "english_leak_pages": 2,
+   "english_leak_pages": 0,
    "hub": 14,
    "lang_wrong": 0,
    "other_stub": 0,
@@ -145,7 +145,7 @@
    "visual_pages": 9
   },
   "ru": {
-   "english_leak_pages": 6,
+   "english_leak_pages": 0,
    "hub": 49,
    "lang_wrong": 0,
    "other_stub": 0,
@@ -157,9 +157,9 @@
    "visual_pages": 245
   },
   "tt": {
-   "english_leak_pages": 45,
+   "english_leak_pages": 0,
    "hub": 11,
-   "lang_wrong": 9,
+   "lang_wrong": 0,
    "other_stub": 0,
    "pages": 85,
    "topic_real": 53,

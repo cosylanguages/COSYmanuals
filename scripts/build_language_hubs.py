@@ -227,14 +227,27 @@ def render(lang: str, rows: list[dict]) -> str:
 '''
 
 
+def _load_localizer():
+    import importlib.util
+    import os
+    os.chdir(ROOT)
+    spec = importlib.util.spec_from_file_location("localize_ui", ROOT / "scripts" / "localize_ui.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
 def main() -> None:
     check = "--check" in sys.argv
     rows = read_catalog()
+    lu = _load_localizer()
     changed = []
     for lang in LANGUAGES:
         lang_rows = [row for row in rows if row.get("lang") == lang]
         target = ROOT / "manuals" / lang / "index.html"
         rendered = render(lang, lang_rows)
+        if lang != "en":
+            rendered = lu.process(rendered, lang, {"replaced": Counter(), "missing": Counter(), "deduped": 0})
         old = target.read_text(encoding="utf-8", errors="replace") if target.is_file() else ""
         if old == rendered:
             continue
