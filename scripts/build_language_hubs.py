@@ -167,14 +167,14 @@ def render(lang: str, rows: list[dict]) -> str:
 <meta property="og:description" content="A free, open {esc(name)} library: grammar, vocabulary and communication lessons from A1 to C2, written in {esc(native)}.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="COSYmanuals">
-<link rel="stylesheet" href="../../shared/styles/lang-accents.css">
-<link rel="stylesheet" href="../../shared/styles/tokens.css">
-<link rel="stylesheet" href="../../shared/styles/base.css">
-<link rel="stylesheet" href="../../shared/styles/layout.css">
-<link rel="stylesheet" href="../../shared/styles/components.css">
-<link rel="stylesheet" href="../../shared/styles/manual-look.css">
-<link rel="stylesheet" href="../../shared/styles/language-hub.css">
-<link rel="stylesheet" href="../../shared/vendor/ecosystem-strip/ecosystem-strip.css?v=20261202-3">
+<link rel="stylesheet" href="../../shared/styles/lang-accents.css?v=20261207-1">
+<link rel="stylesheet" href="../../shared/styles/tokens.css?v=20261207-1">
+<link rel="stylesheet" href="../../shared/styles/base.css?v=20261207-1">
+<link rel="stylesheet" href="../../shared/styles/layout.css?v=20261207-1">
+<link rel="stylesheet" href="../../shared/styles/components.css?v=20261207-1">
+<link rel="stylesheet" href="../../shared/styles/manual-look.css?v=20261207-1">
+<link rel="stylesheet" href="../../shared/styles/language-hub.css?v=20261207-1">
+<link rel="stylesheet" href="../../shared/vendor/ecosystem-strip/ecosystem-strip.css?v=20261207-1">
 <link rel="canonical" href="https://cosylanguages.github.io/COSYmanuals/manuals/{lang}/">
 </head>
 <body>
@@ -221,7 +221,7 @@ def render(lang: str, rows: list[dict]) -> str:
     <a href="../../index.html">COSYmanuals home</a>
   </nav>
 </main>
-<script src="../../shared/vendor/ecosystem-strip/ecosystem-strip.js?v=20261202-3" defer></script>
+<script src="../../shared/vendor/ecosystem-strip/ecosystem-strip.js?v=20261206-6" defer></script>
 </body>
 </html>
 '''
