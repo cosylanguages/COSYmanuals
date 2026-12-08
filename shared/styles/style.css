@@ -5,3 +5,10 @@
 @import url("layout.css");
 @import url("lang-pages.css");
 @import url("mobile.css");
+
+/* COSY card language (canonical, mirrors COSYlanguages .info-card) */
+.part-card, .topic-card {
+  border-radius: 14px;
+  box-shadow: 0 2px 8px rgba(46, 74, 51, 0.08);
+  border: 1px solid rgba(74, 107, 80, 0.12);
+}
