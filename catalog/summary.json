@@ -5,8 +5,8 @@
    "hub": 11,
    "lang_wrong": 0,
    "other_stub": 0,
-   "pages": 68,
-   "topic_real": 39,
+   "pages": 69,
+   "topic_real": 40,
    "topic_stub": 0,
    "track_manual": 6,
    "unit": 9,
@@ -171,7 +171,7 @@
  },
  "topics_by_language_module_level": {
   "ba/grammar/a1": [
-   24,
+   25,
    0
   ],
   "ba/grammar/a2": [
@@ -599,5 +599,5 @@
    0
   ]
  },
- "total_pages": 4838
+ "total_pages": 4839
 }
