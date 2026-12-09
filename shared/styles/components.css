@@ -21,7 +21,7 @@ header.manual-header {
 .logo-badge, .brand-badge, .cosy-badge, .topbar-brand {
   font-weight: var(--cosy-font-weight-extrabold, 800);
   font-size: var(--cosy-font-size-xl, 1.25rem);
-  color: var(--cosy-manuals-accent, #6b202b) !important;
+  color: var(--cosy-manuals-accent, #0CA2B0) !important;
   text-decoration: none;
   display: flex;
   align-items: center;
@@ -29,9 +29,9 @@ header.manual-header {
 }
 
 .private-tag, .badge-cosy, .topbar-badge {
-  background: var(--cosy-manuals-accent-light, #f9edf0) !important;
-  color: var(--cosy-manuals-accent, #6b202b) !important;
-  border: 1px solid var(--cosy-manuals-accent-border, rgba(107, 32, 43, 0.22)) !important;
+  background: var(--cosy-manuals-accent-light, #E6F7F8) !important;
+  color: var(--cosy-manuals-accent, #0CA2B0) !important;
+  border: 1px solid var(--cosy-manuals-accent-border, rgba(12, 162, 176, 0.22)) !important;
   font-size: var(--cosy-font-size-xs, 0.75rem);
   font-weight: var(--cosy-font-weight-bold, 700);
   padding: 0.2rem 0.6rem;
@@ -75,15 +75,15 @@ header.manual-header {
   font-size: var(--cosy-font-size-sm, 0.875rem);
   padding: 0.35rem 0.75rem;
   border-radius: var(--cosy-radius-sm, 8px);
-  background: var(--cosy-manuals-accent-light, #f9edf0) !important;
-  border: 1px solid var(--cosy-manuals-accent-border, rgba(107, 32, 43, 0.22)) !important;
+  background: var(--cosy-manuals-accent-light, #E6F7F8) !important;
+  border: 1px solid var(--cosy-manuals-accent-border, rgba(12, 162, 176, 0.22)) !important;
   transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
 .sd-jump-link:hover, .sd-jump-link.active, .topbar-nav a:hover, .topbar-nav a.active, .nav-pill:hover, .nav-pill.active, .topbar-pill:hover, .topbar-pill.active {
-  background: var(--cosy-manuals-accent-fill, #6b202b) !important;
+  background: var(--cosy-manuals-accent-fill, #0CA2B0) !important;
   color: #ffffff !important;
-  border-color: var(--cosy-manuals-accent-fill, #6b202b) !important;
+  border-color: var(--cosy-manuals-accent-fill, #0CA2B0) !important;
 }
 
 /* Hero Header Contrast Overrides */
@@ -107,7 +107,7 @@ header.manual-header {
 .eyebrow {
   font-size: var(--cosy-font-size-xs, 0.75rem);
   text-transform: uppercase;
-  color: var(--cosy-manuals-accent, #6b202b);
+  color: var(--cosy-manuals-accent, #0CA2B0);
   letter-spacing: 0.05em;
   font-weight: var(--cosy-font-weight-extrabold, 800);
 }
@@ -136,7 +136,7 @@ header.manual-header {
 .marathon-card:hover, .confusion-card:hover, .phase-box:hover, .part-card:hover, .topic-card:hover {
   transform: translateY(-3px) scale(1.003);
   box-shadow: var(--cosy-shadow-base, 0 6px 28px rgba(46, 74, 51, 0.10));
-  border-color: var(--cosy-manuals-accent, #6b202b);
+  border-color: var(--cosy-manuals-accent, #0CA2B0);
 }
 
 .topic-card .ttl {
@@ -155,7 +155,7 @@ header.manual-header {
   font-size: var(--cosy-font-size-xs, 0.75rem);
   font-weight: var(--cosy-font-weight-bold, 700);
   text-transform: uppercase;
-  color: var(--cosy-manuals-accent, #6b202b);
+  color: var(--cosy-manuals-accent, #0CA2B0);
   letter-spacing: 0.05em;
 }
 
@@ -163,7 +163,7 @@ header.manual-header {
   height: 4px;
   border-radius: var(--cosy-radius-xs, 4px);
   margin-bottom: 12px;
-  background: var(--cosy-manuals-accent, #6b202b);
+  background: var(--cosy-manuals-accent, #0CA2B0);
 }
 
 /* CELTA Stages & Rule Cards */
@@ -177,9 +177,9 @@ header.manual-header {
 }
 
 .stage-badge, .stage-tag {
-  background: var(--cosy-manuals-accent-light, #f9edf0);
-  color: var(--cosy-manuals-accent, #6b202b);
-  border: 1px solid var(--cosy-manuals-accent-border, rgba(107, 32, 43, 0.22));
+  background: var(--cosy-manuals-accent-light, #E6F7F8);
+  color: var(--cosy-manuals-accent, #0CA2B0);
+  border: 1px solid var(--cosy-manuals-accent-border, rgba(12, 162, 176, 0.22));
   font-weight: var(--cosy-font-weight-extrabold, 800);
   font-size: var(--cosy-font-size-xs, 0.75rem);
   text-transform: uppercase;
@@ -191,7 +191,7 @@ header.manual-header {
 
 .rule-card, .rule-box {
   background: var(--cosy-color-cream, #fdfcf8);
-  border-left: 4px solid var(--cosy-manuals-accent, #6b202b);
+  border-left: 4px solid var(--cosy-manuals-accent, #0CA2B0);
   border-radius: var(--cosy-radius-sm, 8px);
   padding: var(--cosy-space-md, 16px);
   margin: var(--cosy-space-md, 16px) 0;
@@ -223,7 +223,7 @@ header.manual-header {
 .flashcard .word {
   font-size: var(--cosy-font-size-xl, 1.25rem);
   font-weight: var(--cosy-font-weight-bold, 700);
-  color: var(--cosy-manuals-accent, #6b202b);
+  color: var(--cosy-manuals-accent, #0CA2B0);
 }
 
 .flashcard .definition {
@@ -326,7 +326,7 @@ header.manual-header {
 
 .pager a {
   text-decoration: none;
-  color: var(--cosy-manuals-accent, #6b202b);
+  color: var(--cosy-manuals-accent, #0CA2B0);
   font-weight: var(--cosy-font-weight-bold, 700);
 }
 
@@ -359,22 +359,22 @@ header.manual-header {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: var(--btn-primary-bg, var(--cosy-manuals-accent, #6b202b));
+  background: var(--btn-primary-bg, var(--cosy-manuals-accent, #0CA2B0));
   color: #ffffff;
   padding: 0 28px;
   border-radius: var(--cosy-radius-full, 100px);
   text-decoration: none;
   font-weight: 700;
   font-size: 1rem;
-  box-shadow: 0 4px 14px rgba(107, 32, 43, 0.18);
+  box-shadow: 0 4px 14px rgba(12, 162, 176, 0.18);
   transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
   min-height: 46px;
 }
 
 .marathon-card-link:hover, .btn:hover {
-  background: var(--btn-primary-hover-bg, var(--cosy-manuals-accent-hover, #521821));
+  background: var(--btn-primary-hover-bg, var(--cosy-manuals-accent-hover, #0A8A96));
   transform: translateY(-1px);
-  box-shadow: 0 6px 20px rgba(107, 32, 43, 0.28);
+  box-shadow: 0 6px 20px rgba(12, 162, 176, 0.28);
   color: #ffffff;
   text-decoration: none;
 }
@@ -433,9 +433,9 @@ footer.main-footer, footer.site {
 
 /* Lesson Teacher Notes Components */
 .lesson-code-badge {
-  background: var(--cosy-manuals-accent-light, #f9edf0);
-  color: var(--cosy-manuals-accent, #6b202b);
-  border: 1px solid var(--cosy-manuals-accent-border, rgba(107, 32, 43, 0.22));
+  background: var(--cosy-manuals-accent-light, #E6F7F8);
+  color: var(--cosy-manuals-accent, #0CA2B0);
+  border: 1px solid var(--cosy-manuals-accent-border, rgba(12, 162, 176, 0.22));
   font-size: var(--cosy-font-size-xs, 0.75rem);
   font-weight: var(--cosy-font-weight-extrabold, 800);
   padding: 0.15rem 0.5rem;
@@ -648,7 +648,7 @@ main.container footer { color: #4a5568 !important; }
 }
 
 .breadcrumb a {
-  color: var(--cosy-manuals-accent, #6b202b);
+  color: var(--cosy-manuals-accent, #0CA2B0);
   text-decoration: none;
 }
 

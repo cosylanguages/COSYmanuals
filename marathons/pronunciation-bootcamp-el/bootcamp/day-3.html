@@ -14,13 +14,13 @@
 <link rel="stylesheet" href="../../../shared/styles/print.css">
 <style>
   :root {
-    --el-primary: #003366;
-    --el-accent: #005bae;
-    --el-light: #e6f0fa;
-    --el-border: #b3d7ff;
+    --el-primary: #0B3B3D;
+    --el-accent: #076E78;
+    --el-light: #DFFAF8;
+    --el-border: #BCE6E4;
   }
   body {
-    font-family: 'Nunito', system-ui, -apple-system, sans-serif;
+    font-family: 'Commissioner', system-ui, -apple-system, sans-serif;
     color: #2c3e50;
     background-color: #f4f8fb;
     line-height: 1.65;
@@ -43,24 +43,24 @@
     margin: 0 auto;
   }
   .sd-jump-link {
-    color: #005bae;
+    color: #076E78;
     text-decoration: none;
     font-weight: 700;
     font-size: 0.88rem;
     padding: 0.3rem 0.75rem;
     border-radius: 6px;
-    background: #e6f0fa;
+    background: #DFFAF8;
     transition: background 0.2s, color 0.2s;
   }
-  .sd-jump-link:hover { background: #005bae; color: #ffffff; }
+  .sd-jump-link:hover { background: #076E78; color: #ffffff; }
   .mp-hero {
-    background: linear-gradient(135deg, #003366 0%, #005bae 100%);
+    background: linear-gradient(135deg, #0B3B3D 0%, #076E78 100%);
     color: #ffffff;
     padding: 3rem 1.5rem 2rem;
     text-align: center;
-    border-bottom: 4px solid #b3d7ff;
+    border-bottom: 4px solid #BCE6E4;
   }
-  .mp-hero h1 { font-family: 'Lora', serif; font-size: 2.2rem; margin-bottom: 0.5rem; color: #ffffff; }
+  .mp-hero h1 { font-family: 'Fraunces', serif; font-size: 2.2rem; margin-bottom: 0.5rem; color: #ffffff; }
   .mp-container { max-width: 1000px; margin: 2rem auto; padding: 0 1.5rem; }
   .celta-stage {
     background: #ffffff;
@@ -71,8 +71,8 @@
     box-shadow: 0 4px 10px rgba(0,0,0,0.03);
   }
   .stage-badge {
-    background: #e6f0fa;
-    color: #005bae;
+    background: #DFFAF8;
+    color: #076E78;
     font-weight: 800;
     font-size: 0.78rem;
     text-transform: uppercase;
@@ -81,18 +81,18 @@
     display: inline-block;
     margin-bottom: 0.75rem;
   }
-  .celta-stage h2 { color: #003366; font-family: 'Lora', serif; margin-top: 0; font-size: 1.5rem; }
+  .celta-stage h2 { color: #0B3B3D; font-family: 'Fraunces', serif; margin-top: 0; font-size: 1.5rem; }
   .mp-table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.92rem; }
   .mp-table th, .mp-table td { padding: 0.75rem 1rem; border: 1px solid #e2e8f0; text-align: left; }
-  .mp-table th { background: #e6f0fa; color: #003366; }
+  .mp-table th { background: #DFFAF8; color: #0B3B3D; }
   .rule-card {
     background: #f4f8fb;
-    border-left: 4px solid #005bae;
+    border-left: 4px solid #076E78;
     border-radius: 6px;
     padding: 1.25rem;
     margin: 1rem 0;
   }
-  .rule-card h3 { margin-top: 0; color: #003366; font-size: 1.15rem; }
+  .rule-card h3 { margin-top: 0; color: #0B3B3D; font-size: 1.15rem; }
   .hint-box { background: #fff8e1; border-left: 4px solid #f57f17; padding: 1rem; border-radius: 6px; margin: 1rem 0; }
 
 /* cosy-dark-surface: these pages ship a light-only inline palette */
@@ -104,9 +104,9 @@
   :is(.celta-stage, .stage-box, .rule-card, .card, .note-box, .tip-box) :is(h1,h2,h3,h4,h5,p,li,td,th,strong,b,em,label,small,span) {
     color: #e8f0e9 !important;
   }
-  :is(.stage-badge, .badge, .stage-tag) { background: #2a3b52 !important; color: #bcd4f5 !important; }
+  :is(.stage-badge, .badge, .stage-tag) { background: #143B3D !important; color: #BCE6E4 !important; }
   :is(.sd-sticky-header, .sd-jump-links, .topbar) { background: #1e241f !important; border-color: #3a463a !important; }
-  :is(.sd-jump-link, .sd-jump-links a, .topbar-nav a) { color: #cfe0f5 !important; background: transparent !important; }
+  :is(.sd-jump-link, .sd-jump-links a, .topbar-nav a) { color: #CDEDEB !important; background: transparent !important; }
   :is(.sd-jump-link.active, .sd-jump-links a.active) { background: #A83444 !important; color: #ffffff !important; }
   :is(.wrong, .error, .incorrect) { color: #e8a3a3 !important; }
   :is(.correct, .ok) { color: #9fd8b0 !important; }
@@ -136,8 +136,8 @@
 <header class="mp-hero">
   <span style="background:rgba(255,255,255,0.2); padding:0.25rem 0.75rem; border-radius:50px; font-size:0.85rem; font-weight:700;">ΗΜΕΡΑ 3 / 7 · ΣΥΝΔΥΑΣΜΟΙ ΑΥ & ΕΥ</span>
   <h1>Ημέρα 3 — Οι Συνδυασμοί Αυ & Ευ (/av, af, ev, ef/)</h1>
-  <p style="max-width:700px; margin:0.5rem auto 1rem; color:#e6f0fa;">Μάθετε πότε το υ στους συνδυασμούς αυ/ευ μετατρέπεται σε σύμφωνο [v] (ηχηρό) ή [f] (άηχο).</p>
-  <button type="button" class="print-btn no-print" onclick="window.print()" style="background:#ffffff; color:#003366; border:none; padding:0.5rem 1rem; border-radius:6px; font-weight:700; cursor:pointer;">🖨️ Εκτύπωση Ημέρας 3</button>
+  <p style="max-width:700px; margin:0.5rem auto 1rem; color:#DFFAF8;">Μάθετε πότε το υ στους συνδυασμούς αυ/ευ μετατρέπεται σε σύμφωνο [v] (ηχηρό) ή [f] (άηχο).</p>
+  <button type="button" class="print-btn no-print" onclick="window.print()" style="background:#ffffff; color:#0B3B3D; border:none; padding:0.5rem 1rem; border-radius:6px; font-weight:700; cursor:pointer;">🖨️ Εκτύπωση Ημέρας 3</button>
 </header>
 
 <main class="mp-container">
@@ -146,7 +146,7 @@
   <section id="warmer" class="celta-stage">
     <span class="stage-badge">Στάδιο 1 🎯 Προθέρμανση</span>
     <h2>Διαβάστε αυτά τα δύο ζεύγη δυνατά:</h2>
-    <div style="text-align:center; font-size:1.6rem; font-weight:800; color:#003366; margin:1rem 0;">
+    <div style="text-align:center; font-size:1.6rem; font-weight:800; color:#0B3B3D; margin:1rem 0;">
       « αύριο » [av-rio] &nbsp; vs. &nbsp; « αυτό » [af-to]
       <br><span style="font-size:1.3rem;">« Ευρώπη » [ev-ro-pi] &nbsp; vs. &nbsp; « ευχαριστώ » [ef-cha-ri-sto]</span>
     </div>
@@ -255,20 +255,20 @@
   </section>
 
   <!-- STAGE 7: TAKEAWAY -->
-  <section id="takeaway" class="celta-stage" style="background:#e6f0fa; border-color:#b3d7ff;">
-    <span class="stage-badge" style="background:#005bae; color:#ffffff;">Stage 7 🔑 Σύνοψη Ημέρας 3</span>
+  <section id="takeaway" class="celta-stage" style="background:#DFFAF8; border-color:#BCE6E4;">
+    <span class="stage-badge" style="background:#076E78; color:#ffffff;">Stage 7 🔑 Σύνοψη Ημέρας 3</span>
     <h2>Χρυσός Κανόνας της Ημέρας 3:</h2>
-    <div style="font-size:1.15rem; font-weight:700; color:#003366;">
+    <div style="font-size:1.15rem; font-weight:700; color:#0B3B3D;">
       Αυ / Ευ = /av, ev/ πριν από φωνήεν ή ηχηρό (β, γ, δ, ζ, λ, μ, ν, ρ), αλλά /af, ef/ πριν από άηχο (κ, π, τ, ξ, ψ, σ, φ, θ, χ)!
     </div>
   </section>
 
 </main>
 
-<footer class="site-footer" style="background:#003366; color:#ffffff; padding:2rem 1.5rem; text-align:center; margin-top:3rem;">
+<footer class="site-footer" style="background:#0B3B3D; color:#ffffff; padding:2rem 1.5rem; text-align:center; margin-top:3rem;">
   <div style="display:flex; justify-content:space-between; max-width:1000px; margin:0 auto 1rem; padding:0 1.5rem;">
-    <a href="day-2.html" style="color:#b3d7ff; text-decoration:none; font-weight:700;">← Ημέρα 2</a>
-    <a href="day-4.html" style="color:#b3d7ff; text-decoration:none; font-weight:700;">Ημέρα 4 →</a>
+    <a href="day-2.html" style="color:#BCE6E4; text-decoration:none; font-weight:700;">← Ημέρα 2</a>
+    <a href="day-4.html" style="color:#BCE6E4; text-decoration:none; font-weight:700;">Ημέρα 4 →</a>
   </div>
   <p>© 2026 COSYlanguages · Bootcamp Ελληνικής Προφοράς · Ημέρα 3</p>
 </footer>

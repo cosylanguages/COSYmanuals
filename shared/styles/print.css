@@ -12,8 +12,8 @@
   align-items: center;
   gap: 0.4rem;
   background-color: #ffffff;
-  color: var(--cosy-manuals-accent, #6b202b);
-  border: 1px solid var(--cosy-manuals-accent-soft, #8c3442);
+  color: var(--cosy-manuals-accent, #0CA2B0);
+  border: 1px solid var(--cosy-manuals-accent-soft, #4FC0C9);
   padding: 0.4rem 0.9rem;
   border-radius: var(--cosy-radius-xs, 4px);
   font-size: var(--cosy-font-size-sm, 0.88rem);
@@ -24,9 +24,9 @@
 }
 
 .print-btn:hover {
-  background-color: var(--cosy-manuals-accent, #6b202b);
+  background-color: var(--cosy-manuals-accent, #0CA2B0);
   color: #ffffff;
-  border-color: var(--cosy-manuals-accent, #6b202b);
+  border-color: var(--cosy-manuals-accent, #0CA2B0);
 }
 
 @media print {

@@ -14,27 +14,27 @@
 <link rel="stylesheet" href="../../../shared/styles/print.css">
 <style>
   :root {
-    --en-primary: #1a365d;
-    --en-accent: #2b6cb0;
-    --en-light: #ebf8ff;
-    --en-border: #bee3f8;
+    --en-primary: #0B3B3D;
+    --en-accent: #087A80;
+    --en-light: #DFFAF8;
+    --en-border: #B9E9E6;
   }
-  body { font-family: 'Nunito', system-ui, -apple-system, sans-serif; color: #2d3748; background-color: #f7fafc; line-height: 1.65; }
+  body { font-family: 'Commissioner', system-ui, -apple-system, sans-serif; color: #2d3748; background-color: #f7fafc; line-height: 1.65; }
   .sd-sticky-header { position: sticky; top: 0; z-index: 100; background: #ffffff; border-bottom: 1px solid #e2e8f0; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
   .sd-jump-links { display: flex; gap: 0.75rem; overflow-x: auto; padding: 0.75rem 1.5rem; white-space: nowrap; max-width: 1100px; margin: 0 auto; }
-  .sd-jump-link { color: #1a365d; text-decoration: none; font-weight: 700; font-size: 0.88rem; padding: 0.3rem 0.75rem; border-radius: 6px; background: #ebf8ff; }
-  .sd-jump-link:hover { background: #1a365d; color: #ffffff; }
-  .mp-hero { background: linear-gradient(135deg, #1a365d 0%, #2b6cb0 100%); color: #ffffff; padding: 3rem 1.5rem 2rem; text-align: center; border-bottom: 4px solid #63b3ed; }
-  .mp-hero h1 { font-family: 'Lora', serif; font-size: 2.2rem; margin-bottom: 0.5rem; color: #ffffff; }
+  .sd-jump-link { color: #0B3B3D; text-decoration: none; font-weight: 700; font-size: 0.88rem; padding: 0.3rem 0.75rem; border-radius: 6px; background: #DFFAF8; }
+  .sd-jump-link:hover { background: #0B3B3D; color: #ffffff; }
+  .mp-hero { background: linear-gradient(135deg, #0B3B3D 0%, #087A80 100%); color: #ffffff; padding: 3rem 1.5rem 2rem; text-align: center; border-bottom: 4px solid #3FB8C0; }
+  .mp-hero h1 { font-family: 'Fraunces', serif; font-size: 2.2rem; margin-bottom: 0.5rem; color: #ffffff; }
   .mp-container { max-width: 1000px; margin: 2rem auto; padding: 0 1.5rem; }
   .celta-stage { background: #ffffff; border-radius: 12px; border: 1px solid #e2e8f0; padding: 1.75rem; margin-bottom: 2rem; box-shadow: 0 4px 10px rgba(0,0,0,0.03); }
-  .stage-badge { background: #ebf8ff; color: #2b6cb0; font-weight: 800; font-size: 0.78rem; text-transform: uppercase; padding: 0.25rem 0.65rem; border-radius: 50px; display: inline-block; margin-bottom: 0.75rem; }
-  .celta-stage h2 { color: #1a365d; font-family: 'Lora', serif; margin-top: 0; font-size: 1.5rem; }
+  .stage-badge { background: #DFFAF8; color: #087A80; font-weight: 800; font-size: 0.78rem; text-transform: uppercase; padding: 0.25rem 0.65rem; border-radius: 50px; display: inline-block; margin-bottom: 0.75rem; }
+  .celta-stage h2 { color: #0B3B3D; font-family: 'Fraunces', serif; margin-top: 0; font-size: 1.5rem; }
   .mp-table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.92rem; }
   .mp-table th, .mp-table td { padding: 0.75rem 1rem; border: 1px solid #e2e8f0; text-align: left; }
-  .mp-table th { background: #ebf8ff; color: #1a365d; }
-  .rule-card { background: #f7fafc; border-left: 4px solid #2b6cb0; border-radius: 6px; padding: 1.25rem; margin: 1rem 0; }
-  .rule-card h3 { margin-top: 0; color: #1a365d; font-size: 1.15rem; }
+  .mp-table th { background: #DFFAF8; color: #0B3B3D; }
+  .rule-card { background: #f7fafc; border-left: 4px solid #087A80; border-radius: 6px; padding: 1.25rem; margin: 1rem 0; }
+  .rule-card h3 { margin-top: 0; color: #0B3B3D; font-size: 1.15rem; }
   .hint-box { background: #fffaf0; border-left: 4px solid #dd6b20; padding: 1rem; border-radius: 6px; margin: 1rem 0; }
 
 /* cosy-dark-surface: these pages ship a light-only inline palette */
@@ -46,9 +46,9 @@
   :is(.celta-stage, .stage-box, .rule-card, .card, .note-box, .tip-box) :is(h1,h2,h3,h4,h5,p,li,td,th,strong,b,em,label,small,span) {
     color: #e8f0e9 !important;
   }
-  :is(.stage-badge, .badge, .stage-tag) { background: #2a3b52 !important; color: #bcd4f5 !important; }
+  :is(.stage-badge, .badge, .stage-tag) { background: #143B3D !important; color: #BCE6E4 !important; }
   :is(.sd-sticky-header, .sd-jump-links, .topbar) { background: #1e241f !important; border-color: #3a463a !important; }
-  :is(.sd-jump-link, .sd-jump-links a, .topbar-nav a) { color: #cfe0f5 !important; background: transparent !important; }
+  :is(.sd-jump-link, .sd-jump-links a, .topbar-nav a) { color: #CDEDEB !important; background: transparent !important; }
   :is(.sd-jump-link.active, .sd-jump-links a.active) { background: #A83444 !important; color: #ffffff !important; }
   :is(.wrong, .error, .incorrect) { color: #e8a3a3 !important; }
   :is(.correct, .ok) { color: #9fd8b0 !important; }
@@ -78,8 +78,8 @@
 <header class="mp-hero">
   <span style="background:rgba(255,255,255,0.2); padding:0.25rem 0.75rem; border-radius:50px; font-size:0.85rem; font-weight:700;">DAY 2 / 7 · ELEMENTARY PHONICS</span>
   <h1>Day 2 — Consonants, Digraphs & Soft C / Soft G</h1>
-  <p style="max-width:700px; margin:0.5rem auto 1rem; color:#ebf8ff;">Learn why C and G flip sounds before E, I, Y and master 9 core consonant digraphs.</p>
-  <button type="button" class="print-btn no-print" onclick="window.print()" style="background:#ffffff; color:#1a365d; border:none; padding:0.5rem 1rem; border-radius:6px; font-weight:700; cursor:pointer;">🖨️ Print This Page</button>
+  <p style="max-width:700px; margin:0.5rem auto 1rem; color:#DFFAF8;">Learn why C and G flip sounds before E, I, Y and master 9 core consonant digraphs.</p>
+  <button type="button" class="print-btn no-print" onclick="window.print()" style="background:#ffffff; color:#0B3B3D; border:none; padding:0.5rem 1rem; border-radius:6px; font-weight:700; cursor:pointer;">🖨️ Print This Page</button>
 </header>
 
 <main class="mp-container">
@@ -87,7 +87,7 @@
   <section id="warmer" class="celta-stage">
     <span class="stage-badge">Stage 1 🎯 Warmer</span>
     <h2>Read these words out loud:</h2>
-    <div style="text-align:center; font-size:1.6rem; font-weight:800; color:#1a365d; margin:1rem 0;">
+    <div style="text-align:center; font-size:1.6rem; font-weight:800; color:#0B3B3D; margin:1rem 0;">
       « CAT » vs. « CITY » &nbsp; | &nbsp; « GO » vs. « GEM »
     </div>
     <p>Why is C pronounced /k/ in <em>cat</em> but /s/ in <em>city</em>? Why is G pronounced /g/ in <em>go</em> but /dʒ/ in <em>gem</em>?</p>
@@ -189,17 +189,17 @@
     </div>
   </section>
 
-  <section id="takeaway" class="celta-stage" style="background:#ebf8ff; border-color:#63b3ed;">
-    <span class="stage-badge" style="background:#2b6cb0; color:#ffffff;">Stage 7 🔑 Day 2 Takeaway</span>
+  <section id="takeaway" class="celta-stage" style="background:#DFFAF8; border-color:#3FB8C0;">
+    <span class="stage-badge" style="background:#087A80; color:#ffffff;">Stage 7 🔑 Day 2 Takeaway</span>
     <h2>Golden Rule of Day 2:</h2>
-    <div style="font-size:1.15rem; font-weight:700; color:#1a365d;">
+    <div style="font-size:1.15rem; font-weight:700; color:#0B3B3D;">
       C and G turn soft (/s/, /dʒ/) before E, I, Y. Short vowels call for CK, TCH, and DGE!
     </div>
   </section>
 
 </main>
 
-<footer class="site-footer" style="background:#1a365d; color:#ffffff; padding:2rem 1.5rem; text-align:center; margin-top:3rem;">
+<footer class="site-footer" style="background:#0B3B3D; color:#ffffff; padding:2rem 1.5rem; text-align:center; margin-top:3rem;">
   <p>© 2026 COSYlanguages · English Pronunciation Bootcamp · Day 2</p>
 </footer>
 

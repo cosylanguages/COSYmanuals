@@ -64,15 +64,15 @@
     --sage-light:                        var(--cosy-color-sage-light);
 
     /* ── 3. COSYmanuals Product Accent Palette ────────────────────────── */
-    /* Product Identity: Academic Leather-Bound Burgundy / Deep Scholar Crimson
-       Distinct from COSYlanguages (Sage Green), COSYplatform (Credible Navy), and COSYevents (Coral/Amber). */
-    --cosy-manuals-accent:               #6b202b;
-    --cosy-manuals-accent-fill:          #6b202b;
-    --cosy-manuals-accent-hover:         #521821;
-    --cosy-manuals-accent-dark:          #3f1118;
-    --cosy-manuals-accent-soft:          #8c3442;
-    --cosy-manuals-accent-light:         #f9edf0;
-    --cosy-manuals-accent-border:        rgba(107, 32, 43, 0.22);
+    /* Product Accent: canonical brand teal (#0CA2B0 base / #087A80 deep),
+       matching the COSYlanguages logo teal used across the ecosystem. */
+    --cosy-manuals-accent:               #0CA2B0;
+    --cosy-manuals-accent-fill:          #0CA2B0;
+    --cosy-manuals-accent-hover:         #0A8A96;
+    --cosy-manuals-accent-dark:          #087A80;
+    --cosy-manuals-accent-soft:          #4FC0C9;
+    --cosy-manuals-accent-light:         #E6F7F8;
+    --cosy-manuals-accent-border:        rgba(12, 162, 176, 0.22);
 
     /* Product Aliases */
     --product-accent:                    var(--cosy-manuals-accent);
@@ -132,7 +132,7 @@
     --cosy-semantic-warning-light:       #fff8e7;
     --cosy-semantic-focus:               var(--cosy-manuals-accent);
 
-    --focus-ring:                        0 0 0 3px rgba(107, 32, 43, 0.35);
+    --focus-ring:                        0 0 0 3px rgba(12, 162, 176, 0.35);
 
     /* ── 7. Typography Scale & Font Stacks ──────────────────────────────── */
     --cosy-font-sans:                    'Commissioner', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
@@ -218,8 +218,8 @@
     --btn-primary-radius:               var(--cosy-radius-full);
     --btn-primary-padding:              12px 28px;
     --btn-primary-weight:               var(--cosy-font-weight-bold);
-    --btn-primary-shadow:               0 4px 14px rgba(107, 32, 43, 0.20);
-    --btn-primary-hover-shadow:         0 6px 20px rgba(107, 32, 43, 0.30);
+    --btn-primary-shadow:               0 4px 14px rgba(12, 162, 176, 0.20);
+    --btn-primary-hover-shadow:         0 6px 20px rgba(12, 162, 176, 0.30);
 
     --btn-secondary-bg:                  transparent;
     --btn-secondary-border:              1.5px solid var(--cosy-manuals-accent-soft);

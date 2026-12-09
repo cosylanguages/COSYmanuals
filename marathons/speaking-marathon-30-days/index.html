@@ -17,21 +17,21 @@
   <link rel="stylesheet" href="../../shared/styles/print.css">
   <style>
     :root {
-      --st-primary: #1a365d;
-      --st-accent: #2b6cb0;
-      --st-light: #ebf8ff;
+      --st-primary: #0B3B3D;
+      --st-accent: #087A80;
+      --st-light: #DFFAF8;
     }
-    body { font-family: 'Nunito', system-ui, sans-serif; color: #2d3748; background: #f7fafc; line-height: 1.65; }
-    .hero-box { background: linear-gradient(135deg, #1a365d 0%, #2b6cb0 100%); color: #fff; padding: 3.5rem 1.5rem 2.5rem; text-align: center; border-bottom: 4px solid #63b3ed; }
-    .hero-box h1 { font-family: 'Lora', serif; font-size: 2.4rem; margin-bottom: 0.75rem; color: #fff; }
+    body { font-family: 'Commissioner', system-ui, sans-serif; color: #2d3748; background: #f7fafc; line-height: 1.65; }
+    .hero-box { background: linear-gradient(135deg, #0B3B3D 0%, #087A80 100%); color: #fff; padding: 3.5rem 1.5rem 2.5rem; text-align: center; border-bottom: 4px solid #3FB8C0; }
+    .hero-box h1 { font-family: 'Fraunces', serif; font-size: 2.4rem; margin-bottom: 0.75rem; color: #fff; }
     .container { max-width: 1050px; margin: 2rem auto; padding: 0 1.5rem; }
     .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.25rem; margin-top: 1.5rem; }
-    .lang-card { background: #fff; border: 2px solid #bee3f8; border-radius: 12px; padding: 1.5rem; display: flex; flex-direction: column; justify-content: space-between; }
-    .lang-card h3 { font-size: 1.3rem; margin: 0.5rem 0; color: #1a365d; }
-    .btn-lang { background: #2b6cb0; color: #fff; text-decoration: none; padding: 0.55rem 0.85rem; border-radius: 6px; font-weight: 700; transition: background 0.2s; text-align: center; display: block; margin-top: 0.5rem; font-size: 0.9rem; }
-    .btn-lang:hover { background: #1a365d; }
+    .lang-card { background: #fff; border: 2px solid #B9E9E6; border-radius: 12px; padding: 1.5rem; display: flex; flex-direction: column; justify-content: space-between; }
+    .lang-card h3 { font-size: 1.3rem; margin: 0.5rem 0; color: #0B3B3D; }
+    .btn-lang { background: #087A80; color: #fff; text-decoration: none; padding: 0.55rem 0.85rem; border-radius: 6px; font-weight: 700; transition: background 0.2s; text-align: center; display: block; margin-top: 0.5rem; font-size: 0.9rem; }
+    .btn-lang:hover { background: #0B3B3D; }
     .phase-box { background: #fff; border-radius: 12px; border: 1px solid #e2e8f0; padding: 1.75rem; margin-bottom: 1.75rem; box-shadow: 0 4px 12px rgba(0,0,0,0.03); }
-    .phase-box h3 { color: #1a365d; margin-top: 0; font-family: 'Lora', serif; border-bottom: 2px solid #ebf8ff; padding-bottom: 0.5rem; }
+    .phase-box h3 { color: #0B3B3D; margin-top: 0; font-family: 'Fraunces', serif; border-bottom: 2px solid #DFFAF8; padding-bottom: 0.5rem; }
     .mnemonic-box { background: #fff8e1; border-left: 4px solid #f57f17; padding: 1rem; border-radius: 6px; margin-top: 1rem; font-weight: 600; }
   
 /* cosy-dark-surface: these pages ship a light-only inline palette */
@@ -43,9 +43,9 @@
   :is(.celta-stage, .stage-box, .rule-card, .card, .note-box, .tip-box) :is(h1,h2,h3,h4,h5,p,li,td,th,strong,b,em,label,small,span) {
     color: #e8f0e9 !important;
   }
-  :is(.stage-badge, .badge, .stage-tag) { background: #2a3b52 !important; color: #bcd4f5 !important; }
+  :is(.stage-badge, .badge, .stage-tag) { background: #143B3D !important; color: #BCE6E4 !important; }
   :is(.sd-sticky-header, .sd-jump-links, .topbar) { background: #1e241f !important; border-color: #3a463a !important; }
-  :is(.sd-jump-link, .sd-jump-links a, .topbar-nav a) { color: #cfe0f5 !important; background: transparent !important; }
+  :is(.sd-jump-link, .sd-jump-links a, .topbar-nav a) { color: #CDEDEB !important; background: transparent !important; }
   :is(.sd-jump-link.active, .sd-jump-links a.active) { background: #A83444 !important; color: #ffffff !important; }
   :is(.wrong, .error, .incorrect) { color: #e8a3a3 !important; }
   :is(.correct, .ok) { color: #9fd8b0 !important; }
@@ -62,8 +62,8 @@
 <header class="hero-box">
   <span style="background:rgba(255,255,255,0.2); padding:0.35rem 0.85rem; border-radius:50px; font-weight:700;">🗣️ COSY Fluency Accelerator</span>
   <h1>30-DAY SPEAK & THINK MARATHON</h1>
-  <p style="color:#ebf8ff; max-width:800px; margin:0.5rem auto 1.5rem; font-size:1.15rem;">How to Stop Mental Translation & Break the Intermediate Plateau Across All 30 Days.</p>
-  <button type="button" class="print-btn no-print" onclick="window.print()" style="background:#fff; color:#1a365d; border:none; padding:0.5rem 1rem; border-radius:6px; font-weight:700; cursor:pointer;">
+  <p style="color:#DFFAF8; max-width:800px; margin:0.5rem auto 1.5rem; font-size:1.15rem;">How to Stop Mental Translation & Break the Intermediate Plateau Across All 30 Days.</p>
+  <button type="button" class="print-btn no-print" onclick="window.print()" style="background:#fff; color:#0B3B3D; border:none; padding:0.5rem 1rem; border-radius:6px; font-weight:700; cursor:pointer;">
     🖨️ Print Marathon Guide
   </button>
 </header>
@@ -71,7 +71,7 @@
 <main class="container">
 
   <!-- LEVEL & LANGUAGE MODULE SELECTOR -->
-  <section class="phase-box" style="border: 2px solid #2b6cb0; background: #fbfdfb;">
+  <section class="phase-box" style="border: 2px solid #087A80; background: #fbfdfb;">
     <h2>🌐 Select Level & Target Language</h2>
     <p>Choose your level (A1-A2 Foundation or B1–B2 Intermediate Plateau Breakthrough) and target language:</p>
 
@@ -82,7 +82,7 @@
         <h3>English</h3>
         <p style="font-size:0.85rem; color:#4a5568;">Stop translating from native language and build uninterrupted flow.</p>
         <a href="a1-a2/en/day-1.html" class="btn-lang">A1-A2 Foundation (30 Days) →</a>
-        <a href="b1-b2/en/day-1.html" class="btn-lang" style="background:#1a365d;">B1–B2 Breakthrough (30 Days) →</a>
+        <a href="b1-b2/en/day-1.html" class="btn-lang" style="background:#0B3B3D;">B1–B2 Breakthrough (30 Days) →</a>
       </div>
 
       <!-- French -->
@@ -109,7 +109,7 @@
         <h3>Ελληνικά</h3>
         <p style="font-size:0.85rem; color:#4a5568;">Σκέψου και μίλα απευθείας στα ελληνικά χωρίς εσωτερική μετάφραση.</p>
         <a href="a1-a2/el/day-1.html" class="btn-lang">Βάσεις Α1–Α2 (30 Ημέρες) →</a>
-        <a href="b1-b2/el/day-1.html" class="btn-lang" style="background:#003366;">Plateau B1–B2 (30 Ημέρες) →</a>
+        <a href="b1-b2/el/day-1.html" class="btn-lang" style="background:#0B3B3D;">Plateau B1–B2 (30 Ημέρες) →</a>
       </div>
     </div>
   </section>
@@ -120,8 +120,8 @@
     <p>Mental translation creates a 1.5–3 second speech delay and causes constant hesitation. This marathon uses cognitive speech retraining in 3 distinct 10-day phases:</p>
 
     <div style="margin-top: 1.25rem;">
-      <div style="background:#ebf8ff; border-left:4px solid #2b6cb0; padding:1rem; border-radius:6px; margin-bottom:1rem;">
-        <h4 style="margin:0 0 0.4rem; color:#1a365d;">Phase 1 (Days 1–10): Direct Concept Association & Inner Monologue</h4>
+      <div style="background:#DFFAF8; border-left:4px solid #087A80; padding:1rem; border-radius:6px; margin-bottom:1rem;">
+        <h4 style="margin:0 0 0.4rem; color:#0B3B3D;">Phase 1 (Days 1–10): Direct Concept Association & Inner Monologue</h4>
         <p style="margin:0; font-size:0.95rem;">Connect objects, emotions, and actions directly to target language words without passing through your native language intermediate step. Practice live self-commentary.</p>
       </div>
 
@@ -143,11 +143,11 @@
 
 </main>
 
-<footer class="site-footer" style="background:#1a365d; color:#ffffff; padding:2.5rem 1.5rem; text-align:center; margin-top:3rem;">
+<footer class="site-footer" style="background:#0B3B3D; color:#ffffff; padding:2.5rem 1.5rem; text-align:center; margin-top:3rem;">
   <div style="max-width:1000px; margin:0 auto;">
     <p style="margin-bottom:0.5rem; font-weight:700; color:#ffffff;">COSYlanguages · 30-Day Speak & Think Marathon</p>
-    <p style="margin-bottom:1rem; font-size:0.9rem;"><a href="../../index.html" style="color:#63b3ed; text-decoration:none;">← Return to Main Repository Index</a></p>
-    <p style="font-size:0.8rem; color:#bee3f8;">© 2026 COSYlanguages. All rights reserved.</p>
+    <p style="margin-bottom:1rem; font-size:0.9rem;"><a href="../../index.html" style="color:#3FB8C0; text-decoration:none;">← Return to Main Repository Index</a></p>
+    <p style="font-size:0.8rem; color:#B9E9E6;">© 2026 COSYlanguages. All rights reserved.</p>
   </div>
 </footer>
 

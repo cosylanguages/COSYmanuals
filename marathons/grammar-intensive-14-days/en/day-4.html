@@ -14,34 +14,34 @@
 <link rel="stylesheet" href="../../../shared/styles/print.css">
 <style>
   :root {
-    --g-primary: #1a365d;
-    --g-accent: #2b6cb0;
-    --g-light: #ebf8ff;
-    --g-border: #bee3f8;
+    --g-primary: #0B3B3D;
+    --g-accent: #087A80;
+    --g-light: #DFFAF8;
+    --g-border: #B9E9E6;
   }
-  body { font-family: 'Nunito', system-ui, -apple-system, sans-serif; color: #2d3748; background-color: #f7fafc; line-height: 1.65; }
+  body { font-family: 'Commissioner', system-ui, -apple-system, sans-serif; color: #2d3748; background-color: #f7fafc; line-height: 1.65; }
   .sd-sticky-header { position: sticky; top: 0; z-index: 100; background: #ffffff; border-bottom: 1px solid #e2e8f0; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
   .sd-jump-links { display: flex; gap: 0.75rem; overflow-x: auto; padding: 0.75rem 1.5rem; white-space: nowrap; max-width: 1000px; margin: 0 auto; }
-  .sd-jump-link { color: #1a365d; text-decoration: none; font-weight: 700; font-size: 0.88rem; padding: 0.3rem 0.75rem; border-radius: 6px; background: #ebf8ff; }
-  .sd-jump-link:hover { background: #1a365d; color: #ffffff; }
-  .day-hero { background: linear-gradient(135deg, #1a365d 0%, #2b6cb0 100%); color: #ffffff; padding: 3rem 1.5rem 2rem; text-align: center; border-bottom: 4px solid #63b3ed; }
-  .day-hero h1 { font-family: 'Lora', serif; font-size: 2.2rem; margin-bottom: 0.5rem; color: #ffffff; }
+  .sd-jump-link { color: #0B3B3D; text-decoration: none; font-weight: 700; font-size: 0.88rem; padding: 0.3rem 0.75rem; border-radius: 6px; background: #DFFAF8; }
+  .sd-jump-link:hover { background: #0B3B3D; color: #ffffff; }
+  .day-hero { background: linear-gradient(135deg, #0B3B3D 0%, #087A80 100%); color: #ffffff; padding: 3rem 1.5rem 2rem; text-align: center; border-bottom: 4px solid #3FB8C0; }
+  .day-hero h1 { font-family: 'Fraunces', serif; font-size: 2.2rem; margin-bottom: 0.5rem; color: #ffffff; }
   .day-container { max-width: 900px; margin: 2rem auto; padding: 0 1.5rem; }
   .celta-stage { background: #ffffff; border-radius: 12px; border: 1px solid #e2e8f0; padding: 1.75rem; margin-bottom: 2rem; box-shadow: 0 4px 10px rgba(0,0,0,0.03); }
-  .stage-badge { background: #ebf8ff; color: #2b6cb0; font-weight: 800; font-size: 0.78rem; text-transform: uppercase; padding: 0.25rem 0.65rem; border-radius: 50px; display: inline-block; margin-bottom: 0.75rem; }
-  .celta-stage h2 { color: #1a365d; font-family: 'Lora', serif; margin-top: 0; font-size: 1.5rem; }
+  .stage-badge { background: #DFFAF8; color: #087A80; font-weight: 800; font-size: 0.78rem; text-transform: uppercase; padding: 0.25rem 0.65rem; border-radius: 50px; display: inline-block; margin-bottom: 0.75rem; }
+  .celta-stage h2 { color: #0B3B3D; font-family: 'Fraunces', serif; margin-top: 0; font-size: 1.5rem; }
   .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; margin: 1rem 0; }
   .box-a { background: #e6fffa; border-left: 4px solid #319795; padding: 1rem; border-radius: 6px; }
-  .box-b { background: #ebf8ff; border-left: 4px solid #3182ce; padding: 1rem; border-radius: 6px; }
+  .box-b { background: #DFFAF8; border-left: 4px solid #0CA2B0; padding: 1rem; border-radius: 6px; }
   .mnemonic-box { background: #fff8e1; border-left: 4px solid #f57f17; padding: 0.85rem 1rem; border-radius: 6px; margin-top: 1rem; font-weight: 600; }
   .ccq-list { line-height: 1.8; padding-left: 1.25rem; }
   .ccq-list li { margin-bottom: 1rem; }
   .practice-item { background: #f7fafc; border: 1px solid #e2e8f0; padding: 1rem; border-radius: 8px; margin-bottom: 0.75rem; }
-  details { background: #ebf8ff; border-radius: 6px; padding: 0.75rem 1rem; margin-top: 1rem; cursor: pointer; }
-  details summary { font-weight: 700; color: #1a365d; }
+  details { background: #DFFAF8; border-radius: 6px; padding: 0.75rem 1rem; margin-top: 1rem; cursor: pointer; }
+  details summary { font-weight: 700; color: #0B3B3D; }
   .nav-footer { display: flex; justify-content: space-between; align-items: center; margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #e2e8f0; }
-  .nav-btn { background: #2b6cb0; color: #ffffff; text-decoration: none; padding: 0.6rem 1.2rem; border-radius: 8px; font-weight: 700; }
-  .nav-btn:hover { background: #1a365d; }
+  .nav-btn { background: #087A80; color: #ffffff; text-decoration: none; padding: 0.6rem 1.2rem; border-radius: 8px; font-weight: 700; }
+  .nav-btn:hover { background: #0B3B3D; }
 
 /* cosy-dark-surface: these pages ship a light-only inline palette */
 @media (prefers-color-scheme: dark) {
@@ -52,9 +52,9 @@
   :is(.celta-stage, .stage-box, .rule-card, .card, .note-box, .tip-box) :is(h1,h2,h3,h4,h5,p,li,td,th,strong,b,em,label,small,span) {
     color: #e8f0e9 !important;
   }
-  :is(.stage-badge, .badge, .stage-tag) { background: #2a3b52 !important; color: #bcd4f5 !important; }
+  :is(.stage-badge, .badge, .stage-tag) { background: #143B3D !important; color: #BCE6E4 !important; }
   :is(.sd-sticky-header, .sd-jump-links, .topbar) { background: #1e241f !important; border-color: #3a463a !important; }
-  :is(.sd-jump-link, .sd-jump-links a, .topbar-nav a) { color: #cfe0f5 !important; background: transparent !important; }
+  :is(.sd-jump-link, .sd-jump-links a, .topbar-nav a) { color: #CDEDEB !important; background: transparent !important; }
   :is(.sd-jump-link.active, .sd-jump-links a.active) { background: #A83444 !important; color: #ffffff !important; }
   :is(.wrong, .error, .incorrect) { color: #e8a3a3 !important; }
   :is(.correct, .ok) { color: #9fd8b0 !important; }
@@ -81,8 +81,8 @@
 <header class="day-hero">
   <span style="background:rgba(255,255,255,0.2); padding:0.25rem 0.75rem; border-radius:50px; font-size:0.85rem; font-weight:700;">DAY 4 / 14 · GRAMMAR INTENSIVE</span>
   <h1>Will vs Be Going To vs Present Continuous for Future</h1>
-  <p style="max-width:700px; margin:0.5rem auto 1rem; color:#ebf8ff;">Master instant decisions and promises vs. pre-planned intentions vs. fixed calendar arrangements.</p>
-  <button type="button" class="print-btn no-print" onclick="window.print()" style="background:#ffffff; color:#1a365d; border:none; padding:0.5rem 1rem; border-radius:6px; font-weight:700; cursor:pointer;">🖨️ Print Day 4 Lesson</button>
+  <p style="max-width:700px; margin:0.5rem auto 1rem; color:#DFFAF8;">Master instant decisions and promises vs. pre-planned intentions vs. fixed calendar arrangements.</p>
+  <button type="button" class="print-btn no-print" onclick="window.print()" style="background:#ffffff; color:#0B3B3D; border:none; padding:0.5rem 1rem; border-radius:6px; font-weight:700; cursor:pointer;">🖨️ Print Day 4 Lesson</button>
 </header>
 
 <main class="day-container">
@@ -91,7 +91,7 @@
   <section id="stage1" class="celta-stage">
     <span class="stage-badge">Stage 1 · Elicitation</span>
     <h2>Analyze these three future forms:</h2>
-    <div style="background:#ebf8ff; border-left:4px solid #2b6cb0; padding:1rem; border-radius:6px; font-size:1.1rem; margin:1rem 0;">
+    <div style="background:#DFFAF8; border-left:4px solid #087A80; padding:1rem; border-radius:6px; font-size:1.1rem; margin:1rem 0;">
       1. Phone rings: "I'<strong>ll answer</strong> it!"<br>
       2. "I'm <strong>going to study</strong> computer science next year."<br>
       3. "I'm <strong>flying</strong> to Paris tomorrow at 9 AM (I have my ticket)."
@@ -114,7 +114,7 @@
         </ul>
       </div>
       <div class="box-b">
-        <h4 style="margin:0 0 0.5rem; color:#2b6cb0;">BE GOING TO vs PRESENT CONTINUOUS</h4>
+        <h4 style="margin:0 0 0.5rem; color:#087A80;">BE GOING TO vs PRESENT CONTINUOUS</h4>
         <p style="margin:0;"><strong>Be going to:</strong> Intentions/plans made prior to speaking OR predictions based on clear visual evidence.</p>
         <p style="margin:0.5rem 0 0;"><strong>Present Continuous:</strong> Fixed future arrangements with a specific time/place/person already booked.</p>
         <ul style="margin:0.5rem 0 0; padding-left:1.2rem;">

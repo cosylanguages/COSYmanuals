@@ -53,5 +53,5 @@
 
 /* Chrome Navigation & Branding Overrides */
 .topbar, .topbar-nav, .logo-badge, .private-tag {
-  --chrome-accent: var(--cosy-manuals-accent, #6b202b);
+  --chrome-accent: var(--cosy-manuals-accent, #0CA2B0);
 }

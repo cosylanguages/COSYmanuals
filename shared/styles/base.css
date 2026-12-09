@@ -35,13 +35,13 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 a {
-  color: var(--cosy-manuals-accent, #6b202b);
+  color: var(--cosy-manuals-accent, #0CA2B0);
   text-decoration: none;
   transition: color 0.2s ease;
 }
 
 a:hover {
-  color: var(--cosy-manuals-accent-hover, #521821);
+  color: var(--cosy-manuals-accent-hover, #0A8A96);
   text-decoration: underline;
 }
 
