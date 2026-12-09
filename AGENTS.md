@@ -123,8 +123,9 @@ Seven such links were repaired during the A1 completion; check new pages for the
   "one shell / many manuals" work.
 - Do **not** re-root content to `manuals/<skill>/...`: URLs, relative asset depth and
   COSYplatform deep links depend on language-first `manuals/<lang>/<kind>/<level>/`.
-- Accent colour is burgundy `#6b202b` in `shared/css/tokens.css`; `#0abbb5` is absent and
-  fails WCAG AA as text (2.39:1). Recolouring is an ecosystem rebrand, not a token edit.
+- Accent colour is brand teal `#0CA2B0` in `shared/css/tokens.css` (ecosystem rebrand,
+  2026-12). `#0abbb5` is the logo/signal teal and fails WCAG AA as text (2.39:1); the
+  accent uses `#0CA2B0` (3.08:1 — passes AA for large text/UI, not body text).
 - Two page renderers exist (Python `fr_topic_build` batch scripts, and
   `shared/studio/manual-core.js`); they can drift. Consolidation is a tracked decision.
 
