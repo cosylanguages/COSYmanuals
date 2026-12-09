@@ -19,6 +19,12 @@ import sys
 import logging
 from pathlib import Path
 
+try:
+    import general_md_ui as G
+except ImportError:  # when invoked from another working directory
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import general_md_ui as G
+
 logging.basicConfig(level=logging.WARNING)
 
 def parse_teacher_notes(text):
@@ -218,9 +224,9 @@ def generate_grammar_manual(curriculum_data):
         units = []
 
     lines = []
-    lines.append(f"# {lang.upper()} Grammar Manual — {course_type.title()} ({level.upper()})")
+    lines.append(f"# {lang.upper()} {G.t(lang, 'm_grammar')} — {G.t(lang, 'general') if course_type.lower() == 'general' else course_type.title()} ({level.upper()})")
     lines.append("")
-    lines.append("> **Derived Manual Document**: Extracted automatically from COSYplatform curriculum source dataset. Do not hand-edit directly.")
+    lines.append(G.t(lang, 'derived'))
     lines.append("")
 
     for unit in units:
@@ -228,7 +234,7 @@ def generate_grammar_manual(curriculum_data):
             continue
         unit_num = unit.get("unit", "")
         unit_title = str(unit.get("title") or "")
-        lines.append(f"## Unit {unit_num}: {unit_title}")
+        lines.append(f"## {G.t(lang, 'unit')} {unit_num}: {unit_title}")
         lines.append("")
 
         lessons = unit.get("lessons")
@@ -244,10 +250,10 @@ def generate_grammar_manual(curriculum_data):
             if not isinstance(grammar_list, list):
                 grammar_list = []
 
-            lines.append(f"### Lesson {les_num}: {les_title}")
+            lines.append(f"### {G.t(lang, 'lesson')} {les_num}: {les_title}")
             lines.append("")
             if grammar_list:
-                lines.append("**Grammar Focus Points:**")
+                lines.append(G.t(lang, 'gfp'))
                 for item in grammar_list:
                     if item:
                         lines.append(f"- {item}")
@@ -258,7 +264,7 @@ def generate_grammar_manual(curriculum_data):
                 notes = parse_teacher_notes(teacher_notes)
                 rendered_notes = render_teacher_notes_md(notes)
                 if rendered_notes:
-                    lines.append("**Teaching Notes & Rules:**")
+                    lines.append(G.t(lang, 'notes'))
                     lines.append(rendered_notes)
                     lines.append("")
 
@@ -387,9 +393,9 @@ def generate_vocabulary_manual(curriculum_data):
         units = []
 
     lines = []
-    lines.append(f"# {lang.upper()} Vocabulary Manual — {course_type.title()} ({level.upper()})")
+    lines.append(f"# {lang.upper()} {G.t(lang, 'm_vocab')} — {G.t(lang, 'general') if course_type.lower() == 'general' else course_type.title()} ({level.upper()})")
     lines.append("")
-    lines.append("> **Derived Manual Document**: Extracted automatically from COSYplatform curriculum source dataset. Do not hand-edit directly.")
+    lines.append(G.t(lang, 'derived'))
     lines.append("")
 
     for unit in units:
@@ -397,7 +403,7 @@ def generate_vocabulary_manual(curriculum_data):
             continue
         unit_num = unit.get("unit", "")
         unit_title = str(unit.get("title") or "")
-        lines.append(f"## Unit {unit_num}: {unit_title}")
+        lines.append(f"## {G.t(lang, 'unit')} {unit_num}: {unit_title}")
         lines.append("")
 
         lessons = unit.get("lessons")
@@ -413,10 +419,10 @@ def generate_vocabulary_manual(curriculum_data):
             if not isinstance(vocab_list, list):
                 vocab_list = []
 
-            lines.append(f"### Lesson {les_num}: {les_title}")
+            lines.append(f"### {G.t(lang, 'lesson')} {les_num}: {les_title}")
             lines.append("")
             if vocab_list:
-                lines.append("**Target Vocabulary:**")
+                lines.append(G.t(lang, 'target'))
                 for item in vocab_list:
                     if item:
                         lines.append(f"- `{item}`")
@@ -427,7 +433,7 @@ def generate_vocabulary_manual(curriculum_data):
                 notes = parse_teacher_notes(teacher_notes)
                 rendered_notes = render_teacher_notes_md(notes)
                 if rendered_notes:
-                    lines.append("**Teaching Notes & Rules:**")
+                    lines.append(G.t(lang, 'notes'))
                     lines.append(rendered_notes)
                     lines.append("")
 
@@ -556,9 +562,9 @@ def generate_communication_manual(curriculum_data):
         units = []
 
     lines = []
-    lines.append(f"# {lang.upper()} Communication & Practice Manual — {course_type.title()} ({level.upper()})")
+    lines.append(f"# {lang.upper()} {G.t(lang, 'm_comm')} — {G.t(lang, 'general') if course_type.lower() == 'general' else course_type.title()} ({level.upper()})")
     lines.append("")
-    lines.append("> **Derived Manual Document**: Extracted automatically from COSYplatform curriculum source dataset. Do not hand-edit directly.")
+    lines.append(G.t(lang, 'derived'))
     lines.append("")
 
     for unit in units:
@@ -566,7 +572,7 @@ def generate_communication_manual(curriculum_data):
             continue
         unit_num = unit.get("unit", "")
         unit_title = str(unit.get("title") or "")
-        lines.append(f"## Unit {unit_num}: {unit_title}")
+        lines.append(f"## {G.t(lang, 'unit')} {unit_num}: {unit_title}")
         lines.append("")
 
         lessons = unit.get("lessons")
@@ -583,7 +589,7 @@ def generate_communication_manual(curriculum_data):
             if not isinstance(growing_task, dict):
                 growing_task = {}
 
-            lines.append(f"### Lesson {les_num}: {les_title}")
+            lines.append(f"### {G.t(lang, 'lesson')} {les_num}: {les_title}")
             lines.append("")
 
             self_portrait = growing_task.get("selfPortrait")
@@ -593,12 +599,12 @@ def generate_communication_manual(curriculum_data):
             has_dialogue = isinstance(dialogue, str) and bool(dialogue.strip())
 
             if has_self_portrait or has_dialogue:
-                lines.append("**Communicative Dialogue & Production Tasks:**")
+                lines.append(G.t(lang, 'comm_tasks'))
                 lines.append("")
                 if has_self_portrait:
-                    lines.append(f"- **Self-Portrait**: {self_portrait.strip()}")
+                    lines.append(f"- {G.t(lang, 'self_portrait')}: {self_portrait.strip()}")
                 if has_dialogue:
-                    lines.append("- **Dialogue Practice**:")
+                    lines.append(f"- {G.t(lang, 'dialogue_practice')}:")
                     lines.append("```text")
                     lines.append(dialogue.strip())
                     lines.append("```")
@@ -609,7 +615,7 @@ def generate_communication_manual(curriculum_data):
                 notes = parse_teacher_notes(teacher_notes)
                 rendered_notes = render_teacher_notes_md(notes)
                 if rendered_notes:
-                    lines.append("**Teaching Notes & Rules:**")
+                    lines.append(G.t(lang, 'notes'))
                     lines.append(rendered_notes)
                     lines.append("")
 
@@ -741,17 +747,18 @@ def generate_readme(curriculum_data):
     level = str(curriculum_data.get("level") or "A1")
 
     lines = []
-    lines.append(f"# {lang.upper()} {course_type.title()} Manual ({level.upper()})")
+    _rm_title = G.t(lang, 'rm_general_manual') if course_type.lower() == 'general' else f"{course_type.title()} Manual"
+    lines.append(f"# {lang.upper()} {_rm_title} ({level.upper()})")
     lines.append("")
-    lines.append(f"This folder contains derived lesson manuals for **{lang.upper()} - {course_type.title()} - {level.upper()}**.")
+    lines.append(G.t(lang, 'rm_folder', code=lang.upper(), general=(G.t(lang, 'general') if course_type.lower() == 'general' else course_type.title()), level=level.upper()))
     lines.append("")
-    lines.append("## Available Manual Documents")
-    lines.append("- 📖 [`grammar.html`](./grammar.html) / [`grammar.md`](./grammar.md) - Grammar rules, explanations, and structures.")
-    lines.append("- 🗂️ [`vocabulary.html`](./vocabulary.html) / [`vocabulary.md`](./vocabulary.md) - Thematic vocabulary lists and key phrases.")
-    lines.append("- 💬 [`communication.html`](./communication.html) / [`communication.md`](./communication.md) - Communicative tasks, dialogues, and adaptations.")
+    lines.append(G.t(lang, 'rm_avail'))
+    lines.append(G.t(lang, 'rm_b1'))
+    lines.append(G.t(lang, 'rm_b2'))
+    lines.append(G.t(lang, 'rm_b3'))
     lines.append("")
     lines.append("---")
-    lines.append("*Generated automatically by `scripts/extract_manuals.py` from COSYplatform curriculum files.*")
+    lines.append(G.t(lang, 'rm_gen'))
     return "\n".join(lines)
 
 
