@@ -1,15 +1,15 @@
-# TT Communication & Practice Manual — General (A1)
+# Аралашу кулланмасы TT — Гомуми (A1)
 
-> **Derived Manual Document**: Extracted automatically from COSYplatform curriculum source dataset. Do not hand-edit directly.
+> **Чыгарылган кулланма документы**: COSYplatform уку программасы мәгълүматларыннан автоматик рәвештә чыгарылган. Кул белән турыдан-туры үзгәртмәгез.
 
 ## Беренче адымнар (A1)
 
 ### Lesson 1: Сәлам һәм Рәхим итегез
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-001`
+- **Дәрес коды:** `RU-001`
 - **Goal (Can-Do):** Может приветствовать людей и прощаться
-- **Pronunciation Focus:**
+- **Әйтелешкә игътибар:**
   - **Русский алфавит (Кириллица)**: В русском алфавите 33 буквы. Некоторые звучат как в английском, другие — нет.
     - *Examples:* `А` /a/, `Б` /b/, `В` /v/, `Г` /ɡ/, `Д` /d/, `Е` /je/, `Ё` /jo/, `Ж` /ʐ/, `З` /z/, `И` /i/, `Й` /j/, `К` /k/, `Л` /l/, `М` /m/, `Н` /n/, `О` /o/, `П` /p/, `Р` /r/, `С` /s/, `Т` /t/, `У` /u/, `Ф` /f/, `Х` /x/, `Ц` /ts/, `Ч` /tɕ/, `Ш` /ʂ/, `Щ` /ɕː/, `Ъ` -, `Ы` /ɨ/, `Ь` -, `Э` /e/, `Ю` /ju/, `Я` /ja/
     - *Note:* Кириллица может показаться сложной, но она очень логична. Как только вы выучите буквы, вы сможете прочитать любое русское слово!
@@ -19,9 +19,9 @@
 ### Lesson 2: Синең исемең ничек?
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-002`
+- **Дәрес коды:** `RU-002`
 - **Goal (Can-Do):** Может представиться
-- **Pronunciation Focus:**
+- **Әйтелешкә игътибар:**
   - **Редукция гласных (О)**: Безударная 'О' произносится как 'А'.
     - *Examples:* `хорошо` /xərɐˈʂo/, `молоко` /məlɐˈko/, `Россия` /rɐˈsʲijə/
     - *Note:* Слушайте ударение — это меняет звук 'О'!
@@ -31,9 +31,9 @@
 ### Lesson 3: Саннар 1-20
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-003`
+- **Дәрес коды:** `RU-003`
 - **Goal (Can-Do):** Может считать от 1 до 20
-- **Pronunciation Focus:**
+- **Әйтелешкә игътибар:**
   - **Оглушение согласных**: Звонкие согласные на конце слова становятся глухими (Б→П, В→Ф, Г→К, Д→Т, Ж→Ш, З→С).
     - *Examples:* `хлеб` /xlʲep/, `город` /ˈɡorət/, `друг` /druk/
 - **Notes:**
@@ -42,9 +42,9 @@
 ### Lesson 4: Минимальные пары: Мягкость
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-004`
+- **Дәрес коды:** `RU-004`
 - **Goal (Can-Do):** Может различать твердые и мягкие звуки
-- **Pronunciation Focus:**
+- **Әйтелешкә игътибар:**
   - **Твердые и мягкие согласные**: Мягкий знак (Ь) делает предыдущую согласную мягкой.
     - *Examples:* `мат` /mat/ ↔ `мать` /matʲ/, `брат` /brat/ ↔ `брать` /bratʲ/, `угол` /ˈuɡəl/ ↔ `уголь` /ˈuɡəlʲ/
     - *Note:* Разница между твердыми и мягкими согласными очень важна! Например, 'мат' — это нехорошее слово, а 'мать' — это мама.
@@ -54,9 +54,9 @@
 ### Lesson 5: Төп фразалар
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-005`
+- **Дәрес коды:** `RU-005`
 - **Goal (Can-Do):** Может использовать базовые вежливые фразы
-- **Pronunciation Focus:**
+- **Әйтелешкә игътибар:**
   - **Интонация**: В вопросах без вопросительного слова тон резко повышается на ударном слоге слова, к которому относится вопрос.
     - *Examples:* `Это стол?` /ˈetə stoɫ?/, `Ты дома?` /tɨ ˈdomə?/
 - **Notes:**
@@ -67,10 +67,10 @@
 ### Lesson 1: Сәлам! Синең исемең ничек?
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-01`
+- **Дәрес коды:** `RU-01`
 - **Goal (Can-Do):** Может здороваться и называть свое имя
-- **Pronunciation Focus:**
-  - **The Cyrillic Alphabet — Vowels**: Russian has 10 vowels, which can be hard or soft.
+- **Әйтелешкә игътибар:**
+  - **Кириллица әлифбасы — Сузыклар**: Рус телендә 10 сузык бар, алар каты яки йомшак була ала.
     - *Examples:* `мама` /a/, `кот` /o/, `вид` /i/
     - *Note:* Русские гласные очень четкие под ударением, но сильно меняются в безударном положении. Это одна из главных сложностей для иностранцев.
 - **Notes:**
@@ -84,12 +84,12 @@
 ### Lesson 2: Мин кем? Минем эш
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-02`
+- **Дәрес коды:** `RU-02`
 - **Goal (Can-Do):** Может говорить о своей работе
-- **Pronunciation Focus:**
-  - **Vowel Reduction: The 'O'**: When 'O' is not stressed, it sounds like 'A'.
+- **Әйтелешкә игътибар:**
+  - **Сузык кыскаруы: 'O'**: 'O' басымсыз булса, 'A' кебек ишетелә.
     - *Examples:* `молоко` /ma.la.'ko/, `хорошо` /xa.ra.'ʃo/, `окна` /'o.kna/
-    - *Note:* Listen for the stress! Only the stressed 'O' sounds like 'O'.
+    - *Note:* Басымга игътибар итегез! Тик басымлы 'O' гына 'O' кебек ишетелә.
 - **Notes:**
   - speaking: "Рассказать о своей профессии"
   - listening: "Описание разных профессий"
@@ -101,10 +101,10 @@
 ### Lesson 3: Минем өем һәм минем шәһәрем
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-03`
+- **Дәрес коды:** `RU-03`
 - **Goal (Can-Do):** Может описать свое жилье
-- **Pronunciation Focus:**
-  - **The Sound 'Ы'**: A unique Russian sound. Imagine someone hit you in the stomach!
+- **Әйтелешкә игътибар:**
+  - **'Ы' авазы**: Үзенчәлекле рус авазы. Кешенең корсагына сукканын күз алдында китерегез!
     - *Examples:* `мы` /ɨ/, `ты` /tɨ/, `вы` /vɨ/
     - *Note:* Чтобы произнести 'Ы', отодвиньте язык назад, как будто хотите сказать 'И', но глубже в горле.
 - **Notes:**
@@ -118,7 +118,7 @@
 ### Lesson 4: Минем гаиләм
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-04`
+- **Дәрес коды:** `RU-04`
 - **Goal (Can-Do):** Может представить членов семьи
 - **Notes:**
   - speaking: "Рассказать о своей семье по фото"
@@ -131,7 +131,7 @@
 ### Lesson 5: Сколько это стоит? (Деньги)
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-05`
+- **Дәрес коды:** `RU-05`
 - **Goal (Can-Do):** Может совершать простые покупки
 - **Notes:**
   - speaking: "Покупки в магазине (ролевая игра)"
@@ -144,7 +144,7 @@
 ### Lesson 6: Иртәнге аш, төшкө аш һәм кичке аш
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-06`
+- **Дәрес коды:** `RU-06`
 - **Goal (Can-Do):** Может заказать еду и напитки
 - **Notes:**
   - speaking: "Заказать еду в ресторане"
@@ -157,7 +157,7 @@
 ### Lesson 7: Как вы себя чувствуете?
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-07`
+- **Дәрес коды:** `RU-07`
 - **Goal (Can-Do):** Может выразить простую физическую боль
 - **Notes:**
   - speaking: "Объяснить симптомы врачу"
@@ -170,7 +170,7 @@
 ### Lesson 8: Мой компьютер и телефон
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-08`
+- **Дәрес коды:** `RU-08`
 - **Goal (Can-Do):** Может говорить о своих цифровых привычках
 - **Notes:**
   - speaking: "Рассказать об использовании гаджетов"
@@ -183,7 +183,7 @@
 ### Lesson 9: Шимбә көнне нишлисез?
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-09`
+- **Дәрес коды:** `RU-09`
 - **Goal (Can-Do):** Может говорить о своем досуге
 - **Notes:**
   - speaking: "Поделиться планами на выходные"
@@ -196,7 +196,7 @@
 ### Lesson 10: Ревизия 1 — Моя жизнь
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-10`
+- **Дәрес коды:** `RU-10`
 - **Goal (Can-Do):** Владеет базовыми навыками выживания на русском
 - **Notes:**
   - speaking: "Итоговый рассказ о себе (3 минуты)"
@@ -211,70 +211,70 @@
 ### Lesson 1: Кичә нишләдегез?
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-11`
+- **Дәрес коды:** `RU-11`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 2: Сез кайда тугансыз?
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-12`
+- **Дәрес коды:** `RU-12`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 3: Минем укуым
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-13`
+- **Дәрес коды:** `RU-13`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 4: Минем кечкенә булганда
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-14`
+- **Дәрес коды:** `RU-14`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 5: Минем беренче эшем
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-15`
+- **Дәрес коды:** `RU-15`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 6: Элек һәм хәзер
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-16`
+- **Дәрес коды:** `RU-16`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 7: Кызыклы хәл
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-17`
+- **Дәрес коды:** `RU-17`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 8: Минем иске гадәтләрем
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-18`
+- **Дәрес коды:** `RU-18`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 9: Ул әйтте...
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-19`
+- **Дәрес коды:** `RU-19`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 10: Ревизия 2 — Прошлое
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-20`
+- **Дәрес коды:** `RU-20`
 - **Notes:**
   - lessons_count: 1
 
@@ -283,70 +283,70 @@
 ### Lesson 1: Кич белән нишләячәксез?
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-21`
+- **Дәрес коды:** `RU-21`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 2: Минем ял планнарым
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-22`
+- **Дәрес коды:** `RU-22`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 3: Һава торошы
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-23`
+- **Дәрес коды:** `RU-23`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 4: Мин барырга телим...
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-24`
+- **Дәрес коды:** `RU-24`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 5: Минем хыялларым
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-25`
+- **Дәрес коды:** `RU-25`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 6: Киләчәктәге дөнья
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-26`
+- **Дәрес коды:** `RU-26`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 7: Минем вәгъдәләрем
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-27`
+- **Дәрес коды:** `RU-27`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 8: Офиста очрашу
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-28`
+- **Дәрес коды:** `RU-28`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 9: Әгәр кояш булса...
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-29`
+- **Дәрес коды:** `RU-29`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 10: Ревизия 3 — Будущее
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-30`
+- **Дәрес коды:** `RU-30`
 - **Notes:**
   - lessons_count: 1
 
@@ -355,70 +355,70 @@
 ### Lesson 1: Шәһәрме яисә авылмы?
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-31`
+- **Дәрес коды:** `RU-31`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 2: Иң матур урын
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-32`
+- **Дәрес коды:** `RU-32`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 3: Я думаю, что... (Мнение)
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-33`
+- **Дәрес коды:** `RU-33`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 4: Кеше, кайсы...
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-34`
+- **Дәрес коды:** `RU-34`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 5: Татар традицияләре
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-35`
+- **Дәрес коды:** `RU-35`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 6: Татарстанда бәйрәмнәр
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-36`
+- **Дәрес коды:** `RU-36`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 7: Кунакта
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-37`
+- **Дәрес коды:** `RU-37`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 8: Экология
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-38`
+- **Дәрес коды:** `RU-38`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 9: Минем дусларым
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-39`
+- **Дәрес коды:** `RU-39`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 10: Ревизия 4 — Мнения
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-40`
+- **Дәрес коды:** `RU-40`
 - **Notes:**
   - lessons_count: 1
 
@@ -427,69 +427,69 @@
 ### Lesson 1: Эш турында сөйләшү
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-41`
+- **Дәрес коды:** `RU-41`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 2: Минем тарихым
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-42`
+- **Дәрес коды:** `RU-42`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 3: Этикет һәм әдәплелек
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-43`
+- **Дәрес коды:** `RU-43`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 4: Яңалыклар уку
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-44`
+- **Дәрес коды:** `RU-44`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 5: Идиомалар һәм сленг
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-45`
+- **Дәрес коды:** `RU-45`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 6: Тел биргә әзерлек
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-46`
+- **Дәрес коды:** `RU-46`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 7: A1 Грамматика ревизиясе
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-47`
+- **Дәрес коды:** `RU-47`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 8: A1 Лексика ревизиясе
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-48`
+- **Дәрес коды:** `RU-48`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 9: Пробный A1 тесты
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-49`
+- **Дәрес коды:** `RU-49`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 10: Финаль тест һәм планнар
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-50`
+- **Дәрес коды:** `RU-50`
 - **Notes:**
   - lessons_count: 1

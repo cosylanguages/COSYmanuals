@@ -1,11 +1,11 @@
-# BA General Manual (B2)
+# BA Дөйөм ҡулланмаһы (B2)
 
-This folder contains derived lesson manuals for **BA - General - B2**.
+Был папкала **BA - Дөйөм - B2** өсөн сығарылған дәрес ҡулланмалары бар.
 
-## Available Manual Documents
-- 📖 [`grammar.html`](./grammar.html) / [`grammar.md`](./grammar.md) - Grammar rules, explanations, and structures.
-- 🗂️ [`vocabulary.html`](./vocabulary.html) / [`vocabulary.md`](./vocabulary.md) - Thematic vocabulary lists and key phrases.
-- 💬 [`communication.html`](./communication.html) / [`communication.md`](./communication.md) - Communicative tasks, dialogues, and adaptations.
+## Мөмкин булған ҡулланма документтары
+- 📖 [`grammar.html`](./grammar.html) / [`grammar.md`](./grammar.md) - Грамматика ҡағиҙәләре, аңлатмалар һәм структуралар.
+- 🗂️ [`vocabulary.html`](./vocabulary.html) / [`vocabulary.md`](./vocabulary.md) - Тематик һүҙлектәр һәм төп фразалар.
+- 💬 [`communication.html`](./communication.html) / [`communication.md`](./communication.md) - Аралашыу биремдәре, диалогтар һәм яраҡлаштырыу.
 
 ---
-*Generated automatically by `scripts/extract_manuals.py` from COSYplatform curriculum files.*
+*`scripts/extract_manuals.py` тарафынан COSYplatform уҡыу программаһы файлдарынан автоматик рәүештә эшләнгән.*

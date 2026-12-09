@@ -1,18 +1,18 @@
-# BA Grammar Manual — General (A1)
+# Грамматика ҡулланмаһы BA — Дөйөм (A1)
 
-> **Derived Manual Document**: Extracted automatically from COSYplatform curriculum source dataset. Do not hand-edit directly.
+> **Сығарылған ҡулланма документы**: COSYplatform уҡыу программаһы мәғлүмәттәренән автоматик рәүештә сығарылған. Ҡул менән туранан-тура үҙгәртмәгеҙ.
 
 ## Беренсе аҙымдар (A1)
 
 ### Lesson 1: Сәләм һәм Рәхим итегеҙ
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Личные местоимения + Глагол "быть" (опущение в настоящем времени)
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-001`
+- **Дәрес коды:** `RU-001`
 - **Goal (Can-Do):** Может приветствовать людей и прощаться
-- **Pronunciation Focus:**
+- **Әйтелешкә иғтибар:**
   - **Русский алфавит (Кириллица)**: В русском алфавите 33 буквы. Некоторые звучат как в английском, другие — нет.
     - *Examples:* `А` /a/, `Б` /b/, `В` /v/, `Г` /ɡ/, `Д` /d/, `Е` /je/, `Ё` /jo/, `Ж` /ʐ/, `З` /z/, `И` /i/, `Й` /j/, `К` /k/, `Л` /l/, `М` /m/, `Н` /n/, `О` /o/, `П` /p/, `Р` /r/, `С` /s/, `Т` /t/, `У` /u/, `Ф` /f/, `Х` /x/, `Ц` /ts/, `Ч` /tɕ/, `Ш` /ʂ/, `Щ` /ɕː/, `Ъ` -, `Ы` /ɨ/, `Ь` -, `Э` /e/, `Ю` /ju/, `Я` /ja/
     - *Note:* Кириллица может показаться сложной, но она очень логична. Как только вы выучите буквы, вы сможете прочитать любое русское слово!
@@ -21,13 +21,13 @@
 
 ### Lesson 2: Һинең исемең нисек?
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Конструкция "Меня зовут..."
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-002`
+- **Дәрес коды:** `RU-002`
 - **Goal (Can-Do):** Может представиться
-- **Pronunciation Focus:**
+- **Әйтелешкә иғтибар:**
   - **Редукция гласных (О)**: Безударная 'О' произносится как 'А'.
     - *Examples:* `хорошо` /xərɐˈʂo/, `молоко` /məlɐˈko/, `Россия` /rɐˈsʲijə/
     - *Note:* Слушайте ударение — это меняет звук 'О'!
@@ -36,13 +36,13 @@
 
 ### Lesson 3: Һандар 1-20
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Род имен существительных (введение)
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-003`
+- **Дәрес коды:** `RU-003`
 - **Goal (Can-Do):** Может считать от 1 до 20
-- **Pronunciation Focus:**
+- **Әйтелешкә иғтибар:**
   - **Оглушение согласных**: Звонкие согласные на конце слова становятся глухими (Б→П, В→Ф, Г→К, Д→Т, Ж→Ш, З→С).
     - *Examples:* `хлеб` /xlʲep/, `город` /ˈɡorət/, `друг` /druk/
 - **Notes:**
@@ -50,13 +50,13 @@
 
 ### Lesson 4: Минималь парҙар: Йомшаҡлыҡ
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Базовая структура предложения
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-004`
+- **Дәрес коды:** `RU-004`
 - **Goal (Can-Do):** Может различать твердые и мягкие звуки
-- **Pronunciation Focus:**
+- **Әйтелешкә иғтибар:**
   - **Твердые и мягкие согласные**: Мягкий знак (Ь) делает предыдущую согласную мягкой.
     - *Examples:* `мат` /mat/ ↔ `мать` /matʲ/, `брат` /brat/ ↔ `брать` /bratʲ/, `угол` /ˈuɡəl/ ↔ `уголь` /ˈuɡəlʲ/
     - *Note:* Разница между твердыми и мягкими согласными очень важна! Например, 'мат' — это нехорошее слово, а 'мать' — это мама.
@@ -65,13 +65,13 @@
 
 ### Lesson 5: Төп фразалар
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Вежливые просьбы (Скажите, пожалуйста)
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-005`
+- **Дәрес коды:** `RU-005`
 - **Goal (Can-Do):** Может использовать базовые вежливые фразы
-- **Pronunciation Focus:**
+- **Әйтелешкә иғтибар:**
   - **Интонация**: В вопросах без вопросительного слова тон резко повышается на ударном слоге слова, к которому относится вопрос.
     - *Examples:* `Это стол?` /ˈetə stoɫ?/, `Ты дома?` /tɨ ˈdomə?/
 - **Notes:**
@@ -81,14 +81,14 @@
 
 ### Lesson 1: Сәләм! Һинең исемең нисек?
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Алфавит + Личные местоимения + Нулевая связка
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-01`
+- **Дәрес коды:** `RU-01`
 - **Goal (Can-Do):** Может здороваться и называть свое имя
-- **Pronunciation Focus:**
-  - **The Cyrillic Alphabet — Vowels**: Russian has 10 vowels, which can be hard or soft.
+- **Әйтелешкә иғтибар:**
+  - **Кириллица әлифбаһы — Һуҙынҡылар**: Урыҫ телендә 10 һуҙынҡы бар, улар ҡаты йәки йомшаҡ була ала.
     - *Examples:* `мама` /a/, `кот` /o/, `вид` /i/
     - *Note:* Русские гласные очень четкие под ударением, но сильно меняются в безударном положении. Это одна из главных сложностей для иностранцев.
 - **Notes:**
@@ -101,16 +101,16 @@
 
 ### Lesson 2: Мин кем? Минең эш
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Род существительных + Профессии
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-02`
+- **Дәрес коды:** `RU-02`
 - **Goal (Can-Do):** Может говорить о своей работе
-- **Pronunciation Focus:**
-  - **Vowel Reduction: The 'O'**: When 'O' is not stressed, it sounds like 'A'.
+- **Әйтелешкә иғтибар:**
+  - **Һуҙынҡы ҡыҫҡарыуы: 'O'**: 'O' баҫымһыҙ булһа, 'A' кеүек ишетелә.
     - *Examples:* `молоко` /ma.la.'ko/, `хорошо` /xa.ra.'ʃo/, `окна` /'o.kna/
-    - *Note:* Listen for the stress! Only the stressed 'O' sounds like 'O'.
+    - *Note:* Баҫымға иғтибар итегеҙ! Тик баҫымлы 'O' ғына 'O' кеүек ишетелә.
 - **Notes:**
   - speaking: "Рассказать о своей профессии"
   - listening: "Описание разных профессий"
@@ -121,14 +121,14 @@
 
 ### Lesson 3: Минең өйөм һәм минең ҡалам
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Притяжательные местоиμεния (мой, твой, его)
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-03`
+- **Дәрес коды:** `RU-03`
 - **Goal (Can-Do):** Может описать свое жилье
-- **Pronunciation Focus:**
-  - **The Sound 'Ы'**: A unique Russian sound. Imagine someone hit you in the stomach!
+- **Әйтелешкә иғтибар:**
+  - **'Ы' өнө**: Үҙенсәлекле урыҫ өнө. Кешенең ҡорһағына һуҡҡанын күҙ алдына килтерегеҙ!
     - *Examples:* `мы` /ɨ/, `ты` /tɨ/, `вы` /vɨ/
     - *Note:* Чтобы произнести 'Ы', отодвиньте язык назад, как будто хотите сказать 'И', но глубже в горле.
 - **Notes:**
@@ -141,11 +141,11 @@
 
 ### Lesson 4: Минең ғаиләм
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Род существительных (повторение) + Семья
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-04`
+- **Дәрес коды:** `RU-04`
 - **Goal (Can-Do):** Может представить членов семьи
 - **Notes:**
   - speaking: "Рассказать о своей семье по фото"
@@ -157,11 +157,11 @@
 
 ### Lesson 5: Сколько это стоит? (Деньги)
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Числа 1-100 + Вопрос "Сколько?"
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-05`
+- **Дәрес коды:** `RU-05`
 - **Goal (Can-Do):** Может совершать простые покупки
 - **Notes:**
   - speaking: "Покупки в магазине (ролевая игра)"
@@ -173,11 +173,11 @@
 
 ### Lesson 6: Иртәнге аш, төшкө аш һәм киске аш
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Винительный падеж (начало) — объекты
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-06`
+- **Дәрес коды:** `RU-06`
 - **Goal (Can-Do):** Может заказать еду и напитки
 - **Notes:**
   - speaking: "Заказать еду в ресторане"
@@ -189,11 +189,11 @@
 
 ### Lesson 7: Как вы себя чувствуете?
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Конструкция "У меня болит..."
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-07`
+- **Дәрес коды:** `RU-07`
 - **Goal (Can-Do):** Может выразить простую физическую боль
 - **Notes:**
   - speaking: "Объяснить симптомы врачу"
@@ -205,11 +205,11 @@
 
 ### Lesson 8: Мой компьютер и телефон
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Глаголы 1-го спряжения (повторение)
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-08`
+- **Дәрес коды:** `RU-08`
 - **Goal (Can-Do):** Может говорить о своих цифровых привычках
 - **Notes:**
   - speaking: "Рассказать об использовании гаджетов"
@@ -221,11 +221,11 @@
 
 ### Lesson 9: Шәмбе көндө ни эшләйһегеҙ?
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Настоящее время (смешанные глаголы)
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-09`
+- **Дәрес коды:** `RU-09`
 - **Goal (Can-Do):** Может говорить о своем досуге
 - **Notes:**
   - speaking: "Поделиться планами на выходные"
@@ -237,11 +237,11 @@
 
 ### Lesson 10: Ревизия 1 — Моя жизнь
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Итоги: Настоящее время, род и притяжательные
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-10`
+- **Дәрес коды:** `RU-10`
 - **Goal (Can-Do):** Владеет базовыми навыками выживания на русском
 - **Notes:**
   - speaking: "Итоговый рассказ о себе (3 минуты)"
@@ -255,101 +255,101 @@
 
 ### Lesson 1: Кисә ни эшләнегеҙ?
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Прошедшее время
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-11`
+- **Дәрес коды:** `RU-11`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 2: Һеҙ ҡайҙα тыуғанһығыҙ?
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Предложный падеж
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-12`
+- **Дәрес коды:** `RU-12`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 3: Минең уҡыуым
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Глаголы прошлого времени
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-13`
+- **Дәрес коды:** `RU-13`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 4: Мин бәләкәй булғанда
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Описание прошлого
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-14`
+- **Дәрес коды:** `RU-14`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 5: Минең беренсе эшем
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Профессии в прошлом
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-15`
+- **Дәрес коды:** `RU-15`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 6: Элек һәм хәҙер
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Сравнение времен
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-16`
+- **Дәрес коды:** `RU-16`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 7: Ҡыҙыҡлы хәл
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Рассказ о событии
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-17`
+- **Дәрес коды:** `RU-17`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 8: Минең иҫке ғәҙәттәрем
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Регулярные действия в прошлом
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-18`
+- **Дәрес коды:** `RU-18`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 9: Ул әйтте...
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Косвенная речь (просто)
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-19`
+- **Дәрес коды:** `RU-19`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 10: Ревизия 2 — Прошлое
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Итоги по прошедшему времени
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-20`
+- **Дәрес коды:** `RU-20`
 - **Notes:**
   - lessons_count: 1
 
@@ -357,101 +357,101 @@
 
 ### Lesson 1: Кискеһен ни эшләйәсәкһегеҙ?
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Будущее время
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-21`
+- **Дәрес коды:** `RU-21`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 2: Минең ял пландарым
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Куда? (направление)
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-22`
+- **Дәрес коды:** `RU-22`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 3: Һауа торошо
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Безличные конструкции
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-23`
+- **Дәрес коды:** `RU-23`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 4: Мин барырға теләйем...
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Глаголы движения (начало)
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-24`
+- **Дәрес коды:** `RU-24`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 5: Минең хыялдарым
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Конструкция "Я хотел бы"
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-25`
+- **Дәрес коды:** `RU-25`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 6: Киләсәктәге донъя
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Прогнозы
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-26`
+- **Дәрес коды:** `RU-26`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 7: Минең вәғәҙәләрем
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Намерения
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-27`
+- **Дәрес коды:** `RU-27`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 8: Офиста осрашыу
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Назначение времени
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-28`
+- **Дәрес коды:** `RU-28`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 9: Әгәр ҡяш булһα...
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Условные предложения
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-29`
+- **Дәрес коды:** `RU-29`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 10: Ревизия 3 — Будущее
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Итоги по будущему времени
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-30`
+- **Дәрес коды:** `RU-30`
 - **Notes:**
   - lessons_count: 1
 
@@ -459,101 +459,101 @@
 
 ### Lesson 1: Ҡаламы әллә ауылмы?
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Сравнение
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-31`
+- **Дәрес коды:** `RU-31`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 2: Иң матур урын
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Превосходная степень
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-32`
+- **Дәрес коды:** `RU-32`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 3: Я думаю, что... (Мнение)
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Выражение мнения
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-33`
+- **Дәрес коды:** `RU-33`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 4: Кеше, ҡαιһы...
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Слово "который"
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-34`
+- **Дәрес коды:** `RU-34`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 5: Башҡорт традициялары
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Культура
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-35`
+- **Дәрес коды:** `RU-35`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 6: Башҡортостанда байрамдар
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Даты и месяцы
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-36`
+- **Дәрес коды:** `RU-36`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 7: Ҡунаҡта
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Этикет
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-37`
+- **Дәрес коды:** `RU-37`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 8: Экология
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Природа
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-38`
+- **Дәрес коды:** `RU-38`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 9: Минең дуҫтарым
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Описание характера
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-39`
+- **Дәрес коды:** `RU-39`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 10: Ревизия 4 — Мнения
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Итоги по темам дискуссий
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-40`
+- **Дәрес коды:** `RU-40`
 - **Notes:**
   - lessons_count: 1
 
@@ -561,100 +561,100 @@
 
 ### Lesson 1: Эш тураһында һөйләшеү
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Дискуссия
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-41`
+- **Дәрес коды:** `RU-41`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 2: Минең тарихым
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Связный рассказ
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-42`
+- **Дәрес коды:** `RU-42`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 3: Этикет һәм әҙәплелек
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Конструкции просьбы
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-43`
+- **Дәрес коды:** `RU-43`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 4: Яңылыҡтар уҡыу
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Медиа-лексика
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-44`
+- **Дәрес коды:** `RU-44`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 5: Идиомалар һәм сленг
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Разговорный язык
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-45`
+- **Дәрес коды:** `RU-45`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 6: Тел биреүгә әҙерлек
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Беглость
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-46`
+- **Дәрес коды:** `RU-46`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 7: A1 Грамматика ревизияһы
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Итоги
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-47`
+- **Дәрес коды:** `RU-47`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 8: A1 Лексика ревизияһы
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Итоги
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-48`
+- **Дәрес коды:** `RU-48`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 9: Пробный A1 тесы
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Экзамен
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-49`
+- **Дәрес коды:** `RU-49`
 - **Notes:**
   - lessons_count: 1
 
 ### Lesson 10: Финаль тест һәм пландар
 
-**Grammar Focus Points:**
+**Грамматиканың төп пункттары:**
 - Аттестация
 
 **Teaching Notes & Rules:**
-- **Lesson Code:** `RU-50`
+- **Дәрес коды:** `RU-50`
 - **Notes:**
   - lessons_count: 1
