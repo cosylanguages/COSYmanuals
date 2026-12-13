@@ -1,11 +1,11 @@
-# TT General Manual (A1)
+# TT Гомуми кулланмасы (A1)
 
-This folder contains derived lesson manuals for **TT - General - A1**.
+Бу папкада **TT - Гомуми - A1** өчен чыгарылган дәрес кулланмалары бар.
 
-## Available Manual Documents
-- 📖 [`grammar.html`](./grammar.html) / [`grammar.md`](./grammar.md) - Grammar rules, explanations, and structures.
-- 🗂️ [`vocabulary.html`](./vocabulary.html) / [`vocabulary.md`](./vocabulary.md) - Thematic vocabulary lists and key phrases.
-- 💬 [`communication.html`](./communication.html) / [`communication.md`](./communication.md) - Communicative tasks, dialogues, and adaptations.
+## Мөмкин булган кулланма документлары
+- 📖 [`grammar.html`](./grammar.html) / [`grammar.md`](./grammar.md) - Грамматика кагыйдәләре, аңлатмалар һәм структуралар.
+- 🗂️ [`vocabulary.html`](./vocabulary.html) / [`vocabulary.md`](./vocabulary.md) - Тематик сүзлекләр һәм төп фразалар.
+- 💬 [`communication.html`](./communication.html) / [`communication.md`](./communication.md) - Аралашу биремнәре, диалоглар һәм яраклаштыру.
 
 ---
-*Generated automatically by `scripts/extract_manuals.py` from COSYplatform curriculum files.*
+*`scripts/extract_manuals.py` тарафыннан COSYplatform уку программасы файлларыннан автоматик рәвештә ясалган.*

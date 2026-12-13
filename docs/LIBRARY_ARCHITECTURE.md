@@ -69,15 +69,15 @@ encodes a deliberate per-product identity split in `shared/css/tokens.css`:
 - COSYlanguages — sage green `#416b49`
 - COSYplatform — navy `#1e2f6b`
 - COSYevents — coral/amber `#B84318`
-- **COSYmanuals — leather-bound burgundy `#6b202b`** (commented as "distinct from… Sage / Navy / Coral")
+- **COSYmanuals — brand teal `#0CA2B0`** (ecosystem rebrand 2026-12; was burgundy `#6b202b`)
 
 Measured WCAG contrast on `#fff`:
 
 | Colour | Contrast on white | Body text (AA 4.5:1) | Large text / UI (AA 3:1) |
 |---|---|---|---|
 | `#0abbb5` (proposed primary) | **2.39:1** | fails | fails |
-| `#0ca2b0` (proposed secondary) | **3.08:1** | fails | passes |
-| `#6b202b` (current accent) | 11.25:1 | passes | passes |
+| `#0ca2b0` (now the accent) | **3.08:1** | fails | passes |
+| `#6b202b` (former accent) | 11.25:1 | passes | passes |
 | `#416b49` (COSYlanguages) | 6.13:1 | passes | passes |
 | `#1e2f6b` (COSYplatform) | 12.54:1 | passes | passes |
 
@@ -156,7 +156,7 @@ are then derived from it.
 
 | # | Decision | Options | Recommended default | Blocks |
 |---|---|---|---|---|
-| D1 | Colour identity | keep burgundy `#6b202b` / migrate family to turquoise + accessible ramp | **keep burgundy** for now | any recolour work |
+| D1 | Colour identity | keep burgundy `#6b202b` / migrate family to turquoise + accessible ramp | **migrated to teal `#0CA2B0`** (ecosystem rebrand, 2026-12) | — |
 | D2 | Meaning of "manual" | skill (Grammar) / language×skill×level book (French A1 Grammar) | **language×skill×level book** (matches tree + URLs) | navigation labels, `library/` grouping |
 | D3 | Independence scope | folder-level (already true) / app-level (own CSS+JS per manual) | **folder-level** (app-level multiplies CSS across 14 languages) | folder layout |
 | D4 | Shell rendering | static-generated / runtime cartridge | **static-generated** (print/offline/gating) | `library/` build |

@@ -14,7 +14,7 @@ Follows the existing pages: formal address in de (Sie), es (usted), pt (você), 
 
 ## Known gaps
 - Variable-part strings (course titles, "Lesson N:", "Unit N:", hub headings) are handled by `patterns` in the JSON: a regex with named groups plus a per-language template (`{lg}`, `{lvl}`, `{n}`, `{rest}`) and optional word maps (`mod`, `track`).
-- Headings that repeated their own prefix ("Unit 0: Unidad 0: …") are collapsed to one. The same duplicate exists in 30 English headings (not touched here).
+- Headings that repeated their own prefix ("Unidad 1: Unidad 1: …") are collapsed to one. The same duplicate exists in 30 English headings (not touched here).
 - The locked login stubs that replaced 1,106 French grammar pages were removed on 2026-11-16 (full pages restored from history), so this item no longer applies.
 
 ## Lesson notes (`lesson-notes-extra`)

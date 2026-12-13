@@ -48,12 +48,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'On Top of the World' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'On Top of the World' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "On Top of the World".
-- **Teens**: Use a structured debate and a short research task on "On Top of the World".
-- **Adults**: Use a case study, data or opinion text to debate "On Top of the World".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "On Top of the World".
-
 ### Lesson 5: Making the World Better
 
 **Communicative Dialogue & Production Tasks:**
@@ -73,12 +67,6 @@ B: I would argue that ... because ...
   - listening: "Listen to a lecture extract about 'Making the World Better' and answer five questions."
   - reading: "Read an academic or journalistic text about 'Making the World Better' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Making the World Better' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Making the World Better".
-- **Teens**: Use a structured debate and a short research task on "Making the World Better".
-- **Adults**: Use a case study, data or opinion text to debate "Making the World Better".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Making the World Better".
 
 ### Lesson 6: Male and Female Language
 
@@ -100,12 +88,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'Male and Female Language' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Male and Female Language' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Male and Female Language".
-- **Teens**: Use a structured debate and a short research task on "Male and Female Language".
-- **Adults**: Use a case study, data or opinion text to debate "Male and Female Language".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Male and Female Language".
-
 ### Lesson 7: Talking to a Robot
 
 **Communicative Dialogue & Production Tasks:**
@@ -125,12 +107,6 @@ B: I would argue that ... because ...
   - listening: "Listen to a lecture extract about 'Talking to a Robot' and answer five questions."
   - reading: "Read an academic or journalistic text about 'Talking to a Robot' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Talking to a Robot' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Talking to a Robot".
-- **Teens**: Use a structured debate and a short research task on "Talking to a Robot".
-- **Adults**: Use a case study, data or opinion text to debate "Talking to a Robot".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Talking to a Robot".
 
 ### Lesson 8: Globish
 
@@ -152,12 +128,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'Globish' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Globish' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Globish".
-- **Teens**: Use a structured debate and a short research task on "Globish".
-- **Adults**: Use a case study, data or opinion text to debate "Globish".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Globish".
-
 ### Lesson 9: Diverse Voices
 
 **Communicative Dialogue & Production Tasks:**
@@ -177,12 +147,6 @@ B: I would argue that ... because ...
   - listening: "Listen to a lecture extract about 'Diverse Voices' and answer five questions."
   - reading: "Read an academic or journalistic text about 'Diverse Voices' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Diverse Voices' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Diverse Voices".
-- **Teens**: Use a structured debate and a short research task on "Diverse Voices".
-- **Adults**: Use a case study, data or opinion text to debate "Diverse Voices".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Diverse Voices".
 
 ### Lesson 10: Linking Verbs and Phrases
 
@@ -204,12 +168,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'Linking Verbs and Phrases' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Linking Verbs and Phrases' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Linking Verbs and Phrases".
-- **Teens**: Use a structured debate and a short research task on "Linking Verbs and Phrases".
-- **Adults**: Use a case study, data or opinion text to debate "Linking Verbs and Phrases".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Linking Verbs and Phrases".
-
 ### Lesson 11: Modal Verbs Obligation Necessity Advice
 
 **Communicative Dialogue & Production Tasks:**
@@ -229,12 +187,6 @@ B: I would argue that ... because ...
   - listening: "Listen to a lecture extract about 'Modal Verbs Obligation Necessity Advice' and answer five questions."
   - reading: "Read an academic or journalistic text about 'Modal Verbs Obligation Necessity Advice' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Modal Verbs Obligation Necessity Advice' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Modal Verbs Obligation Necessity Advice".
-- **Teens**: Use a structured debate and a short research task on "Modal Verbs Obligation Necessity Advice".
-- **Adults**: Use a case study, data or opinion text to debate "Modal Verbs Obligation Necessity Advice".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Modal Verbs Obligation Necessity Advice".
 
 ### Lesson 12: Will and Would Certainty Habit
 
@@ -256,12 +208,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'Will and Would Certainty Habit' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Will and Would Certainty Habit' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Will and Would Certainty Habit".
-- **Teens**: Use a structured debate and a short research task on "Will and Would Certainty Habit".
-- **Adults**: Use a case study, data or opinion text to debate "Will and Would Certainty Habit".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Will and Would Certainty Habit".
-
 ### Lesson 13: Inversion
 
 **Communicative Dialogue & Production Tasks:**
@@ -282,12 +228,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'Inversion' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Inversion' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Inversion".
-- **Teens**: Use a structured debate and a short research task on "Inversion".
-- **Adults**: Use a case study, data or opinion text to debate "Inversion".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Inversion".
-
 ### Lesson 14: Passive Transitive Intransitive
 
 **Communicative Dialogue & Production Tasks:**
@@ -307,12 +247,6 @@ B: I would argue that ... because ...
   - listening: "Listen to a lecture extract about 'Passive Transitive Intransitive' and answer five questions."
   - reading: "Read an academic or journalistic text about 'Passive Transitive Intransitive' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Passive Transitive Intransitive' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Passive Transitive Intransitive".
-- **Teens**: Use a structured debate and a short research task on "Passive Transitive Intransitive".
-- **Adults**: Use a case study, data or opinion text to debate "Passive Transitive Intransitive".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Passive Transitive Intransitive".
 
 ## Unit 2: Power & Institutions
 
@@ -360,12 +294,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'Emphasis' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Emphasis' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Emphasis".
-- **Teens**: Use a structured debate and a short research task on "Emphasis".
-- **Adults**: Use a case study, data or opinion text to debate "Emphasis".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Emphasis".
-
 ### Lesson 5: Emphasis Clefting and Fronting
 
 **Communicative Dialogue & Production Tasks:**
@@ -386,12 +314,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'Emphasis Clefting and Fronting' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Emphasis Clefting and Fronting' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Emphasis Clefting and Fronting".
-- **Teens**: Use a structured debate and a short research task on "Emphasis Clefting and Fronting".
-- **Adults**: Use a case study, data or opinion text to debate "Emphasis Clefting and Fronting".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Emphasis Clefting and Fronting".
-
 ### Lesson 6: Reported Speech Reporting Verbs
 
 **Communicative Dialogue & Production Tasks:**
@@ -411,12 +333,6 @@ B: I would argue that ... because ...
   - listening: "Listen to a lecture extract about 'Reported Speech Reporting Verbs' and answer five questions."
   - reading: "Read an academic or journalistic text about 'Reported Speech Reporting Verbs' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Reported Speech Reporting Verbs' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Reported Speech Reporting Verbs".
-- **Teens**: Use a structured debate and a short research task on "Reported Speech Reporting Verbs".
-- **Adults**: Use a case study, data or opinion text to debate "Reported Speech Reporting Verbs".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Reported Speech Reporting Verbs".
 
 ## Unit 3: Social Structures
 
@@ -464,12 +380,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'In Search of a New Life' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'In Search of a New Life' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "In Search of a New Life".
-- **Teens**: Use a structured debate and a short research task on "In Search of a New Life".
-- **Adults**: Use a case study, data or opinion text to debate "In Search of a New Life".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "In Search of a New Life".
-
 ### Lesson 5: Street Art
 
 **Communicative Dialogue & Production Tasks:**
@@ -489,12 +399,6 @@ B: I would argue that ... because ...
   - listening: "Listen to a lecture extract about 'Street Art' and answer five questions."
   - reading: "Read an academic or journalistic text about 'Street Art' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Street Art' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Street Art".
-- **Teens**: Use a structured debate and a short research task on "Street Art".
-- **Adults**: Use a case study, data or opinion text to debate "Street Art".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Street Art".
 
 ### Lesson 6: Cinephilia
 
@@ -516,12 +420,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'Cinephilia' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Cinephilia' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Cinephilia".
-- **Teens**: Use a structured debate and a short research task on "Cinephilia".
-- **Adults**: Use a case study, data or opinion text to debate "Cinephilia".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Cinephilia".
-
 ### Lesson 7: Performance Art
 
 **Communicative Dialogue & Production Tasks:**
@@ -541,12 +439,6 @@ B: I would argue that ... because ...
   - listening: "Listen to a lecture extract about 'Performance Art' and answer five questions."
   - reading: "Read an academic or journalistic text about 'Performance Art' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Performance Art' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Performance Art".
-- **Teens**: Use a structured debate and a short research task on "Performance Art".
-- **Adults**: Use a case study, data or opinion text to debate "Performance Art".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Performance Art".
 
 ### Lesson 8: Ellipsis
 
@@ -568,12 +460,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'Ellipsis' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Ellipsis' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Ellipsis".
-- **Teens**: Use a structured debate and a short research task on "Ellipsis".
-- **Adults**: Use a case study, data or opinion text to debate "Ellipsis".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Ellipsis".
-
 ### Lesson 9: Substitution
 
 **Communicative Dialogue & Production Tasks:**
@@ -594,12 +480,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'Substitution' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Substitution' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Substitution".
-- **Teens**: Use a structured debate and a short research task on "Substitution".
-- **Adults**: Use a case study, data or opinion text to debate "Substitution".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Substitution".
-
 ### Lesson 10: Participle Clauses
 
 **Communicative Dialogue & Production Tasks:**
@@ -619,12 +499,6 @@ B: I would argue that ... because ...
   - listening: "Listen to a lecture extract about 'Participle Clauses' and answer five questions."
   - reading: "Read an academic or journalistic text about 'Participle Clauses' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Participle Clauses' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Participle Clauses".
-- **Teens**: Use a structured debate and a short research task on "Participle Clauses".
-- **Adults**: Use a case study, data or opinion text to debate "Participle Clauses".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Participle Clauses".
 
 ## Unit 4: Knowledge & Truth
 
@@ -672,12 +546,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'English Punctuation Commas' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'English Punctuation Commas' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "English Punctuation Commas".
-- **Teens**: Use a structured debate and a short research task on "English Punctuation Commas".
-- **Adults**: Use a case study, data or opinion text to debate "English Punctuation Commas".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "English Punctuation Commas".
-
 ### Lesson 5: English Punctuation Dashes Semicolons
 
 **Communicative Dialogue & Production Tasks:**
@@ -697,12 +565,6 @@ B: I would argue that ... because ...
   - listening: "Listen to a lecture extract about 'English Punctuation Dashes Semicolons' and answer five questions."
   - reading: "Read an academic or journalistic text about 'English Punctuation Dashes Semicolons' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'English Punctuation Dashes Semicolons' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "English Punctuation Dashes Semicolons".
-- **Teens**: Use a structured debate and a short research task on "English Punctuation Dashes Semicolons".
-- **Adults**: Use a case study, data or opinion text to debate "English Punctuation Dashes Semicolons".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "English Punctuation Dashes Semicolons".
 
 ### Lesson 6: All Tenses Review
 
@@ -724,12 +586,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'All Tenses Review' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'All Tenses Review' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "All Tenses Review".
-- **Teens**: Use a structured debate and a short research task on "All Tenses Review".
-- **Adults**: Use a case study, data or opinion text to debate "All Tenses Review".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "All Tenses Review".
-
 ### Lesson 7: Conditionals All Types Mixed
 
 **Communicative Dialogue & Production Tasks:**
@@ -749,12 +605,6 @@ B: I would argue that ... because ...
   - listening: "Listen to a lecture extract about 'Conditionals All Types Mixed' and answer five questions."
   - reading: "Read an academic or journalistic text about 'Conditionals All Types Mixed' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Conditionals All Types Mixed' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Conditionals All Types Mixed".
-- **Teens**: Use a structured debate and a short research task on "Conditionals All Types Mixed".
-- **Adults**: Use a case study, data or opinion text to debate "Conditionals All Types Mixed".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Conditionals All Types Mixed".
 
 ### Lesson 8: Reduced Conditionals
 
@@ -776,12 +626,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'Reduced Conditionals' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Reduced Conditionals' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Reduced Conditionals".
-- **Teens**: Use a structured debate and a short research task on "Reduced Conditionals".
-- **Adults**: Use a case study, data or opinion text to debate "Reduced Conditionals".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Reduced Conditionals".
-
 ### Lesson 9: Different Types of Clauses
 
 **Communicative Dialogue & Production Tasks:**
@@ -802,12 +646,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'Different Types of Clauses' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Different Types of Clauses' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Different Types of Clauses".
-- **Teens**: Use a structured debate and a short research task on "Different Types of Clauses".
-- **Adults**: Use a case study, data or opinion text to debate "Different Types of Clauses".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Different Types of Clauses".
-
 ### Lesson 10: Reduced Relative Clauses
 
 **Communicative Dialogue & Production Tasks:**
@@ -827,12 +665,6 @@ B: I would argue that ... because ...
   - listening: "Listen to a lecture extract about 'Reduced Relative Clauses' and answer five questions."
   - reading: "Read an academic or journalistic text about 'Reduced Relative Clauses' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Reduced Relative Clauses' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Reduced Relative Clauses".
-- **Teens**: Use a structured debate and a short research task on "Reduced Relative Clauses".
-- **Adults**: Use a case study, data or opinion text to debate "Reduced Relative Clauses".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Reduced Relative Clauses".
 
 ## Unit 5: Discourse & Argument
 
@@ -906,12 +738,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'Womens Political Progress' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Womens Political Progress' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Womens Political Progress".
-- **Teens**: Use a structured debate and a short research task on "Womens Political Progress".
-- **Adults**: Use a case study, data or opinion text to debate "Womens Political Progress".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Womens Political Progress".
-
 ### Lesson 5: New Era of Political Participation
 
 **Communicative Dialogue & Production Tasks:**
@@ -931,12 +757,6 @@ B: I would argue that ... because ...
   - listening: "Listen to a lecture extract about 'New Era of Political Participation' and answer five questions."
   - reading: "Read an academic or journalistic text about 'New Era of Political Participation' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'New Era of Political Participation' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "New Era of Political Participation".
-- **Teens**: Use a structured debate and a short research task on "New Era of Political Participation".
-- **Adults**: Use a case study, data or opinion text to debate "New Era of Political Participation".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "New Era of Political Participation".
 
 ### Lesson 6: Ideal Economic Model
 
@@ -958,12 +778,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'Ideal Economic Model' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Ideal Economic Model' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Ideal Economic Model".
-- **Teens**: Use a structured debate and a short research task on "Ideal Economic Model".
-- **Adults**: Use a case study, data or opinion text to debate "Ideal Economic Model".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Ideal Economic Model".
-
 ### Lesson 7: Art Market
 
 **Communicative Dialogue & Production Tasks:**
@@ -983,12 +797,6 @@ B: I would argue that ... because ...
   - listening: "Listen to a lecture extract about 'Art Market' and answer five questions."
   - reading: "Read an academic or journalistic text about 'Art Market' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Art Market' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Art Market".
-- **Teens**: Use a structured debate and a short research task on "Art Market".
-- **Adults**: Use a case study, data or opinion text to debate "Art Market".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Art Market".
 
 ## Unit 7: Aesthetics, Fine Arts & C1 Master Consolidation
 
@@ -1033,12 +841,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'Literature Bucket List' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Literature Bucket List' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Literature Bucket List".
-- **Teens**: Use a structured debate and a short research task on "Literature Bucket List".
-- **Adults**: Use a case study, data or opinion text to debate "Literature Bucket List".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Literature Bucket List".
-
 ## Unit 8: Additional Legacy Topics & Draft Lessons
 
 ### Lesson 1: Opposites Attract
@@ -1061,12 +863,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'Opposites Attract' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Opposites Attract' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Opposites Attract".
-- **Teens**: Use a structured debate and a short research task on "Opposites Attract".
-- **Adults**: Use a case study, data or opinion text to debate "Opposites Attract".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Opposites Attract".
-
 ### Lesson 2: Gender Stereotypes
 
 **Communicative Dialogue & Production Tasks:**
@@ -1086,12 +882,6 @@ B: I would argue that ... because ...
   - listening: "Listen to a lecture extract about 'Gender Stereotypes' and answer five questions."
   - reading: "Read an academic or journalistic text about 'Gender Stereotypes' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Gender Stereotypes' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Gender Stereotypes".
-- **Teens**: Use a structured debate and a short research task on "Gender Stereotypes".
-- **Adults**: Use a case study, data or opinion text to debate "Gender Stereotypes".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Gender Stereotypes".
 
 ### Lesson 3: Tribal or Cosmopolitan
 
@@ -1113,12 +903,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'Tribal or Cosmopolitan' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Tribal or Cosmopolitan' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Tribal or Cosmopolitan".
-- **Teens**: Use a structured debate and a short research task on "Tribal or Cosmopolitan".
-- **Adults**: Use a case study, data or opinion text to debate "Tribal or Cosmopolitan".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Tribal or Cosmopolitan".
-
 ### Lesson 4: Intolerance of Tolerance
 
 **Communicative Dialogue & Production Tasks:**
@@ -1138,12 +922,6 @@ B: I would argue that ... because ...
   - listening: "Listen to a lecture extract about 'Intolerance of Tolerance' and answer five questions."
   - reading: "Read an academic or journalistic text about 'Intolerance of Tolerance' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Intolerance of Tolerance' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Intolerance of Tolerance".
-- **Teens**: Use a structured debate and a short research task on "Intolerance of Tolerance".
-- **Adults**: Use a case study, data or opinion text to debate "Intolerance of Tolerance".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Intolerance of Tolerance".
 
 ### Lesson 5: Wonders of Life
 
@@ -1165,12 +943,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'Wonders of Life' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Wonders of Life' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Wonders of Life".
-- **Teens**: Use a structured debate and a short research task on "Wonders of Life".
-- **Adults**: Use a case study, data or opinion text to debate "Wonders of Life".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Wonders of Life".
-
 ### Lesson 6: Smart Cities
 
 **Communicative Dialogue & Production Tasks:**
@@ -1190,12 +962,6 @@ B: I would argue that ... because ...
   - listening: "Listen to a lecture extract about 'Smart Cities' and answer five questions."
   - reading: "Read an academic or journalistic text about 'Smart Cities' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Smart Cities' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Smart Cities".
-- **Teens**: Use a structured debate and a short research task on "Smart Cities".
-- **Adults**: Use a case study, data or opinion text to debate "Smart Cities".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Smart Cities".
 
 ### Lesson 7: Sustainable Tourism
 
@@ -1217,12 +983,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'Sustainable Tourism' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Sustainable Tourism' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Sustainable Tourism".
-- **Teens**: Use a structured debate and a short research task on "Sustainable Tourism".
-- **Adults**: Use a case study, data or opinion text to debate "Sustainable Tourism".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Sustainable Tourism".
-
 ### Lesson 8: Theory of Happiness
 
 **Communicative Dialogue & Production Tasks:**
@@ -1242,12 +1002,6 @@ B: I would argue that ... because ...
   - listening: "Listen to a lecture extract about 'Theory of Happiness' and answer five questions."
   - reading: "Read an academic or journalistic text about 'Theory of Happiness' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Theory of Happiness' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Theory of Happiness".
-- **Teens**: Use a structured debate and a short research task on "Theory of Happiness".
-- **Adults**: Use a case study, data or opinion text to debate "Theory of Happiness".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Theory of Happiness".
 
 ### Lesson 9: Constructive Criticism
 
@@ -1269,12 +1023,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'Constructive Criticism' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Constructive Criticism' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Constructive Criticism".
-- **Teens**: Use a structured debate and a short research task on "Constructive Criticism".
-- **Adults**: Use a case study, data or opinion text to debate "Constructive Criticism".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Constructive Criticism".
-
 ### Lesson 10: Personal Space
 
 **Communicative Dialogue & Production Tasks:**
@@ -1294,12 +1042,6 @@ B: I would argue that ... because ...
   - listening: "Listen to a lecture extract about 'Personal Space' and answer five questions."
   - reading: "Read an academic or journalistic text about 'Personal Space' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Personal Space' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Personal Space".
-- **Teens**: Use a structured debate and a short research task on "Personal Space".
-- **Adults**: Use a case study, data or opinion text to debate "Personal Space".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Personal Space".
 
 ### Lesson 11: Crisis Guidelines
 
@@ -1321,12 +1063,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'Crisis Guidelines' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Crisis Guidelines' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Crisis Guidelines".
-- **Teens**: Use a structured debate and a short research task on "Crisis Guidelines".
-- **Adults**: Use a case study, data or opinion text to debate "Crisis Guidelines".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Crisis Guidelines".
-
 ### Lesson 12: Changing Professions
 
 **Communicative Dialogue & Production Tasks:**
@@ -1346,12 +1082,6 @@ B: I would argue that ... because ...
   - listening: "Listen to a lecture extract about 'Changing Professions' and answer five questions."
   - reading: "Read an academic or journalistic text about 'Changing Professions' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Changing Professions' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Changing Professions".
-- **Teens**: Use a structured debate and a short research task on "Changing Professions".
-- **Adults**: Use a case study, data or opinion text to debate "Changing Professions".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Changing Professions".
 
 ### Lesson 13: Fear of Ones Future
 
@@ -1373,12 +1103,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'Fear of Ones Future' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Fear of Ones Future' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Fear of Ones Future".
-- **Teens**: Use a structured debate and a short research task on "Fear of Ones Future".
-- **Adults**: Use a case study, data or opinion text to debate "Fear of Ones Future".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Fear of Ones Future".
-
 ### Lesson 14: Man Made Nature
 
 **Communicative Dialogue & Production Tasks:**
@@ -1398,12 +1122,6 @@ B: I would argue that ... because ...
   - listening: "Listen to a lecture extract about 'Man Made Nature' and answer five questions."
   - reading: "Read an academic or journalistic text about 'Man Made Nature' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Man Made Nature' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Man Made Nature".
-- **Teens**: Use a structured debate and a short research task on "Man Made Nature".
-- **Adults**: Use a case study, data or opinion text to debate "Man Made Nature".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Man Made Nature".
 
 ### Lesson 15: Future Food
 
@@ -1425,12 +1143,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'Future Food' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Future Food' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Future Food".
-- **Teens**: Use a structured debate and a short research task on "Future Food".
-- **Adults**: Use a case study, data or opinion text to debate "Future Food".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Future Food".
-
 ### Lesson 16: Editing Ones Body
 
 **Communicative Dialogue & Production Tasks:**
@@ -1450,12 +1162,6 @@ B: I would argue that ... because ...
   - listening: "Listen to a lecture extract about 'Editing Ones Body' and answer five questions."
   - reading: "Read an academic or journalistic text about 'Editing Ones Body' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Editing Ones Body' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Editing Ones Body".
-- **Teens**: Use a structured debate and a short research task on "Editing Ones Body".
-- **Adults**: Use a case study, data or opinion text to debate "Editing Ones Body".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Editing Ones Body".
 
 ### Lesson 17: Want to Live Forever
 
@@ -1477,12 +1183,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'Want to Live Forever' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Want to Live Forever' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Want to Live Forever".
-- **Teens**: Use a structured debate and a short research task on "Want to Live Forever".
-- **Adults**: Use a case study, data or opinion text to debate "Want to Live Forever".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Want to Live Forever".
-
 ### Lesson 18: Handle Your Neighbours
 
 **Communicative Dialogue & Production Tasks:**
@@ -1502,12 +1202,6 @@ B: I would argue that ... because ...
   - listening: "Listen to a lecture extract about 'Handle Your Neighbours' and answer five questions."
   - reading: "Read an academic or journalistic text about 'Handle Your Neighbours' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Handle Your Neighbours' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Handle Your Neighbours".
-- **Teens**: Use a structured debate and a short research task on "Handle Your Neighbours".
-- **Adults**: Use a case study, data or opinion text to debate "Handle Your Neighbours".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Handle Your Neighbours".
 
 ### Lesson 19: Under One Roof
 
@@ -1529,12 +1223,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'Under One Roof' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Under One Roof' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Under One Roof".
-- **Teens**: Use a structured debate and a short research task on "Under One Roof".
-- **Adults**: Use a case study, data or opinion text to debate "Under One Roof".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Under One Roof".
-
 ### Lesson 20: Generation Gap
 
 **Communicative Dialogue & Production Tasks:**
@@ -1554,12 +1242,6 @@ B: I would argue that ... because ...
   - listening: "Listen to a lecture extract about 'Generation Gap' and answer five questions."
   - reading: "Read an academic or journalistic text about 'Generation Gap' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Generation Gap' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Generation Gap".
-- **Teens**: Use a structured debate and a short research task on "Generation Gap".
-- **Adults**: Use a case study, data or opinion text to debate "Generation Gap".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Generation Gap".
 
 ### Lesson 21: Self Partnership
 
@@ -1581,12 +1263,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'Self Partnership' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Self Partnership' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Self Partnership".
-- **Teens**: Use a structured debate and a short research task on "Self Partnership".
-- **Adults**: Use a case study, data or opinion text to debate "Self Partnership".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Self Partnership".
-
 ### Lesson 22: Time Keepers
 
 **Communicative Dialogue & Production Tasks:**
@@ -1606,12 +1282,6 @@ B: I would argue that ... because ...
   - listening: "Listen to a lecture extract about 'Time Keepers' and answer five questions."
   - reading: "Read an academic or journalistic text about 'Time Keepers' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Time Keepers' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Time Keepers".
-- **Teens**: Use a structured debate and a short research task on "Time Keepers".
-- **Adults**: Use a case study, data or opinion text to debate "Time Keepers".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Time Keepers".
 
 ### Lesson 23: Hobby Vs Career
 
@@ -1633,12 +1303,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'Hobby Vs Career' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Hobby Vs Career' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Hobby Vs Career".
-- **Teens**: Use a structured debate and a short research task on "Hobby Vs Career".
-- **Adults**: Use a case study, data or opinion text to debate "Hobby Vs Career".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Hobby Vs Career".
-
 ### Lesson 24: Too Risky to Approve
 
 **Communicative Dialogue & Production Tasks:**
@@ -1658,12 +1322,6 @@ B: I would argue that ... because ...
   - listening: "Listen to a lecture extract about 'Too Risky to Approve' and answer five questions."
   - reading: "Read an academic or journalistic text about 'Too Risky to Approve' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Too Risky to Approve' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Too Risky to Approve".
-- **Teens**: Use a structured debate and a short research task on "Too Risky to Approve".
-- **Adults**: Use a case study, data or opinion text to debate "Too Risky to Approve".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Too Risky to Approve".
 
 ### Lesson 25: Too Much Free Time
 
@@ -1685,12 +1343,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'Too Much Free Time' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Too Much Free Time' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Too Much Free Time".
-- **Teens**: Use a structured debate and a short research task on "Too Much Free Time".
-- **Adults**: Use a case study, data or opinion text to debate "Too Much Free Time".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Too Much Free Time".
-
 ### Lesson 26: World Issues
 
 **Communicative Dialogue & Production Tasks:**
@@ -1710,12 +1362,6 @@ B: I would argue that ... because ...
   - listening: "Listen to a lecture extract about 'World Issues' and answer five questions."
   - reading: "Read an academic or journalistic text about 'World Issues' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'World Issues' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "World Issues".
-- **Teens**: Use a structured debate and a short research task on "World Issues".
-- **Adults**: Use a case study, data or opinion text to debate "World Issues".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "World Issues".
 
 ### Lesson 27: Animal Rights
 
@@ -1737,12 +1383,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'Animal Rights' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Animal Rights' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Animal Rights".
-- **Teens**: Use a structured debate and a short research task on "Animal Rights".
-- **Adults**: Use a case study, data or opinion text to debate "Animal Rights".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Animal Rights".
-
 ### Lesson 28: Whats Wrong with Monopolies
 
 **Communicative Dialogue & Production Tasks:**
@@ -1762,12 +1402,6 @@ B: I would argue that ... because ...
   - listening: "Listen to a lecture extract about 'Whats Wrong with Monopolies' and answer five questions."
   - reading: "Read an academic or journalistic text about 'Whats Wrong with Monopolies' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Whats Wrong with Monopolies' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Whats Wrong with Monopolies".
-- **Teens**: Use a structured debate and a short research task on "Whats Wrong with Monopolies".
-- **Adults**: Use a case study, data or opinion text to debate "Whats Wrong with Monopolies".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Whats Wrong with Monopolies".
 
 ### Lesson 29: What to Invest In
 
@@ -1789,12 +1423,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'What to Invest In' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'What to Invest In' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "What to Invest In".
-- **Teens**: Use a structured debate and a short research task on "What to Invest In".
-- **Adults**: Use a case study, data or opinion text to debate "What to Invest In".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "What to Invest In".
-
 ### Lesson 30: The Big Bang
 
 **Communicative Dialogue & Production Tasks:**
@@ -1814,12 +1442,6 @@ B: I would argue that ... because ...
   - listening: "Listen to a lecture extract about 'The Big Bang' and answer five questions."
   - reading: "Read an academic or journalistic text about 'The Big Bang' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'The Big Bang' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "The Big Bang".
-- **Teens**: Use a structured debate and a short research task on "The Big Bang".
-- **Adults**: Use a case study, data or opinion text to debate "The Big Bang".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "The Big Bang".
 
 ### Lesson 31: Habitat for Humanity
 
@@ -1841,12 +1463,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'Habitat for Humanity' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Habitat for Humanity' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Habitat for Humanity".
-- **Teens**: Use a structured debate and a short research task on "Habitat for Humanity".
-- **Adults**: Use a case study, data or opinion text to debate "Habitat for Humanity".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Habitat for Humanity".
-
 ### Lesson 32: Alien Life
 
 **Communicative Dialogue & Production Tasks:**
@@ -1866,12 +1482,6 @@ B: I would argue that ... because ...
   - listening: "Listen to a lecture extract about 'Alien Life' and answer five questions."
   - reading: "Read an academic or journalistic text about 'Alien Life' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Alien Life' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Alien Life".
-- **Teens**: Use a structured debate and a short research task on "Alien Life".
-- **Adults**: Use a case study, data or opinion text to debate "Alien Life".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Alien Life".
 
 ### Lesson 33: Tech to Live on Other Planets
 
@@ -1893,12 +1503,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'Tech to Live on Other Planets' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Tech to Live on Other Planets' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Tech to Live on Other Planets".
-- **Teens**: Use a structured debate and a short research task on "Tech to Live on Other Planets".
-- **Adults**: Use a case study, data or opinion text to debate "Tech to Live on Other Planets".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Tech to Live on Other Planets".
-
 ### Lesson 34: Continuous Aspect
 
 **Communicative Dialogue & Production Tasks:**
@@ -1918,12 +1522,6 @@ B: I would argue that ... because ...
   - listening: "Listen to a lecture extract about 'Continuous Aspect' and answer five questions."
   - reading: "Read an academic or journalistic text about 'Continuous Aspect' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Continuous Aspect' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Continuous Aspect".
-- **Teens**: Use a structured debate and a short research task on "Continuous Aspect".
-- **Adults**: Use a case study, data or opinion text to debate "Continuous Aspect".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Continuous Aspect".
 
 ### Lesson 35: Perfect Aspect
 
@@ -1945,12 +1543,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'Perfect Aspect' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Perfect Aspect' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Perfect Aspect".
-- **Teens**: Use a structured debate and a short research task on "Perfect Aspect".
-- **Adults**: Use a case study, data or opinion text to debate "Perfect Aspect".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Perfect Aspect".
-
 ### Lesson 36: Often Confused Adverbs
 
 **Communicative Dialogue & Production Tasks:**
@@ -1970,12 +1562,6 @@ B: I would argue that ... because ...
   - listening: "Listen to a lecture extract about 'Often Confused Adverbs' and answer five questions."
   - reading: "Read an academic or journalistic text about 'Often Confused Adverbs' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Often Confused Adverbs' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Often Confused Adverbs".
-- **Teens**: Use a structured debate and a short research task on "Often Confused Adverbs".
-- **Adults**: Use a case study, data or opinion text to debate "Often Confused Adverbs".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Often Confused Adverbs".
 
 ### Lesson 37: Future Tenses Lexical Means
 
@@ -1997,12 +1583,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'Future Tenses Lexical Means' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Future Tenses Lexical Means' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Future Tenses Lexical Means".
-- **Teens**: Use a structured debate and a short research task on "Future Tenses Lexical Means".
-- **Adults**: Use a case study, data or opinion text to debate "Future Tenses Lexical Means".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Future Tenses Lexical Means".
-
 ### Lesson 38: Infinitive Complexes
 
 **Communicative Dialogue & Production Tasks:**
@@ -2022,12 +1602,6 @@ B: I would argue that ... because ...
   - listening: "Listen to a lecture extract about 'Infinitive Complexes' and answer five questions."
   - reading: "Read an academic or journalistic text about 'Infinitive Complexes' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Infinitive Complexes' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Infinitive Complexes".
-- **Teens**: Use a structured debate and a short research task on "Infinitive Complexes".
-- **Adults**: Use a case study, data or opinion text to debate "Infinitive Complexes".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Infinitive Complexes".
 
 ### Lesson 39: Gerundial Constructions
 
@@ -2049,12 +1623,6 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'Gerundial Constructions' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Gerundial Constructions' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Gerundial Constructions".
-- **Teens**: Use a structured debate and a short research task on "Gerundial Constructions".
-- **Adults**: Use a case study, data or opinion text to debate "Gerundial Constructions".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Gerundial Constructions".
-
 ### Lesson 40: Participles
 
 **Communicative Dialogue & Production Tasks:**
@@ -2075,8 +1643,3 @@ B: I would argue that ... because ...
   - reading: "Read an academic or journalistic text about 'Participles' and analyse the target language."
   - writing: "Write a structured paragraph or essay section about 'Participles' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and guided discussion to explore the ideas behind "Participles".
-- **Teens**: Use a structured debate and a short research task on "Participles".
-- **Adults**: Use a case study, data or opinion text to debate "Participles".
-- **Seniors**: Use clear prompts and a slower seminar discussion on "Participles".

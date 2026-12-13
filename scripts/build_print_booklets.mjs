@@ -89,6 +89,7 @@ ${body}
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+${lang === 'en' ? '' : '<meta name="robots" content="noindex">'}
 <title>${esc(name)} Grammar Manual — Full Print Booklet · COSYmanuals</title>
 <meta name="description" content="Complete ${esc(name)} grammar manual for offline lessons. Print or save as PDF.">
 <link rel="stylesheet" href="../../../shared/styles/lang-accents.css">
