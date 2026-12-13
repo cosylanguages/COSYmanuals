@@ -20,9 +20,12 @@
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ba/grammar/a1/topics/kire-khaghu.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ba/grammar/a1/topics/kuplek-ham-azlyq.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ba/grammar/a1/topics/kurhateu-almashtary.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ba/grammar/a1/topics/menen.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ba/grammar/a1/topics/raueshtar.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ba/grammar/a1/topics/saghyshtyru-darazhase.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ba/grammar/a1/topics/sifattar.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ba/grammar/a1/topics/sygysh-kileshe.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ba/grammar/a1/topics/terkauester.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ba/grammar/a1/topics/tobau-kilesh.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ba/grammar/a1/topics/top-kilesh.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/ba/grammar/a1/topics/tusham-kilesh.html</loc></url>
@@ -74,6 +77,7 @@
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/br/general/b2/vocabulary.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/br/grammar/a1/index.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/br/grammar/a1/topics/adanviou-hag-akord.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/br/grammar/a1/topics/adverbou.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/br/grammar/a1/topics/amzer-vreman-simpl.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/br/grammar/a1/topics/an-artiklou.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/br/grammar/a1/topics/ar-kemmaduriou.html</loc></url>
@@ -90,6 +94,7 @@
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/br/grammar/a1/topics/niverou-hag-eur.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/br/grammar/a1/topics/perchenniezh.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/br/grammar/a1/topics/raganviou.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/br/grammar/a1/topics/stagellou.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/br/grammar/a1/topics/urzh-ar-geriou.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/br/grammar/a1/topics/verbou-direoliek.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/br/grammar/a2/index.html</loc></url>
@@ -144,6 +149,7 @@
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/cv/grammar/a1/topics/ilek-padezhe.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/cv/grammar/a1/topics/irtne-vakhat.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/cv/grammar/a1/topics/kataratu-mestoimenisem.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/cv/grammar/a1/topics/narechisem.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/cv/grammar/a1/topics/padezhsem.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/cv/grammar/a1/topics/palla-yachsem.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/cv/grammar/a1/topics/perleshteru-padezhe.html</loc></url>
@@ -156,6 +162,7 @@
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/cv/grammar/a1/topics/sarla-padezh.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/cv/grammar/a1/topics/sasamssam-tata-singarmonizm.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/cv/grammar/a1/topics/shulakh-tata-sahak.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/cv/grammar/a1/topics/soyuzsem.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/cv/grammar/a1/topics/suklokh-kalapashsem.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/cv/grammar/a1/topics/sutak-padezh.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/cv/grammar/a1/topics/tanlashtaru-darazhe.html</loc></url>
@@ -217,6 +224,7 @@
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/de/grammar/a1/kapitel-3.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/de/grammar/a1/kapitel-4.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/de/grammar/a1/kapitel-5.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/de/grammar/a1/topics/adjektivdeklination.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/de/grammar/a1/topics/adverbien-frequenz-art.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/de/grammar/a1/topics/artikel-und-genus.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/de/grammar/a1/topics/bestimmter-unbestimmter-artikel.html</loc></url>
@@ -228,18 +236,24 @@
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/de/grammar/a1/topics/de.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/de/grammar/a1/topics/demonstrativpronomen.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/de/grammar/a1/topics/es-gibt.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/de/grammar/a1/topics/genitiv.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/de/grammar/a1/topics/imperativ.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/de/grammar/a1/topics/komparativ-und-superlativ.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/de/grammar/a1/topics/konjunktionen-grundlegend.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/de/grammar/a1/topics/modalverben.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/de/grammar/a1/topics/nebensatz-wortstellung.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/de/grammar/a1/topics/negation-nicht-kein.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/de/grammar/a1/topics/nominativ-und-akkusativ.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/de/grammar/a1/topics/perfekt.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/de/grammar/a1/topics/personalpronomen.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/de/grammar/a1/topics/plural.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/de/grammar/a1/topics/possessivartikel.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/de/grammar/a1/topics/praeposition-kontraktion.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/de/grammar/a1/topics/praepositionen-ort.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/de/grammar/a1/topics/praepositionen-zeit.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/de/grammar/a1/topics/praesens-regelmaessig.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/de/grammar/a1/topics/reflexive-verben.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/de/grammar/a1/topics/relativsaetze.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/de/grammar/a1/topics/sein-und-haben.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/de/grammar/a1/topics/w-fragen-und-ja-nein-fragen.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/de/grammar/a1/topics/wortstellung-v2.html</loc></url>
@@ -1754,10 +1768,12 @@
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/es/grammar/a1/capitulo-4.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/es/grammar/a1/capitulo-5.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/es/grammar/a1/index.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/es/grammar/a1/topics/adjetivos-concordancia.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/es/grammar/a1/topics/adverbios-frecuencia-modo.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/es/grammar/a1/topics/articulos-definidos.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/es/grammar/a1/topics/comparativo-superlativo.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/es/grammar/a1/topics/conjunciones-basicas.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/es/grammar/a1/topics/contraccion-articulo.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/es/grammar/a1/topics/demostrativos.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/es/grammar/a1/topics/es-articulos.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/es/grammar/a1/topics/es-estar.html</loc></url>
@@ -1765,21 +1781,25 @@
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/es/grammar/a1/topics/es-pronombres.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/es/grammar/a1/topics/es-ser.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/es/grammar/a1/topics/es.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/es/grammar/a1/topics/futuro-proximo.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/es/grammar/a1/topics/genero-sustantivos.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/es/grammar/a1/topics/hay-vs-esta.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/es/grammar/a1/topics/imperativo.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/es/grammar/a1/topics/interrogativos.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/es/grammar/a1/topics/negacion.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/es/grammar/a1/topics/numeros-fecha-hora.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/es/grammar/a1/topics/oraciones-relativas.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/es/grammar/a1/topics/plural-sustantivos.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/es/grammar/a1/topics/posesivos.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/es/grammar/a1/topics/preposiciones-lugar.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/es/grammar/a1/topics/preposiciones-tiempo.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/es/grammar/a1/topics/presente-continuo.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/es/grammar/a1/topics/presente-indicativo.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/es/grammar/a1/topics/preterito-indefinido-vs-perfecto.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/es/grammar/a1/topics/preterito-perfecto.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/es/grammar/a1/topics/pronombres-personales.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/es/grammar/a1/topics/ser-vs-estar.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/es/grammar/a1/topics/tener.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/es/grammar/a1/topics/verbos-reflexivos.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/es/grammar/a2/index.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/es/grammar/a2/part-1.html</loc></url>
@@ -3864,11 +3884,14 @@
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/pt/grammar/a1/capitulo-4.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/pt/grammar/a1/capitulo-5.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/pt/grammar/a1/index.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/pt/grammar/a1/topics/adjetivos-concordancia.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/pt/grammar/a1/topics/adverbios-frequencia-modo.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/pt/grammar/a1/topics/artigos-definidos.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/pt/grammar/a1/topics/comparativo-superlativo.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/pt/grammar/a1/topics/conjuncoes-basicas.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/pt/grammar/a1/topics/contracoes.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/pt/grammar/a1/topics/demonstrativos.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/pt/grammar/a1/topics/futuro-proximo.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/pt/grammar/a1/topics/genero-dos-substantivos.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/pt/grammar/a1/topics/ha-vs-tem.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/pt/grammar/a1/topics/imperativo.html</loc></url>
@@ -3879,6 +3902,7 @@
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/pt/grammar/a1/topics/possessivos.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/pt/grammar/a1/topics/preposicoes-lugar.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/pt/grammar/a1/topics/preposicoes-tempo.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/pt/grammar/a1/topics/presente-continuo.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/pt/grammar/a1/topics/presente-do-indicativo.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/pt/grammar/a1/topics/preterito-perfeito-vs-imperfeito.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/pt/grammar/a1/topics/preterito-perfeito.html</loc></url>
@@ -4673,6 +4697,7 @@
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/tt/grammar/a1/topics/kire-kagu.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/tt/grammar/a1/topics/korsatu-alyshmalary.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/tt/grammar/a1/topics/kyuplek-hem-azlyk.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/tt/grammar/a1/topics/raveshlar.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/tt/grammar/a1/topics/sannar-ham-kileshlar.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/tt/grammar/a1/topics/sannar-ham-vaqyt.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/tt/grammar/a1/topics/singarmonizm.html</loc></url>
@@ -4680,6 +4705,7 @@
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/tt/grammar/a1/topics/sorau-formashy.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/tt/grammar/a1/topics/sozlar-tartibe.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/tt/grammar/a1/topics/syjfatlar.html</loc></url>
+  <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/tt/grammar/a1/topics/terkagechlar.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/tt/grammar/a1/topics/toshem-kilesh.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/tt/grammar/a1/topics/uryn-vakyt-kileshe.html</loc></url>
   <url><loc>https://cosylanguages.github.io/COSYmanuals/manuals/tt/grammar/a1/topics/utkan-zaman.html</loc></url>
