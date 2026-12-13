@@ -42,12 +42,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'The 21 Day Challenge' and find the target vocabulary."
   - writing: "Write five to six sentences about 'The 21 Day Challenge' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "The 21 Day Challenge".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "The 21 Day Challenge".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "The 21 Day Challenge".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "The 21 Day Challenge".
-
 ### Lesson 4: Stranger on the Train
 
 **Communicative Dialogue & Production Tasks:**
@@ -67,12 +61,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Stranger on the Train' and answer three questions."
   - reading: "Read a short text about 'Stranger on the Train' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Stranger on the Train' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Stranger on the Train".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Stranger on the Train".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Stranger on the Train".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Stranger on the Train".
 
 ### Lesson 5: An Unforgettable Meeting
 
@@ -94,12 +82,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'An Unforgettable Meeting' and find the target vocabulary."
   - writing: "Write five to six sentences about 'An Unforgettable Meeting' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "An Unforgettable Meeting".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "An Unforgettable Meeting".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "An Unforgettable Meeting".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "An Unforgettable Meeting".
-
 ### Lesson 6: Class Reunion
 
 **Communicative Dialogue & Production Tasks:**
@@ -119,12 +101,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Class Reunion' and answer three questions."
   - reading: "Read a short text about 'Class Reunion' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Class Reunion' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Class Reunion".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Class Reunion".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Class Reunion".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Class Reunion".
 
 ### Lesson 7: A Dream Meeting
 
@@ -146,12 +122,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'A Dream Meeting' and find the target vocabulary."
   - writing: "Write five to six sentences about 'A Dream Meeting' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "A Dream Meeting".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "A Dream Meeting".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "A Dream Meeting".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "A Dream Meeting".
-
 ### Lesson 8: Get Interviewed
 
 **Communicative Dialogue & Production Tasks:**
@@ -171,12 +141,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Get Interviewed' and answer three questions."
   - reading: "Read a short text about 'Get Interviewed' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Get Interviewed' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Get Interviewed".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Get Interviewed".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Get Interviewed".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Get Interviewed".
 
 ### Lesson 9: The Future We All Fear
 
@@ -198,12 +162,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'The Future We All Fear' and find the target vocabulary."
   - writing: "Write five to six sentences about 'The Future We All Fear' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "The Future We All Fear".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "The Future We All Fear".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "The Future We All Fear".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "The Future We All Fear".
-
 ### Lesson 10: Lost in Time
 
 **Communicative Dialogue & Production Tasks:**
@@ -223,12 +181,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Lost in Time' and answer three questions."
   - reading: "Read a short text about 'Lost in Time' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Lost in Time' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Lost in Time".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Lost in Time".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Lost in Time".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Lost in Time".
 
 ### Lesson 11: Born in the Same Year
 
@@ -250,12 +202,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Born in the Same Year' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Born in the Same Year' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Born in the Same Year".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Born in the Same Year".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Born in the Same Year".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Born in the Same Year".
-
 ### Lesson 12: Present Simple
 
 **Communicative Dialogue & Production Tasks:**
@@ -275,12 +221,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Present Simple' and answer three questions."
   - reading: "Read a short text about 'Present Simple' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Present Simple' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Present Simple".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Present Simple".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Present Simple".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Present Simple".
 
 ### Lesson 13: Present Continuous
 
@@ -302,12 +242,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Present Continuous' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Present Continuous' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Present Continuous".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Present Continuous".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Present Continuous".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Present Continuous".
-
 ### Lesson 14: Pr Cont Going to Future
 
 **Communicative Dialogue & Production Tasks:**
@@ -327,12 +261,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Pr Cont Going to Future' and answer three questions."
   - reading: "Read a short text about 'Pr Cont Going to Future' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Pr Cont Going to Future' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Pr Cont Going to Future".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Pr Cont Going to Future".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Pr Cont Going to Future".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Pr Cont Going to Future".
 
 ### Lesson 15: Future Simple
 
@@ -354,12 +282,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Future Simple' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Future Simple' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Future Simple".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Future Simple".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Future Simple".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Future Simple".
-
 ### Lesson 16: Ways to Express Future
 
 **Communicative Dialogue & Production Tasks:**
@@ -379,12 +301,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Ways to Express Future' and answer three questions."
   - reading: "Read a short text about 'Ways to Express Future' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Ways to Express Future' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Ways to Express Future".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Ways to Express Future".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Ways to Express Future".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Ways to Express Future".
 
 ### Lesson 17: Past Simple and Past Continuous
 
@@ -406,12 +322,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Past Simple and Past Continuous' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Past Simple and Past Continuous' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Past Simple and Past Continuous".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Past Simple and Past Continuous".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Past Simple and Past Continuous".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Past Simple and Past Continuous".
-
 ### Lesson 18: Used to A2
 
 **Communicative Dialogue & Production Tasks:**
@@ -431,12 +341,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Used to A2' and answer three questions."
   - reading: "Read a short text about 'Used to A2' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Used to A2' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Used to A2".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Used to A2".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Used to A2".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Used to A2".
 
 ### Lesson 19: Present Perfect for Since
 
@@ -458,12 +362,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Present Perfect for Since' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Present Perfect for Since' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Present Perfect for Since".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Present Perfect for Since".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Present Perfect for Since".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Present Perfect for Since".
-
 ### Lesson 20: Present Perfect Already Just Yet
 
 **Communicative Dialogue & Production Tasks:**
@@ -483,12 +381,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Present Perfect Already Just Yet' and answer three questions."
   - reading: "Read a short text about 'Present Perfect Already Just Yet' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Present Perfect Already Just Yet' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Present Perfect Already Just Yet".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Present Perfect Already Just Yet".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Present Perfect Already Just Yet".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Present Perfect Already Just Yet".
 
 ### Lesson 21: Past Simple Vs Present Perfect
 
@@ -510,12 +402,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Past Simple Vs Present Perfect' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Past Simple Vs Present Perfect' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Past Simple Vs Present Perfect".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Past Simple Vs Present Perfect".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Past Simple Vs Present Perfect".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Past Simple Vs Present Perfect".
-
 ### Lesson 22: Uncountable Nouns Containers
 
 **Communicative Dialogue & Production Tasks:**
@@ -535,12 +421,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Uncountable Nouns Containers' and answer three questions."
   - reading: "Read a short text about 'Uncountable Nouns Containers' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Uncountable Nouns Containers' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Uncountable Nouns Containers".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Uncountable Nouns Containers".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Uncountable Nouns Containers".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Uncountable Nouns Containers".
 
 ### Lesson 23: Quantifiers A2
 
@@ -562,12 +442,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Quantifiers A2' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Quantifiers A2' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Quantifiers A2".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Quantifiers A2".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Quantifiers A2".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Quantifiers A2".
-
 ### Lesson 24: Prepositions of Time
 
 **Communicative Dialogue & Production Tasks:**
@@ -587,12 +461,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Prepositions of Time' and answer three questions."
   - reading: "Read a short text about 'Prepositions of Time' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Prepositions of Time' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Prepositions of Time".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Prepositions of Time".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Prepositions of Time".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Prepositions of Time".
 
 ## Unit 2: Housing, Renting & Living Spaces
 
@@ -631,12 +499,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Prepositions of Place Movement' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Prepositions of Place Movement' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Prepositions of Place Movement".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Prepositions of Place Movement".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Prepositions of Place Movement".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Prepositions of Place Movement".
-
 ## Unit 3: Work, Professions & Career Development
 
 ### Lesson 1: Workplace Tasks & Verb Collocations (Do vs Make)
@@ -674,12 +536,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Job Burnout' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Job Burnout' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Job Burnout".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Job Burnout".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Job Burnout".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Job Burnout".
-
 ### Lesson 4: Do Predictions Really Work
 
 **Communicative Dialogue & Production Tasks:**
@@ -699,12 +555,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Do Predictions Really Work' and answer three questions."
   - reading: "Read a short text about 'Do Predictions Really Work' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Do Predictions Really Work' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Do Predictions Really Work".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Do Predictions Really Work".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Do Predictions Really Work".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Do Predictions Really Work".
 
 ### Lesson 5: In Search of a Better Place
 
@@ -726,12 +576,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'In Search of a Better Place' and find the target vocabulary."
   - writing: "Write five to six sentences about 'In Search of a Better Place' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "In Search of a Better Place".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "In Search of a Better Place".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "In Search of a Better Place".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "In Search of a Better Place".
-
 ### Lesson 6: Accents and Dialects
 
 **Communicative Dialogue & Production Tasks:**
@@ -751,12 +595,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Accents and Dialects' and answer three questions."
   - reading: "Read a short text about 'Accents and Dialects' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Accents and Dialects' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Accents and Dialects".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Accents and Dialects".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Accents and Dialects".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Accents and Dialects".
 
 ### Lesson 7: Globish Final Test
 
@@ -778,12 +616,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Globish Final Test' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Globish Final Test' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Globish Final Test".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Globish Final Test".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Globish Final Test".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Globish Final Test".
-
 ### Lesson 8: Make Do
 
 **Communicative Dialogue & Production Tasks:**
@@ -804,12 +636,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Make Do' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Make Do' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Make Do".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Make Do".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Make Do".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Make Do".
-
 ### Lesson 9: Lie Lay
 
 **Communicative Dialogue & Production Tasks:**
@@ -829,12 +655,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Lie Lay' and answer three questions."
   - reading: "Read a short text about 'Lie Lay' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Lie Lay' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Lie Lay".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Lie Lay".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Lie Lay".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Lie Lay".
 
 ## Unit 4: Health, Symptoms & Medical Consultations
 
@@ -873,12 +693,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Healthy Working' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Healthy Working' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Healthy Working".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Healthy Working".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Healthy Working".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Healthy Working".
-
 ### Lesson 4: Medical Advice
 
 **Communicative Dialogue & Production Tasks:**
@@ -899,12 +713,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Medical Advice' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Medical Advice' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Medical Advice".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Medical Advice".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Medical Advice".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Medical Advice".
-
 ### Lesson 5: Too Young to Have Children
 
 **Communicative Dialogue & Production Tasks:**
@@ -924,12 +732,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Too Young to Have Children' and answer three questions."
   - reading: "Read a short text about 'Too Young to Have Children' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Too Young to Have Children' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Too Young to Have Children".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Too Young to Have Children".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Too Young to Have Children".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Too Young to Have Children".
 
 ## Unit 5: Travel, Accommodation & Sightseeing
 
@@ -968,12 +770,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Irregular Verbs' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Irregular Verbs' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Irregular Verbs".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Irregular Verbs".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Irregular Verbs".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Irregular Verbs".
-
 ### Lesson 4: Types of Questions
 
 **Communicative Dialogue & Production Tasks:**
@@ -993,12 +789,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Types of Questions' and answer three questions."
   - reading: "Read a short text about 'Types of Questions' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Types of Questions' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Types of Questions".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Types of Questions".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Types of Questions".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Types of Questions".
 
 ### Lesson 5: Subject Vs Object Questions
 
@@ -1020,12 +810,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Subject Vs Object Questions' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Subject Vs Object Questions' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Subject Vs Object Questions".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Subject Vs Object Questions".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Subject Vs Object Questions".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Subject Vs Object Questions".
-
 ### Lesson 6: See Watch Look
 
 **Communicative Dialogue & Production Tasks:**
@@ -1046,12 +830,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'See Watch Look' and find the target vocabulary."
   - writing: "Write five to six sentences about 'See Watch Look' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "See Watch Look".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "See Watch Look".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "See Watch Look".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "See Watch Look".
-
 ### Lesson 7: Speak Say Tell
 
 **Communicative Dialogue & Production Tasks:**
@@ -1071,12 +849,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Speak Say Tell' and answer three questions."
   - reading: "Read a short text about 'Speak Say Tell' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Speak Say Tell' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Speak Say Tell".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Speak Say Tell".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Speak Say Tell".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Speak Say Tell".
 
 ## Unit 6: Shopping, Money & Consumer Life
 
@@ -1112,12 +884,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Innovations to Change the World' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Innovations to Change the World' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Innovations to Change the World".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Innovations to Change the World".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Innovations to Change the World".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Innovations to Change the World".
-
 ### Lesson 4: Holiday Shopping
 
 **Communicative Dialogue & Production Tasks:**
@@ -1137,12 +903,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Holiday Shopping' and answer three questions."
   - reading: "Read a short text about 'Holiday Shopping' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Holiday Shopping' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Holiday Shopping".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Holiday Shopping".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Holiday Shopping".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Holiday Shopping".
 
 ### Lesson 5: Online Shopping
 
@@ -1164,12 +924,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Online Shopping' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Online Shopping' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Online Shopping".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Online Shopping".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Online Shopping".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Online Shopping".
-
 ### Lesson 6: I Need Some Details
 
 **Communicative Dialogue & Production Tasks:**
@@ -1189,12 +943,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'I Need Some Details' and answer three questions."
   - reading: "Read a short text about 'I Need Some Details' and find the target vocabulary."
   - writing: "Write five to six sentences about 'I Need Some Details' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "I Need Some Details".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "I Need Some Details".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "I Need Some Details".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "I Need Some Details".
 
 ### Lesson 7: Life Crisis Is That a Thing
 
@@ -1216,12 +964,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Life Crisis Is That a Thing' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Life Crisis Is That a Thing' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Life Crisis Is That a Thing".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Life Crisis Is That a Thing".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Life Crisis Is That a Thing".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Life Crisis Is That a Thing".
-
 ### Lesson 8: Adjectives Ed Ing
 
 **Communicative Dialogue & Production Tasks:**
@@ -1242,12 +984,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Adjectives Ed Ing' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Adjectives Ed Ing' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Adjectives Ed Ing".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Adjectives Ed Ing".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Adjectives Ed Ing".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Adjectives Ed Ing".
-
 ### Lesson 9: Adverbs and Adjectives
 
 **Communicative Dialogue & Production Tasks:**
@@ -1267,12 +1003,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Adverbs and Adjectives' and answer three questions."
   - reading: "Read a short text about 'Adverbs and Adjectives' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Adverbs and Adjectives' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Adverbs and Adjectives".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Adverbs and Adjectives".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Adverbs and Adjectives".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Adverbs and Adjectives".
 
 ## Unit 7: Digital Communication & Technology
 
@@ -1311,12 +1041,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'First Impressions' and find the target vocabulary."
   - writing: "Write five to six sentences about 'First Impressions' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "First Impressions".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "First Impressions".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "First Impressions".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "First Impressions".
-
 ### Lesson 4: Are You a Hobbyist
 
 **Communicative Dialogue & Production Tasks:**
@@ -1336,12 +1060,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Are You a Hobbyist' and answer three questions."
   - reading: "Read a short text about 'Are You a Hobbyist' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Are You a Hobbyist' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Are You a Hobbyist".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Are You a Hobbyist".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Are You a Hobbyist".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Are You a Hobbyist".
 
 ### Lesson 5: Find Me Online
 
@@ -1363,12 +1081,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Find Me Online' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Find Me Online' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Find Me Online".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Find Me Online".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Find Me Online".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Find Me Online".
-
 ### Lesson 6: Sport or Not
 
 **Communicative Dialogue & Production Tasks:**
@@ -1388,12 +1100,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Sport or Not' and answer three questions."
   - reading: "Read a short text about 'Sport or Not' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Sport or Not' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Sport or Not".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Sport or Not".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Sport or Not".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Sport or Not".
 
 ### Lesson 7: New Olympic Sports
 
@@ -1415,12 +1121,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'New Olympic Sports' and find the target vocabulary."
   - writing: "Write five to six sentences about 'New Olympic Sports' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "New Olympic Sports".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "New Olympic Sports".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "New Olympic Sports".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "New Olympic Sports".
-
 ### Lesson 8: Trees Are Back in Fashion
 
 **Communicative Dialogue & Production Tasks:**
@@ -1440,12 +1140,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Trees Are Back in Fashion' and answer three questions."
   - reading: "Read a short text about 'Trees Are Back in Fashion' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Trees Are Back in Fashion' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Trees Are Back in Fashion".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Trees Are Back in Fashion".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Trees Are Back in Fashion".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Trees Are Back in Fashion".
 
 ### Lesson 9: New Goals of a New Person
 
@@ -1467,12 +1161,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'New Goals of a New Person' and find the target vocabulary."
   - writing: "Write five to six sentences about 'New Goals of a New Person' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "New Goals of a New Person".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "New Goals of a New Person".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "New Goals of a New Person".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "New Goals of a New Person".
-
 ### Lesson 10: Tourists Are Not Welcome
 
 **Communicative Dialogue & Production Tasks:**
@@ -1492,12 +1180,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Tourists Are Not Welcome' and answer three questions."
   - reading: "Read a short text about 'Tourists Are Not Welcome' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Tourists Are Not Welcome' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Tourists Are Not Welcome".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Tourists Are Not Welcome".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Tourists Are Not Welcome".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Tourists Are Not Welcome".
 
 ### Lesson 11: New Life in a Village
 
@@ -1519,12 +1201,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'New Life in a Village' and find the target vocabulary."
   - writing: "Write five to six sentences about 'New Life in a Village' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "New Life in a Village".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "New Life in a Village".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "New Life in a Village".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "New Life in a Village".
-
 ### Lesson 12: Second Conditional Vs First
 
 **Communicative Dialogue & Production Tasks:**
@@ -1544,12 +1220,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Second Conditional Vs First' and answer three questions."
   - reading: "Read a short text about 'Second Conditional Vs First' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Second Conditional Vs First' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Second Conditional Vs First".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Second Conditional Vs First".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Second Conditional Vs First".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Second Conditional Vs First".
 
 ## Unit 8: Education, Learning & Future Goals
 
@@ -1584,12 +1254,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Teach Learn' and answer three questions."
   - reading: "Read a short text about 'Teach Learn' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Teach Learn' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Teach Learn".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Teach Learn".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Teach Learn".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Teach Learn".
 
 ## Unit 9: Entertainment, Arts & Socializing
 
@@ -1628,12 +1292,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'No Man Is an Island' and find the target vocabulary."
   - writing: "Write five to six sentences about 'No Man Is an Island' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "No Man Is an Island".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "No Man Is an Island".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "No Man Is an Island".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "No Man Is an Island".
-
 ### Lesson 4: Looking for a Friend
 
 **Communicative Dialogue & Production Tasks:**
@@ -1653,12 +1311,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Looking for a Friend' and answer three questions."
   - reading: "Read a short text about 'Looking for a Friend' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Looking for a Friend' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Looking for a Friend".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Looking for a Friend".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Looking for a Friend".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Looking for a Friend".
 
 ### Lesson 5: Friends You Didnt Choose
 
@@ -1680,12 +1332,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Friends You Didnt Choose' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Friends You Didnt Choose' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Friends You Didnt Choose".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Friends You Didnt Choose".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Friends You Didnt Choose".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Friends You Didnt Choose".
-
 ### Lesson 6: Old New Friend
 
 **Communicative Dialogue & Production Tasks:**
@@ -1705,12 +1351,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Old New Friend' and answer three questions."
   - reading: "Read a short text about 'Old New Friend' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Old New Friend' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Old New Friend".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Old New Friend".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Old New Friend".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Old New Friend".
 
 ### Lesson 7: Old Jobs New Jobs
 
@@ -1732,12 +1372,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Old Jobs New Jobs' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Old Jobs New Jobs' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Old Jobs New Jobs".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Old Jobs New Jobs".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Old Jobs New Jobs".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Old Jobs New Jobs".
-
 ### Lesson 8: Things That Matter
 
 **Communicative Dialogue & Production Tasks:**
@@ -1757,12 +1391,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Things That Matter' and answer three questions."
   - reading: "Read a short text about 'Things That Matter' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Things That Matter' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Things That Matter".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Things That Matter".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Things That Matter".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Things That Matter".
 
 ### Lesson 9: People Who Changed the World
 
@@ -1784,12 +1412,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'People Who Changed the World' and find the target vocabulary."
   - writing: "Write five to six sentences about 'People Who Changed the World' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "People Who Changed the World".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "People Who Changed the World".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "People Who Changed the World".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "People Who Changed the World".
-
 ### Lesson 10: Things I Didnt Have to Change
 
 **Communicative Dialogue & Production Tasks:**
@@ -1809,12 +1431,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Things I Didnt Have to Change' and answer three questions."
   - reading: "Read a short text about 'Things I Didnt Have to Change' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Things I Didnt Have to Change' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Things I Didnt Have to Change".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Things I Didnt Have to Change".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Things I Didnt Have to Change".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Things I Didnt Have to Change".
 
 ## Unit 10: Environment, Nature & Climate
 
@@ -1850,12 +1466,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Wild Friends' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Wild Friends' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Wild Friends".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Wild Friends".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Wild Friends".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Wild Friends".
-
 ### Lesson 4: Distant Past
 
 **Communicative Dialogue & Production Tasks:**
@@ -1875,12 +1485,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Distant Past' and answer three questions."
   - reading: "Read a short text about 'Distant Past' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Distant Past' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Distant Past".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Distant Past".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Distant Past".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Distant Past".
 
 ### Lesson 5: Stative Verbs
 
@@ -1902,12 +1506,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Stative Verbs' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Stative Verbs' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Stative Verbs".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Stative Verbs".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Stative Verbs".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Stative Verbs".
-
 ### Lesson 6: Degrees of Comparison
 
 **Communicative Dialogue & Production Tasks:**
@@ -1927,12 +1525,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Degrees of Comparison' and answer three questions."
   - reading: "Read a short text about 'Degrees of Comparison' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Degrees of Comparison' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Degrees of Comparison".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Degrees of Comparison".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Degrees of Comparison".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Degrees of Comparison".
 
 ### Lesson 7: Articles A2
 
@@ -1954,12 +1546,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Articles A2' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Articles A2' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Articles A2".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Articles A2".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Articles A2".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Articles A2".
-
 ### Lesson 8: Articles Geographical Names
 
 **Communicative Dialogue & Production Tasks:**
@@ -1979,12 +1565,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Articles Geographical Names' and answer three questions."
   - reading: "Read a short text about 'Articles Geographical Names' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Articles Geographical Names' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Articles Geographical Names".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Articles Geographical Names".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Articles Geographical Names".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Articles Geographical Names".
 
 ### Lesson 9: Such and So
 
@@ -2006,12 +1586,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Such and So' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Such and So' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Such and So".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Such and So".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Such and So".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Such and So".
-
 ### Lesson 10: Modals Have to Must
 
 **Communicative Dialogue & Production Tasks:**
@@ -2031,12 +1605,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Modals Have to Must' and answer three questions."
   - reading: "Read a short text about 'Modals Have to Must' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Modals Have to Must' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Modals Have to Must".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Modals Have to Must".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Modals Have to Must".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Modals Have to Must".
 
 ### Lesson 11: Modals Should Ought To
 
@@ -2058,12 +1626,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Modals Should Ought To' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Modals Should Ought To' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Modals Should Ought To".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Modals Should Ought To".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Modals Should Ought To".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Modals Should Ought To".
-
 ### Lesson 12: Modals Can Able To
 
 **Communicative Dialogue & Production Tasks:**
@@ -2084,12 +1646,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Modals Can Able To' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Modals Can Able To' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Modals Can Able To".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Modals Can Able To".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Modals Can Able To".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Modals Can Able To".
-
 ### Lesson 13: Phrasal Verbs A2 Lesson 1
 
 **Communicative Dialogue & Production Tasks:**
@@ -2109,12 +1665,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Phrasal Verbs A2 Lesson 1' and answer three questions."
   - reading: "Read a short text about 'Phrasal Verbs A2 Lesson 1' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Phrasal Verbs A2 Lesson 1' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Phrasal Verbs A2 Lesson 1".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Phrasal Verbs A2 Lesson 1".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Phrasal Verbs A2 Lesson 1".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Phrasal Verbs A2 Lesson 1".
 
 ## Unit 11: Additional Legacy Topics & Draft Lessons
 
@@ -2138,12 +1688,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'A Person in Three Words' and find the target vocabulary."
   - writing: "Write five to six sentences about 'A Person in Three Words' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "A Person in Three Words".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "A Person in Three Words".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "A Person in Three Words".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "A Person in Three Words".
-
 ### Lesson 2: Out of Gym
 
 **Communicative Dialogue & Production Tasks:**
@@ -2163,12 +1707,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Out of Gym' and answer three questions."
   - reading: "Read a short text about 'Out of Gym' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Out of Gym' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Out of Gym".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Out of Gym".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Out of Gym".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Out of Gym".
 
 ### Lesson 3: Working Conditions
 
@@ -2190,12 +1728,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Working Conditions' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Working Conditions' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Working Conditions".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Working Conditions".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Working Conditions".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Working Conditions".
-
 ### Lesson 4: Working Abroad
 
 **Communicative Dialogue & Production Tasks:**
@@ -2215,12 +1747,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Working Abroad' and answer three questions."
   - reading: "Read a short text about 'Working Abroad' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Working Abroad' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Working Abroad".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Working Abroad".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Working Abroad".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Working Abroad".
 
 ### Lesson 5: Talking to a Shrink
 
@@ -2242,12 +1768,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Talking to a Shrink' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Talking to a Shrink' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Talking to a Shrink".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Talking to a Shrink".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Talking to a Shrink".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Talking to a Shrink".
-
 ### Lesson 6: To Rent or to Buy
 
 **Communicative Dialogue & Production Tasks:**
@@ -2267,12 +1787,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'To Rent or to Buy' and answer three questions."
   - reading: "Read a short text about 'To Rent or to Buy' and find the target vocabulary."
   - writing: "Write five to six sentences about 'To Rent or to Buy' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "To Rent or to Buy".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "To Rent or to Buy".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "To Rent or to Buy".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "To Rent or to Buy".
 
 ### Lesson 7: Staycation
 
@@ -2294,12 +1808,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Staycation' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Staycation' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Staycation".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Staycation".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Staycation".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Staycation".
-
 ### Lesson 8: Unusual Destinations
 
 **Communicative Dialogue & Production Tasks:**
@@ -2319,12 +1827,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Unusual Destinations' and answer three questions."
   - reading: "Read a short text about 'Unusual Destinations' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Unusual Destinations' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Unusual Destinations".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Unusual Destinations".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Unusual Destinations".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Unusual Destinations".
 
 ### Lesson 9: Travel Bucket List
 
@@ -2346,12 +1848,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Travel Bucket List' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Travel Bucket List' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Travel Bucket List".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Travel Bucket List".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Travel Bucket List".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Travel Bucket List".
-
 ### Lesson 10: Not Like Others
 
 **Communicative Dialogue & Production Tasks:**
@@ -2371,12 +1867,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Not Like Others' and answer three questions."
   - reading: "Read a short text about 'Not Like Others' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Not Like Others' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Not Like Others".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Not Like Others".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Not Like Others".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Not Like Others".
 
 ### Lesson 11: Expectation Vs Reality Popular Sights
 
@@ -2398,12 +1888,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Expectation Vs Reality Popular Sights' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Expectation Vs Reality Popular Sights' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Expectation Vs Reality Popular Sights".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Expectation Vs Reality Popular Sights".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Expectation Vs Reality Popular Sights".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Expectation Vs Reality Popular Sights".
-
 ### Lesson 12: Food Delivery
 
 **Communicative Dialogue & Production Tasks:**
@@ -2423,12 +1907,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Food Delivery' and answer three questions."
   - reading: "Read a short text about 'Food Delivery' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Food Delivery' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Food Delivery".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Food Delivery".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Food Delivery".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Food Delivery".
 
 ### Lesson 13: Doing More with Less
 
@@ -2450,12 +1928,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Doing More with Less' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Doing More with Less' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Doing More with Less".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Doing More with Less".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Doing More with Less".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Doing More with Less".
-
 ### Lesson 14: Travel Light
 
 **Communicative Dialogue & Production Tasks:**
@@ -2475,12 +1947,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Travel Light' and answer three questions."
   - reading: "Read a short text about 'Travel Light' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Travel Light' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Travel Light".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Travel Light".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Travel Light".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Travel Light".
 
 ### Lesson 15: My Life in a Movie
 
@@ -2502,12 +1968,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'My Life in a Movie' and find the target vocabulary."
   - writing: "Write five to six sentences about 'My Life in a Movie' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "My Life in a Movie".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "My Life in a Movie".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "My Life in a Movie".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "My Life in a Movie".
-
 ### Lesson 16: Put Your Shoes On
 
 **Communicative Dialogue & Production Tasks:**
@@ -2527,12 +1987,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Put Your Shoes On' and answer three questions."
   - reading: "Read a short text about 'Put Your Shoes On' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Put Your Shoes On' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Put Your Shoes On".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Put Your Shoes On".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Put Your Shoes On".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Put Your Shoes On".
 
 ### Lesson 17: Marrying a Different Culture
 
@@ -2554,12 +2008,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Marrying a Different Culture' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Marrying a Different Culture' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Marrying a Different Culture".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Marrying a Different Culture".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Marrying a Different Culture".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Marrying a Different Culture".
-
 ### Lesson 18: Language and Colours
 
 **Communicative Dialogue & Production Tasks:**
@@ -2579,12 +2027,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Language and Colours' and answer three questions."
   - reading: "Read a short text about 'Language and Colours' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Language and Colours' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Language and Colours".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Language and Colours".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Language and Colours".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Language and Colours".
 
 ### Lesson 19: Culture Shock
 
@@ -2606,12 +2048,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Culture Shock' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Culture Shock' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Culture Shock".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Culture Shock".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Culture Shock".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Culture Shock".
-
 ### Lesson 20: Global Warming
 
 **Communicative Dialogue & Production Tasks:**
@@ -2631,12 +2067,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Global Warming' and answer three questions."
   - reading: "Read a short text about 'Global Warming' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Global Warming' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Global Warming".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Global Warming".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Global Warming".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Global Warming".
 
 ### Lesson 21: Returning to Roots
 
@@ -2658,12 +2088,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Returning to Roots' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Returning to Roots' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Returning to Roots".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Returning to Roots".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Returning to Roots".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Returning to Roots".
-
 ### Lesson 22: Toast or Roast 1
 
 **Communicative Dialogue & Production Tasks:**
@@ -2683,12 +2107,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Toast or Roast 1' and answer three questions."
   - reading: "Read a short text about 'Toast or Roast 1' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Toast or Roast 1' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Toast or Roast 1".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Toast or Roast 1".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Toast or Roast 1".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Toast or Roast 1".
 
 ### Lesson 23: Toast or Roast British Other Versions
 
@@ -2710,12 +2128,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Toast or Roast British Other Versions' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Toast or Roast British Other Versions' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Toast or Roast British Other Versions".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Toast or Roast British Other Versions".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Toast or Roast British Other Versions".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Toast or Roast British Other Versions".
-
 ### Lesson 24: What English Studying
 
 **Communicative Dialogue & Production Tasks:**
@@ -2735,12 +2147,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'What English Studying' and answer three questions."
   - reading: "Read a short text about 'What English Studying' and find the target vocabulary."
   - writing: "Write five to six sentences about 'What English Studying' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "What English Studying".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "What English Studying".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "What English Studying".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "What English Studying".
 
 ### Lesson 25: British or American English
 
@@ -2762,12 +2168,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'British or American English' and find the target vocabulary."
   - writing: "Write five to six sentences about 'British or American English' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "British or American English".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "British or American English".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "British or American English".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "British or American English".
-
 ### Lesson 26: National Stereotypes
 
 **Communicative Dialogue & Production Tasks:**
@@ -2787,12 +2187,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'National Stereotypes' and answer three questions."
   - reading: "Read a short text about 'National Stereotypes' and find the target vocabulary."
   - writing: "Write five to six sentences about 'National Stereotypes' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "National Stereotypes".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "National Stereotypes".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "National Stereotypes".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "National Stereotypes".
 
 ### Lesson 27: British Humour
 
@@ -2814,12 +2208,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'British Humour' and find the target vocabulary."
   - writing: "Write five to six sentences about 'British Humour' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "British Humour".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "British Humour".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "British Humour".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "British Humour".
-
 ### Lesson 28: Canadian English
 
 **Communicative Dialogue & Production Tasks:**
@@ -2839,12 +2227,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Canadian English' and answer three questions."
   - reading: "Read a short text about 'Canadian English' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Canadian English' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Canadian English".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Canadian English".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Canadian English".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Canadian English".
 
 ### Lesson 29: Australian Slang
 
@@ -2866,12 +2248,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Australian Slang' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Australian Slang' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Australian Slang".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Australian Slang".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Australian Slang".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Australian Slang".
-
 ### Lesson 30: Bring Take
 
 **Communicative Dialogue & Production Tasks:**
@@ -2891,12 +2267,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Bring Take' and answer three questions."
   - reading: "Read a short text about 'Bring Take' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Bring Take' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Bring Take".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Bring Take".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Bring Take".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Bring Take".
 
 ### Lesson 31: Go Come
 
@@ -2918,12 +2288,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Go Come' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Go Come' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Go Come".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Go Come".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Go Come".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Go Come".
-
 ### Lesson 32: Listen Hear
 
 **Communicative Dialogue & Production Tasks:**
@@ -2943,12 +2307,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Listen Hear' and answer three questions."
   - reading: "Read a short text about 'Listen Hear' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Listen Hear' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Listen Hear".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Listen Hear".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Listen Hear".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Listen Hear".
 
 ### Lesson 33: Lend Borrow
 
@@ -2970,12 +2328,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Lend Borrow' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Lend Borrow' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Lend Borrow".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Lend Borrow".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Lend Borrow".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Lend Borrow".
-
 ### Lesson 34: Remember Remind Recall
 
 **Communicative Dialogue & Production Tasks:**
@@ -2995,12 +2347,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Remember Remind Recall' and answer three questions."
   - reading: "Read a short text about 'Remember Remind Recall' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Remember Remind Recall' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Remember Remind Recall".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Remember Remind Recall".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Remember Remind Recall".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Remember Remind Recall".
 
 ### Lesson 35: Loose Lose
 
@@ -3022,12 +2368,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Loose Lose' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Loose Lose' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Loose Lose".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Loose Lose".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Loose Lose".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Loose Lose".
-
 ### Lesson 36: Rise Raise Arise
 
 **Communicative Dialogue & Production Tasks:**
@@ -3047,12 +2387,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Rise Raise Arise' and answer three questions."
   - reading: "Read a short text about 'Rise Raise Arise' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Rise Raise Arise' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Rise Raise Arise".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Rise Raise Arise".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Rise Raise Arise".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Rise Raise Arise".
 
 ### Lesson 37: Except Besides
 
@@ -3074,12 +2408,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Except Besides' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Except Besides' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Except Besides".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Except Besides".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Except Besides".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Except Besides".
-
 ### Lesson 38: Zodiac Signs
 
 **Communicative Dialogue & Production Tasks:**
@@ -3099,12 +2427,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Zodiac Signs' and answer three questions."
   - reading: "Read a short text about 'Zodiac Signs' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Zodiac Signs' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Zodiac Signs".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Zodiac Signs".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Zodiac Signs".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Zodiac Signs".
 
 ### Lesson 39: Chat Language
 
@@ -3126,12 +2448,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Chat Language' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Chat Language' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Chat Language".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Chat Language".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Chat Language".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Chat Language".
-
 ### Lesson 40: Sms English
 
 **Communicative Dialogue & Production Tasks:**
@@ -3151,12 +2467,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Sms English' and answer three questions."
   - reading: "Read a short text about 'Sms English' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Sms English' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Sms English".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Sms English".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Sms English".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Sms English".
 
 ### Lesson 41: Common English Proverbs
 
@@ -3178,12 +2488,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Common English Proverbs' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Common English Proverbs' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Common English Proverbs".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Common English Proverbs".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Common English Proverbs".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Common English Proverbs".
-
 ### Lesson 42: Common Binomial Expressions
 
 **Communicative Dialogue & Production Tasks:**
@@ -3203,12 +2507,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Common Binomial Expressions' and answer three questions."
   - reading: "Read a short text about 'Common Binomial Expressions' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Common Binomial Expressions' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Common Binomial Expressions".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Common Binomial Expressions".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Common Binomial Expressions".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Common Binomial Expressions".
 
 ### Lesson 43: Homophones in English
 
@@ -3230,12 +2528,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Homophones in English' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Homophones in English' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Homophones in English".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Homophones in English".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Homophones in English".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Homophones in English".
-
 ### Lesson 44: Office Slang
 
 **Communicative Dialogue & Production Tasks:**
@@ -3255,12 +2547,6 @@ B: Well, ... because ...
   - listening: "Listen to a short dialogue about 'Office Slang' and answer three questions."
   - reading: "Read a short text about 'Office Slang' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Office Slang' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Office Slang".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Office Slang".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Office Slang".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Office Slang".
 
 ### Lesson 45: Common Food Idioms
 
@@ -3282,12 +2568,6 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Common Food Idioms' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Common Food Idioms' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Common Food Idioms".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Common Food Idioms".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Common Food Idioms".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Common Food Idioms".
-
 ### Lesson 46: Animal Idioms
 
 **Communicative Dialogue & Production Tasks:**
@@ -3308,8 +2588,3 @@ B: Well, ... because ...
   - reading: "Read a short text about 'Animal Idioms' and find the target vocabulary."
   - writing: "Write five to six sentences about 'Animal Idioms' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use pictures, mime and a short game to practise the language of "Animal Idioms".
-- **Teens**: Use a quick pair challenge and a digital quiz to practise the language of "Animal Idioms".
-- **Adults**: Use a real-life role-play and a short discussion to practise the language of "Animal Idioms".
-- **Seniors**: Use large-print prompts, a slower pace and repetition to practise the language of "Animal Idioms".

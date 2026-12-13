@@ -111,6 +111,8 @@ def favicon_for(path: Path) -> str:
 
 def process(path: Path, apply: bool) -> str | None:
     source = path.read_text(encoding="utf-8", errors="replace")
+    if "cosy-legacy-redirect" in source:
+        return "legacy-redirect"
     if "</head>" not in source.lower():
         return "no-head"
     changed = False

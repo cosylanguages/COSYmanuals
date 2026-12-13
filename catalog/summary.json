@@ -1,12 +1,12 @@
 {
  "by_language": {
   "ba": {
-   "english_leak_pages": 10,
+   "english_leak_pages": 0,
    "hub": 11,
-   "lang_wrong": 8,
+   "lang_wrong": 0,
    "other_stub": 0,
-   "pages": 68,
-   "topic_real": 39,
+   "pages": 71,
+   "topic_real": 42,
    "topic_stub": 0,
    "track_manual": 6,
    "unit": 9,
@@ -17,20 +17,20 @@
    "hub": 13,
    "lang_wrong": 0,
    "other_stub": 0,
-   "pages": 79,
-   "topic_real": 44,
+   "pages": 81,
+   "topic_real": 46,
    "topic_stub": 0,
    "track_manual": 12,
    "unit": 6,
    "visual_pages": 5
   },
   "cv": {
-   "english_leak_pages": 2,
+   "english_leak_pages": 0,
    "hub": 9,
    "lang_wrong": 0,
    "other_stub": 0,
-   "pages": 62,
-   "topic_real": 41,
+   "pages": 64,
+   "topic_real": 43,
    "topic_stub": 0,
    "track_manual": 0,
    "unit": 9,
@@ -41,8 +41,8 @@
    "hub": 14,
    "lang_wrong": 0,
    "other_stub": 0,
-   "pages": 109,
-   "topic_real": 62,
+   "pages": 116,
+   "topic_real": 69,
    "topic_stub": 0,
    "track_manual": 15,
    "unit": 15,
@@ -50,15 +50,15 @@
   },
   "el": {
    "english_leak_pages": 0,
-   "hub": 14,
+   "hub": 21,
    "lang_wrong": 0,
    "other_stub": 0,
-   "pages": 247,
-   "topic_real": 145,
+   "pages": 325,
+   "topic_real": 186,
    "topic_stub": 0,
-   "track_manual": 6,
-   "unit": 79,
-   "visual_pages": 102
+   "track_manual": 12,
+   "unit": 103,
+   "visual_pages": 138
   },
   "en": {
    "english_leak_pages": 0,
@@ -77,15 +77,15 @@
    "hub": 14,
    "lang_wrong": 0,
    "other_stub": 0,
-   "pages": 114,
-   "topic_real": 66,
+   "pages": 120,
+   "topic_real": 72,
    "topic_stub": 0,
    "track_manual": 15,
    "unit": 16,
    "visual_pages": 11
   },
   "fr": {
-   "english_leak_pages": 0,
+   "english_leak_pages": 11,
    "hub": 54,
    "lang_wrong": 0,
    "other_stub": 0,
@@ -97,9 +97,9 @@
    "visual_pages": 24
   },
   "hy": {
-   "english_leak_pages": 10,
+   "english_leak_pages": 0,
    "hub": 11,
-   "lang_wrong": 8,
+   "lang_wrong": 0,
    "other_stub": 0,
    "pages": 69,
    "topic_real": 40,
@@ -110,20 +110,20 @@
   },
   "it": {
    "english_leak_pages": 0,
-   "hub": 17,
+   "hub": 21,
    "lang_wrong": 0,
    "other_stub": 0,
-   "pages": 302,
-   "topic_real": 152,
+   "pages": 317,
+   "topic_real": 157,
    "topic_stub": 0,
-   "track_manual": 3,
+   "track_manual": 9,
    "unit": 120,
-   "visual_pages": 101
+   "visual_pages": 106
   },
   "ka": {
-   "english_leak_pages": 10,
+   "english_leak_pages": 0,
    "hub": 11,
-   "lang_wrong": 8,
+   "lang_wrong": 0,
    "other_stub": 0,
    "pages": 68,
    "topic_real": 39,
@@ -133,19 +133,19 @@
    "visual_pages": 2
   },
   "pt": {
-   "english_leak_pages": 2,
+   "english_leak_pages": 0,
    "hub": 14,
    "lang_wrong": 0,
    "other_stub": 0,
-   "pages": 112,
-   "topic_real": 63,
+   "pages": 116,
+   "topic_real": 67,
    "topic_stub": 0,
    "track_manual": 15,
    "unit": 16,
    "visual_pages": 9
   },
   "ru": {
-   "english_leak_pages": 6,
+   "english_leak_pages": 0,
    "hub": 49,
    "lang_wrong": 0,
    "other_stub": 0,
@@ -157,12 +157,12 @@
    "visual_pages": 245
   },
   "tt": {
-   "english_leak_pages": 12,
+   "english_leak_pages": 0,
    "hub": 11,
-   "lang_wrong": 9,
+   "lang_wrong": 0,
    "other_stub": 0,
-   "pages": 85,
-   "topic_real": 53,
+   "pages": 87,
+   "topic_real": 55,
    "topic_stub": 0,
    "track_manual": 6,
    "unit": 12,
@@ -171,7 +171,7 @@
  },
  "topics_by_language_module_level": {
   "ba/grammar/a1": [
-   24,
+   27,
    0
   ],
   "ba/grammar/a2": [
@@ -187,7 +187,7 @@
    0
   ],
   "br/grammar/a1": [
-   19,
+   21,
    0
   ],
   "br/grammar/a2": [
@@ -203,7 +203,7 @@
    0
   ],
   "cv/grammar/a1": [
-   26,
+   28,
    0
   ],
   "cv/grammar/a2": [
@@ -219,7 +219,7 @@
    0
   ],
   "de/grammar/a1": [
-   27,
+   34,
    0
   ],
   "de/grammar/a2": [
@@ -238,6 +238,14 @@
    17,
    0
   ],
+  "el/communication/a2": [
+   5,
+   0
+  ],
+  "el/communication/b1": [
+   5,
+   0
+  ],
   "el/grammar/a1": [
    56,
    0
@@ -246,12 +254,20 @@
    45,
    0
   ],
+  "el/grammar/b1": [
+   26,
+   0
+  ],
   "el/vocabulary/a1": [
    23,
    0
   ],
   "el/vocabulary/a2": [
    4,
+   0
+  ],
+  "el/vocabulary/b1": [
+   5,
    0
   ],
   "en/communication/a1": [
@@ -327,7 +343,7 @@
    0
   ],
   "es/grammar/a1": [
-   27,
+   33,
    0
   ],
   "es/grammar/a2": [
@@ -438,6 +454,10 @@
    5,
    0
   ],
+  "it/communication/b1": [
+   5,
+   0
+  ],
   "it/grammar/a1": [
    29,
    0
@@ -475,7 +495,7 @@
    0
   ],
   "pt/grammar/a1": [
-   24,
+   28,
    1
   ],
   "pt/grammar/a2": [
@@ -563,7 +583,7 @@
    0
   ],
   "tt/grammar/a1": [
-   24,
+   26,
    0
   ],
   "tt/grammar/a2": [
@@ -579,5 +599,5 @@
    0
   ]
  },
- "total_pages": 4745
+ "total_pages": 4864
 }

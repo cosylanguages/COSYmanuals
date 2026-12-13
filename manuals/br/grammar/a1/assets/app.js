@@ -19,7 +19,7 @@
       var text = wordEl.textContent.trim();
       var btn = document.createElement('button');
       btn.className = 'btn-tts';
-      btn.innerHTML = '🔊';
+      btn.innerHTML = '';
       btn.title = 'Selaou ar distagadur';
       btn.addEventListener('click', function(e){
         e.stopPropagation();
@@ -34,7 +34,7 @@
       var text = sentenceEl.textContent.trim();
       var btn = document.createElement('button');
       btn.className = 'btn-tts';
-      btn.innerHTML = '🔊';
+      btn.innerHTML = '';
       btn.title = 'Selaou ar frazenn';
       btn.addEventListener('click', function(e){
         e.stopPropagation();

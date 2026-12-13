@@ -254,7 +254,7 @@
   - reading: "Read a short text about "What a Mess" and find the target vocabulary."
   - writing: "Write four to five sentences about "What a Mess" using the target grammar."
 
-### Lesson 14: Making It Cosy
+### Lesson 14: Making It COSY
 
 **Target Vocabulary:**
 - `cosy`
@@ -273,9 +273,9 @@
 - **Goal (Can-Do):** I can describe and choose things that make a room cosy.
 - **Notes:**
   - speaking: "Pair and group tasks: Choose three objects for a cosy room and explain your choices."
-  - listening: "Listen to a short dialogue about "Making It Cosy" and answer three questions."
-  - reading: "Read a short text about "Making It Cosy" and find the target vocabulary."
-  - writing: "Write four to five sentences about "Making It Cosy" using the target grammar."
+  - listening: "Listen to a short dialogue about "Making It COSY" and answer three questions."
+  - reading: "Read a short text about "Making It COSY" and find the target vocabulary."
+  - writing: "Write four to five sentences about "Making It COSY" using the target grammar."
 
 ### Lesson 15: A Room for Two
 
