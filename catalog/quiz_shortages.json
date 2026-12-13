@@ -87,6 +87,16 @@
       "questions": 2
     },
     {
+      "path": "manuals/ba/grammar/a1/topics/menen.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/ba/grammar/a1/topics/raueshtar.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
       "path": "manuals/ba/grammar/a1/topics/saghyshtyru-darazhase.html",
       "panel": 1,
       "questions": 2
@@ -98,6 +108,11 @@
     },
     {
       "path": "manuals/ba/grammar/a1/topics/sygysh-kileshe.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/ba/grammar/a1/topics/terkauester.html",
       "panel": 1,
       "questions": 2
     },
@@ -212,6 +227,11 @@
       "questions": 2
     },
     {
+      "path": "manuals/br/grammar/a1/topics/adverbou.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
       "path": "manuals/br/grammar/a1/topics/amzer-vreman-simpl.html",
       "panel": 1,
       "questions": 2
@@ -303,6 +323,11 @@
     },
     {
       "path": "manuals/br/grammar/a1/topics/raganviou.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/br/grammar/a1/topics/stagellou.html",
       "panel": 1,
       "questions": 2
     },
@@ -477,6 +502,11 @@
       "questions": 2
     },
     {
+      "path": "manuals/cv/grammar/a1/topics/narechisem.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
       "path": "manuals/cv/grammar/a1/topics/padezhsem.html",
       "panel": 1,
       "questions": 2
@@ -538,6 +568,11 @@
     },
     {
       "path": "manuals/cv/grammar/a1/topics/shulakh-tata-sahak.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/cv/grammar/a1/topics/soyuzsem.html",
       "panel": 1,
       "questions": 2
     },
@@ -652,6 +687,11 @@
       "questions": 1
     },
     {
+      "path": "manuals/de/grammar/a1/topics/adjektivdeklination.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
       "path": "manuals/de/grammar/a1/topics/adverbien-frequenz-art.html",
       "panel": 1,
       "questions": 2
@@ -702,6 +742,11 @@
       "questions": 2
     },
     {
+      "path": "manuals/de/grammar/a1/topics/genitiv.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
       "path": "manuals/de/grammar/a1/topics/imperativ.html",
       "panel": 1,
       "questions": 2
@@ -718,6 +763,11 @@
     },
     {
       "path": "manuals/de/grammar/a1/topics/modalverben.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/de/grammar/a1/topics/nebensatz-wortstellung.html",
       "panel": 1,
       "questions": 2
     },
@@ -742,7 +792,17 @@
       "questions": 2
     },
     {
+      "path": "manuals/de/grammar/a1/topics/plural.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
       "path": "manuals/de/grammar/a1/topics/possessivartikel.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/de/grammar/a1/topics/praeposition-kontraktion.html",
       "panel": 1,
       "questions": 2
     },
@@ -758,6 +818,16 @@
     },
     {
       "path": "manuals/de/grammar/a1/topics/praesens-regelmaessig.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/de/grammar/a1/topics/reflexive-verben.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/de/grammar/a1/topics/relativsaetze.html",
       "panel": 1,
       "questions": 2
     },
@@ -4477,6 +4547,11 @@
       "questions": 2
     },
     {
+      "path": "manuals/es/grammar/a1/topics/adjetivos-concordancia.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
       "path": "manuals/es/grammar/a1/topics/adverbios-frecuencia-modo.html",
       "panel": 1,
       "questions": 2
@@ -4493,6 +4568,11 @@
     },
     {
       "path": "manuals/es/grammar/a1/topics/conjunciones-basicas.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/es/grammar/a1/topics/contraccion-articulo.html",
       "panel": 1,
       "questions": 2
     },
@@ -4527,6 +4607,11 @@
       "questions": 2
     },
     {
+      "path": "manuals/es/grammar/a1/topics/futuro-proximo.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
       "path": "manuals/es/grammar/a1/topics/genero-sustantivos.html",
       "panel": 1,
       "questions": 2
@@ -4557,6 +4642,11 @@
       "questions": 2
     },
     {
+      "path": "manuals/es/grammar/a1/topics/oraciones-relativas.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
       "path": "manuals/es/grammar/a1/topics/plural-sustantivos.html",
       "panel": 1,
       "questions": 2
@@ -4573,6 +4663,11 @@
     },
     {
       "path": "manuals/es/grammar/a1/topics/preposiciones-tiempo.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/es/grammar/a1/topics/presente-continuo.html",
       "panel": 1,
       "questions": 2
     },
@@ -4598,6 +4693,11 @@
     },
     {
       "path": "manuals/es/grammar/a1/topics/ser-vs-estar.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/es/grammar/a1/topics/tener.html",
       "panel": 1,
       "questions": 2
     },
@@ -12047,6 +12147,11 @@
       "questions": 1
     },
     {
+      "path": "manuals/pt/grammar/a1/topics/adjetivos-concordancia.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
       "path": "manuals/pt/grammar/a1/topics/adverbios-frequencia-modo.html",
       "panel": 1,
       "questions": 2
@@ -12067,7 +12172,17 @@
       "questions": 2
     },
     {
+      "path": "manuals/pt/grammar/a1/topics/contracoes.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
       "path": "manuals/pt/grammar/a1/topics/demonstrativos.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/pt/grammar/a1/topics/futuro-proximo.html",
       "panel": 1,
       "questions": 2
     },
@@ -12118,6 +12233,11 @@
     },
     {
       "path": "manuals/pt/grammar/a1/topics/preposicoes-tempo.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/pt/grammar/a1/topics/presente-continuo.html",
       "panel": 1,
       "questions": 2
     },
@@ -14427,6 +14547,11 @@
       "questions": 2
     },
     {
+      "path": "manuals/tt/grammar/a1/topics/raveshlar.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
       "path": "manuals/tt/grammar/a1/topics/sannar-ham-kileshlar.html",
       "panel": 1,
       "questions": 2
@@ -14458,6 +14583,11 @@
     },
     {
       "path": "manuals/tt/grammar/a1/topics/syjfatlar.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/tt/grammar/a1/topics/terkagechlar.html",
       "panel": 1,
       "questions": 2
     },
