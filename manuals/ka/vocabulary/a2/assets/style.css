@@ -37,7 +37,7 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font-family: 'Inter', system-ui, sans-serif;
+  font-family: 'Commissioner', system-ui, sans-serif;
   line-height: 1.6;
 }
 
@@ -71,7 +71,7 @@ body {
 
 .page-head { margin-bottom: 30px; }
 .eyebrow { font-size: 12px; font-weight: 800; text-transform: uppercase; color: var(--brand-700); letter-spacing: 0.05em; }
-h1 { font-family: 'Poppins', sans-serif; font-size: 32px; margin: 8px 0; color: var(--brand-900); }
+h1 { font-family: 'Commissioner', sans-serif; font-size: 32px; margin: 8px 0; color: var(--brand-900); }
 p.subtitle { font-size: 18px; color: var(--ink-soft); margin: 0; }
 
 .outcome-banner {
@@ -95,7 +95,7 @@ p.subtitle { font-size: 18px; color: var(--ink-soft); margin: 0; }
 .box.why { background: var(--why-bg); border-color: var(--why-line); color: var(--why-ink); }
 .box.native { background: var(--native-bg); border-color: var(--native-line); color: var(--native-ink); }
 .box.mistake { background: var(--mistake-bg); border-color: var(--mistake-line); color: var(--mistake-ink); }
-.box h3 { margin-top: 0; font-family: 'Poppins', sans-serif; }
+.box h3 { margin-top: 0; font-family: 'Commissioner', sans-serif; }
 
 .grammar-table, .vocab-table {
   width: 100%;
@@ -164,62 +164,3 @@ p.subtitle { font-size: 18px; color: var(--ink-soft); margin: 0; }
 .topic-card:hover { border-color: var(--brand-700); }
 .topic-card .ttl { font-weight: 700; font-size: 18px; color: var(--brand-900); }
 .topic-card .sub { font-size: 14px; color: var(--ink-soft); }
-
-
-
-
-/* Dark theme: the palette above is light-only, so the same role
-   tokens are re-derived over a dark base when the OS prefers dark
-   or an explicit theme is set. */
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-  --brand-100: color-mix(in srgb, #dbeafe 14%, #151a16);
-  --ink: #e8f0e9;
-  --ink-soft: #c8d8c9;
-  --paper: #151a16;
-  --panel: #1e241f;
-  --line: color-mix(in srgb, #e5e7eb 42%, #151a16);
-  --mint-bg: color-mix(in srgb, #dcfce7 16%, #151a16);
-  --mint-line: color-mix(in srgb, #22c55e 42%, #151a16);
-  --mint-ink: color-mix(in srgb, #14532d 45%, #ffffff);
-  --why-bg: color-mix(in srgb, #fef3c7 16%, #151a16);
-  --why-line: color-mix(in srgb, #f59e0b 42%, #151a16);
-  --why-ink: color-mix(in srgb, #78350f 45%, #ffffff);
-  --native-bg: color-mix(in srgb, #f3e8ff 16%, #151a16);
-  --native-line: color-mix(in srgb, #a855f7 42%, #151a16);
-  --native-ink: color-mix(in srgb, #581c87 45%, #ffffff);
-  --mistake-bg: color-mix(in srgb, #fef2f2 16%, #151a16);
-  --mistake-line: color-mix(in srgb, #ef4444 42%, #151a16);
-  --mistake-ink: color-mix(in srgb, #991b1b 45%, #ffffff);
-  /* table headers paint --ink as a fill, which turns light in dark mode */
-  --thead-fill: color-mix(in srgb, var(--ink) 16%, #151a16);
-  }
-  :root:not([data-theme="light"]) thead th {
-    background: var(--thead-fill) !important; color: var(--ink) !important;
-  }
-}
-html[data-theme="dark"], body.theme-dark {
-  --brand-100: color-mix(in srgb, #dbeafe 14%, #151a16);
-  --ink: #e8f0e9;
-  --ink-soft: #c8d8c9;
-  --paper: #151a16;
-  --panel: #1e241f;
-  --line: color-mix(in srgb, #e5e7eb 42%, #151a16);
-  --mint-bg: color-mix(in srgb, #dcfce7 16%, #151a16);
-  --mint-line: color-mix(in srgb, #22c55e 42%, #151a16);
-  --mint-ink: color-mix(in srgb, #14532d 45%, #ffffff);
-  --why-bg: color-mix(in srgb, #fef3c7 16%, #151a16);
-  --why-line: color-mix(in srgb, #f59e0b 42%, #151a16);
-  --why-ink: color-mix(in srgb, #78350f 45%, #ffffff);
-  --native-bg: color-mix(in srgb, #f3e8ff 16%, #151a16);
-  --native-line: color-mix(in srgb, #a855f7 42%, #151a16);
-  --native-ink: color-mix(in srgb, #581c87 45%, #ffffff);
-  --mistake-bg: color-mix(in srgb, #fef2f2 16%, #151a16);
-  --mistake-line: color-mix(in srgb, #ef4444 42%, #151a16);
-  --mistake-ink: color-mix(in srgb, #991b1b 45%, #ffffff);
-  /* table headers paint --ink as a fill, which turns light in dark mode */
-  --thead-fill: color-mix(in srgb, var(--ink) 16%, #151a16);
-}
-html[data-theme="dark"] thead th, body.theme-dark thead th {
-  background: var(--thead-fill) !important; color: var(--ink) !important;
-}

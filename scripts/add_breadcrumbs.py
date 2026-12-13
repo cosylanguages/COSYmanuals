@@ -17,6 +17,7 @@ import os
 import posixpath
 import re
 import sys
+from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -142,9 +143,19 @@ def render(source: str, page: Path) -> str | None:
 </nav>'''
 
 
+def _load_localizer():
+    import importlib.util
+    os.chdir(ROOT)
+    spec = importlib.util.spec_from_file_location("localize_ui", ROOT / "scripts" / "localize_ui.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
 def main() -> None:
     apply = "--apply" in sys.argv
     check = "--check" in sys.argv
+    lu = _load_localizer()
     changed = 0
     still_empty = []
     stale = []
@@ -156,6 +167,8 @@ def main() -> None:
         replacement = render(source, page)
         if replacement is None:
             continue
+        lang = page.relative_to(MANUALS).parts[0]
+        replacement = lu.process(replacement, lang, {"replaced": Counter(), "missing": Counter(), "deduped": 0})
         if source[match.start():match.end()] == replacement:
             continue
         changed += 1

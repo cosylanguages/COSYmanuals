@@ -1,11 +1,4 @@
 /* ── Homepage Decoration ────────────────────────── */
-.hero::before {
-  content: '🏡';
-  position: absolute; right: 3%; top: -1rem;
-  font-size: 18rem; opacity: .06; line-height: 1;
-  pointer-events: none; user-select: none;
-}
-
 .hero h1 em { font-style: italic; font-weight: 300; color: #ffe09a; }
 .hero-sub { color: rgba(255,255,255,.9); font-size: 1.1rem; margin-bottom: var(--space-xl); max-width: 540px; line-height: 1.7; }
 
@@ -131,16 +124,16 @@
 }
 
 .course-card-general {
-  background: linear-gradient(135deg, var(--sage-deep), #1a2a1d);
+  background: var(--sage-deep);
 }
 
 .course-card-spoken {
-  background: linear-gradient(135deg, var(--coral), #8a3a1d);
+  background: var(--coral);
   color: white;
 }
 
 .course-card-exam {
-  background: linear-gradient(135deg, var(--plum), #4a3a2a);
+  background: var(--plum);
   color: white;
 }
 
