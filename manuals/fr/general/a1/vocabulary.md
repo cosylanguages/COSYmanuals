@@ -2,7 +2,7 @@
 
 > **Derived Manual Document**: Extracted automatically from COSYplatform curriculum source dataset. Do not hand-edit directly.
 
-## Unit 0: Unité 0 : Premiers pas (A1)
+## Premiers pas (A1)
 
 ### Lesson 1: Bonjour & Bienvenue
 

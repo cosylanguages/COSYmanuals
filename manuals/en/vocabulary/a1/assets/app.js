@@ -13,7 +13,7 @@
       var btn = document.createElement('button');
       btn.className = 'tts-btn';
       btn.setAttribute('aria-label', 'Listen to pronunciation of ' + text);
-      btn.innerHTML = '🔊 Listen';
+      btn.innerHTML = 'Listen';
       btn.addEventListener('click', function(e){
         e.stopPropagation();
         var utterance = new SpeechSynthesisUtterance(text);

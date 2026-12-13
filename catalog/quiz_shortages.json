@@ -1017,6 +1017,56 @@
       "questions": 2
     },
     {
+      "path": "manuals/el/communication/a2/topics/dimosies-ypiresies.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/el/communication/a2/topics/geitonia-kai-metakinisi.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/el/communication/a2/topics/ston-giatro-kai-sto-farmakeio.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/el/communication/a2/topics/synentefxi-gia-douleia.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/el/communication/a2/topics/tainies-kai-vivlia.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/el/communication/b1/topics/eidiseis-kai-pliroforisi.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/el/communication/b1/topics/gnomi-kai-antiparatesi.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/el/communication/b1/topics/parapono-kai-aitima.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/el/communication/b1/topics/perivallon-kai-technologia.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/el/communication/b1/topics/synentefxi-gia-ergasia.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
       "path": "manuals/el/grammar/a1/topics/aftos-ekeinos.html",
       "panel": 1,
       "questions": 2
@@ -1518,6 +1568,136 @@
     },
     {
       "path": "manuals/el/grammar/a2/topics/ypothetikoi-logoi.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/el/grammar/b1/topics/anaforikes-protaseis.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/el/grammar/b1/topics/dexiotites-kai-parousiasi.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/el/grammar/b1/topics/ekpaidefsi-kai-methodoi.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/el/grammar/b1/topics/epanaliptiki-grammatiki.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/el/grammar/b1/topics/ergasia-kai-viografiko.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/el/grammar/b1/topics/gnomi-kai-epicheirimata.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/el/grammar/b1/topics/koinonia-kai-politismos.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/el/grammar/b1/topics/mesa-kai-symmetochi.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/el/grammar/b1/topics/metoches.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/el/grammar/b1/topics/paragogi-logou.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/el/grammar/b1/topics/pathitiki-aoristos.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/el/grammar/b1/topics/pathitiki-enestota.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/el/grammar/b1/topics/perivallon-kai-technologia.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/el/grammar/b1/topics/plagiakos-logos.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/el/grammar/b1/topics/psifiaki-asfaleia.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/el/grammar/b1/topics/rimatika-epitheta.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/el/grammar/b1/topics/syndesmoi-aitias.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/el/grammar/b1/topics/syndesmoi-antithesis.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/el/grammar/b1/topics/synentefxi-kai-exelixi.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/el/grammar/b1/topics/syztisi-kai-epicheirimata.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/el/grammar/b1/topics/ygeia-kai-euexia.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/el/grammar/b1/topics/ypiresies-ygeias.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/el/grammar/b1/topics/ypotaktiki-rimata.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/el/grammar/b1/topics/ypotaktiki-skopos.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/el/grammar/b1/topics/ypothetika-euches.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/el/grammar/b1/topics/ypothetikoi-logoi.html",
       "panel": 1,
       "questions": 2
     },
@@ -10998,6 +11178,31 @@
     },
     {
       "path": "manuals/it/communication/a2/topics/studi-e-formazione.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/it/communication/b1/topics/argomentare-un-opinione.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/it/communication/b1/topics/consumi-e-sostenibilita.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/it/communication/b1/topics/raccontare-un-libro-o-un-film.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/it/communication/b1/topics/riassumere-e-parafrasare.html",
+      "panel": 1,
+      "questions": 2
+    },
+    {
+      "path": "manuals/it/communication/b1/topics/riconoscere-una-notizia-falsa.html",
       "panel": 1,
       "questions": 2
     },
