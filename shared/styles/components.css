@@ -21,7 +21,7 @@ header.manual-header {
 .logo-badge, .brand-badge, .cosy-badge, .topbar-brand {
   font-weight: var(--cosy-font-weight-extrabold, 800);
   font-size: var(--cosy-font-size-xl, 1.25rem);
-  color: var(--cosy-manuals-accent, #0CA2B0) !important;
+  color: var(--cosy-manuals-accent-dark, #087A80) !important;
   text-decoration: none;
   display: flex;
   align-items: center;
@@ -30,7 +30,7 @@ header.manual-header {
 
 .private-tag, .badge-cosy, .topbar-badge {
   background: var(--cosy-manuals-accent-light, #E6F7F8) !important;
-  color: var(--cosy-manuals-accent, #0CA2B0) !important;
+  color: var(--cosy-manuals-accent-dark, #087A80) !important;
   border: 1px solid var(--cosy-manuals-accent-border, rgba(12, 162, 176, 0.22)) !important;
   font-size: var(--cosy-font-size-xs, 0.75rem);
   font-weight: var(--cosy-font-weight-bold, 700);
@@ -107,7 +107,7 @@ header.manual-header {
 .eyebrow {
   font-size: var(--cosy-font-size-xs, 0.75rem);
   text-transform: uppercase;
-  color: var(--cosy-manuals-accent, #0CA2B0);
+  color: var(--cosy-manuals-accent-dark, #087A80);
   letter-spacing: 0.05em;
   font-weight: var(--cosy-font-weight-extrabold, 800);
 }
@@ -136,7 +136,7 @@ header.manual-header {
 .marathon-card:hover, .confusion-card:hover, .phase-box:hover, .part-card:hover, .topic-card:hover {
   transform: translateY(-3px) scale(1.003);
   box-shadow: var(--cosy-shadow-base, 0 6px 28px rgba(46, 74, 51, 0.10));
-  border-color: var(--cosy-manuals-accent, #0CA2B0);
+  border-color: var(--cosy-manuals-accent-dark, #087A80);
 }
 
 .topic-card .ttl {
@@ -155,7 +155,7 @@ header.manual-header {
   font-size: var(--cosy-font-size-xs, 0.75rem);
   font-weight: var(--cosy-font-weight-bold, 700);
   text-transform: uppercase;
-  color: var(--cosy-manuals-accent, #0CA2B0);
+  color: var(--cosy-manuals-accent-dark, #087A80);
   letter-spacing: 0.05em;
 }
 
@@ -178,7 +178,7 @@ header.manual-header {
 
 .stage-badge, .stage-tag {
   background: var(--cosy-manuals-accent-light, #E6F7F8);
-  color: var(--cosy-manuals-accent, #0CA2B0);
+  color: var(--cosy-manuals-accent-dark, #087A80);
   border: 1px solid var(--cosy-manuals-accent-border, rgba(12, 162, 176, 0.22));
   font-weight: var(--cosy-font-weight-extrabold, 800);
   font-size: var(--cosy-font-size-xs, 0.75rem);
@@ -223,7 +223,7 @@ header.manual-header {
 .flashcard .word {
   font-size: var(--cosy-font-size-xl, 1.25rem);
   font-weight: var(--cosy-font-weight-bold, 700);
-  color: var(--cosy-manuals-accent, #0CA2B0);
+  color: var(--cosy-manuals-accent-dark, #087A80);
 }
 
 .flashcard .definition {
@@ -326,7 +326,7 @@ header.manual-header {
 
 .pager a {
   text-decoration: none;
-  color: var(--cosy-manuals-accent, #0CA2B0);
+  color: var(--cosy-manuals-accent-dark, #087A80);
   font-weight: var(--cosy-font-weight-bold, 700);
 }
 
@@ -434,7 +434,7 @@ footer.main-footer, footer.site {
 /* Lesson Teacher Notes Components */
 .lesson-code-badge {
   background: var(--cosy-manuals-accent-light, #E6F7F8);
-  color: var(--cosy-manuals-accent, #0CA2B0);
+  color: var(--cosy-manuals-accent-dark, #087A80);
   border: 1px solid var(--cosy-manuals-accent-border, rgba(12, 162, 176, 0.22));
   font-size: var(--cosy-font-size-xs, 0.75rem);
   font-weight: var(--cosy-font-weight-extrabold, 800);
@@ -648,7 +648,7 @@ main.container footer { color: #4a5568 !important; }
 }
 
 .breadcrumb a {
-  color: var(--cosy-manuals-accent, #0CA2B0);
+  color: var(--cosy-manuals-accent-dark, #087A80);
   text-decoration: none;
 }
 
