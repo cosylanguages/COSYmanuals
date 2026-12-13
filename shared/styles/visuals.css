@@ -14,7 +14,7 @@
   --gv-surface:var(--cosy-color-surface,#fff);
   --gv-line:var(--cosy-color-border-hover,rgba(74,107,80,.25));
   --gv-axis:#6f776f;
-  --gv-accent:var(--cosy-manuals-accent,#0CA2B0);
+  --gv-accent:var(--cosy-manuals-accent-dark,#087A80);
   --gv-radius:10px;
 }
 
