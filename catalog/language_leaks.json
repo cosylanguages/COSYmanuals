@@ -1,4 +1,104 @@
 {
   "generated_by": "scripts/check_language_leaks.py",
-  "pages": []
+  "pages": [
+    {
+      "path": "manuals/fr/grammar/a1/topics/adjectifs-position.html",
+      "lang": "fr",
+      "noindex": true,
+      "leaks": 1,
+      "strings": [
+        "Score: 0 / 2"
+      ]
+    },
+    {
+      "path": "manuals/fr/grammar/a1/topics/beaucoup-un-peu-quelques.html",
+      "lang": "fr",
+      "noindex": true,
+      "leaks": 1,
+      "strings": [
+        "Score: 0 / 2"
+      ]
+    },
+    {
+      "path": "manuals/fr/grammar/a1/topics/devoir.html",
+      "lang": "fr",
+      "noindex": true,
+      "leaks": 1,
+      "strings": [
+        "Score: 0 / 2"
+      ]
+    },
+    {
+      "path": "manuals/fr/grammar/a1/topics/genre-des-noms-1.html",
+      "lang": "fr",
+      "noindex": true,
+      "leaks": 1,
+      "strings": [
+        "Score: 0 / 2"
+      ]
+    },
+    {
+      "path": "manuals/fr/grammar/a1/topics/imparfait-vs-passe-compose.html",
+      "lang": "fr",
+      "noindex": true,
+      "leaks": 1,
+      "strings": [
+        "Score: 0 / 2"
+      ]
+    },
+    {
+      "path": "manuals/fr/grammar/a1/topics/intensificateurs.html",
+      "lang": "fr",
+      "noindex": true,
+      "leaks": 1,
+      "strings": [
+        "Score: 0 / 2"
+      ]
+    },
+    {
+      "path": "manuals/fr/grammar/a1/topics/part-1-building-blocks.html",
+      "lang": "fr",
+      "noindex": true,
+      "leaks": 1,
+      "strings": [
+        "Score: 0 / 2"
+      ]
+    },
+    {
+      "path": "manuals/fr/grammar/a1/topics/pronoms-cod.html",
+      "lang": "fr",
+      "noindex": true,
+      "leaks": 1,
+      "strings": [
+        "Score: 0 / 2"
+      ]
+    },
+    {
+      "path": "manuals/fr/grammar/a1/topics/tous-les-temps.html",
+      "lang": "fr",
+      "noindex": true,
+      "leaks": 1,
+      "strings": [
+        "Score: 0 / 2"
+      ]
+    },
+    {
+      "path": "manuals/fr/grammar/a1/topics/verbes-pronominaux.html",
+      "lang": "fr",
+      "noindex": true,
+      "leaks": 1,
+      "strings": [
+        "Score: 0 / 2"
+      ]
+    },
+    {
+      "path": "manuals/fr/print/full.html",
+      "lang": "fr",
+      "noindex": true,
+      "leaks": 10,
+      "strings": [
+        "Score: 0 / 2"
+      ]
+    }
+  ]
 }
