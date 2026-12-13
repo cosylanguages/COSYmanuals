@@ -1,7 +1,7 @@
 if(!window.curriculumData) window.curriculumData = {};
 window.curriculumData.fr_a1 = [
 {
-  id:'u0', num:0, color:'#10B981', label:'Unité 0 : Premiers pas (A1)',
+  id:'u0', num:0, color:'#10B981', label:'Premiers pas (A1)',
   arc:'Salutations → L\'alphabet → Nombres 1-20 → Prononciation de base',
   lessons_count:5,
   lessons:[

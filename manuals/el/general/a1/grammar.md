@@ -2,7 +2,7 @@
 
 > **Derived Manual Document**: Extracted automatically from COSYplatform curriculum source dataset. Do not hand-edit directly.
 
-## Unit 0: Ενότητα 0: Πρώτα Βήματα (A1)
+## Πρώτα Βήματα (A1)
 
 ### Lesson 1: Γεια σας & Καλώς ήρθατε
 

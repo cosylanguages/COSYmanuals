@@ -15,7 +15,7 @@
      btn.style.border = 'none';
      btn.style.cursor = 'pointer';
      btn.setAttribute('aria-label', 'Listen to ' + text);
-     btn.innerHTML = '🔊';
+     btn.innerHTML = '';
      btn.addEventListener('click', function(e){
        e.stopPropagation();
        var utterance = new SpeechSynthesisUtterance(text);

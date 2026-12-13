@@ -1,3 +1,1 @@
-Parked out-of-scope el General A2-C2 manuals (November 2026).
-
-The matching curricula are parked in the platform repo under curriculums/el/general/_out_of_scope with the note "stub content, needs full authoring". These manual sets are the same stubs and are parked here until the courses are authored.
+Parked out-of-scope el General B1-C2 manuals. A2 is now live under `manuals/el/general/a2/`.

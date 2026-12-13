@@ -39,12 +39,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'We Are Different' and find the target vocabulary."
   - writing: "Write a short argument or report about 'We Are Different' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "We Are Different".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "We Are Different".
-- **Adults**: Use a case study and structured debate to practise the language of "We Are Different".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "We Are Different".
-
 ### Lesson 4: Connected but Alone
 
 **Communicative Dialogue & Production Tasks:**
@@ -64,12 +58,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Connected but Alone' and answer four questions."
   - reading: "Read an article about 'Connected but Alone' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Connected but Alone' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Connected but Alone".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Connected but Alone".
-- **Adults**: Use a case study and structured debate to practise the language of "Connected but Alone".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Connected but Alone".
 
 ### Lesson 5: Communication Techniques
 
@@ -91,12 +79,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Communication Techniques' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Communication Techniques' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Communication Techniques".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Communication Techniques".
-- **Adults**: Use a case study and structured debate to practise the language of "Communication Techniques".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Communication Techniques".
-
 ### Lesson 6: Passive Voice
 
 **Communicative Dialogue & Production Tasks:**
@@ -116,12 +98,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Passive Voice' and answer four questions."
   - reading: "Read an article about 'Passive Voice' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Passive Voice' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Passive Voice".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Passive Voice".
-- **Adults**: Use a case study and structured debate to practise the language of "Passive Voice".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Passive Voice".
 
 ### Lesson 7: Impersonal Passive Constructions
 
@@ -143,12 +119,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Impersonal Passive Constructions' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Impersonal Passive Constructions' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Impersonal Passive Constructions".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Impersonal Passive Constructions".
-- **Adults**: Use a case study and structured debate to practise the language of "Impersonal Passive Constructions".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Impersonal Passive Constructions".
-
 ### Lesson 8: Complex Subject
 
 **Communicative Dialogue & Production Tasks:**
@@ -168,12 +138,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Complex Subject' and answer four questions."
   - reading: "Read an article about 'Complex Subject' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Complex Subject' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Complex Subject".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Complex Subject".
-- **Adults**: Use a case study and structured debate to practise the language of "Complex Subject".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Complex Subject".
 
 ### Lesson 9: Various Degrees of Likelihood
 
@@ -195,12 +159,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Various Degrees of Likelihood' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Various Degrees of Likelihood' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Various Degrees of Likelihood".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Various Degrees of Likelihood".
-- **Adults**: Use a case study and structured debate to practise the language of "Various Degrees of Likelihood".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Various Degrees of Likelihood".
-
 ### Lesson 10: Supposed to Meant To
 
 **Communicative Dialogue & Production Tasks:**
@@ -220,12 +178,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Supposed to Meant To' and answer four questions."
   - reading: "Read an article about 'Supposed to Meant To' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Supposed to Meant To' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Supposed to Meant To".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Supposed to Meant To".
-- **Adults**: Use a case study and structured debate to practise the language of "Supposed to Meant To".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Supposed to Meant To".
 
 ### Lesson 11: Should Have V3 Regrets
 
@@ -247,12 +199,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Should Have V3 Regrets' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Should Have V3 Regrets' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Should Have V3 Regrets".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Should Have V3 Regrets".
-- **Adults**: Use a case study and structured debate to practise the language of "Should Have V3 Regrets".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Should Have V3 Regrets".
-
 ### Lesson 12: Comparatives Including Modifiers
 
 **Communicative Dialogue & Production Tasks:**
@@ -272,12 +218,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Comparatives Including Modifiers' and answer four questions."
   - reading: "Read an article about 'Comparatives Including Modifiers' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Comparatives Including Modifiers' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Comparatives Including Modifiers".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Comparatives Including Modifiers".
-- **Adults**: Use a case study and structured debate to practise the language of "Comparatives Including Modifiers".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Comparatives Including Modifiers".
 
 ### Lesson 13: Reporting with Passives
 
@@ -299,12 +239,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Reporting with Passives' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Reporting with Passives' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Reporting with Passives".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Reporting with Passives".
-- **Adults**: Use a case study and structured debate to practise the language of "Reporting with Passives".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Reporting with Passives".
-
 ### Lesson 14: First Second Conditionals Conjunctions
 
 **Communicative Dialogue & Production Tasks:**
@@ -324,12 +258,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'First Second Conditionals Conjunctions' and answer four questions."
   - reading: "Read an article about 'First Second Conditionals Conjunctions' and find the target vocabulary."
   - writing: "Write a short argument or report about 'First Second Conditionals Conjunctions' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "First Second Conditionals Conjunctions".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "First Second Conditionals Conjunctions".
-- **Adults**: Use a case study and structured debate to practise the language of "First Second Conditionals Conjunctions".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "First Second Conditionals Conjunctions".
 
 ### Lesson 15: Adjectives and Adverbs
 
@@ -351,12 +279,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Adjectives and Adverbs' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Adjectives and Adverbs' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Adjectives and Adverbs".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Adjectives and Adverbs".
-- **Adults**: Use a case study and structured debate to practise the language of "Adjectives and Adverbs".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Adjectives and Adverbs".
-
 ### Lesson 16: Quantifiers and Determiners
 
 **Communicative Dialogue & Production Tasks:**
@@ -376,12 +298,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Quantifiers and Determiners' and answer four questions."
   - reading: "Read an article about 'Quantifiers and Determiners' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Quantifiers and Determiners' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Quantifiers and Determiners".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Quantifiers and Determiners".
-- **Adults**: Use a case study and structured debate to practise the language of "Quantifiers and Determiners".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Quantifiers and Determiners".
 
 ### Lesson 17: All Conditionals
 
@@ -403,12 +319,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'All Conditionals' and find the target vocabulary."
   - writing: "Write a short argument or report about 'All Conditionals' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "All Conditionals".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "All Conditionals".
-- **Adults**: Use a case study and structured debate to practise the language of "All Conditionals".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "All Conditionals".
-
 ### Lesson 18: Subject Predicate Agreement
 
 **Communicative Dialogue & Production Tasks:**
@@ -428,12 +338,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Subject Predicate Agreement' and answer four questions."
   - reading: "Read an article about 'Subject Predicate Agreement' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Subject Predicate Agreement' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Subject Predicate Agreement".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Subject Predicate Agreement".
-- **Adults**: Use a case study and structured debate to practise the language of "Subject Predicate Agreement".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Subject Predicate Agreement".
 
 ### Lesson 19: Clauses Conjunctions Contrast
 
@@ -455,12 +359,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Clauses Conjunctions Contrast' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Clauses Conjunctions Contrast' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Clauses Conjunctions Contrast".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Clauses Conjunctions Contrast".
-- **Adults**: Use a case study and structured debate to practise the language of "Clauses Conjunctions Contrast".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Clauses Conjunctions Contrast".
-
 ### Lesson 20: Clauses Conjunctions Concession
 
 **Communicative Dialogue & Production Tasks:**
@@ -480,12 +378,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Clauses Conjunctions Concession' and answer four questions."
   - reading: "Read an article about 'Clauses Conjunctions Concession' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Clauses Conjunctions Concession' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Clauses Conjunctions Concession".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Clauses Conjunctions Concession".
-- **Adults**: Use a case study and structured debate to practise the language of "Clauses Conjunctions Concession".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Clauses Conjunctions Concession".
 
 ### Lesson 21: Clauses Conjunctions Purpose
 
@@ -507,12 +399,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Clauses Conjunctions Purpose' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Clauses Conjunctions Purpose' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Clauses Conjunctions Purpose".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Clauses Conjunctions Purpose".
-- **Adults**: Use a case study and structured debate to practise the language of "Clauses Conjunctions Purpose".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Clauses Conjunctions Purpose".
-
 ### Lesson 22: Reason and Result Clauses
 
 **Communicative Dialogue & Production Tasks:**
@@ -532,12 +418,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Reason and Result Clauses' and answer four questions."
   - reading: "Read an article about 'Reason and Result Clauses' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Reason and Result Clauses' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Reason and Result Clauses".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Reason and Result Clauses".
-- **Adults**: Use a case study and structured debate to practise the language of "Reason and Result Clauses".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Reason and Result Clauses".
 
 ### Lesson 23: Not Either Neither Nor Both
 
@@ -559,12 +439,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Not Either Neither Nor Both' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Not Either Neither Nor Both' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Not Either Neither Nor Both".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Not Either Neither Nor Both".
-- **Adults**: Use a case study and structured debate to practise the language of "Not Either Neither Nor Both".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Not Either Neither Nor Both".
-
 ### Lesson 24: Suffixes
 
 **Communicative Dialogue & Production Tasks:**
@@ -584,12 +458,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Suffixes' and answer four questions."
   - reading: "Read an article about 'Suffixes' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Suffixes' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Suffixes".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Suffixes".
-- **Adults**: Use a case study and structured debate to practise the language of "Suffixes".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Suffixes".
 
 ### Lesson 25: Perfect Participle Clause
 
@@ -611,12 +479,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Perfect Participle Clause' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Perfect Participle Clause' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Perfect Participle Clause".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Perfect Participle Clause".
-- **Adults**: Use a case study and structured debate to practise the language of "Perfect Participle Clause".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Perfect Participle Clause".
-
 ### Lesson 26: As If as Though Present Past
 
 **Communicative Dialogue & Production Tasks:**
@@ -636,12 +498,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'As If as Though Present Past' and answer four questions."
   - reading: "Read an article about 'As If as Though Present Past' and find the target vocabulary."
   - writing: "Write a short argument or report about 'As If as Though Present Past' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "As If as Though Present Past".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "As If as Though Present Past".
-- **Adults**: Use a case study and structured debate to practise the language of "As If as Though Present Past".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "As If as Though Present Past".
 
 ### Lesson 27: Prefixes Enhancing Meaning
 
@@ -663,12 +519,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Prefixes Enhancing Meaning' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Prefixes Enhancing Meaning' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Prefixes Enhancing Meaning".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Prefixes Enhancing Meaning".
-- **Adults**: Use a case study and structured debate to practise the language of "Prefixes Enhancing Meaning".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Prefixes Enhancing Meaning".
-
 ### Lesson 28: Gerund and Perfect Gerund
 
 **Communicative Dialogue & Production Tasks:**
@@ -688,12 +538,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Gerund and Perfect Gerund' and answer four questions."
   - reading: "Read an article about 'Gerund and Perfect Gerund' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Gerund and Perfect Gerund' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Gerund and Perfect Gerund".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Gerund and Perfect Gerund".
-- **Adults**: Use a case study and structured debate to practise the language of "Gerund and Perfect Gerund".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Gerund and Perfect Gerund".
 
 ### Lesson 29: Reported Speech
 
@@ -715,12 +559,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Reported Speech' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Reported Speech' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Reported Speech".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Reported Speech".
-- **Adults**: Use a case study and structured debate to practise the language of "Reported Speech".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Reported Speech".
-
 ### Lesson 30: Fronting to Be and Normal Verbs
 
 **Communicative Dialogue & Production Tasks:**
@@ -740,12 +578,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Fronting to Be and Normal Verbs' and answer four questions."
   - reading: "Read an article about 'Fronting to Be and Normal Verbs' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Fronting to Be and Normal Verbs' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Fronting to Be and Normal Verbs".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Fronting to Be and Normal Verbs".
-- **Adults**: Use a case study and structured debate to practise the language of "Fronting to Be and Normal Verbs".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Fronting to Be and Normal Verbs".
 
 ### Lesson 31: Subjunctive Mood
 
@@ -767,12 +599,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Subjunctive Mood' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Subjunctive Mood' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Subjunctive Mood".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Subjunctive Mood".
-- **Adults**: Use a case study and structured debate to practise the language of "Subjunctive Mood".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Subjunctive Mood".
-
 ### Lesson 32: Participle Clauses Both
 
 **Communicative Dialogue & Production Tasks:**
@@ -792,12 +618,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Participle Clauses Both' and answer four questions."
   - reading: "Read an article about 'Participle Clauses Both' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Participle Clauses Both' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Participle Clauses Both".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Participle Clauses Both".
-- **Adults**: Use a case study and structured debate to practise the language of "Participle Clauses Both".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Participle Clauses Both".
 
 ## Unit 2: Geopolitics, Global Economy & News Analysis
 
@@ -833,12 +653,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'The Theory of Laziness' and find the target vocabulary."
   - writing: "Write a short argument or report about 'The Theory of Laziness' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "The Theory of Laziness".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "The Theory of Laziness".
-- **Adults**: Use a case study and structured debate to practise the language of "The Theory of Laziness".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "The Theory of Laziness".
-
 ### Lesson 4: Pets of the Future
 
 **Communicative Dialogue & Production Tasks:**
@@ -858,12 +672,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Pets of the Future' and answer four questions."
   - reading: "Read an article about 'Pets of the Future' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Pets of the Future' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Pets of the Future".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Pets of the Future".
-- **Adults**: Use a case study and structured debate to practise the language of "Pets of the Future".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Pets of the Future".
 
 ### Lesson 5: The Most Popular Diets
 
@@ -885,12 +693,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'The Most Popular Diets' and find the target vocabulary."
   - writing: "Write a short argument or report about 'The Most Popular Diets' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "The Most Popular Diets".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "The Most Popular Diets".
-- **Adults**: Use a case study and structured debate to practise the language of "The Most Popular Diets".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "The Most Popular Diets".
-
 ### Lesson 6: Phobias and How to Fight Them
 
 **Communicative Dialogue & Production Tasks:**
@@ -910,12 +712,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Phobias and How to Fight Them' and answer four questions."
   - reading: "Read an article about 'Phobias and How to Fight Them' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Phobias and How to Fight Them' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Phobias and How to Fight Them".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Phobias and How to Fight Them".
-- **Adults**: Use a case study and structured debate to practise the language of "Phobias and How to Fight Them".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Phobias and How to Fight Them".
 
 ### Lesson 7: Future Cont Vs Future Perf
 
@@ -937,12 +733,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Future Cont Vs Future Perf' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Future Cont Vs Future Perf' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Future Cont Vs Future Perf".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Future Cont Vs Future Perf".
-- **Adults**: Use a case study and structured debate to practise the language of "Future Cont Vs Future Perf".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Future Cont Vs Future Perf".
-
 ### Lesson 8: Future Tenses
 
 **Communicative Dialogue & Production Tasks:**
@@ -962,12 +752,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Future Tenses' and answer four questions."
   - reading: "Read an article about 'Future Tenses' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Future Tenses' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Future Tenses".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Future Tenses".
-- **Adults**: Use a case study and structured debate to practise the language of "Future Tenses".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Future Tenses".
 
 ### Lesson 9: Other Means Express Future
 
@@ -989,12 +773,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Other Means Express Future' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Other Means Express Future' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Other Means Express Future".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Other Means Express Future".
-- **Adults**: Use a case study and structured debate to practise the language of "Other Means Express Future".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Other Means Express Future".
-
 ### Lesson 10: All Tenses Revision
 
 **Communicative Dialogue & Production Tasks:**
@@ -1014,12 +792,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'All Tenses Revision' and answer four questions."
   - reading: "Read an article about 'All Tenses Revision' and find the target vocabulary."
   - writing: "Write a short argument or report about 'All Tenses Revision' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "All Tenses Revision".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "All Tenses Revision".
-- **Adults**: Use a case study and structured debate to practise the language of "All Tenses Revision".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "All Tenses Revision".
 
 ## Unit 3: Environmental Policy, Sustainability & Energy Transition
 
@@ -1055,12 +827,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Past Perf Vs Past Perf Cont' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Past Perf Vs Past Perf Cont' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Past Perf Vs Past Perf Cont".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Past Perf Vs Past Perf Cont".
-- **Adults**: Use a case study and structured debate to practise the language of "Past Perf Vs Past Perf Cont".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Past Perf Vs Past Perf Cont".
-
 ### Lesson 4: Past Intentions
 
 **Communicative Dialogue & Production Tasks:**
@@ -1080,12 +846,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Past Intentions' and answer four questions."
   - reading: "Read an article about 'Past Intentions' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Past Intentions' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Past Intentions".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Past Intentions".
-- **Adults**: Use a case study and structured debate to practise the language of "Past Intentions".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Past Intentions".
 
 ### Lesson 5: Modals of Deduction Present Past
 
@@ -1107,12 +867,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Modals of Deduction Present Past' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Modals of Deduction Present Past' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Modals of Deduction Present Past".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Modals of Deduction Present Past".
-- **Adults**: Use a case study and structured debate to practise the language of "Modals of Deduction Present Past".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Modals of Deduction Present Past".
-
 ### Lesson 6: Would Rather Had Better Its Time
 
 **Communicative Dialogue & Production Tasks:**
@@ -1132,12 +886,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Would Rather Had Better Its Time' and answer four questions."
   - reading: "Read an article about 'Would Rather Had Better Its Time' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Would Rather Had Better Its Time' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Would Rather Had Better Its Time".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Would Rather Had Better Its Time".
-- **Adults**: Use a case study and structured debate to practise the language of "Would Rather Had Better Its Time".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Would Rather Had Better Its Time".
 
 ### Lesson 7: Third Conditional
 
@@ -1159,12 +907,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Third Conditional' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Third Conditional' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Third Conditional".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Third Conditional".
-- **Adults**: Use a case study and structured debate to practise the language of "Third Conditional".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Third Conditional".
-
 ### Lesson 8: Mixed Conditionals
 
 **Communicative Dialogue & Production Tasks:**
@@ -1184,12 +926,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Mixed Conditionals' and answer four questions."
   - reading: "Read an article about 'Mixed Conditionals' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Mixed Conditionals' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Mixed Conditionals".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Mixed Conditionals".
-- **Adults**: Use a case study and structured debate to practise the language of "Mixed Conditionals".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Mixed Conditionals".
 
 ### Lesson 9: I Wish If Only
 
@@ -1211,12 +947,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'I Wish If Only' and find the target vocabulary."
   - writing: "Write a short argument or report about 'I Wish If Only' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "I Wish If Only".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "I Wish If Only".
-- **Adults**: Use a case study and structured debate to practise the language of "I Wish If Only".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "I Wish If Only".
-
 ### Lesson 10: Relative Clauses
 
 **Communicative Dialogue & Production Tasks:**
@@ -1236,12 +966,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Relative Clauses' and answer four questions."
   - reading: "Read an article about 'Relative Clauses' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Relative Clauses' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Relative Clauses".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Relative Clauses".
-- **Adults**: Use a case study and structured debate to practise the language of "Relative Clauses".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Relative Clauses".
 
 ### Lesson 11: Present Participle Clause
 
@@ -1263,12 +987,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Present Participle Clause' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Present Participle Clause' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Present Participle Clause".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Present Participle Clause".
-- **Adults**: Use a case study and structured debate to practise the language of "Present Participle Clause".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Present Participle Clause".
-
 ### Lesson 12: Would Rather Had Better Repeat
 
 **Communicative Dialogue & Production Tasks:**
@@ -1289,12 +1007,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Would Rather Had Better Repeat' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Would Rather Had Better Repeat' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Would Rather Had Better Repeat".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Would Rather Had Better Repeat".
-- **Adults**: Use a case study and structured debate to practise the language of "Would Rather Had Better Repeat".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Would Rather Had Better Repeat".
-
 ### Lesson 13: Present and Future Modals
 
 **Communicative Dialogue & Production Tasks:**
@@ -1314,12 +1026,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Present and Future Modals' and answer four questions."
   - reading: "Read an article about 'Present and Future Modals' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Present and Future Modals' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Present and Future Modals".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Present and Future Modals".
-- **Adults**: Use a case study and structured debate to practise the language of "Present and Future Modals".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Present and Future Modals".
 
 ## Unit 4: Advanced Technology, AI Ethics & Cybersecurity Governance
 
@@ -1355,12 +1061,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Slow Life' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Slow Life' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Slow Life".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Slow Life".
-- **Adults**: Use a case study and structured debate to practise the language of "Slow Life".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Slow Life".
-
 ### Lesson 4: The Day That Changed My Life
 
 **Communicative Dialogue & Production Tasks:**
@@ -1380,12 +1080,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'The Day That Changed My Life' and answer four questions."
   - reading: "Read an article about 'The Day That Changed My Life' and find the target vocabulary."
   - writing: "Write a short argument or report about 'The Day That Changed My Life' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "The Day That Changed My Life".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "The Day That Changed My Life".
-- **Adults**: Use a case study and structured debate to practise the language of "The Day That Changed My Life".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "The Day That Changed My Life".
 
 ### Lesson 5: Does Life Coaching Work
 
@@ -1407,12 +1101,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Does Life Coaching Work' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Does Life Coaching Work' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Does Life Coaching Work".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Does Life Coaching Work".
-- **Adults**: Use a case study and structured debate to practise the language of "Does Life Coaching Work".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Does Life Coaching Work".
-
 ### Lesson 6: Does Everybody Have a Calling
 
 **Communicative Dialogue & Production Tasks:**
@@ -1432,12 +1120,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Does Everybody Have a Calling' and answer four questions."
   - reading: "Read an article about 'Does Everybody Have a Calling' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Does Everybody Have a Calling' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Does Everybody Have a Calling".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Does Everybody Have a Calling".
-- **Adults**: Use a case study and structured debate to practise the language of "Does Everybody Have a Calling".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Does Everybody Have a Calling".
 
 ## Unit 5: Legal Frameworks, Human Rights & Civil Jurisprudence
 
@@ -1473,12 +1155,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'How They Manipulate Us' and find the target vocabulary."
   - writing: "Write a short argument or report about 'How They Manipulate Us' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "How They Manipulate Us".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "How They Manipulate Us".
-- **Adults**: Use a case study and structured debate to practise the language of "How They Manipulate Us".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "How They Manipulate Us".
-
 ### Lesson 4: Modal Verbs of Obligation
 
 **Communicative Dialogue & Production Tasks:**
@@ -1498,12 +1174,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Modal Verbs of Obligation' and answer four questions."
   - reading: "Read an article about 'Modal Verbs of Obligation' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Modal Verbs of Obligation' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Modal Verbs of Obligation".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Modal Verbs of Obligation".
-- **Adults**: Use a case study and structured debate to practise the language of "Modal Verbs of Obligation".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Modal Verbs of Obligation".
 
 ## Unit 6: Arts, Cultural Heritage & Aesthetic Critique
 
@@ -1567,12 +1237,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Gerund Forms and Usage' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Gerund Forms and Usage' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Gerund Forms and Usage".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Gerund Forms and Usage".
-- **Adults**: Use a case study and structured debate to practise the language of "Gerund Forms and Usage".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Gerund Forms and Usage".
-
 ### Lesson 4: Gerund Vs Infinitive Verbs
 
 **Communicative Dialogue & Production Tasks:**
@@ -1593,12 +1257,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Gerund Vs Infinitive Verbs' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Gerund Vs Infinitive Verbs' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Gerund Vs Infinitive Verbs".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Gerund Vs Infinitive Verbs".
-- **Adults**: Use a case study and structured debate to practise the language of "Gerund Vs Infinitive Verbs".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Gerund Vs Infinitive Verbs".
-
 ### Lesson 5: Phrasal Verbs B2 Lesson 1
 
 **Communicative Dialogue & Production Tasks:**
@@ -1618,12 +1276,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Phrasal Verbs B2 Lesson 1' and answer four questions."
   - reading: "Read an article about 'Phrasal Verbs B2 Lesson 1' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Phrasal Verbs B2 Lesson 1' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Phrasal Verbs B2 Lesson 1".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Phrasal Verbs B2 Lesson 1".
-- **Adults**: Use a case study and structured debate to practise the language of "Phrasal Verbs B2 Lesson 1".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Phrasal Verbs B2 Lesson 1".
 
 ## Unit 9: Media Literacy, Crisis Communication & Public Relations
 
@@ -1659,12 +1311,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Language of Social Media' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Language of Social Media' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Language of Social Media".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Language of Social Media".
-- **Adults**: Use a case study and structured debate to practise the language of "Language of Social Media".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Language of Social Media".
-
 ### Lesson 4: How Social Media Affects Us
 
 **Communicative Dialogue & Production Tasks:**
@@ -1685,12 +1331,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'How Social Media Affects Us' and find the target vocabulary."
   - writing: "Write a short argument or report about 'How Social Media Affects Us' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "How Social Media Affects Us".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "How Social Media Affects Us".
-- **Adults**: Use a case study and structured debate to practise the language of "How Social Media Affects Us".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "How Social Media Affects Us".
-
 ### Lesson 5: Freedom of Speech
 
 **Communicative Dialogue & Production Tasks:**
@@ -1710,12 +1350,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Freedom of Speech' and answer four questions."
   - reading: "Read an article about 'Freedom of Speech' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Freedom of Speech' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Freedom of Speech".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Freedom of Speech".
-- **Adults**: Use a case study and structured debate to practise the language of "Freedom of Speech".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Freedom of Speech".
 
 ## Unit 10: Academic Research, Ethics & B2 Course Consolidation
 
@@ -1753,12 +1387,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Productive Routine' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Productive Routine' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Productive Routine".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Productive Routine".
-- **Adults**: Use a case study and structured debate to practise the language of "Productive Routine".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Productive Routine".
-
 ### Lesson 2: Lets Tell a Story
 
 **Communicative Dialogue & Production Tasks:**
@@ -1778,12 +1406,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Lets Tell a Story' and answer four questions."
   - reading: "Read an article about 'Lets Tell a Story' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Lets Tell a Story' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Lets Tell a Story".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Lets Tell a Story".
-- **Adults**: Use a case study and structured debate to practise the language of "Lets Tell a Story".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Lets Tell a Story".
 
 ### Lesson 3: Nonverbal Communication
 
@@ -1805,12 +1427,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Nonverbal Communication' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Nonverbal Communication' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Nonverbal Communication".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Nonverbal Communication".
-- **Adults**: Use a case study and structured debate to practise the language of "Nonverbal Communication".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Nonverbal Communication".
-
 ### Lesson 4: Public Speaking
 
 **Communicative Dialogue & Production Tasks:**
@@ -1830,12 +1446,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Public Speaking' and answer four questions."
   - reading: "Read an article about 'Public Speaking' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Public Speaking' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Public Speaking".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Public Speaking".
-- **Adults**: Use a case study and structured debate to practise the language of "Public Speaking".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Public Speaking".
 
 ### Lesson 5: False Memories
 
@@ -1857,12 +1467,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'False Memories' and find the target vocabulary."
   - writing: "Write a short argument or report about 'False Memories' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "False Memories".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "False Memories".
-- **Adults**: Use a case study and structured debate to practise the language of "False Memories".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "False Memories".
-
 ### Lesson 6: Superhumans
 
 **Communicative Dialogue & Production Tasks:**
@@ -1882,12 +1486,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Superhumans' and answer four questions."
   - reading: "Read an article about 'Superhumans' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Superhumans' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Superhumans".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Superhumans".
-- **Adults**: Use a case study and structured debate to practise the language of "Superhumans".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Superhumans".
 
 ### Lesson 7: Esports
 
@@ -1909,12 +1507,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Esports' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Esports' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Esports".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Esports".
-- **Adults**: Use a case study and structured debate to practise the language of "Esports".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Esports".
-
 ### Lesson 8: Going Cashless
 
 **Communicative Dialogue & Production Tasks:**
@@ -1934,12 +1526,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Going Cashless' and answer four questions."
   - reading: "Read an article about 'Going Cashless' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Going Cashless' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Going Cashless".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Going Cashless".
-- **Adults**: Use a case study and structured debate to practise the language of "Going Cashless".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Going Cashless".
 
 ### Lesson 9: Food Cult
 
@@ -1961,12 +1547,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Food Cult' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Food Cult' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Food Cult".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Food Cult".
-- **Adults**: Use a case study and structured debate to practise the language of "Food Cult".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Food Cult".
-
 ### Lesson 10: Gastrodiplomacy
 
 **Communicative Dialogue & Production Tasks:**
@@ -1986,12 +1566,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Gastrodiplomacy' and answer four questions."
   - reading: "Read an article about 'Gastrodiplomacy' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Gastrodiplomacy' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Gastrodiplomacy".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Gastrodiplomacy".
-- **Adults**: Use a case study and structured debate to practise the language of "Gastrodiplomacy".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Gastrodiplomacy".
 
 ### Lesson 11: Food Blogging
 
@@ -2013,12 +1587,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Food Blogging' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Food Blogging' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Food Blogging".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Food Blogging".
-- **Adults**: Use a case study and structured debate to practise the language of "Food Blogging".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Food Blogging".
-
 ### Lesson 12: Emotional First Aid
 
 **Communicative Dialogue & Production Tasks:**
@@ -2038,12 +1606,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Emotional First Aid' and answer four questions."
   - reading: "Read an article about 'Emotional First Aid' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Emotional First Aid' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Emotional First Aid".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Emotional First Aid".
-- **Adults**: Use a case study and structured debate to practise the language of "Emotional First Aid".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Emotional First Aid".
 
 ### Lesson 13: Lucid Dreams
 
@@ -2065,12 +1627,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Lucid Dreams' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Lucid Dreams' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Lucid Dreams".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Lucid Dreams".
-- **Adults**: Use a case study and structured debate to practise the language of "Lucid Dreams".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Lucid Dreams".
-
 ### Lesson 14: Creative Vs Rational
 
 **Communicative Dialogue & Production Tasks:**
@@ -2090,12 +1646,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Creative Vs Rational' and answer four questions."
   - reading: "Read an article about 'Creative Vs Rational' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Creative Vs Rational' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Creative Vs Rational".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Creative Vs Rational".
-- **Adults**: Use a case study and structured debate to practise the language of "Creative Vs Rational".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Creative Vs Rational".
 
 ### Lesson 15: Weve Got Talent
 
@@ -2117,12 +1667,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Weve Got Talent' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Weve Got Talent' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Weve Got Talent".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Weve Got Talent".
-- **Adults**: Use a case study and structured debate to practise the language of "Weve Got Talent".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Weve Got Talent".
-
 ### Lesson 16: Nature of Genius
 
 **Communicative Dialogue & Production Tasks:**
@@ -2142,12 +1686,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Nature of Genius' and answer four questions."
   - reading: "Read an article about 'Nature of Genius' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Nature of Genius' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Nature of Genius".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Nature of Genius".
-- **Adults**: Use a case study and structured debate to practise the language of "Nature of Genius".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Nature of Genius".
 
 ### Lesson 17: Talented or Insane
 
@@ -2169,12 +1707,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Talented or Insane' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Talented or Insane' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Talented or Insane".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Talented or Insane".
-- **Adults**: Use a case study and structured debate to practise the language of "Talented or Insane".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Talented or Insane".
-
 ### Lesson 18: Extreme Tourism
 
 **Communicative Dialogue & Production Tasks:**
@@ -2194,12 +1726,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Extreme Tourism' and answer four questions."
   - reading: "Read an article about 'Extreme Tourism' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Extreme Tourism' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Extreme Tourism".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Extreme Tourism".
-- **Adults**: Use a case study and structured debate to practise the language of "Extreme Tourism".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Extreme Tourism".
 
 ### Lesson 19: Travel and Volunteer
 
@@ -2221,12 +1747,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Travel and Volunteer' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Travel and Volunteer' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Travel and Volunteer".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Travel and Volunteer".
-- **Adults**: Use a case study and structured debate to practise the language of "Travel and Volunteer".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Travel and Volunteer".
-
 ### Lesson 20: Vr Changes Travelling
 
 **Communicative Dialogue & Production Tasks:**
@@ -2246,12 +1766,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Vr Changes Travelling' and answer four questions."
   - reading: "Read an article about 'Vr Changes Travelling' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Vr Changes Travelling' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Vr Changes Travelling".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Vr Changes Travelling".
-- **Adults**: Use a case study and structured debate to practise the language of "Vr Changes Travelling".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Vr Changes Travelling".
 
 ### Lesson 21: Space Tourism
 
@@ -2273,12 +1787,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Space Tourism' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Space Tourism' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Space Tourism".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Space Tourism".
-- **Adults**: Use a case study and structured debate to practise the language of "Space Tourism".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Space Tourism".
-
 ### Lesson 22: Conspiracy Theories
 
 **Communicative Dialogue & Production Tasks:**
@@ -2298,12 +1806,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Conspiracy Theories' and answer four questions."
   - reading: "Read an article about 'Conspiracy Theories' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Conspiracy Theories' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Conspiracy Theories".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Conspiracy Theories".
-- **Adults**: Use a case study and structured debate to practise the language of "Conspiracy Theories".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Conspiracy Theories".
 
 ### Lesson 23: Universal Basic Income
 
@@ -2325,12 +1827,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Universal Basic Income' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Universal Basic Income' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Universal Basic Income".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Universal Basic Income".
-- **Adults**: Use a case study and structured debate to practise the language of "Universal Basic Income".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Universal Basic Income".
-
 ### Lesson 24: First World Problems
 
 **Communicative Dialogue & Production Tasks:**
@@ -2350,12 +1846,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'First World Problems' and answer four questions."
   - reading: "Read an article about 'First World Problems' and find the target vocabulary."
   - writing: "Write a short argument or report about 'First World Problems' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "First World Problems".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "First World Problems".
-- **Adults**: Use a case study and structured debate to practise the language of "First World Problems".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "First World Problems".
 
 ### Lesson 25: Can We Say No to Violence
 
@@ -2377,12 +1867,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Can We Say No to Violence' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Can We Say No to Violence' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Can We Say No to Violence".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Can We Say No to Violence".
-- **Adults**: Use a case study and structured debate to practise the language of "Can We Say No to Violence".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Can We Say No to Violence".
-
 ### Lesson 26: Do Celebrities Make a Difference
 
 **Communicative Dialogue & Production Tasks:**
@@ -2402,12 +1886,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Do Celebrities Make a Difference' and answer four questions."
   - reading: "Read an article about 'Do Celebrities Make a Difference' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Do Celebrities Make a Difference' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Do Celebrities Make a Difference".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Do Celebrities Make a Difference".
-- **Adults**: Use a case study and structured debate to practise the language of "Do Celebrities Make a Difference".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Do Celebrities Make a Difference".
 
 ### Lesson 27: Fake News
 
@@ -2429,12 +1907,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Fake News' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Fake News' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Fake News".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Fake News".
-- **Adults**: Use a case study and structured debate to practise the language of "Fake News".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Fake News".
-
 ### Lesson 28: Filter Bubble
 
 **Communicative Dialogue & Production Tasks:**
@@ -2454,12 +1926,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Filter Bubble' and answer four questions."
   - reading: "Read an article about 'Filter Bubble' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Filter Bubble' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Filter Bubble".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Filter Bubble".
-- **Adults**: Use a case study and structured debate to practise the language of "Filter Bubble".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Filter Bubble".
 
 ### Lesson 29: Unique Education Systems
 
@@ -2481,12 +1947,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Unique Education Systems' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Unique Education Systems' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Unique Education Systems".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Unique Education Systems".
-- **Adults**: Use a case study and structured debate to practise the language of "Unique Education Systems".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Unique Education Systems".
-
 ### Lesson 30: Parenting Education
 
 **Communicative Dialogue & Production Tasks:**
@@ -2506,12 +1966,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Parenting Education' and answer four questions."
   - reading: "Read an article about 'Parenting Education' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Parenting Education' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Parenting Education".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Parenting Education".
-- **Adults**: Use a case study and structured debate to practise the language of "Parenting Education".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Parenting Education".
 
 ### Lesson 31: Hyperpolyglot
 
@@ -2533,12 +1987,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Hyperpolyglot' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Hyperpolyglot' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Hyperpolyglot".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Hyperpolyglot".
-- **Adults**: Use a case study and structured debate to practise the language of "Hyperpolyglot".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Hyperpolyglot".
-
 ### Lesson 32: Soft Skills or Hard Skills
 
 **Communicative Dialogue & Production Tasks:**
@@ -2558,12 +2006,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Soft Skills or Hard Skills' and answer four questions."
   - reading: "Read an article about 'Soft Skills or Hard Skills' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Soft Skills or Hard Skills' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Soft Skills or Hard Skills".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Soft Skills or Hard Skills".
-- **Adults**: Use a case study and structured debate to practise the language of "Soft Skills or Hard Skills".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Soft Skills or Hard Skills".
 
 ### Lesson 33: Flexible Workplace
 
@@ -2585,12 +2027,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Flexible Workplace' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Flexible Workplace' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Flexible Workplace".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Flexible Workplace".
-- **Adults**: Use a case study and structured debate to practise the language of "Flexible Workplace".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Flexible Workplace".
-
 ### Lesson 34: Second Career
 
 **Communicative Dialogue & Production Tasks:**
@@ -2610,12 +2046,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Second Career' and answer four questions."
   - reading: "Read an article about 'Second Career' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Second Career' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Second Career".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Second Career".
-- **Adults**: Use a case study and structured debate to practise the language of "Second Career".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Second Career".
 
 ### Lesson 35: Jobs That Are Hard to Explain
 
@@ -2637,12 +2067,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Jobs That Are Hard to Explain' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Jobs That Are Hard to Explain' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Jobs That Are Hard to Explain".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Jobs That Are Hard to Explain".
-- **Adults**: Use a case study and structured debate to practise the language of "Jobs That Are Hard to Explain".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Jobs That Are Hard to Explain".
-
 ### Lesson 36: Jump Off the Career Ladder
 
 **Communicative Dialogue & Production Tasks:**
@@ -2662,12 +2086,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Jump Off the Career Ladder' and answer four questions."
   - reading: "Read an article about 'Jump Off the Career Ladder' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Jump Off the Career Ladder' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Jump Off the Career Ladder".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Jump Off the Career Ladder".
-- **Adults**: Use a case study and structured debate to practise the language of "Jump Off the Career Ladder".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Jump Off the Career Ladder".
 
 ### Lesson 37: Crisis of Meaning
 
@@ -2689,12 +2107,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Crisis of Meaning' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Crisis of Meaning' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Crisis of Meaning".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Crisis of Meaning".
-- **Adults**: Use a case study and structured debate to practise the language of "Crisis of Meaning".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Crisis of Meaning".
-
 ### Lesson 38: Ge B2 Narrative Tenses
 
 **Communicative Dialogue & Production Tasks:**
@@ -2714,12 +2126,6 @@ B: On balance, ... because ...
   - listening: "Listen to a discussion about 'Ge B2 Narrative Tenses' and answer four questions."
   - reading: "Read an article about 'Ge B2 Narrative Tenses' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Ge B2 Narrative Tenses' using the target grammar."
-
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Ge B2 Narrative Tenses".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Ge B2 Narrative Tenses".
-- **Adults**: Use a case study and structured debate to practise the language of "Ge B2 Narrative Tenses".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Ge B2 Narrative Tenses".
 
 ### Lesson 39: Be Get Used to Would
 
@@ -2741,12 +2147,6 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Be Get Used to Would' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Be Get Used to Would' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Be Get Used to Would".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Be Get Used to Would".
-- **Adults**: Use a case study and structured debate to practise the language of "Be Get Used to Would".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Be Get Used to Would".
-
 ### Lesson 40: Causatives Have Get Make
 
 **Communicative Dialogue & Production Tasks:**
@@ -2767,8 +2167,3 @@ B: On balance, ... because ...
   - reading: "Read an article about 'Causatives Have Get Make' and find the target vocabulary."
   - writing: "Write a short argument or report about 'Causatives Have Get Make' using the target grammar."
 
-**Pedagogical Adaptations:**
-- **Children**: Use visuals and a guided discussion to practise the language of "Causatives Have Get Make".
-- **Teens**: Use a debate prompt and a short quiz to practise the language of "Causatives Have Get Make".
-- **Adults**: Use a case study and structured debate to practise the language of "Causatives Have Get Make".
-- **Seniors**: Use clear prompts and a slower discussion to practise the language of "Causatives Have Get Make".
