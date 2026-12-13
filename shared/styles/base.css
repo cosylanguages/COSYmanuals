@@ -35,7 +35,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 a {
-  color: var(--cosy-manuals-accent, #0CA2B0);
+  color: var(--cosy-manuals-accent-dark, #087A80);
   text-decoration: none;
   transition: color 0.2s ease;
 }
