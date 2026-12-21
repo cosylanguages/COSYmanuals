@@ -121,4 +121,4 @@ COSYmanuals is maintained by the COSYlanguages team. There is no single named co
 
 ---
 
-*© COSYlanguages. Open language manuals for learners, teachers and language nerds.*
+*© 2026 COSY Languages. All rights reserved. Language manuals for learners, teachers and language nerds, free to read online; not licensed for reuse (see `LICENSE`).*
