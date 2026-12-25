@@ -107,7 +107,7 @@ Manual URLs are language-first: `manuals/<lang>/<module>/<level>/topics/<slug>.h
 
 - [COSYplatform](https://cosyplatform.com) — interactive courses, canonical curricula and live lessons.
 - [COSYlanguages](https://cosylanguages.github.io/COSYlanguages/) — ecosystem catalog and authentication hub.
-- [COSYdata](https://cosylanguages.github.io/COSYdata/) — vocabulary, phonetics and static linguistic data.
+- [COSYdictionary](https://cosylanguages.github.io/COSYdictionary/) — vocabulary, phonetics and static linguistic data.
 - [COSYgames](https://cosylanguages.github.io/COSYgames/) — games and practice quizzes.
 - [COSYtools](https://cosylanguages.github.io/COSYtools/) — dictionaries, conjugation and phonetic tools.
 
