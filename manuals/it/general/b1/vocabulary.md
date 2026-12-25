@@ -54,7 +54,7 @@
 - **Lesson Code:** `IT-B1-003`
 - **Goal (Can-Do):** Raccontare una storia con un inizio, un problema e una fine, collegando le parti tra loro.
 - **Notes:**
-  - returns: [{"block": "cosydata:it:gia:adverb", "q": "Che cosa avevi già fatto oggi prima di arrivare a lezione?"}, {"block": "cosydata:it:prima:adverb", "q": "Che cosa fai sempre prima di uscire di casa?"}, {"block": "cosydata:it:quando:adverb", "q": "Che cosa stavi facendo quando hai sentito l'ultima notizia?"}, {"block": "grammar:it-a2-passato-prossimo-vs-imperfetto", "q": "Racconta un pomeriggio di dieci anni fa: com'era la giornata e che cosa è successo all'improvviso?"}]
+  - returns: [{"block": "cosydictionary:it:gia:adverb", "q": "Che cosa avevi già fatto oggi prima di arrivare a lezione?"}, {"block": "cosydictionary:it:prima:adverb", "q": "Che cosa fai sempre prima di uscire di casa?"}, {"block": "cosydictionary:it:quando:adverb", "q": "Che cosa stavi facendo quando hai sentito l'ultima notizia?"}, {"block": "grammar:it-a2-passato-prossimo-vs-imperfetto", "q": "Racconta un pomeriggio di dieci anni fa: com'era la giornata e che cosa è successo all'improvviso?"}]
 
 ### Lesson 4: Gerundio e participio
 
@@ -72,7 +72,7 @@
 - **Lesson Code:** `IT-B1-004`
 - **Goal (Can-Do):** Raccontare due azioni legate tra loro, una principale e una secondaria, con gerundio e participio.
 - **Notes:**
-  - returns: [{"block": "cosydata:it:tuttavia:adverb", "q": "Sei d'accordo con questa idea? Esprimi un dubbio: «È una buona idea; tuttavia…»"}, {"block": "cosydata:it:inoltre:idiom", "q": "Dammi due motivi per studiare una lingua straniera, il secondo con «inoltre»."}, {"block": "cosydata:it:gia:adverb", "q": "Che cosa avevi già fatto oggi prima di arrivare a lezione?"}, {"block": "cosydata:it:prima:adverb", "q": "Che cosa fai sempre prima di uscire di casa?"}]
+  - returns: [{"block": "cosydictionary:it:tuttavia:adverb", "q": "Sei d'accordo con questa idea? Esprimi un dubbio: «È una buona idea; tuttavia…»"}, {"block": "cosydictionary:it:inoltre:idiom", "q": "Dammi due motivi per studiare una lingua straniera, il secondo con «inoltre»."}, {"block": "cosydictionary:it:gia:adverb", "q": "Che cosa avevi già fatto oggi prima di arrivare a lezione?"}, {"block": "cosydictionary:it:prima:adverb", "q": "Che cosa fai sempre prima di uscire di casa?"}]
 
 ### Lesson 5: L'ordine delle parole e l'enfasi
 
@@ -90,7 +90,7 @@
 - **Lesson Code:** `IT-B1-005`
 - **Goal (Can-Do):** Mettere in rilievo l'informazione che conta.
 - **Notes:**
-  - returns: [{"block": "cosydata:it:mentre:conjunction", "q": "Che cosa fai mentre aspetti l'autobus?"}, {"block": "cosydata:it:visto:noun", "q": "Spiega una conseguenza che si vede dai fatti: «Visto che…, …»"}, {"block": "cosydata:it:tuttavia:adverb", "q": "Sei d'accordo con questa idea? Esprimi un dubbio: «È una buona idea; tuttavia…»"}, {"block": "cosydata:it:inoltre:idiom", "q": "Dammi due motivi per studiare una lingua straniera, il secondo con «inoltre»."}, {"block": "grammar:it-a2-passato-prossimo-vs-imperfetto", "q": "Racconta un pomeriggio di dieci anni fa: com'era la giornata e che cosa è successo all'improvviso?"}, {"block": "grammar:it-a2-trapassato-prossimo", "q": "Ieri sei arrivato a casa e qualcuno aveva già preparato la cena: racconta che cosa aveva già fatto."}]
+  - returns: [{"block": "cosydictionary:it:mentre:conjunction", "q": "Che cosa fai mentre aspetti l'autobus?"}, {"block": "cosydictionary:it:visto:noun", "q": "Spiega una conseguenza che si vede dai fatti: «Visto che…, …»"}, {"block": "cosydictionary:it:tuttavia:adverb", "q": "Sei d'accordo con questa idea? Esprimi un dubbio: «È una buona idea; tuttavia…»"}, {"block": "cosydictionary:it:inoltre:idiom", "q": "Dammi due motivi per studiare una lingua straniera, il secondo con «inoltre»."}, {"block": "grammar:it-a2-passato-prossimo-vs-imperfetto", "q": "Racconta un pomeriggio di dieci anni fa: com'era la giornata e che cosa è successo all'improvviso?"}, {"block": "grammar:it-a2-trapassato-prossimo", "q": "Ieri sei arrivato a casa e qualcuno aveva già preparato la cena: racconta che cosa aveva già fatto."}]
 
 ## Unit 2: Unità 2: Il congiuntivo presente
 
@@ -110,7 +110,7 @@
 - **Lesson Code:** `IT-B1-006`
 - **Goal (Can-Do):** Esprimere desideri e speranze usando il congiuntivo presente.
 - **Notes:**
-  - returns: [{"block": "grammar:it-b1-ordine-delle-parole-e-enfasi", "q": "Metti in rilievo una cosa che hai comprato di recente: «Quella borsa, l'ho comprata…»"}, {"block": "cosydata:it:mentre:conjunction", "q": "Che cosa fai mentre aspetti l'autobus?"}, {"block": "cosydata:it:visto:noun", "q": "Spiega una conseguenza che si vede dai fatti: «Visto che…, …»"}, {"block": "cosydata:it:gia:adverb", "q": "Che cosa avevi già fatto oggi prima di arrivare a lezione?"}, {"block": "cosydata:it:prima:adverb", "q": "Che cosa fai sempre prima di uscire di casa?"}, {"block": "pending:it:e-che", "q": "Spiega che cosa non ti convince di una decisione, con «il problema è che…»"}, {"block": "pending:it:quanto-a", "q": "Parla del tuo lavoro e poi passa alla tua città: «Quanto a…»"}]
+  - returns: [{"block": "grammar:it-b1-ordine-delle-parole-e-enfasi", "q": "Metti in rilievo una cosa che hai comprato di recente: «Quella borsa, l'ho comprata…»"}, {"block": "cosydictionary:it:mentre:conjunction", "q": "Che cosa fai mentre aspetti l'autobus?"}, {"block": "cosydictionary:it:visto:noun", "q": "Spiega una conseguenza che si vede dai fatti: «Visto che…, …»"}, {"block": "cosydictionary:it:gia:adverb", "q": "Che cosa avevi già fatto oggi prima di arrivare a lezione?"}, {"block": "cosydictionary:it:prima:adverb", "q": "Che cosa fai sempre prima di uscire di casa?"}, {"block": "pending:it:e-che", "q": "Spiega che cosa non ti convince di una decisione, con «il problema è che…»"}, {"block": "pending:it:quanto-a", "q": "Parla del tuo lavoro e poi passa alla tua città: «Quanto a…»"}]
 
 ### Lesson 2: I verbi che reggono il congiuntivo
 
@@ -128,7 +128,7 @@
 - **Lesson Code:** `IT-B1-007`
 - **Goal (Can-Do):** Esprimere la propria opinione con penso che, credo che e mi sembra che.
 - **Notes:**
-  - returns: [{"block": "grammar:it-b1-congiuntivo-presente", "q": "Che cosa vuoi che faccia il tuo migliore amico questo fine settimana?"}, {"block": "grammar:it-b1-ordine-delle-parole-e-enfasi", "q": "Metti in rilievo una cosa che hai comprato di recente: «Quella borsa, l'ho comprata…»"}, {"block": "cosydata:it:tuttavia:adverb", "q": "Sei d'accordo con questa idea? Esprimi un dubbio: «È una buona idea; tuttavia…»"}, {"block": "cosydata:it:inoltre:idiom", "q": "Dammi due motivi per studiare una lingua straniera, il secondo con «inoltre»."}, {"block": "pending:it:che-io-sia", "q": "Fai un'ipotesi su di te: «Può darsi che io sia…»"}, {"block": "pending:it:che-tu-abbia", "q": "Fai un complimento a qualcuno: «Credo che tu abbia…»"}, {"block": "pending:it:e-che", "q": "Spiega che cosa non ti convince di una decisione, con «il problema è che…»"}]
+  - returns: [{"block": "grammar:it-b1-congiuntivo-presente", "q": "Che cosa vuoi che faccia il tuo migliore amico questo fine settimana?"}, {"block": "grammar:it-b1-ordine-delle-parole-e-enfasi", "q": "Metti in rilievo una cosa che hai comprato di recente: «Quella borsa, l'ho comprata…»"}, {"block": "cosydictionary:it:tuttavia:adverb", "q": "Sei d'accordo con questa idea? Esprimi un dubbio: «È una buona idea; tuttavia…»"}, {"block": "cosydictionary:it:inoltre:idiom", "q": "Dammi due motivi per studiare una lingua straniera, il secondo con «inoltre»."}, {"block": "pending:it:che-io-sia", "q": "Fai un'ipotesi su di te: «Può darsi che io sia…»"}, {"block": "pending:it:che-tu-abbia", "q": "Fai un complimento a qualcuno: «Credo che tu abbia…»"}, {"block": "pending:it:e-che", "q": "Spiega che cosa non ti convince di una decisione, con «il problema è che…»"}]
 
 ### Lesson 3: Le congiunzioni che vogliono il congiuntivo
 
@@ -146,7 +146,7 @@
 - **Lesson Code:** `IT-B1-008`
 - **Goal (Can-Do):** Collegare due idee con prima che, senza che e affinché.
 - **Notes:**
-  - returns: [{"block": "grammar:it-b1-verbi-che-reggono-il-congiuntivo", "q": "Esprimi tre opinioni su un film, con tre verbi diversi di opinione."}, {"block": "grammar:it-b1-congiuntivo-presente", "q": "Che cosa vuoi che faccia il tuo migliore amico questo fine settimana?"}, {"block": "cosydata:it:mentre:conjunction", "q": "Che cosa fai mentre aspetti l'autobus?"}, {"block": "cosydata:it:visto:noun", "q": "Spiega una conseguenza che si vede dai fatti: «Visto che…, …»"}, {"block": "pending:it:penso-che", "q": "Che cosa pensi del modo in cui si impara una lingua da adulti?"}, {"block": "pending:it:credo-che", "q": "Che cosa credi che cambierà nella tua città fra dieci anni?"}, {"block": "pending:it:che-tu-abbia", "q": "Fai un complimento a qualcuno: «Credo che tu abbia…»"}, {"block": "pending:it:che-vada", "q": "Secondo te, dove vada a finire tutto questo lavoro?"}]
+  - returns: [{"block": "grammar:it-b1-verbi-che-reggono-il-congiuntivo", "q": "Esprimi tre opinioni su un film, con tre verbi diversi di opinione."}, {"block": "grammar:it-b1-congiuntivo-presente", "q": "Che cosa vuoi che faccia il tuo migliore amico questo fine settimana?"}, {"block": "cosydictionary:it:mentre:conjunction", "q": "Che cosa fai mentre aspetti l'autobus?"}, {"block": "cosydictionary:it:visto:noun", "q": "Spiega una conseguenza che si vede dai fatti: «Visto che…, …»"}, {"block": "pending:it:penso-che", "q": "Che cosa pensi del modo in cui si impara una lingua da adulti?"}, {"block": "pending:it:credo-che", "q": "Che cosa credi che cambierà nella tua città fra dieci anni?"}, {"block": "pending:it:che-tu-abbia", "q": "Fai un complimento a qualcuno: «Credo che tu abbia…»"}, {"block": "pending:it:che-vada", "q": "Secondo te, dove vada a finire tutto questo lavoro?"}]
 
 ### Lesson 4: Il congiuntivo nelle relative
 
@@ -164,7 +164,7 @@
 - **Lesson Code:** `IT-B1-009`
 - **Goal (Can-Do):** Descrivere qualcosa che si sta ancora cercando e qualcuno che non si conosce.
 - **Notes:**
-  - returns: [{"block": "cosydata:it:sebbene:conjunction", "q": "Racconta un progetto che porti avanti nonostante una difficoltà: «Sebbene…»"}, {"block": "cosydata:it:a-meno-che:phrase", "q": "Racconta un programma che dipende da una condizione: «Domani parto, a meno che…»"}, {"block": "grammar:it-b1-congiunzioni-con-congiuntivo", "q": "Spiega a che scopo fai qualcosa: «Lo faccio affinché…»"}, {"block": "grammar:it-b1-verbi-che-reggono-il-congiuntivo", "q": "Esprimi tre opinioni su un film, con tre verbi diversi di opinione."}, {"block": "grammar:it-b1-ordine-delle-parole-e-enfasi", "q": "Metti in rilievo una cosa che hai comprato di recente: «Quella borsa, l'ho comprata…»"}, {"block": "grammar:it-a2-passato-prossimo-vs-imperfetto", "q": "Racconta un pomeriggio di dieci anni fa: com'era la giornata e che cosa è successo all'improvviso?"}, {"block": "grammar:it-a2-trapassato-prossimo", "q": "Ieri sei arrivato a casa e qualcuno aveva già preparato la cena: racconta che cosa aveva già fatto."}, {"block": "pending:it:spero-che", "q": "Che cosa speri che succeda l'anno prossimo?"}]
+  - returns: [{"block": "cosydictionary:it:sebbene:conjunction", "q": "Racconta un progetto che porti avanti nonostante una difficoltà: «Sebbene…»"}, {"block": "cosydictionary:it:a-meno-che:phrase", "q": "Racconta un programma che dipende da una condizione: «Domani parto, a meno che…»"}, {"block": "grammar:it-b1-congiunzioni-con-congiuntivo", "q": "Spiega a che scopo fai qualcosa: «Lo faccio affinché…»"}, {"block": "grammar:it-b1-verbi-che-reggono-il-congiuntivo", "q": "Esprimi tre opinioni su un film, con tre verbi diversi di opinione."}, {"block": "grammar:it-b1-ordine-delle-parole-e-enfasi", "q": "Metti in rilievo una cosa che hai comprato di recente: «Quella borsa, l'ho comprata…»"}, {"block": "grammar:it-a2-passato-prossimo-vs-imperfetto", "q": "Racconta un pomeriggio di dieci anni fa: com'era la giornata e che cosa è successo all'improvviso?"}, {"block": "grammar:it-a2-trapassato-prossimo", "q": "Ieri sei arrivato a casa e qualcuno aveva già preparato la cena: racconta che cosa aveva già fatto."}, {"block": "pending:it:spero-che", "q": "Che cosa speri che succeda l'anno prossimo?"}]
 
 ### Lesson 5: L'esortativo e gli auguri
 
@@ -182,7 +182,7 @@
 - **Lesson Code:** `IT-B1-010`
 - **Goal (Can-Do):** Fare gli auguri e dare consigli in modo cortese.
 - **Notes:**
-  - returns: [{"block": "cosydata:it:chi:pronoun", "q": "Parla di qualcuno che ammiri, cominciando con «Chi…»"}, {"block": "grammar:it-b1-congiuntivo-nelle-relative", "q": "Cerchi qualcuno con una qualità precisa: «Cerco una persona che sappia…»"}, {"block": "cosydata:it:sebbene:conjunction", "q": "Racconta un progetto che porti avanti nonostante una difficoltà: «Sebbene…»"}, {"block": "cosydata:it:a-meno-che:phrase", "q": "Racconta un programma che dipende da una condizione: «Domani parto, a meno che…»"}, {"block": "grammar:it-b1-congiunzioni-con-congiuntivo", "q": "Spiega a che scopo fai qualcosa: «Lo faccio affinché…»"}, {"block": "grammar:it-b1-congiuntivo-presente", "q": "Che cosa vuoi che faccia il tuo migliore amico questo fine settimana?"}, {"block": "cosydata:it:gia:adverb", "q": "Che cosa avevi già fatto oggi prima di arrivare a lezione?"}, {"block": "cosydata:it:prima:adverb", "q": "Che cosa fai sempre prima di uscire di casa?"}]
+  - returns: [{"block": "cosydictionary:it:chi:pronoun", "q": "Parla di qualcuno che ammiri, cominciando con «Chi…»"}, {"block": "grammar:it-b1-congiuntivo-nelle-relative", "q": "Cerchi qualcuno con una qualità precisa: «Cerco una persona che sappia…»"}, {"block": "cosydictionary:it:sebbene:conjunction", "q": "Racconta un progetto che porti avanti nonostante una difficoltà: «Sebbene…»"}, {"block": "cosydictionary:it:a-meno-che:phrase", "q": "Racconta un programma che dipende da una condizione: «Domani parto, a meno che…»"}, {"block": "grammar:it-b1-congiunzioni-con-congiuntivo", "q": "Spiega a che scopo fai qualcosa: «Lo faccio affinché…»"}, {"block": "grammar:it-b1-congiuntivo-presente", "q": "Che cosa vuoi che faccia il tuo migliore amico questo fine settimana?"}, {"block": "cosydictionary:it:gia:adverb", "q": "Che cosa avevi già fatto oggi prima di arrivare a lezione?"}, {"block": "cosydictionary:it:prima:adverb", "q": "Che cosa fai sempre prima di uscire di casa?"}]
 
 ## Unit 3: Unità 3: Il congiuntivo nel passato
 
@@ -202,7 +202,7 @@
 - **Lesson Code:** `IT-B1-011`
 - **Goal (Can-Do):** Esprimere un fatto anteriore con il congiuntivo passato.
 - **Notes:**
-  - returns: [{"block": "grammar:it-b1-congiuntivo-presente", "q": "Esprimi un'opinione su una notizia di oggi: «Penso che sia…»"}, {"block": "cosydata:it:tuttavia:adverb", "q": "Sei d'accordo con chi dice che le città sono più sicure? Rispondi con un dubbio: «È vero; tuttavia…»"}, {"block": "grammar:it-a2-trapassato-prossimo", "q": "Racconta qualcosa che era già successo prima che arrivassi."}, {"block": "cosydata:it:sebbene:conjunction", "q": "Racconta un progetto che porti avanti nonostante un ostacolo: «Sebbene…»"}, {"block": "pending:it:credo-che", "q": "Che cosa credi che sia cambiato nel tuo quartiere in dieci anni?"}]
+  - returns: [{"block": "grammar:it-b1-congiuntivo-presente", "q": "Esprimi un'opinione su una notizia di oggi: «Penso che sia…»"}, {"block": "cosydictionary:it:tuttavia:adverb", "q": "Sei d'accordo con chi dice che le città sono più sicure? Rispondi con un dubbio: «È vero; tuttavia…»"}, {"block": "grammar:it-a2-trapassato-prossimo", "q": "Racconta qualcosa che era già successo prima che arrivassi."}, {"block": "cosydictionary:it:sebbene:conjunction", "q": "Racconta un progetto che porti avanti nonostante un ostacolo: «Sebbene…»"}, {"block": "pending:it:credo-che", "q": "Che cosa credi che sia cambiato nel tuo quartiere in dieci anni?"}]
 
 ### Lesson 2: Il congiuntivo imperfetto
 
@@ -220,7 +220,7 @@
 - **Lesson Code:** `IT-B1-012`
 - **Goal (Can-Do):** Esprimere un desiderio o un'ipotesi poco probabile nel presente.
 - **Notes:**
-  - returns: [{"block": "grammar:it-b1-congiuntivo-passato", "q": "Di' che cosa pensi di un fatto recente: «Credo che sia stato…»"}, {"block": "cosydata:it:mentre:conjunction", "q": "Che cosa facevi mentre aspettavi il tuo turno?"}, {"block": "grammar:it-b1-congiunzioni-con-congiuntivo", "q": "Spiega a che scopo fai qualcosa: «Lo faccio affinché…»"}, {"block": "cosydata:it:a-meno-che:phrase", "q": "Racconta un programma che dipende da una condizione: «Domani parto, a meno che…»"}, {"block": "cosydata:it:gia:adverb", "q": "Che cosa avevi già fatto oggi prima di arrivare a lezione?"}]
+  - returns: [{"block": "grammar:it-b1-congiuntivo-passato", "q": "Di' che cosa pensi di un fatto recente: «Credo che sia stato…»"}, {"block": "cosydictionary:it:mentre:conjunction", "q": "Che cosa facevi mentre aspettavi il tuo turno?"}, {"block": "grammar:it-b1-congiunzioni-con-congiuntivo", "q": "Spiega a che scopo fai qualcosa: «Lo faccio affinché…»"}, {"block": "cosydictionary:it:a-meno-che:phrase", "q": "Racconta un programma che dipende da una condizione: «Domani parto, a meno che…»"}, {"block": "cosydictionary:it:gia:adverb", "q": "Che cosa avevi già fatto oggi prima di arrivare a lezione?"}]
 
 ### Lesson 3: Il congiuntivo trapassato
 
@@ -238,7 +238,7 @@
 - **Lesson Code:** `IT-B1-013`
 - **Goal (Can-Do):** Esprimere l'ipotesi irreale del passato.
 - **Notes:**
-  - returns: [{"block": "grammar:it-b1-congiuntivo-imperfetto", "q": "Esprimi un desiderio poco probabile: «Se potessi…»"}, {"block": "grammar:it-b1-congiuntivo-passato", "q": "Esprimi un'opinione su un fatto anteriore: «Penso che sia andato…»"}, {"block": "cosydata:it:visto:noun", "q": "Spiega una conseguenza che si vede dai fatti: «Visto che…, …»"}, {"block": "grammar:it-b1-verbi-che-reggono-il-congiuntivo", "q": "Esprimi un dubbio sul passato: «Dubito che…»"}, {"block": "cosydata:it:inoltre:idiom", "q": "Aggiungi un secondo motivo a quello che hai appena detto."}]
+  - returns: [{"block": "grammar:it-b1-congiuntivo-imperfetto", "q": "Esprimi un desiderio poco probabile: «Se potessi…»"}, {"block": "grammar:it-b1-congiuntivo-passato", "q": "Esprimi un'opinione su un fatto anteriore: «Penso che sia andato…»"}, {"block": "cosydictionary:it:visto:noun", "q": "Spiega una conseguenza che si vede dai fatti: «Visto che…, …»"}, {"block": "grammar:it-b1-verbi-che-reggono-il-congiuntivo", "q": "Esprimi un dubbio sul passato: «Dubito che…»"}, {"block": "cosydictionary:it:inoltre:idiom", "q": "Aggiungi un secondo motivo a quello che hai appena detto."}]
 
 ### Lesson 4: La concordanza dei tempi
 
@@ -256,7 +256,7 @@
 - **Lesson Code:** `IT-B1-014`
 - **Goal (Can-Do):** Far concordare il tempo della subordinata con la reggente.
 - **Notes:**
-  - returns: [{"block": "grammar:it-b1-congiuntivo-trapassato", "q": "Esprimi un rimpianto: «Avessi saputo…»"}, {"block": "grammar:it-b1-congiuntivo-imperfetto", "q": "Racconta un'ipotesi: «Se fossi…»"}, {"block": "pending:it:penso-che", "q": "Di' che cosa pensi oggi e che cosa pensavi ieri: «Penso che… / Pensavo che…»"}, {"block": "cosydata:it:quando:adverb", "q": "Che cosa stavi facendo quando hai sentito l'ultima notizia?"}, {"block": "grammar:it-b1-congiuntivo-passato", "q": "Un'opinione su un fatto anteriore: «Non credo che sia…»"}]
+  - returns: [{"block": "grammar:it-b1-congiuntivo-trapassato", "q": "Esprimi un rimpianto: «Avessi saputo…»"}, {"block": "grammar:it-b1-congiuntivo-imperfetto", "q": "Racconta un'ipotesi: «Se fossi…»"}, {"block": "pending:it:penso-che", "q": "Di' che cosa pensi oggi e che cosa pensavi ieri: «Penso che… / Pensavo che…»"}, {"block": "cosydictionary:it:quando:adverb", "q": "Che cosa stavi facendo quando hai sentito l'ultima notizia?"}, {"block": "grammar:it-b1-congiuntivo-passato", "q": "Un'opinione su un fatto anteriore: «Non credo che sia…»"}]
 
 ### Lesson 5: Congiuntivo o indicativo
 
@@ -274,7 +274,7 @@
 - **Lesson Code:** `IT-B1-015`
 - **Goal (Can-Do):** Dire quanto siamo sicuri di un fatto e scegliere di conseguenza tra indicativo e congiuntivo.
 - **Notes:**
-  - returns: [{"block": "grammar:it-b1-concordanza-dei-tempi", "q": "Racconta una convinzione al passato: «Credevo che…»"}, {"block": "grammar:it-b1-congiuntivo-presente", "q": "Una cosa che sai e una che dubiti: «So che…» / «Non so se…»"}, {"block": "cosydata:it:sebbene:conjunction", "q": "Concedi un fatto contrario: «Sebbene…»"}, {"block": "cosydata:it:chi:pronoun", "q": "Parla di qualcuno che ammiri: «Chi…»"}, {"block": "pending:it:spero-che", "q": "Una speranza al presente e una al passato: «Spero che venga» / «Speravo che venisse»."}]
+  - returns: [{"block": "grammar:it-b1-concordanza-dei-tempi", "q": "Racconta una convinzione al passato: «Credevo che…»"}, {"block": "grammar:it-b1-congiuntivo-presente", "q": "Una cosa che sai e una che dubiti: «So che…» / «Non so se…»"}, {"block": "cosydictionary:it:sebbene:conjunction", "q": "Concedi un fatto contrario: «Sebbene…»"}, {"block": "cosydictionary:it:chi:pronoun", "q": "Parla di qualcuno che ammiri: «Chi…»"}, {"block": "pending:it:spero-che", "q": "Una speranza al presente e una al passato: «Spero che venga» / «Speravo che venisse»."}]
 
 ## Unit 4: Unità 4: Ipotesi e possibilità
 

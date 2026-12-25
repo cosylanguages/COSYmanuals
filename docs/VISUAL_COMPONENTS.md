@@ -82,13 +82,13 @@ Three beats, all in the page's own language, using only words the learner has me
 - Lint (`check_visuals.py`): needs a labelled section, a non-empty `gv-theme`, at least two gap lines, a `gv-sr` label on every gap, one answer element per gap, and a formula.
 
 ## Canonical tables by COSYtools ID
-COSYdata owns the data. COSYtools is the lookup engine. The manual is the explanation layer. If a page needs a specific conjugation, declension or case table, do not type it by hand: add a placeholder and let the build script fill it from the canonical source.
+COSYdictionary owns the data. COSYtools is the lookup engine. The manual is the explanation layer. If a page needs a specific conjugation, declension or case table, do not type it by hand: add a placeholder and let the build script fill it from the canonical source.
 
 ```html
 <div class="gv gv-paradigm" data-table-id="fr:verb:parler:indicatif_present" data-source="cosytools"></div>
 ```
 
-Use any stable key as the table ID. The examples use `<lang>:<pos>:<lemma>:<feature>` because the COSYtools JSON is keyed by lemma; a COSYdata object ID works the same way.
+Use any stable key as the table ID. The examples use `<lang>:<pos>:<lemma>:<feature>` because the COSYtools JSON is keyed by lemma; a COSYdictionary object ID works the same way.
 
 Register the table in `data/grammar/table_index.json`:
 

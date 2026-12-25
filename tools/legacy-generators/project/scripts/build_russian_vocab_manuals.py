@@ -65,9 +65,9 @@ TOPIC_TITLES = {
 }
 
 def load_all_vocab_data():
-    COSYDATA_BASE = "https://cosylanguages.github.io/COSYdata/vocabulary/ru/"
+    COSYDICTIONARY_BASE = "https://cosylanguages.github.io/COSYdictionary/vocabulary/ru/"
     try:
-        req = urllib.request.Request(COSYDATA_BASE + "index.json", headers={'User-Agent': 'Mozilla/5.0'})
+        req = urllib.request.Request(COSYDICTIONARY_BASE + "index.json", headers={'User-Agent': 'Mozilla/5.0'})
         with urllib.request.urlopen(req) as resp:
             index_data = json.loads(resp.read().decode('utf-8'))
 
@@ -75,7 +75,7 @@ def load_all_vocab_data():
         result = {"a1": {}, "a2": {}, "b1": {}, "b2": {}, "c1": {}, "c2": {}}
 
         for tf in theme_files:
-            url = COSYDATA_BASE + tf
+            url = COSYDICTIONARY_BASE + tf
             try:
                 r = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
                 with urllib.request.urlopen(r) as resp:
@@ -101,7 +101,7 @@ def load_all_vocab_data():
         if any(result.values()):
             return result
     except Exception as e:
-        print(f"Warning: COSYdata fetch failed: {e}, falling back to local files.")
+        print(f"Warning: COSYdictionary fetch failed: {e}, falling back to local files.")
 
     node_cmd = """
     const fs = require("fs");

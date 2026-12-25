@@ -240,12 +240,12 @@ The following assets contain course material, teacher notes, answer keys, or adm
 
 ## 5. Content Overlapping or Duplicating Other COSY Repositories
 
-The content in this repository overlaps with canonical databases in **COSYdata** (vocabulary), **COSYtools** (grammar/verb conjugation), **COSYplatform** (paid interactive courses), and **COSYlanguages** (public site).
+The content in this repository overlaps with canonical databases in **COSYdictionary** (vocabulary), **COSYtools** (grammar/verb conjugation), **COSYplatform** (paid interactive courses), and **COSYlanguages** (public site).
 
 | Overlapping Asset Path | File Count | Fingerprint (Newest Commit Date) | Primary Canonical Repository |
 |---|---|---|---|
 | `curriculums/` (All JSON course structures) | 128 files | 2026-09-28 (`ea42886c`) | **COSYplatform** (Paid interactive course runner) |
-| `data/grammar/confusions_*.json` | 5 files | 2026-10-05 (`8aaef053`) | **COSYtools** / **COSYdata** (Grammar Reference API) |
+| `data/grammar/confusions_*.json` | 5 files | 2026-10-05 (`8aaef053`) | **COSYtools** / **COSYdictionary** (Grammar Reference API) |
 | `data/grammar/reference/` | 99 files | 2026-09-25 (`8649841f`) | **COSYtools** (Linguistic Reference Data) |
 | `student-workbooks/data/workbooks/` | 8 files | 2026-09-10 (`f4b78e15`) | **COSYplatform** (Interactive Student Exercises) |
 | `manuals/` (Rendered HTML manual pages) | 4,646 files | 2026-10-06 (`defc94c5`) | **COSYmanuals** (Private Gated Storage) / **COSYlanguages** (Public Landing Pages) |

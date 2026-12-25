@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build five Greek B1 vocabulary topic pages from COSYdata entries."""
+"""Build five Greek B1 vocabulary topic pages from COSYdictionary entries."""
 from __future__ import annotations
 
 import argparse
@@ -35,9 +35,9 @@ def esc(value: str) -> str:
     return html.escape(str(value), quote=False)
 
 
-def load_entries(cosydata: Path, theme: str) -> list[dict]:
+def load_entries(cosydictionary: Path, theme: str) -> list[dict]:
     entries: list[dict] = []
-    for path in sorted((cosydata / "vocabulary" / "el" / "b1").rglob("*.json")):
+    for path in sorted((cosydictionary / "vocabulary" / "el" / "b1").rglob("*.json")):
         if path.name.endswith(("-index.json", "index.json")):
             continue
         data = json.loads(path.read_text(encoding="utf-8"))
@@ -124,11 +124,11 @@ def page(slug: str, title: str, subtitle: str, entries: list[dict]) -> str:
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--cosydata", type=Path, default=ROOT.parent / "COSYdata")
+    parser.add_argument("--cosydictionary", type=Path, default=ROOT.parent / "COSYdictionary")
     args = parser.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
     for slug, title, subtitle in TOPICS:
-        entries = load_entries(args.cosydata, slug)
+        entries = load_entries(args.cosydictionary, slug)
         if not entries:
             raise SystemExit(f"no B1 entries for theme {slug}")
         path = OUT / f"{slug}.html"
