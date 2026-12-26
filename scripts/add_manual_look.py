@@ -3,7 +3,6 @@
 
 The look is one shared file (paper, Fraunces headlines, masthead, callouts, formula tiles, tap-to-flip
 mistakes). It must load LAST, so the link goes after the last <link rel="stylesheet"> that is local
-(not the ecosystem-strip stylesheet on another host). The relative path is computed from the page's depth.
 Idempotent. Everything else in a file stays byte-identical.
 
   python3 scripts/add_manual_look.py [--check] [root ...]     (default root: manuals)

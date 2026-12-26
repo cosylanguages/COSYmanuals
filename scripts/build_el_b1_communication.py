@@ -82,12 +82,10 @@ def page(topic: dict) -> str:
 <link rel="stylesheet" href="../../../../../shared/styles/layout.css">
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="stylesheet" href="../../../../../shared/styles/manual-look.css">
-<link rel="stylesheet" href="../../../../../shared/vendor/ecosystem-strip/ecosystem-strip.css?v=20261202-3">
 <link rel="canonical" href="https://cosylanguages.github.io/COSYmanuals/manuals/el/communication/b1/topics/{topic["slug"]}.html">
 <link rel="icon" href="../../../../../favicon.svg" type="image/svg+xml">
 </head>
 <body>
-<div data-ecosystem-strip data-self="manuals"></div>
 <nav id="cosy-nav" aria-label="Breadcrumb">
   <ol class="breadcrumb">
     <li><a href="../../../../../index.html">COSYManuals</a></li>
@@ -143,7 +141,6 @@ def page(topic: dict) -> str:
 </main>
 <footer class="site"><div class="container"><div>COSYlanguages · Επικοινωνία Ελληνικών B1</div></div></footer>
 <script src="../assets/app.js"></script>
-<script src="../../../../../shared/vendor/ecosystem-strip/ecosystem-strip.js?v=20261202-3" defer></script>
 </body>
 </html>
 '''
@@ -169,12 +166,10 @@ def index(topics: list[dict]) -> str:
 <link rel="stylesheet" href="../../../../shared/styles/layout.css">
 <link rel="stylesheet" href="assets/style.css">
 <link rel="stylesheet" href="../../../../shared/styles/manual-look.css">
-<link rel="stylesheet" href="../../../../shared/vendor/ecosystem-strip/ecosystem-strip.css?v=20261202-3">
 <link rel="canonical" href="https://cosylanguages.github.io/COSYmanuals/manuals/el/communication/b1/">
 <link rel="icon" href="../../../../favicon.svg" type="image/svg+xml">
 </head>
 <body>
-<div data-ecosystem-strip data-self="manuals"></div>
 <nav id="cosy-nav" aria-label="Breadcrumb">
   <ol class="breadcrumb">
     <li><a href="../../../../index.html">COSYManuals</a></li>
@@ -212,7 +207,6 @@ def index(topics: list[dict]) -> str:
  </div>
 </footer>
 <script src="assets/app.js"></script>
-<script src="../../../../shared/vendor/ecosystem-strip/ecosystem-strip.js?v=20261202-3" defer></script>
 </body>
 </html>
 '''

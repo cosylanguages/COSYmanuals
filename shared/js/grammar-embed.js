@@ -33,7 +33,7 @@
   ];
   // Interactive-only widgets that need the full page's app.js; dropped from embeds.
   const DROP = [
-    '[data-ecosystem-strip]', 'nav', 'header.sd-sticky-header', 'footer',
+    'nav', 'header.sd-sticky-header', 'footer',
     '.pager', '.quiz-panel', '.ccq-panel', '.checklist', '.practice-cta-banner',
     'script', 'noscript'
   ];

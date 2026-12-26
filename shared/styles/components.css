@@ -580,7 +580,7 @@ main.container footer { color: #4a5568 !important; }
 @media print {
   /* a single page printed on its own does not load print.css: drop the web chrome here */
   html, body { background: #fff !important; color: #111 !important; }
-  #cosy-nav, [data-ecosystem-strip], header.sd-sticky-header, .sd-jump-links, .practice-cta-banner, .btn-practice-link, footer.site { display: none !important; }
+  #cosy-nav, header.sd-sticky-header, .sd-jump-links, .practice-cta-banner, .btn-practice-link, footer.site { display: none !important; }
   .container { max-width: 100% !important; margin: 0 !important; padding: 0 !important; }
   .mflip .hint { display: none !important; }
   .mflip .wrong-line, .mflip .right-line { display: block !important; break-inside: avoid; }

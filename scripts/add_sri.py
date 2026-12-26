@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """Add Subresource Integrity to pinned third-party assets.
 
-The ecosystem strip is vendored under `shared/vendor/ecosystem-strip/`, so it
 is served from this repository and needs no SRI. This script only protects the
 pinned Supabase SDK.
 

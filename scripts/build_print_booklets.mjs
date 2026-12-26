@@ -42,7 +42,6 @@ function mainInner(html, sourcePath) {
   return m[1]
     .replace(DROP, '')
     .replace(STRIP_TAGS, '')
-    .replace(/<div\b[^>]*data-ecosystem-strip[^>]*>[\s\S]*?<\/div>/gi, '')
     .replace(/<a\b[^>]*class="[^"]*btn-practice-link[^"]*"[^>]*>[\s\S]*?<\/a>/gi, '')
     // Inlined content keeps page-relative links; rebase them on the source page.
     .replace(/\b(href|src)="([^"]*)"/gi, function (all, attr, val) {
@@ -100,7 +99,6 @@ ${lang === 'en' ? '' : '<meta name="robots" content="noindex">'}
 <link rel="stylesheet" href="../../../shared/styles/layout.css">
 <link rel="stylesheet" href="../../../shared/styles/print.css">
 <link rel="stylesheet" href="print.css">
-<link rel="stylesheet" href="../../../shared/vendor/ecosystem-strip/ecosystem-strip.css?v=20261202-3">
 <style>
 .booklet-unit{page-break-before:always;break-before:page;}
 .booklet-unit:first-of-type{page-break-before:avoid;break-before:avoid;}
@@ -110,7 +108,6 @@ ${lang === 'en' ? '' : '<meta name="robots" content="noindex">'}
 </style>
 </head>
 <body data-booklet-pdf="full.pdf">
-<div data-ecosystem-strip data-self="manuals" class="no-print"></div>
 <main class="container">
   <div class="page-head">
     <span class="eyebrow">COSYmanuals · ${esc(name)} · ${points.length} grammar points</span>
@@ -122,7 +119,6 @@ ${lang === 'en' ? '' : '<meta name="robots" content="noindex">'}
 ${sections}
 </main>
 <script src="../../../shared/js/print-booklet.js" defer></script>
-<script src="../../../shared/vendor/ecosystem-strip/ecosystem-strip.js?v=20261202-3" defer></script>
 </body>
 </html>
 `;

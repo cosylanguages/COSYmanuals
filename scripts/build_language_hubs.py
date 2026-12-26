@@ -180,11 +180,9 @@ def render(lang: str, rows: list[dict]) -> str:
 <link rel="stylesheet" href="../../shared/styles/components.css?v=20261207-1">
 <link rel="stylesheet" href="../../shared/styles/manual-look.css?v=20261207-1">
 <link rel="stylesheet" href="../../shared/styles/language-hub.css?v=20261207-1">
-<link rel="stylesheet" href="../../shared/vendor/ecosystem-strip/ecosystem-strip.css?v=20261207-1">
 <link rel="canonical" href="https://cosylanguages.github.io/COSYmanuals/manuals/{lang}/">
 </head>
 <body>
-<div data-ecosystem-strip data-self="manuals"></div>
 {MARKER}
 <main id="main" class="lang-hub" lang="{esc(lang if L.localized(lang) else 'en')}">
   <header class="lang-hero">
@@ -227,7 +225,6 @@ def render(lang: str, rows: list[dict]) -> str:
     <a href="../../index.html">{esc(L.t(lang, "home"))}</a>
   </nav>
 </main>
-<script src="../../shared/vendor/ecosystem-strip/ecosystem-strip.js?v=20261206-6" defer></script>
 </body>
 </html>
 '''

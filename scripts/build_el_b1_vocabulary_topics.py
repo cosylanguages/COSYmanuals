@@ -89,12 +89,10 @@ def page(slug: str, title: str, subtitle: str, entries: list[dict]) -> str:
 <link rel="stylesheet" href="../../../../../shared/styles/lang-accents.css">
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="stylesheet" href="../../../../../shared/styles/manual-look.css">
-<link rel="stylesheet" href="../../../../../shared/vendor/ecosystem-strip/ecosystem-strip.css?v=20261202-3">
 <link rel="canonical" href="https://cosylanguages.github.io/COSYmanuals/manuals/el/vocabulary/b1/topics/{slug}.html">
 <link rel="icon" href="../../../../../favicon.svg" type="image/svg+xml">
 </head>
 <body>
-<div data-ecosystem-strip data-self="manuals"></div>
 <header class="topbar">
   <div class="topbar-inner">
     <a href="../index.html">← Ελληνικό Λεξιλόγιο (B1)</a>
@@ -116,7 +114,6 @@ def page(slug: str, title: str, subtitle: str, entries: list[dict]) -> str:
 <footer style="background: var(--blue-900); color: #e0f2fe; padding: 24px; text-align: center; font-size: 14px; margin-top: 60px;">
   <div>&copy; 2026 COSYlanguages · Ελληνικό Λεξιλόγιο Επίπεδο B1</div>
 </footer>
-<script src="../../../../../shared/vendor/ecosystem-strip/ecosystem-strip.js?v=20261202-3" defer></script>
 </body>
 </html>
 '''

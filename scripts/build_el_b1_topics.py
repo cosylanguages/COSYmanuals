@@ -31,12 +31,10 @@ PAGE = Template('''<!doctype html>
 <link rel="stylesheet" href="../../../../../shared/styles/layout.css">
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="stylesheet" href="../../../../../shared/styles/manual-look.css">
-<link rel="stylesheet" href="../../../../../shared/vendor/ecosystem-strip/ecosystem-strip.css?v=20261202-3">
 <link rel="canonical" href="https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/topics/$slug.html">
 <link rel="icon" href="../../../../../favicon.svg" type="image/svg+xml">
 </head>
 <body>
-<div data-ecosystem-strip data-self="manuals"></div>
 <nav id="cosy-nav" aria-label="Breadcrumb">
   <ol class="breadcrumb">
     <li><a href="../../../../../index.html">COSYManuals</a></li>
@@ -90,7 +88,6 @@ PAGE = Template('''<!doctype html>
 </main>
 <footer class="site"><div class="container"><div>COSYlanguages · Ελληνική Γραμματική B1</div></div></footer>
 <script src="../assets/app.js"></script>
-<script src="../../../../../shared/vendor/ecosystem-strip/ecosystem-strip.js?v=20261202-3" defer></script>
 </body>
 </html>
 ''')
@@ -111,10 +108,8 @@ INDEX = Template('''<!doctype html>
 <link rel="stylesheet" href="../../../../shared/styles/manual-look.css">
 <link rel="canonical" href="https://cosylanguages.github.io/COSYManuals/manuals/el/grammar/b1/">
 <link rel="icon" href="../../../../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../../../shared/vendor/ecosystem-strip/ecosystem-strip.css?v=20261202-3">
 </head>
 <body>
-<div data-ecosystem-strip data-self="manuals"></div>
 <nav id="cosy-nav" aria-label="Breadcrumb">
   <ol class="breadcrumb">
     <li><a href="../../../../index.html">COSYManuals</a></li>
@@ -136,7 +131,6 @@ INDEX = Template('''<!doctype html>
   </section>
 </main>
 <footer class="site"><div class="container"><div>COSYlanguages · Εγχειρίδιο Ελληνικής Γραμματικής (Β1) · Διαδικτυακή Έκδοση</div></div></footer>
-<script src="../../../../shared/vendor/ecosystem-strip/ecosystem-strip.js?v=20261202-3" defer></script>
 </body>
 </html>
 ''')

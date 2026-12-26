@@ -147,10 +147,8 @@ def extract_record_and_stub(filepath):
 <link rel="stylesheet" href="{rel_root}shared/styles/base.css">
 <link rel="stylesheet" href="{rel_root}shared/styles/components.css">
 <link rel="stylesheet" href="{rel_root}shared/styles/layout.css">
-<link rel="stylesheet" href="/COSYmanuals/shared/vendor/ecosystem-strip/ecosystem-strip.css?v=20261202-3">
 </head>
 <body>
-<div data-ecosystem-strip data-self="manuals"></div>
 <nav id="cosy-nav" aria-label="Navigation principale"></nav>
 
 <main class="container">
@@ -174,7 +172,6 @@ def extract_record_and_stub(filepath):
 </div>
 </main>
 
-<script src="/COSYmanuals/shared/vendor/ecosystem-strip/ecosystem-strip.js?v=20261202-3" defer></script>
 </body>
 </html>
 """

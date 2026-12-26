@@ -119,10 +119,8 @@ def page_head(lang, level, slug, t, title, subtitle, jump_links):
 <title>{esc(title)} · {esc(t["title_suffix"])} {level.upper()}</title>
 <meta name="description" content="{esc(title)}: {esc(subtitle)}">
 {css}
-<link rel="stylesheet" href="/COSYmanuals/shared/vendor/ecosystem-strip/ecosystem-strip.css?v=20261202-3">
 </head>
 <body>
-<div data-ecosystem-strip data-self="manuals"></div>
 <nav id="cosy-nav"></nav>
 <header class="sd-sticky-header">
   <div class="sd-header-inner">
@@ -197,7 +195,6 @@ def build(lang, level, slug, s):
 </main>
 <footer class="site"><div class="container"><div>COSYlanguages · {esc(t["title_suffix"])} {level.upper()}</div></div></footer>
 <script src="../assets/app.js"></script>
-<script src="/COSYmanuals/shared/vendor/ecosystem-strip/ecosystem-strip.js?v=20261202-3" defer></script>
 </body>
 </html>
 ''')
